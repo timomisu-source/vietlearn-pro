@@ -1,19 +1,13 @@
-// ─────────────────────────────────────────────────────────────────────────────
-// App.jsx — Root component. Wires tabs, header, and progress together.
-//
-// ADDING A NEW TAB:
-//   1. Create your component in src/components/MyTab.jsx
-//   2. Import it here
-//   3. Add an entry to the TABS array below
-//   4. Add a render case in the main content section
-// ─────────────────────────────────────────────────────────────────────────────
-
 import { useState } from "react";
 import {
   Home, CreditCard, Music, HelpCircle, List, MessageCircle, Globe,
+  BookOpen, Volume2, Zap,
 } from "lucide-react";
 
 import { useProgress } from "./hooks/useProgress";
+import { UNITS } from "./data/units";
+import { UNITS_B1B2 } from "./data/units_b1b2";
+
 import XPBar from "./components/XPBar";
 import Dashboard from "./components/Dashboard";
 import VocabCards from "./components/VocabCards";
@@ -22,15 +16,23 @@ import QuickQuiz from "./components/QuickQuiz";
 import PhrasesSheet from "./components/PhrasesSheet";
 import Conversations from "./components/Conversations";
 import UnitMap from "./components/UnitMap";
+import ReadingLab from "./components/ReadingLab";
+import GrammarDrills from "./components/GrammarDrills";
+import ListeningSimulator from "./components/ListeningSimulator";
+
+export const ALL_UNITS = [...UNITS, ...UNITS_B1B2];
 
 const TABS = [
-  { label: "Home",    icon: <Home size={15} />,           component: "dashboard" },
-  { label: "Vocab",   icon: <CreditCard size={15} />,     component: "vocab" },
-  { label: "Tones",   icon: <Music size={15} />,          component: "tones" },
-  { label: "Quiz",    icon: <HelpCircle size={15} />,     component: "quiz" },
-  { label: "Phrases", icon: <List size={15} />,           component: "phrases" },
-  { label: "Talk",    icon: <MessageCircle size={15} />,  component: "conversations" },
-  { label: "Map",     icon: <Globe size={15} />,          component: "map" },
+  { label: "Home",      icon: <Home size={14} />,          component: "dashboard" },
+  { label: "Vocab",     icon: <CreditCard size={14} />,    component: "vocab" },
+  { label: "Tones",     icon: <Music size={14} />,         component: "tones" },
+  { label: "Quiz",      icon: <HelpCircle size={14} />,    component: "quiz" },
+  { label: "Phrases",   icon: <List size={14} />,          component: "phrases" },
+  { label: "Talk",      icon: <MessageCircle size={14} />, component: "conversations" },
+  { label: "Map",       icon: <Globe size={14} />,         component: "map" },
+  { label: "Reading",   icon: <BookOpen size={14} />,      component: "reading" },
+  { label: "Grammar",   icon: <Zap size={14} />,           component: "grammar" },
+  { label: "Listening", icon: <Volume2 size={14} />,       component: "listening" },
 ];
 
 export default function App() {
@@ -40,7 +42,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      {/* ── Header ─────────────────────────────────────────────────────── */}
       <header className="bg-white border-b border-slate-100 sticky top-0 z-20 shadow-sm">
         <div className="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-2">
@@ -58,7 +59,6 @@ export default function App() {
         </div>
       </header>
 
-      {/* ── Tab navigation ─────────────────────────────────────────────── */}
       <nav className="bg-white border-b border-slate-100 sticky top-[61px] z-10">
         <div className="max-w-2xl mx-auto px-2">
           <div className="flex overflow-x-auto">
@@ -79,19 +79,21 @@ export default function App() {
         </div>
       </nav>
 
-      {/* ── Page content ───────────────────────────────────────────────── */}
       <main className="max-w-2xl mx-auto px-4 py-5 pb-12">
         {activeTab === "dashboard"     && <Dashboard     {...progress} setTab={setTabIndex} />}
-        {activeTab === "vocab"         && <VocabCards    {...progress} />}
+        {activeTab === "vocab"         && <VocabCards    {...progress} allUnits={ALL_UNITS} />}
         {activeTab === "tones"         && <TonesMaster />}
         {activeTab === "quiz"          && <QuickQuiz     addXp={progress.addXp} />}
         {activeTab === "phrases"       && <PhrasesSheet />}
         {activeTab === "conversations" && <Conversations />}
-        {activeTab === "map"           && <UnitMap       {...progress} setTab={setTabIndex} />}
+        {activeTab === "map"           && <UnitMap       {...progress} allUnits={ALL_UNITS} setTab={setTabIndex} />}
+        {activeTab === "reading"       && <ReadingLab />}
+        {activeTab === "grammar"       && <GrammarDrills addXp={progress.addXp} />}
+        {activeTab === "listening"     && <ListeningSimulator />}
       </main>
 
       <footer className="max-w-2xl mx-auto px-4 py-4 text-center text-xs text-slate-400 border-t border-slate-100">
-        Học tiếng Việt mỗi ngày — Learn Vietnamese every day 🌿 · Southern dialect (Saigon)
+        Học tiếng Việt mỗi ngày — Learn Vietnamese every day 🌿 · A0 → B2 · Southern dialect (Saigon)
       </footer>
     </div>
   );

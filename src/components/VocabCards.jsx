@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, RotateCcw, CheckCircle, RefreshCw, MessageCircle, Lightbulb, Bookmark, BookmarkCheck, Star } from "lucide-react";
-import { UNITS } from "../data/units";
+
 import { getLevelBg, getLevelColor, getWeekColor } from "../utils";
 
-export default function VocabCards({ mastered, needPractice, markMastered, markNeedPractice, bookmarked, toggleBookmark, unlockedUnits, unlockUnit }) {
+export default function VocabCards({ mastered, needPractice, markMastered, markNeedPractice, bookmarked, toggleBookmark, unlockedUnits, unlockUnit, allUnits }) {
   const [selectedUnit, setSelectedUnit] = useState(1);
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -11,6 +11,7 @@ export default function VocabCards({ mastered, needPractice, markMastered, markN
   const [filterWeek, setFilterWeek] = useState("all");
   const [showGrammar, setShowGrammar] = useState(false);
 
+  const UNITS = allUnits || [];
   const filteredUnits = filterWeek === "all" ? UNITS : UNITS.filter(u => u.week === parseInt(filterWeek));
   const unit = UNITS.find(u => u.id === selectedUnit) || UNITS[0];
   const cards = unit.cards;

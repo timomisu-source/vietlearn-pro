@@ -1,8 +1,8 @@
 import { ChevronRight } from "lucide-react";
-import { UNITS } from "../data/units";
+
 import { getLevelBg, getLevelColor, getWeekColor, getWeekLabel } from "../utils";
 
-export default function UnitMap({ mastered, unlockedUnits, unlockUnit, setTab }) {
+export default function UnitMap({ mastered, unlockedUnits, unlockUnit, setTab, allUnits }) {
   return (
     <div className="space-y-5">
       <div className="bg-gradient-to-r from-slate-800 to-slate-700 rounded-2xl p-4 text-white">
@@ -10,7 +10,7 @@ export default function UnitMap({ mastered, unlockedUnits, unlockUnit, setTab })
         <p className="text-slate-300 text-sm">Your complete month-long curriculum from zero to conversational A2 Vietnamese.</p>
       </div>
 
-      {[1, 2, 3, 4].map(week => (
+      {[1, 2, 3, 4, 5, 6, 7, 8].map(week => (
         <div key={week}>
           <div className="flex items-center gap-2 mb-3">
             <div className="h-px flex-1 bg-slate-200" />
@@ -19,7 +19,7 @@ export default function UnitMap({ mastered, unlockedUnits, unlockUnit, setTab })
             <div className="h-px flex-1 bg-slate-200" />
           </div>
           <div className="space-y-2">
-            {UNITS.filter(u => u.week === week).map(u => {
+            {(allUnits || []).filter(u => u.week === week).map(u => {
               const locked = !unlockedUnits.has(u.id);
               const uMastered = u.cards.filter(c => mastered.has(c.viet)).length;
               const pct = Math.round((uMastered / u.cards.length) * 100);
