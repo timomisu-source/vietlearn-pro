@@ -1,4 +1,6 @@
 import { LESSONS, TESTS } from '@/content/lessons';
+import numbers from '@/content/data/numbers.json';
+import spoken from '@/content/data/spoken.json';
 import { readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { CLIPS, EPISODES, PHRASE_GROUPS, PHRASES, PROVERBS, READINGS, SCENARIOS, SENTENCES, sentenceText, STORIES, VOCAB, WORDS } from '@/content/library';
@@ -62,7 +64,8 @@ it('gives every story two sources and a question', () => {
 });
 
 it('lists clips only for content that exists, and covers every tone in both accents', () => {
-  const ids = new Set(allIds);
+  // Games also speak numbers, clock times, prices, dice faces and phở orders.
+  const ids = new Set([...allIds, ...numbers.map((x) => `number-${x.n}`), ...spoken.map((x) => x.id), ...Array.from({ length: 6 }, (_, i) => `baucua-${i}`)]);
   for (const key of Object.keys(CLIPS)) expect(ids, key).toContain(key.split('/')[2]);
   for (const dialect of DIALECTS) {
     for (const tone of stageTones(3, dialect)) {

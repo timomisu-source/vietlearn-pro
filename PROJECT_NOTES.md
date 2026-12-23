@@ -701,3 +701,9 @@ Lạc is now the teacher in every lesson and test, with Vietnamese sayings, and 
 
 Still open: some games have sound effects but no spoken Vietnamese; small tap targets on a few links; a few trivia questions assume you read the story; many voice lines fail the quality check; a native speaker should review the Vietnamese.
 
+## Overnight round: voices and small fixes
+
+- 4,212 recordings are in the app. Silent lines: 913 of 2,743 Southern and 528 of 2,743 Northern failed the speech check and are left out (device voice is used if it has one).
+- The check used to fail lines containing numbers, because the recogniser wrote figures. It now reads figures back as words.
+- Clock, market price, phở chef, fill the gap, who's who and North or South now speak Vietnamese; trivia names its story; small links enlarged.
+
