@@ -25,8 +25,9 @@ function View({ lesson }: { lesson: Lesson }) {
   const [stage, setStage] = useState(0);
   const [built, setBuilt] = useState(0);
   const heading = useRef<HTMLHeadingElement>(null);
-  const number = LESSONS.indexOf(lesson) + 1;
-  const following = LESSONS[number];
+  const level = LESSONS.filter((l) => l.level === lesson.level);
+  const number = level.indexOf(lesson) + 1;
+  const following = LESSONS[LESSONS.indexOf(lesson) + 1];
   const finished = stage >= STAGES.length;
 
   useEffect(() => {
@@ -68,7 +69,7 @@ function View({ lesson }: { lesson: Lesson }) {
     <article>
       <title>{`${lesson.title} · VietLearn Pro`}</title>
       <PageHeader title={lesson.title}>
-        {lesson.level} · Lesson {number} of {LESSONS.length}. {lesson.canDo}
+        {lesson.level} · Lesson {number} of {level.length}. {lesson.canDo}
       </PageHeader>
 
       {!finished && (

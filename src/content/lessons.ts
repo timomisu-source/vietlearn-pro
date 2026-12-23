@@ -1,5 +1,6 @@
 /** Lessons, kept apart from the rest of the content so only the pages that teach them load it. */
 import a0 from './data/lessons-a0.json';
+import a1 from './data/lessons-a1.json';
 import { WORDS } from './library';
 import type { Level } from './types';
 
@@ -25,7 +26,7 @@ export interface Lesson {
   recap: string;
 }
 
-export const LESSONS: readonly Lesson[] = a0 as readonly Lesson[];
+export const LESSONS: readonly Lesson[] = [...a0, ...a1] as readonly Lesson[];
 
 /** Single syllables with a pitch-checked recording are spoken with that one. */
 export const clipId = (word: LessonWord, text: string): string => WORDS.find((w) => w.text === text)?.id ?? word.id;

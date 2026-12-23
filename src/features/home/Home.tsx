@@ -36,10 +36,11 @@ export function Home() {
   const daysToTet = tet ? daysBetween(today, tet.date) : null;
 
   const lessonDone = activities.some((a) => a.day === today && a.kind === 'lesson' && a.refId.startsWith('lesson:'));
-  const lesson = LESSONS.find((l) => !read.has(`lesson:${l.id}`));
+  const unfinished = LESSONS.filter((l) => !read.has(`lesson:${l.id}`));
+  const lesson = unfinished.find((l) => l.level === startLevel) ?? unfinished[0];
   const steps = [
     lesson || lessonDone
-      ? { done: lessonDone, to: lesson ? `/learn/${lesson.id}` : '/learn', title: 'Take one lesson', detail: lesson?.title ?? 'A0 is finished' }
+      ? { done: lessonDone, to: lesson ? `/learn/${lesson.id}` : '/learn', title: 'Take one lesson', detail: lesson?.title ?? 'Every lesson so far is done' }
       : { done: quests.voice, to: '/learn/phrases', title: 'Learn a set of phrases', detail: 'Listen, then test yourself' },
     { done: quests.ear, to: '/play/tone-sniper', title: 'Play one Tone Sniper', detail: 'Ten words, about a minute' },
     { done: quests.culture, to: `/explore/${story?.id ?? ''}`, title: 'Read a story', detail: story?.title ?? '' },

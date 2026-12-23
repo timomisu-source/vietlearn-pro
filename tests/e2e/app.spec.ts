@@ -13,6 +13,7 @@ const onboarded = (theme: 'light' | 'dark') => JSON.stringify({ state: { onboard
 
 for (const theme of ['light', 'dark'] as const) {
   test(`every page is accessible, error-free and fits the screen (${theme})`, async ({ page }) => {
+    test.slow(); // About thirty pages, each scanned.
     const errors = watchErrors(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded(theme));

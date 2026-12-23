@@ -39,7 +39,7 @@ it('merges hỏi and ngã in the South only', () => {
 it('plans all seven levels in order, 30 lesson parts each', () => {
   expect(LEVEL_PLANS.map((p) => p.level)).toEqual([...LEVELS]);
   expect(LEVEL_PLANS.reduce((sum, p) => sum + p.lessons, 0)).toBe(210);
-  expect(LESSONS).toHaveLength(LEVEL_PLANS[0]?.lessons ?? 0);
+  for (const level of ['A0', 'A1']) expect(LESSONS.filter((l) => l.level === level)).toHaveLength(30);
   for (const lesson of LESSONS) lessonSchema.parse(lesson);
   const ids = LESSONS.flatMap((l) => [l.id, ...l.words.map((w) => w.id), ...l.builds.map((b) => b.id)]);
   expect(new Set(ids).size).toBe(ids.length);

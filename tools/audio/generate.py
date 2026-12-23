@@ -4,7 +4,9 @@ Single words: several takes are recorded, the pitch of each is measured, and the
 take closest to the textbook tone wins. A word whose takes all miss is left out.
 Phrases: a speech recogniser writes down what it hears, and that must match.
 
-Usage: python tools/audio/generate.py --dialect south [--only words|phrases]
+Single syllables among the phrases can have a second go with --only retry.
+
+Usage: python tools/audio/generate.py --dialect south [--only words|phrases|retry]
 Needs ffmpeg and tools/audio/requirements.txt.
 """
 
@@ -134,7 +136,7 @@ def record_words(tts, voices, shard):
 
 def spoken_lines(dialect):
     """Every line that is spoken whole, as (speaker, clip id, text)."""
-    for lesson in load("lessons-a0"):
+    for lesson in load("lessons-a0") + load("lessons-a1"):
         for w in lesson["words"]:
             yield "f", w["id"], w["south"] if dialect == "south" and "south" in w else w["text"]
         for build in lesson["builds"]:
@@ -196,6 +198,55 @@ def record_phrases(tts, voices, shard, only_missing):
     write_report(f"phrases-{shard}", report)
 
 
+def toneless(text):
+    """The letters without tone marks, keeping the marks that make a different letter."""
+    split = unicodedata.normalize("NFD", plain(text))
+    return unicodedata.normalize("NFC", "".join(c for c in split if c not in MARKS))
+
+
+def retry_words(tts, voices, shard):
+    """A second check for single syllables, which the recogniser often gets wrong in tone only.
+
+    A take is kept when the recogniser hears the right letters and the measured pitch fits the tone."""
+    from faster_whisper import WhisperModel
+
+    listener = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+    names = {speaker: name for _, speaker, name in voices}
+    path = REPORTS / f"phrases-{shard}.json"
+    failed = {
+        key: entry
+        for key, entry in json.loads(path.read_text("utf8")).items()
+        if not entry["kept"] and "retried" not in entry and len(plain(entry["text"]).split()) == 1
+    }
+    report, heard_pitch = {}, []
+    for key, entry in failed.items():
+        speaker = key.split("/")[1]
+        if speaker not in names:
+            continue
+        print(key, flush=True)
+        best = (0.0, None)
+        for _ in range(WORD_TAKES):
+            wave = np.asarray(tts.infer(f"{entry['text']}.", voice=names[speaker], temperature=0.7)).squeeze()
+            st, seconds = contour(wave)
+            if st is None:
+                continue
+            heard_pitch.append(st)
+            score = tone_score(tone_of(entry["text"]), shard, st, seconds, np.median(heard_pitch))
+            if score < 0.4 or score <= best[0]:
+                continue
+            heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
+            heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0])
+            if toneless(heard) == toneless(entry["text"]):
+                best = (score, wave)
+        score, wave = best
+        report[key] = entry | {"retried": True, "tone": round(score, 2)}
+        if wave is not None:
+            report[key] |= {"kept": True, "ms": save(wave, OUT / f"{key}.mp3")}
+        if len(report) % 5 == 0:
+            write_report(f"phrases-{shard}", report)
+    write_report(f"phrases-{shard}", report)
+
+
 def write_report(name, report):
     """Adds to what is there, so one speaker can be redone without the others."""
     REPORTS.mkdir(parents=True, exist_ok=True)
@@ -220,7 +271,7 @@ def write_manifest(dialect):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--only", choices=["words", "phrases"])
+    parser.add_argument("--only", choices=["words", "phrases", "retry"])
     parser.add_argument("--dialect", choices=["north", "south"], default="south")
     parser.add_argument("--speaker", choices=["f", "m"], help="only this speaker")
     parser.add_argument("--missing", action="store_true", help="skip lines that already have a clip")
@@ -231,8 +282,11 @@ if __name__ == "__main__":
         raise SystemExit
     chosen = [(args.dialect, speaker, name) for speaker, name in load("voices")[args.dialect].items() if args.speaker in (None, speaker)]
     engine = Vieneu()
-    if args.only != "phrases":
-        record_words(engine, chosen, args.dialect)
-    if args.only != "words":
-        record_phrases(engine, chosen, args.dialect, args.missing)
+    if args.only == "retry":
+        retry_words(engine, chosen, args.dialect)
+    else:
+        if args.only != "phrases":
+            record_words(engine, chosen, args.dialect)
+        if args.only != "words":
+            record_phrases(engine, chosen, args.dialect, args.missing)
     write_manifest(args.dialect)
