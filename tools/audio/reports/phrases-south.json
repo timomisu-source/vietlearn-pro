@@ -1306,5 +1306,1561 @@
   "text": "nói",
   "heard": "Nói?",
   "ms": 598
+ },
+ "south/f/v-nghe": {
+  "score": 0.44,
+  "kept": false,
+  "text": "nghe",
+  "heard": "Nhiệt!"
+ },
+ "south/f/v-xem": {
+  "score": 0.33,
+  "kept": false,
+  "text": "coi",
+  "heard": "Của!"
+ },
+ "south/f/v-thich": {
+  "score": 0.31,
+  "kept": false,
+  "text": "thích",
+  "heard": "Xin chào!"
+ },
+ "south/f/v-yeu": {
+  "score": 1.0,
+  "kept": true,
+  "text": "yêu",
+  "heard": "Yêu!",
+  "ms": 384
+ },
+ "south/f/v-hieu": {
+  "score": 0.75,
+  "kept": false,
+  "text": "hiểu",
+  "heard": "Hiếu."
+ },
+ "south/f/l-a0-01-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ma",
+  "heard": "Mẹ"
+ },
+ "south/f/l-a0-01-2": {
+  "score": 0.4,
+  "kept": false,
+  "text": "má",
+  "heard": "Mạc?"
+ },
+ "south/f/l-a0-01-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "mà",
+  "heard": "Mè!"
+ },
+ "south/f/l-a0-01-4": {
+  "score": 0.4,
+  "kept": false,
+  "text": "mả",
+  "heard": "Mạc."
+ },
+ "south/f/l-a0-01-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "mã",
+  "heard": "Mà?"
+ },
+ "south/f/l-a0-01-6": {
+  "score": 0.5,
+  "kept": false,
+  "text": "mạ",
+  "heard": "Mà!"
+ },
+ "south/f/l-a0-01-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đây là má",
+  "heard": "Đây là má.",
+  "ms": 685
+ },
+ "south/f/l-a0-02-1": {
+  "score": 0.4,
+  "kept": false,
+  "text": "ba",
+  "heard": "Bye!"
+ },
+ "south/f/l-a0-02-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bà",
+  "heard": "Bà.",
+  "ms": 407
+ },
+ "south/f/l-a0-02-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "la",
+  "heard": "Lạ."
+ },
+ "south/f/l-a0-02-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "là",
+  "heard": "Lè"
+ },
+ "south/f/l-a0-02-5": {
+  "score": 0.2,
+  "kept": false,
+  "text": "cha",
+  "heard": "Xin chào tạm biệt!"
+ },
+ "south/f/l-a0-02-6": {
+  "score": 0.29,
+  "kept": false,
+  "text": "chà",
+  "heard": "Yeah."
+ },
+ "south/f/l-a0-02-b1": {
+  "score": 0.6,
+  "kept": false,
+  "text": "bà là",
+  "heard": "Bạ lạ!"
+ },
+ "south/f/l-a0-03-1": {
+  "score": 0.0,
+  "kept": false,
+  "text": "cá",
+  "heard": "Đẹp!"
+ },
+ "south/f/l-a0-03-2": {
+  "score": 0.0,
+  "kept": false,
+  "text": "cà",
+  "heard": "Đã."
+ },
+ "south/f/l-a0-03-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "đá",
+  "heard": "Đã?"
+ },
+ "south/f/l-a0-03-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "lạ",
+  "heard": "Lạ.",
+  "ms": 519
+ },
+ "south/f/l-a0-03-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "lá",
+  "heard": "là"
+ },
+ "south/f/l-a0-03-6": {
+  "score": 0.0,
+  "kept": false,
+  "text": "mẹ",
+  "heard": "Bây!"
+ },
+ "south/f/l-a0-03-b1": {
+  "score": 0.6,
+  "kept": false,
+  "text": "lá lạ",
+  "heard": "La la!"
+ },
+ "south/f/l-a0-04-1": {
+  "score": 0.8,
+  "kept": true,
+  "text": "hỏi",
+  "heard": "Hi!",
+  "ms": 513
+ },
+ "south/f/l-a0-04-2": {
+  "score": 0.0,
+  "kept": false,
+  "text": "té",
+  "heard": "Ê?"
+ },
+ "south/f/l-a0-04-3": {
+  "score": 0.8,
+  "kept": true,
+  "text": "cả",
+  "heard": "Cảm.",
+  "ms": 419
+ },
+ "south/f/l-a0-04-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "cũ",
+  "heard": "Cũng."
+ },
+ "south/f/l-a0-04-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "củ",
+  "heard": "Cũ?"
+ },
+ "south/f/l-a0-04-6": {
+  "score": 0.67,
+  "kept": false,
+  "text": "sữa",
+  "heard": "Sựa"
+ },
+ "south/f/l-a0-04-b1": {
+  "score": 0.8,
+  "kept": true,
+  "text": "củ cũ",
+  "heard": "Cũ Cũ.",
+  "ms": 591
+ },
+ "south/f/l-a0-05-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "ăn",
+  "heard": "N."
+ },
+ "south/f/l-a0-05-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "an",
+  "heard": "N."
+ },
+ "south/f/l-a0-05-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ân",
+  "heard": "ƠN"
+ },
+ "south/f/l-a0-05-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "năm",
+  "heard": "Năm!",
+  "ms": 457
+ },
+ "south/f/l-a0-05-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "nấm",
+  "heard": "Năm"
+ },
+ "south/f/l-a0-05-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nam",
+  "heard": "Nam!",
+  "ms": 427
+ },
+ "south/f/l-a0-05-b1": {
+  "score": 0.76,
+  "kept": false,
+  "text": "năm cây nấm",
+  "heard": "Năm tỷ nấm."
+ },
+ "south/f/l-a0-06-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "co",
+  "heard": "Go!"
+ },
+ "south/f/l-a0-06-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cô",
+  "heard": "Cô.",
+  "ms": 481
+ },
+ "south/f/l-a0-06-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cơ",
+  "heard": "Cơ",
+  "ms": 434
+ },
+ "south/f/l-a0-06-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "bò",
+  "heard": "Bà!"
+ },
+ "south/f/l-a0-06-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ba",
+  "heard": "Bè!"
+ },
+ "south/f/l-a0-06-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bơ",
+  "heard": "Bơ!",
+  "ms": 366
+ },
+ "south/f/l-a0-06-b1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "bơ và bò",
+  "heard": "Bơi tập bò."
+ },
+ "south/f/l-a0-07-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "me",
+  "heard": "Mì."
+ },
+ "south/f/l-a0-07-2": {
+  "score": 0.4,
+  "kept": false,
+  "text": "mê",
+  "heard": "Mệt!"
+ },
+ "south/f/l-a0-07-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi",
+  "heard": "Đi!",
+  "ms": 396
+ },
+ "south/f/l-a0-07-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thu",
+  "heard": "Thu",
+  "ms": 476
+ },
+ "south/f/l-a0-07-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "thư",
+  "heard": "Ư."
+ },
+ "south/f/l-a0-07-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tư",
+  "heard": "Tư.",
+  "ms": 410
+ },
+ "south/f/l-a0-07-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi vào mùa thu",
+  "heard": "Đi vào mùa thu",
+  "ms": 868
+ },
+ "south/f/l-a0-08-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "ca",
+  "heard": "Đang!"
+ },
+ "south/f/l-a0-08-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "to",
+  "heard": "Tụ."
+ },
+ "south/f/l-a0-08-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tô",
+  "heard": "Tô!",
+  "ms": 520
+ },
+ "south/f/l-a0-08-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "xa",
+  "heard": "Xe"
+ },
+ "south/f/l-a0-08-5": {
+  "score": 0.8,
+  "kept": true,
+  "text": "sa",
+  "heard": "Sao?",
+  "ms": 495
+ },
+ "south/f/l-a0-08-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phở",
+  "heard": "Phở.",
+  "ms": 614
+ },
+ "south/f/l-a0-08-b1": {
+  "score": 0.55,
+  "kept": false,
+  "text": "tô to",
+  "heard": "Tụi ta."
+ },
+ "south/f/l-a0-09-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "đa",
+  "heard": "Đã."
+ },
+ "south/f/l-a0-09-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "da",
+  "heard": "Dạ."
+ },
+ "south/f/l-a0-09-3": {
+  "score": 0.0,
+  "kept": false,
+  "text": "gia",
+  "heard": "Yes!"
+ },
+ "south/f/l-a0-09-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "ra",
+  "heard": "Chà!"
+ },
+ "south/f/l-a0-09-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "đường",
+  "heard": "Đừng."
+ },
+ "south/f/l-a0-09-6": {
+  "score": 0.0,
+  "kept": false,
+  "text": "dừa",
+  "heard": "Yêu"
+ },
+ "south/f/l-a0-09-b1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "đường dừa",
+  "heard": "Đừng dưa!"
+ },
+ "south/f/l-a0-10-1": {
+  "score": 0.4,
+  "kept": false,
+  "text": "nga",
+  "heard": "Nè!"
+ },
+ "south/f/l-a0-10-2": {
+  "score": 0.4,
+  "kept": false,
+  "text": "nhà",
+  "heard": "Nè!"
+ },
+ "south/f/l-a0-10-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "thỏ",
+  "heard": "Tho"
+ },
+ "south/f/l-a0-10-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "khô",
+  "heard": "Khu!"
+ },
+ "south/f/l-a0-10-5": {
+  "score": 0.25,
+  "kept": false,
+  "text": "trà",
+  "heard": "Tiếng!"
+ },
+ "south/f/l-a0-10-6": {
+  "score": 0.57,
+  "kept": false,
+  "text": "chè",
+  "heard": "Chia."
+ },
+ "south/f/l-a0-10-b1": {
+  "score": 0.75,
+  "kept": false,
+  "text": "trà nóng",
+  "heard": "Chà Nóng!"
+ },
+ "south/f/l-a0-11-1": {
+  "score": 0.0,
+  "kept": false,
+  "text": "tốt",
+  "heard": "Đó!"
+ },
+ "south/f/l-a0-11-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một",
+  "heard": "Một.",
+  "ms": 385
+ },
+ "south/f/l-a0-11-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "học",
+  "heard": "Hộp!"
+ },
+ "south/f/l-a0-11-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "sách",
+  "heard": "Shut!"
+ },
+ "south/f/l-a0-11-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đẹp",
+  "heard": "Đẹp!",
+  "ms": 387
+ },
+ "south/f/l-a0-11-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ít",
+  "heard": "Ít!",
+  "ms": 291
+ },
+ "south/f/l-a0-11-b1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "sách tốt",
+  "heard": "Chạy tố."
+ },
+ "south/f/l-a0-12-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "toán",
+  "heard": "Tổng?"
+ },
+ "south/f/l-a0-12-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "hoa",
+  "heard": "Hóa!"
+ },
+ "south/f/l-a0-12-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "quê",
+  "heard": "Quỳ."
+ },
+ "south/f/l-a0-12-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "người",
+  "heard": "Người.",
+  "ms": 527
+ },
+ "south/f/l-a0-12-5": {
+  "score": 0.29,
+  "kept": false,
+  "text": "tiếng",
+  "heard": "đi"
+ },
+ "south/f/l-a0-12-6": {
+  "score": 0.33,
+  "kept": false,
+  "text": "Việt",
+  "heard": "Vì."
+ },
+ "south/f/l-a0-12-b1": {
+  "score": 0.7,
+  "kept": false,
+  "text": "tiếng Việt",
+  "heard": "Tiếng thịt!"
+ },
+ "south/f/l-a0-12-b2": {
+  "score": 0.39,
+  "kept": false,
+  "text": "người Việt",
+  "heard": "Hẹn gặp lại video này."
+ },
+ "south/f/l-a0-13-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xin chào",
+  "heard": "Xin chào!",
+  "ms": 739
+ },
+ "south/f/l-a0-13-2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "chào bạn",
+  "heard": "Chào bàn!",
+  "ms": 644
+ },
+ "south/f/l-a0-13-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cám ơn",
+  "heard": "Cám ơn!",
+  "ms": 545
+ },
+ "south/f/l-a0-13-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "không có gì",
+  "heard": "Không có gì.",
+  "ms": 763
+ },
+ "south/f/l-a0-13-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tạm biệt",
+  "heard": "Tạm biệt.",
+  "ms": 518
+ },
+ "south/f/l-a0-13-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xin lỗi",
+  "heard": "Xin lỗi!",
+  "ms": 633
+ },
+ "south/f/l-a0-13-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cảm ơn bạn",
+  "heard": "Cảm ơn bạn!",
+  "ms": 722
+ },
+ "south/f/l-a0-13-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tạm biệt bạn",
+  "heard": "Tạm biệt, bạn.",
+  "ms": 708
+ },
+ "south/f/l-a0-14-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "anh",
+  "heard": "Anh",
+  "ms": 393
+ },
+ "south/f/l-a0-14-2": {
+  "score": 0.0,
+  "kept": false,
+  "text": "chị",
+  "heard": "Kì."
+ },
+ "south/f/l-a0-14-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "em",
+  "heard": "Em",
+  "ms": 414
+ },
+ "south/f/l-a0-14-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chào anh",
+  "heard": "Chào anh!",
+  "ms": 488
+ },
+ "south/f/l-a0-14-5": {
+  "score": 0.48,
+  "kept": false,
+  "text": "chào chị",
+  "heard": "Chào tạm biệt!"
+ },
+ "south/f/l-a0-14-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chào em",
+  "heard": "Chào em!",
+  "ms": 494
+ },
+ "south/f/l-a0-14-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chào anh",
+  "heard": "Chào anh!",
+  "ms": 651
+ },
+ "south/f/l-a0-14-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "em cảm ơn chị",
+  "heard": "Em cảm ơn chị.",
+  "ms": 866
+ },
+ "south/f/l-a0-15-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "tôi",
+  "heard": "Tội."
+ },
+ "south/f/l-a0-15-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "bạn",
+  "heard": "Ben!"
+ },
+ "south/f/l-a0-15-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tên",
+  "heard": "Tên.",
+  "ms": 388
+ },
+ "south/f/l-a0-15-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "là",
+  "heard": "là",
+  "ms": 443
+ },
+ "south/f/l-a0-15-5": {
+  "score": 0.0,
+  "kept": false,
+  "text": "gì",
+  "heard": "Y."
+ },
+ "south/f/l-a0-15-6": {
+  "score": 0.53,
+  "kept": false,
+  "text": "rất vui",
+  "heard": "Chắc vui!"
+ },
+ "south/f/l-a0-15-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi tên là Minh",
+  "heard": "Tôi tên là Minh.",
+  "ms": 806
+ },
+ "south/f/l-a0-15-b2": {
+  "score": 0.85,
+  "kept": true,
+  "text": "bạn tên là gì",
+  "heard": "Bản tin là gì?",
+  "ms": 925
+ },
+ "south/f/l-a0-16-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cô",
+  "heard": "Cô!",
+  "ms": 486
+ },
+ "south/f/l-a0-16-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chú",
+  "heard": "Chú?",
+  "ms": 442
+ },
+ "south/f/l-a0-16-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "bác",
+  "heard": "Bye!"
+ },
+ "south/f/l-a0-16-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ông",
+  "heard": "Ông!",
+  "ms": 359
+ },
+ "south/f/l-a0-16-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bà",
+  "heard": "Bà!",
+  "ms": 485
+ },
+ "south/f/l-a0-16-6": {
+  "score": 0.5,
+  "kept": false,
+  "text": "cháu",
+  "heard": "Chào!"
+ },
+ "south/f/l-a0-16-7": {
+  "score": 0.0,
+  "kept": false,
+  "text": "ạ",
+  "heard": "Ơ"
+ },
+ "south/f/l-a0-16-b1": {
+  "score": 0.93,
+  "kept": true,
+  "text": "cháu chào ông ạ",
+  "heard": "Cháu chào ông à!",
+  "ms": 909
+ },
+ "south/f/l-a0-17-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "không",
+  "heard": "Không.",
+  "ms": 412
+ },
+ "south/f/l-a0-17-2": {
+  "score": 0.4,
+  "kept": false,
+  "text": "có",
+  "heard": "Con..."
+ },
+ "south/f/l-a0-17-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "dạ",
+  "heard": "Dạ.",
+  "ms": 509
+ },
+ "south/f/l-a0-17-4": {
+  "score": 0.17,
+  "kept": false,
+  "text": "phải",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-a0-17-5": {
+  "score": 0.0,
+  "kept": false,
+  "text": "khỏe",
+  "heard": "Quê?"
+ },
+ "south/f/l-a0-17-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "được",
+  "heard": "Được.",
+  "ms": 495
+ },
+ "south/f/l-a0-17-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi khỏe cảm ơn",
+  "heard": "Tôi khỏe cảm ơn.",
+  "ms": 884
+ },
+ "south/f/l-a0-17-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "được không",
+  "heard": "Được không?",
+  "ms": 498
+ },
+ "south/f/l-a0-18-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "không",
+  "heard": "Hôm."
+ },
+ "south/f/l-a0-18-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một",
+  "heard": "Một.",
+  "ms": 396
+ },
+ "south/f/l-a0-18-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hai",
+  "heard": "Hai.",
+  "ms": 389
+ },
+ "south/f/l-a0-18-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ba",
+  "heard": "Ba!",
+  "ms": 377
+ },
+ "south/f/l-a0-18-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "bốn",
+  "heard": "Bóng"
+ },
+ "south/f/l-a0-18-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "năm",
+  "heard": "Năm!",
+  "ms": 496
+ },
+ "south/f/l-a0-18-7": {
+  "score": 0.0,
+  "kept": false,
+  "text": "sáu",
+  "heard": "Chào!"
+ },
+ "south/f/l-a0-18-8": {
+  "score": 0.67,
+  "kept": false,
+  "text": "bảy",
+  "heard": "Bye!"
+ },
+ "south/f/l-a0-18-9": {
+  "score": 0.67,
+  "kept": false,
+  "text": "tám",
+  "heard": "Tấm!"
+ },
+ "south/f/l-a0-18-10": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chín",
+  "heard": "Chín.",
+  "ms": 453
+ },
+ "south/f/l-a0-18-11": {
+  "score": 0.29,
+  "kept": false,
+  "text": "mười",
+  "heard": "Bơi!"
+ },
+ "south/f/l-a0-18-b1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "cho tôi ba trà",
+  "heard": "Chào tối bà chào!"
+ },
+ "south/f/l-a0-19-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "mười một",
+  "heard": "Mình mộp."
+ },
+ "south/f/l-a0-19-2": {
+  "score": 0.53,
+  "kept": false,
+  "text": "mười lăm",
+  "heard": "Bởi lâm."
+ },
+ "south/f/l-a0-19-3": {
+  "score": 0.88,
+  "kept": true,
+  "text": "hai mươi",
+  "heard": "Hai bươi.",
+  "ms": 609
+ },
+ "south/f/l-a0-19-4": {
+  "score": 0.36,
+  "kept": false,
+  "text": "hai mươi mốt",
+  "heard": "Hẹn gặp lại mọi người."
+ },
+ "south/f/l-a0-19-5": {
+  "score": 0.52,
+  "kept": false,
+  "text": "hai mươi lăm",
+  "heard": "Hẹn vui lắm!"
+ },
+ "south/f/l-a0-19-6": {
+  "score": 0.81,
+  "kept": true,
+  "text": "chín mươi chín",
+  "heard": "Chín với chín!",
+  "ms": 847
+ },
+ "south/f/l-a0-19-b1": {
+  "score": 0.36,
+  "kept": false,
+  "text": "hai mươi mốt",
+  "heard": "Hẹn gặp lại mọi người."
+ },
+ "south/f/l-a0-19-b2": {
+  "score": 0.54,
+  "kept": false,
+  "text": "chín mươi chín",
+  "heard": "Kính mì kính."
+ },
+ "south/f/l-a0-20-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bao nhiêu",
+  "heard": "Bao nhiêu?",
+  "ms": 618
+ },
+ "south/f/l-a0-20-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "tiền",
+  "heard": "tình."
+ },
+ "south/f/l-a0-20-3": {
+  "score": 0.57,
+  "kept": false,
+  "text": "ngàn",
+  "heard": "Nên"
+ },
+ "south/f/l-a0-20-4": {
+  "score": 0.33,
+  "kept": false,
+  "text": "trăm",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-a0-20-5": {
+  "score": 0.75,
+  "kept": false,
+  "text": "đồng",
+  "heard": "Đông!"
+ },
+ "south/f/l-a0-20-6": {
+  "score": 0.4,
+  "kept": false,
+  "text": "mắc",
+  "heard": "Mẹ"
+ },
+ "south/f/l-a0-20-7": {
+  "score": 0.25,
+  "kept": false,
+  "text": "rẻ",
+  "heard": "Shared"
+ },
+ "south/f/l-a0-20-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cái này bao nhiêu tiền",
+  "heard": "Cái này bao nhiêu tiền?",
+  "ms": 1041
+ },
+ "south/f/l-a0-20-b2": {
+  "score": 0.62,
+  "kept": false,
+  "text": "đắt quá",
+  "heard": "Đã qua!"
+ },
+ "south/f/l-a0-21-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cà phê",
+  "heard": "Cà phê!",
+  "ms": 562
+ },
+ "south/f/l-a0-21-2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "cà phê sữa đá",
+  "heard": "Cà phê sử đá!",
+  "ms": 885
+ },
+ "south/f/l-a0-21-3": {
+  "score": 0.8,
+  "kept": true,
+  "text": "cà phê đen",
+  "heard": "Cá phí đen!",
+  "ms": 639
+ },
+ "south/f/l-a0-21-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "cho tôi",
+  "heard": "Chào tối.",
+  "ms": 577
+ },
+ "south/f/l-a0-21-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nóng",
+  "heard": "Nóng?",
+  "ms": 524
+ },
+ "south/f/l-a0-21-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ít đường",
+  "heard": "ít đường.",
+  "ms": 609
+ },
+ "south/f/l-a0-21-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tính tiền",
+  "heard": "Tính tiền.",
+  "ms": 609
+ },
+ "south/f/l-a0-21-b1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "cho tôi một cà phê sữa đá",
+  "heard": "Cho tôi 1 cà phê sửa đá.",
+  "ms": 1411
+ },
+ "south/f/l-a0-21-b2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "một cà phê đen nóng",
+  "heard": "Bộ cà phê đen nóng.",
+  "ms": 1016
+ },
+ "south/f/l-a0-22-1": {
+  "score": 0.83,
+  "kept": true,
+  "text": "một tô",
+  "heard": "Một vô!",
+  "ms": 588
+ },
+ "south/f/l-a0-22-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bún chả",
+  "heard": "Bún chả",
+  "ms": 729
+ },
+ "south/f/l-a0-22-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh mì",
+  "heard": "Bánh mì!",
+  "ms": 621
+ },
+ "south/f/l-a0-22-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ngon",
+  "heard": "Ngon!",
+  "ms": 464
+ },
+ "south/f/l-a0-22-5": {
+  "score": 0.33,
+  "kept": false,
+  "text": "cay",
+  "heard": "Hãy"
+ },
+ "south/f/l-a0-22-6": {
+  "score": 0.0,
+  "kept": false,
+  "text": "rau",
+  "heard": "Chào."
+ },
+ "south/f/l-a0-22-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "cho tôi một bát phở",
+  "heard": "Chào tôi một bác phở!",
+  "ms": 1219
+ },
+ "south/f/l-a0-22-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh mì này ngon",
+  "heard": "Bánh mì này ngon!",
+  "ms": 966
+ },
+ "south/f/l-a0-23-1": {
+  "score": 0.18,
+  "kept": false,
+  "text": "cái",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-a0-23-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "này",
+  "heard": "Này!",
+  "ms": 550
+ },
+ "south/f/l-a0-23-3": {
+  "score": 0.8,
+  "kept": true,
+  "text": "kia",
+  "heard": "Ki.",
+  "ms": 448
+ },
+ "south/f/l-a0-23-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "đây",
+  "heard": "Đấy!"
+ },
+ "south/f/l-a0-23-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cái này",
+  "heard": "Cái này.",
+  "ms": 634
+ },
+ "south/f/l-a0-23-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cái gì",
+  "heard": "Cái gì?",
+  "ms": 484
+ },
+ "south/f/l-a0-23-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cái này là cái gì",
+  "heard": "Cái này là cái gì?",
+  "ms": 1008
+ },
+ "south/f/l-a0-23-b2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "đây là cà phê",
+  "heard": "Đấy là cà phê!",
+  "ms": 925
+ },
+ "south/f/l-a0-24-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ở đâu",
+  "heard": "Ở đâu?",
+  "ms": 474
+ },
+ "south/f/l-a0-24-2": {
+  "score": 0.78,
+  "kept": false,
+  "text": "nhà vệ sinh",
+  "heard": "Nha vei sinh!"
+ },
+ "south/f/l-a0-24-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bên trái",
+  "heard": "Bên trái!",
+  "ms": 634
+ },
+ "south/f/l-a0-24-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bên phải",
+  "heard": "Bên phải",
+  "ms": 748
+ },
+ "south/f/l-a0-24-5": {
+  "score": 0.82,
+  "kept": true,
+  "text": "đi thẳng",
+  "heard": "Nhi thẳng.",
+  "ms": 594
+ },
+ "south/f/l-a0-24-6": {
+  "score": 0.29,
+  "kept": false,
+  "text": "gần",
+  "heard": "Đừng."
+ },
+ "south/f/l-a0-24-7": {
+  "score": 0.5,
+  "kept": false,
+  "text": "xa",
+  "heard": "Xe"
+ },
+ "south/f/l-a0-24-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chợ ở đâu",
+  "heard": "Chợ ở đâu?",
+  "ms": 666
+ },
+ "south/f/l-a0-24-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "khách sạn ở bên trái",
+  "heard": "Khách sạn ở bên trái.",
+  "ms": 1136
+ },
+ "south/f/l-a0-25-1": {
+  "score": 0.75,
+  "kept": false,
+  "text": "gia đình",
+  "heard": "Nha đình"
+ },
+ "south/f/l-a0-25-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ba",
+  "heard": "Ba!",
+  "ms": 421
+ },
+ "south/f/l-a0-25-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "má",
+  "heard": "Mà?"
+ },
+ "south/f/l-a0-25-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "con",
+  "heard": "Công."
+ },
+ "south/f/l-a0-25-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "vợ",
+  "heard": "Vô!"
+ },
+ "south/f/l-a0-25-6": {
+  "score": 0.57,
+  "kept": false,
+  "text": "chồng",
+  "heard": "Chào mừng!"
+ },
+ "south/f/l-a0-25-7": {
+  "score": 0.77,
+  "kept": false,
+  "text": "con mèo",
+  "heard": "Cô Mèo!"
+ },
+ "south/f/l-a0-25-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "gia đình tôi",
+  "heard": "gia đình tôi.",
+  "ms": 716
+ },
+ "south/f/l-a0-25-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi có hai con",
+  "heard": "Tôi có hai con",
+  "ms": 884
+ },
+ "south/f/l-a0-26-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đến từ",
+  "heard": "Đến từ!",
+  "ms": 604
+ },
+ "south/f/l-a0-26-2": {
+  "score": 0.29,
+  "kept": false,
+  "text": "nước",
+  "heard": "nụp"
+ },
+ "south/f/l-a0-26-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "Mỹ",
+  "heard": "MỊ"
+ },
+ "south/f/l-a0-26-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "Úc",
+  "heard": "ồ"
+ },
+ "south/f/l-a0-26-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh",
+  "heard": "Anh",
+  "ms": 392
+ },
+ "south/f/l-a0-26-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Việt Nam",
+  "heard": "Việt Nam.",
+  "ms": 597
+ },
+ "south/f/l-a0-26-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "sống ở",
+  "heard": "Sống ở!",
+  "ms": 678
+ },
+ "south/f/l-a0-26-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi đến từ Úc",
+  "heard": "Tôi đến từ Úc.",
+  "ms": 844
+ },
+ "south/f/l-a0-26-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi sống ở Việt Nam",
+  "heard": "Tôi sống ở Việt Nam.",
+  "ms": 964
+ },
+ "south/f/l-a0-27-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hôm nay",
+  "heard": "Hôm nay.",
+  "ms": 529
+ },
+ "south/f/l-a0-27-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ngày mai",
+  "heard": "Ngày mai!",
+  "ms": 647
+ },
+ "south/f/l-a0-27-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hôm qua",
+  "heard": "Hôm qua!",
+  "ms": 716
+ },
+ "south/f/l-a0-27-4": {
+  "score": 0.71,
+  "kept": false,
+  "text": "buổi sáng",
+  "heard": "Mùi sáng"
+ },
+ "south/f/l-a0-27-5": {
+  "score": 0.8,
+  "kept": true,
+  "text": "buổi tối",
+  "heard": "Bối tối.",
+  "ms": 722
+ },
+ "south/f/l-a0-27-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bây giờ",
+  "heard": "Bây giờ!",
+  "ms": 674
+ },
+ "south/f/l-a0-27-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hẹn gặp lại",
+  "heard": "Hẹn gặp lại!",
+  "ms": 727
+ },
+ "south/f/l-a0-27-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hẹn gặp lại ngày mai",
+  "heard": "Hẹn gặp lại ngày mai.",
+  "ms": 1057
+ },
+ "south/f/l-a0-27-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hôm nay tôi đi",
+  "heard": "Hôm nay tôi đi.",
+  "ms": 749
+ },
+ "south/f/l-a0-28-1": {
+  "score": 0.08,
+  "kept": false,
+  "text": "thích",
+  "heard": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+ },
+ "south/f/l-a0-28-2": {
+  "score": 0.91,
+  "kept": true,
+  "text": "không thích",
+  "heard": "Khổng thích",
+  "ms": 509
+ },
+ "south/f/l-a0-28-3": {
+  "score": 0.57,
+  "kept": false,
+  "text": "uống",
+  "heard": "Ông?"
+ },
+ "south/f/l-a0-28-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xem",
+  "heard": "Xem!",
+  "ms": 460
+ },
+ "south/f/l-a0-28-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "âm nhạc",
+  "heard": "âm nhạc!",
+  "ms": 500
+ },
+ "south/f/l-a0-28-6": {
+  "score": 0.62,
+  "kept": false,
+  "text": "đá banh",
+  "heard": "Đã bận!"
+ },
+ "south/f/l-a0-28-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi thích uống cà phê",
+  "heard": "Tôi thích uống cà phê.",
+  "ms": 1152
+ },
+ "south/f/l-a0-28-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "bạn thích âm nhạc không",
+  "heard": "Bàn thích âm nhạc không?",
+  "ms": 1166
+ },
+ "south/f/l-a0-29-1": {
+  "score": 0.75,
+  "kept": false,
+  "text": "hiểu",
+  "heard": "Hiếu"
+ },
+ "south/f/l-a0-29-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nói chậm",
+  "heard": "Nói chậm!",
+  "ms": 693
+ },
+ "south/f/l-a0-29-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một lần nữa",
+  "heard": "Một lần nữa.",
+  "ms": 799
+ },
+ "south/f/l-a0-29-4": {
+  "score": 0.62,
+  "kept": false,
+  "text": "tiếng Anh",
+  "heard": "Tính an."
+ },
+ "south/f/l-a0-29-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "giúp",
+  "heard": "Yip!"
+ },
+ "south/f/l-a0-29-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một chút",
+  "heard": "Một chút.",
+  "ms": 513
+ },
+ "south/f/l-a0-29-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "xin nói một lần nữa",
+  "heard": "Xin án một lần nữa.",
+  "ms": 1051
+ },
+ "south/f/l-a0-29-b2": {
+  "score": 0.98,
+  "kept": true,
+  "text": "tôi nói một chút tiếng Việt",
+  "heard": "Tôi nói một chút tiến việt.",
+  "ms": 1206
+ },
+ "south/f/l-a0-30-1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "chợ",
+  "heard": "Chợp!",
+  "ms": 450
+ },
+ "south/f/l-a0-30-2": {
+  "score": 0.8,
+  "kept": true,
+  "text": "hồ",
+  "heard": "Hồn.",
+  "ms": 573
+ },
+ "south/f/l-a0-30-3": {
+  "score": 0.55,
+  "kept": false,
+  "text": "đi bộ",
+  "heard": "Bi bầu."
+ },
+ "south/f/l-a0-30-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "phở bò",
+  "heard": "Bởi bò!"
  }
 }
