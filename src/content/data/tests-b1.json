@@ -8,9 +8,9 @@
         "vi": "Chuyện gì xảy ra với bạn thế?",
         "en": "What happened to you?",
         "options": [
-          "Mình đang đi thì xe bị hỏng.",
-          "Mình thì đang hỏng xe nên đi xe đó cả ngày.",
-          "Chuyện là gì không."
+          "Mình đang đi thì xe bị trục trặc.",
+          "Không, căng thẳng nên khó ngủ.",
+          "Kẹt xe giờ cao điểm mà."
         ],
         "why": "Scene then event."
       },
@@ -20,8 +20,8 @@
         "en": "What did you enjoy as a child?",
         "options": [
           "Mình hay thả diều với bạn hàng xóm.",
-          "Mình sẽ thả diều vào ngày mai của tuần trước.",
-          "Mình nhỏ diều gì."
+          "Có chứ, mình đi quyên góp cùng nhau.",
+          "Cái đó tùy khẩu vị mỗi người."
         ],
         "why": "Past habit."
       },
@@ -30,9 +30,9 @@
         "vi": "Sao bạn đến muộn vậy?",
         "en": "Why are you late?",
         "options": [
-          "Tại vì đường tắc quá.",
-          "Nhờ đường tắc quá.",
-          "Đến muộn là lý."
+          "Tại vì kẹt xe quá.",
+          "Công thức gia truyền đó em.",
+          "Với mình, gia đình là quan trọng nhất."
         ],
         "why": "Tại vì for a bad cause."
       },
@@ -42,8 +42,8 @@
         "en": "What if it rains tomorrow?",
         "options": [
           "Thì mình đi bảo tàng vậy.",
-          "Thì mình đã đi trong mưa vào ngày chưa đến.",
-          "Nếu không sao thì nếu."
+          "Dạ, cho con thêm mè.",
+          "Kẹt xe giờ cao điểm mà."
         ],
         "why": "Offer the alternative."
       }
@@ -59,8 +59,8 @@
         "en": "What experience do you have?",
         "options": [
           "Em đã làm hai năm ở khách sạn.",
-          "Em sẽ làm việc ở đó từ hai năm trước ạ.",
-          "Kinh nghiệm là em."
+          "Công thức gia truyền đó em.",
+          "Mình đang đi thì xe bị trục trặc."
         ],
         "why": "State years and place."
       },
@@ -70,8 +70,8 @@
         "en": "Any opinions?",
         "options": [
           "Em xin phép góp ý một chút.",
-          "Em xin lỗi ý kiến không.",
-          "Ý kiến ở đâu."
+          "Khó, vì giá cả ngày càng cao.",
+          "Thì mình đi bảo tàng vậy."
         ],
         "why": "Courteous opening."
       },
@@ -81,8 +81,8 @@
         "en": "My order is faulty.",
         "options": [
           "Chúng tôi thành thật xin lỗi, sẽ đổi ngay.",
-          "Lỗi là của anh thôi, tôi chẳng liên quan gì cả.",
-          "Cảm ơn anh bị lỗi."
+          "Có chứ, mình đi quyên góp cùng nhau.",
+          "Không, căng thẳng nên khó ngủ."
         ],
         "why": "Apologise and fix."
       },
@@ -92,8 +92,8 @@
         "en": "When will this be done?",
         "options": [
           "Dạ, thứ Sáu em sẽ hoàn thành.",
-          "Dạ, thứ Sáu tuần trước thì em đang nộp ngày mai.",
-          "Dạ, xong là bao giờ."
+          "Khó, vì giá cả ngày càng cao.",
+          "Mình đang đi thì xe bị trục trặc."
         ],
         "why": "Sẽ + finish."
       }
@@ -109,8 +109,8 @@
         "en": "Sleeping well lately?",
         "options": [
           "Không, căng thẳng nên khó ngủ.",
-          "Không, ngon nên căng ngủ.",
-          "Ngủ là thói gì."
+          "Cũng nhiều, nhưng mình hài lòng.",
+          "Công thức gia truyền đó em."
         ],
         "why": "Cause then result."
       },
@@ -120,8 +120,8 @@
         "en": "How can we cut rubbish?",
         "options": [
           "Mình nghĩ nên tái chế nhiều hơn.",
-          "Mình nghĩ là đường phố nên có nhiều rác hơn nữa.",
-          "Giảm là bao nhiêu."
+          "Với mình, gia đình là quan trọng nhất.",
+          "Là nói theo mà không hiểu gì."
         ],
         "why": "Suggest an action."
       },
@@ -131,8 +131,8 @@
         "en": "How's your internet?",
         "options": [
           "Mất mạng từ sáng, chán quá.",
-          "Mình đăng nhập rác từ sáng mà chưa ai đổ cả.",
-          "Mạng là sao rồi ai."
+          "Mình đang đi thì xe bị trục trặc.",
+          "Tại vì kẹt xe quá."
         ],
         "why": "Describe the problem."
       },
@@ -142,8 +142,8 @@
         "en": "Why did it take so long?",
         "options": [
           "Kẹt xe giờ cao điểm mà.",
-          "Đèn đỏ ăn giờ cao.",
-          "Lâu là đi sao."
+          "Tại vì kẹt xe quá.",
+          "Dạ, cho con thêm mè."
         ],
         "why": "Explain the delay."
       }
@@ -159,8 +159,8 @@
         "en": "Do you know “parrot talk”?",
         "options": [
           "Là nói theo mà không hiểu gì.",
-          "Là nói về một con chim rất to ở sau nhà mình.",
-          "Là nói nhanh ăn."
+          "Mất mạng từ sáng, chán quá.",
+          "Thì mình đi bảo tàng vậy."
         ],
         "why": "Meaning of the idiom."
       },
@@ -170,8 +170,8 @@
         "en": "Was that film good?",
         "options": [
           "Cảm động lắm, đáng xem đấy.",
-          "Cốt truyện đáng phim không.",
-          "Hay là ai xem."
+          "Cái đó tùy khẩu vị mỗi người.",
+          "Thế à? Sao bạn thích thế?"
         ],
         "why": "Give a view."
       },
@@ -181,8 +181,8 @@
         "en": "Why didn't you come yesterday?",
         "options": [
           "Em xin lỗi, chắc là hiểu lầm giờ hẹn.",
-          "Em xin lỗi, anh đền cho em cái khác ngay bây giờ đi.",
-          "Hôm qua là mai."
+          "Với mình, gia đình là quan trọng nhất.",
+          "Có chứ, mình đi quyên góp cùng nhau."
         ],
         "why": "Apologise and explain."
       },
@@ -192,8 +192,8 @@
         "en": "Sesame on your dessert?",
         "options": [
           "Dạ, cho con thêm mè.",
-          "Dạ, cho con thêm vé.",
-          "Mè là xe."
+          "Kẹt xe giờ cao điểm mà.",
+          "Tại vì kẹt xe quá."
         ],
         "why": "Southern word for sesame."
       }
@@ -209,8 +209,8 @@
         "en": "Free to volunteer this weekend?",
         "options": [
           "Có chứ, mình đi quyên góp cùng nhau.",
-          "Có nợ, mình vay cùng nhau.",
-          "Rảnh là tình."
+          "Em xin lỗi, chắc là hiểu lầm giờ hẹn.",
+          "Em đã làm hai năm ở khách sạn."
         ],
         "why": "Accept gladly."
       },
@@ -220,8 +220,8 @@
         "en": "Is saving hard?",
         "options": [
           "Khó, vì giá cả ngày càng cao.",
-          "Khó lắm, vì tiết kiệm là phải xài tiền mỗi ngày.",
-          "Không giá không khó nợ."
+          "Là nói theo mà không hiểu gì.",
+          "Chưa, mình tiết kiệm một ít."
         ],
         "why": "Give a reason."
       },
@@ -231,8 +231,8 @@
         "en": "Why is this broth so good?",
         "options": [
           "Công thức gia truyền đó em.",
-          "Công an phường là gia đình của em đó em ạ.",
-          "Ngon là nước đâu."
+          "Dạ, thứ Sáu em sẽ hoàn thành.",
+          "Dạ, cho con thêm mè."
         ],
         "why": "Family recipe."
       },
@@ -242,8 +242,8 @@
         "en": "Much overtime?",
         "options": [
           "Cũng nhiều, nhưng mình hài lòng.",
-          "Cũng giờ, hài lòng làm thêm không.",
-          "Thêm là bao nhiêu."
+          "Em xin lỗi, chắc là hiểu lầm giờ hẹn.",
+          "Mình đang đi thì xe bị trục trặc."
         ],
         "why": "Answer honestly."
       }
@@ -259,8 +259,8 @@
         "en": "What do you value most?",
         "options": [
           "Với mình, gia đình là quan trọng nhất.",
-          "Với mình, nhất là quan trọng gì.",
-          "Coi trọng bao nhiêu."
+          "Chúng tôi thành thật xin lỗi, sẽ đổi ngay.",
+          "Em đã làm hai năm ở khách sạn."
         ],
         "why": "State the priority."
       },
@@ -270,8 +270,8 @@
         "en": "Where is phở better?",
         "options": [
           "Cái đó tùy khẩu vị mỗi người.",
-          "Cái đó là khẩu hiệu, muốn mặc gì tùy không.",
-          "Phở ngon hơn là đâu gì."
+          "Công thức gia truyền đó em.",
+          "Mình đang đi thì xe bị trục trặc."
         ],
         "why": "Graceful answer."
       },
@@ -281,8 +281,8 @@
         "en": "Spent all your salary?",
         "options": [
           "Chưa, mình tiết kiệm một ít.",
-          "Chưa, mình nợ tiết kiệm hết.",
-          "Lương là giá cả."
+          "Cảm động lắm, đáng xem đấy.",
+          "Thì mình đi bảo tàng vậy."
         ],
         "why": "Say what you do."
       },
@@ -292,8 +292,8 @@
         "en": "I like travelling alone.",
         "options": [
           "Thế à? Sao bạn thích thế?",
-          "Thế à? Thế thì mình cũng không biết mình là ai.",
-          "Một mình bao nhiêu."
+          "Mất mạng từ sáng, chán quá.",
+          "Tại vì kẹt xe quá."
         ],
         "why": "React and follow up."
       }

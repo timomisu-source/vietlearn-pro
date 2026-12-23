@@ -22,6 +22,9 @@ const START_OPTIONS = [
   { value: 'A1', label: 'I know a little', detail: 'I can hear the tones and greet people.' },
   { value: 'A2', label: 'I can get by', detail: 'I order food, ask prices and chat a bit.' },
   { value: 'B1', label: 'I can hold a conversation', detail: 'I want to go further.' },
+  { value: 'B2', label: 'I’m fairly fluent', detail: 'I discuss news and opinions.' },
+  { value: 'C1', label: 'I’m advanced', detail: 'I want nuance and register.' },
+  { value: 'C2', label: 'I’m near-native', detail: 'Literature, irony and allusion.' },
 ] as const;
 
 const STEPS = 5;

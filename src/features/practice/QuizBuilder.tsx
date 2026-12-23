@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { award } from '@/app/progress';
 import { useSettings } from '@/app/settings';
-import { DECK_TOPICS, LEXEMES } from '@/content/deck';
+import { DECK_TOPICS, LEXEMES, nearLevel } from '@/content/deck';
 import { Button, ButtonLink, Choices, PageHeader } from '@/design/ui';
 import { buildQuiz, LENGTHS, type Difficulty, type Question } from '@/engine/quiz';
 import { Quiz } from './Quiz';
@@ -24,7 +24,7 @@ export function QuizBuilder() {
   const [difficulty, setDifficulty] = useState<Difficulty>(params.get('mode') === 'listening' ? 'listening' : 'easy');
   const [quiz, setQuiz] = useState<{ id: number; questions: Question[] } | null>(null);
 
-  const start = () => setQuiz({ id: Date.now(), questions: buildQuiz(LEXEMES, topics, length, difficulty, dialect) });
+  const start = () => setQuiz({ id: Date.now(), questions: buildQuiz(LEXEMES.filter((l) => nearLevel(l, useSettings.getState().startLevel)), topics, length, difficulty, dialect) });
   const finish = (correct: number) => {
     const total = quiz?.questions.length ?? 1;
     void award('game', `quiz:${difficulty}:${length}`, Math.round((15 * correct) / total));

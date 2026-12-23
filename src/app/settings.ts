@@ -16,6 +16,8 @@ export interface Settings {
   dailyMinutes: (typeof MINUTES)[number];
   startLevel: Level;
   reason: (typeof REASONS)[number] | null;
+  /** Tap and answer sounds. Spoken Vietnamese is not affected. */
+  sounds: boolean;
 }
 
 interface SettingsStore extends Settings {
@@ -35,6 +37,7 @@ function clean(saved: unknown): Settings {
     dailyMinutes: pick(MINUTES, from.dailyMinutes, 5),
     startLevel: pick(LEVELS, from.startLevel, 'A0'),
     reason: pick(REASONS, from.reason, null),
+    sounds: from.sounds !== false,
   };
 }
 

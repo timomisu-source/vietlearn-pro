@@ -10,6 +10,7 @@ import { numberToVietnamese } from '@/engine/numbers';
 import { stripTone } from '@/engine/vietnamese';
 import { Typed } from '@/features/practice/Typed';
 import { say } from '@/services/audio';
+import { cue } from '@/services/sfx';
 import { deal, Tile, type GameProps } from './shared';
 import type { Lexeme } from '@/content/deck';
 
@@ -99,6 +100,7 @@ export function Builder({ onFinish }: GameProps) {
   const check = () => {
     const made = chosen.map((i) => sentence.parts[i]?.vi).join(' ');
     const right = made === sentenceText(sentence.parts);
+    cue(right ? 'right' : 'wrong');
     setState(right ? 'right' : 'wrong');
     if (right) { setScore(score + 1); void say({ id: sentence.id, text: made, dialect }); }
   };
@@ -182,6 +184,7 @@ export function NorthSouth({ onFinish }: GameProps) {
   const pick = (region: string) => {
     if (!item) return;
     const right = item.region === region;
+    cue(right ? 'right' : 'wrong');
     setLast(`${right ? 'Yes.' : 'No.'} “${item.text}” (${item.en}) is ${item.region}ern; the other side says “${item.other}”.`);
     setScore(score + Number(right));
     setIndex(index + 1);
@@ -219,6 +222,7 @@ export function MarketPrice({ onFinish }: GameProps) {
   const pay = () => {
     if (price === undefined || !typed) return;
     const right = Number(typed) === price;
+    cue(right ? 'right' : 'wrong');
     setLast(`${right ? 'Correct.' : 'Not quite.'} ${words} = ${price},000 dong.`);
     setScore(score + Number(right));
     setTyped('');
@@ -264,6 +268,7 @@ export function PhoChef({ onFinish }: GameProps) {
   const serve = () => {
     if (!order) return;
     const right = dish === order.dish[0] && extras.length === 1 && extras[0] === order.yes[0];
+    cue(right ? 'right' : 'wrong');
     setLast(right ? 'Ngon quá! The customer is delighted.' : `Not what they asked: ${order.dish[1]}, with ${order.yes[1]}, no ${order.no[1]}.`);
     setScore(score + Number(right)); setDish(''); setExtras([]); setIndex(index + 1);
     if (index + 1 === orders.length) onFinish({ score: (score + Number(right)) / orders.length, message: `${score + Number(right)} of ${orders.length} happy customers.` });

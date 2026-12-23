@@ -7,9 +7,11 @@ import { useProgress } from './app/progress';
 import { createRouter } from './app/router';
 import { watchTheme } from './app/theme';
 import './design/index.css';
+import { watchTaps } from './services/sfx';
 
 registerSW();
 watchTheme();
+watchTaps();
 void useProgress.getState().open();
 
 const root = document.getElementById('root');

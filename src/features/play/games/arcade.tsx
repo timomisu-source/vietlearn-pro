@@ -6,11 +6,12 @@ import type { Lexeme } from '@/content/deck';
 import { Button, Vi } from '@/design/ui';
 import { randomInt, shuffle } from '@/engine/practice';
 import { say } from '@/services/audio';
-import { COMMON, deal, Tile, type GameProps } from './shared';
+import { cue } from '@/services/sfx';
+import { deal, levelPool, Tile, type GameProps } from './shared';
 
 const question = (): { item: Lexeme; options: Lexeme[] } => {
   const [item] = deal(1) as [Lexeme];
-  const others = deal(2, COMMON.filter((o) => o.id !== item.id && o.en !== item.en));
+  const others = deal(2, levelPool().filter((o) => o.id !== item.id && o.en !== item.en));
   return { item, options: shuffle([item, ...others]) };
 };
 
@@ -39,6 +40,7 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
   const over = lives <= 0 || (kind === 'rain' && count >= 15);
 
   const next = (right: boolean) => {
+    cue(right ? 'right' : 'wrong');
     void answered(q.item.id, right);
     const total = count + (right || kind === 'rain' ? 1 : 0);
     const left = right ? lives : lives - 1;
@@ -98,6 +100,7 @@ export function DragonBoat({ onFinish }: GameProps) {
     const [me = 0, red = 0, blue = 0] = boats;
     const next = [me + (right ? 1 : 0), red + 0.55 + randomInt(30) / 100, blue + 0.4 + randomInt(40) / 100];
     setBoats(next);
+    cue(right ? 'right' : 'wrong');
     setNote(right ? 'Chèo! A strong stroke.' : `Splash. ${q.item[dialect]} means ${q.item.en}.`);
     setQ(question());
     if (next.some((b) => b >= 10)) {
@@ -143,6 +146,7 @@ export function Penalty({ onFinish }: GameProps) {
     const next = [...shots, goal];
     setShots(next);
     setKeeper(dive);
+    cue(goal ? 'right' : 'wrong');
     setNote(goal ? 'Vào! Goal!' : right ? 'Saved! Great keeper.' : `Wide. ${q.item[dialect]} means ${q.item.en}.`);
     setQ(question());
     if (next.length === 5) {
@@ -191,6 +195,7 @@ export function TrueFalse({ onFinish }: GameProps) {
     const right = yes === q.truth;
     void answered(q.item.id, right);
     setTally({ right: tally.right + Number(right), wrong: tally.wrong + Number(!right) });
+    cue(right ? 'right' : 'wrong');
     setNote(right ? 'Đúng.' : `Sai: ${q.item[dialect]} means ${q.item.en}.`);
     setQ(make());
   };

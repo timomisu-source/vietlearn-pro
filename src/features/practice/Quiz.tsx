@@ -1,3 +1,4 @@
+import { cue } from '@/services/sfx';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { answered } from '@/app/progress';
 import { Lac } from '@/design/Mascot';
@@ -57,6 +58,7 @@ export function Quiz({ rounds, question, onFinish, after, ending }: Props) {
   const choose = (id: string) => {
     if (chosen || !round) return;
     setChosen(id);
+    cue(id === round.answer ? 'right' : 'wrong');
     if (round.itemId) void answered(round.itemId, id === round.answer);
     if (id !== round.answer) setMisses([...misses, { answer: round.answer, chosen: id }]);
   };

@@ -18,8 +18,13 @@ const MOTION_OPTIONS = [
 
 type Pending = { kind: 'import'; data: ProgressData } | { kind: 'reset' } | null;
 
+const SOUND_OPTIONS = [
+  { value: 'on', label: 'On', detail: 'Taps, right and wrong answers' },
+  { value: 'off', label: 'Off', detail: 'Only spoken Vietnamese' },
+] as const;
+
 export function SettingsPage() {
-  const { dialect, theme, motion, dailyMinutes, update } = useSettings();
+  const { dialect, theme, motion, dailyMinutes, sounds, update } = useSettings();
   const progress = useProgress();
   const file = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState('');
@@ -69,6 +74,7 @@ export function SettingsPage() {
         <Choices legend="Daily goal" name="minutes" columns options={MINUTE_OPTIONS} value={dailyMinutes} onChange={(value) => update({ dailyMinutes: value })} />
         <Choices legend="Appearance" name="theme" columns options={THEME_OPTIONS} value={theme} onChange={(value) => update({ theme: value })} />
         <Choices legend="Background movement" name="motion" columns options={MOTION_OPTIONS} value={motion} onChange={(value) => update({ motion: value })} />
+        <Choices legend="Sound effects" name="sounds" columns options={SOUND_OPTIONS} value={sounds ? 'on' : 'off'} onChange={(value) => update({ sounds: value === 'on' })} />
         <section className="border-t border-line pt-8">
           <h2 className="text-2xl">Your progress file</h2>
           <p className="mt-2 text-muted">Progress is stored in this browser only. Save a file to keep a copy or to move to another device.</p>

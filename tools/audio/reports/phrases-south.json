@@ -6714,5 +6714,415 @@
   "text": "Nghe hấp dẫn đấy, mấy giờ xuất phát?",
   "heard": "Nghe hấp dẫn đẩy, mấy giờ xuất phát.",
   "ms": 1829
+ },
+ "south/m/t-friend-3": {
+  "score": 0.71,
+  "kept": false,
+  "text": "Sáu giờ sáng nhé.",
+  "heard": "Sấu chờ sẵn nhé!"
+ },
+ "south/f/t-friend-3-r": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Sớm thế! Bảy giờ được không?",
+  "heard": "Sớm thấy, bây giờ được không?",
+  "ms": 1414
+ },
+ "south/m/t-friend-4": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Được, bảy giờ tao qua đón.",
+  "heard": "Được, bây giờ tao qua đó.",
+  "ms": 1532
+ },
+ "south/f/t-friend-4-r": {
+  "score": 0.82,
+  "kept": true,
+  "text": "Ok, hẹn gặp thứ bảy nhé!",
+  "heard": "Ok, hẹn gặp cứu bài nhé!",
+  "ms": 1307
+ },
+ "south/f/t-sorry-1": {
+  "score": 0.76,
+  "kept": false,
+  "text": "Ối, ướt hết rồi!",
+  "heard": "Ôi, ước hết trời!"
+ },
+ "south/m/t-sorry-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ôi, em xin lỗi chị!",
+  "heard": "Ôi, em xin lỗi chị.",
+  "ms": 1603
+ },
+ "south/f/t-sorry-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Điện thoại của chị ướt rồi.",
+  "heard": "Điện thoại của chị ướt rồi.",
+  "ms": 1199
+ },
+ "south/m/t-sorry-2-r": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Để em lau ngay cho chị.",
+  "heard": "để em nấu ngay cho chị.",
+  "ms": 1318
+ },
+ "south/f/t-sorry-3": {
+  "score": 0.95,
+  "kept": true,
+  "text": "May quá, vẫn dùng được.",
+  "heard": "Bay quá, vẫn dùng được.",
+  "ms": 1181
+ },
+ "south/m/t-sorry-3-r": {
+  "score": 0.94,
+  "kept": true,
+  "text": "May quá! Em mời chị cốc khác nhé.",
+  "heard": "Mày quá, em mời chị cốc khác nha.",
+  "ms": 2034
+ },
+ "south/f/t-sorry-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Thôi, không sao đâu em.",
+  "heard": "Thôi, không sao đâu, em.",
+  "ms": 1234
+ },
+ "south/m/t-sorry-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Dạ, em cảm ơn chị.",
+  "heard": "Dạ em cảm ơn chị.",
+  "ms": 1370
+ },
+ "south/m/t-police-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chị cần trình báo việc gì?",
+  "heard": "Chị cần trình báo việc gì?",
+  "ms": 1448
+ },
+ "south/f/t-police-1-r": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Tôi bị mất ví ở chợ.",
+  "heard": "Tôi bị mất phí ở chợ.",
+  "ms": 1182
+ },
+ "south/m/t-police-2": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Mất lúc nào?",
+  "heard": "Một lúc nào?",
+  "ms": 770
+ },
+ "south/f/t-police-2-r": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Khoảng mười giờ sáng nay.",
+  "heard": "khoảng 10 giờ sáng nay.",
+  "ms": 1005
+ },
+ "south/m/t-police-3": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Trong ví có gì?",
+  "heard": "Trong gì có gì?",
+  "ms": 973
+ },
+ "south/f/t-police-3-r": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Có thẻ ngân hàng, giấy tờ và một ít tiền.",
+  "heard": "có thể ngân hàng giấy tờ và 1 ít tiền.",
+  "ms": 2076
+ },
+ "south/m/t-police-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chị để lại số điện thoại, có tin tôi sẽ báo.",
+  "heard": "Chị để lại số điện thoại có tin tôi sẽ báo.",
+  "ms": 2565
+ },
+ "south/f/t-police-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Vâng, số của tôi đây. Anh giúp tôi nhé.",
+  "heard": "Vâng số của tôi đây, anh giúp tôi nhé.",
+  "ms": 2120
+ },
+ "south/f/t-temple-1": {
+  "score": 0.81,
+  "kept": true,
+  "text": "Vào chùa mình nên ăn mặc kín đáo nhé.",
+  "heard": "Và chúng mình nên ăn mặt tín đau nhé!",
+  "ms": 1639
+ },
+ "south/m/t-temple-1-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Vâng, tôi có mang áo khoác đây.",
+  "heard": "dừng tôi có mang áo khoát đây",
+  "ms": 1533
+ },
+ "south/f/t-temple-2": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Đi qua cửa này, đừng bước lên bậc cửa.",
+  "heard": "Vì qua cử này từng bước lên bật cửa.",
+  "ms": 1796
+ },
+ "south/m/t-temple-2-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi hiểu rồi, phải bước qua.",
+  "heard": "Tôi hiểu rồi, phải bước qua.",
+  "ms": 1545
+ },
+ "south/f/t-temple-3": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Chị có muốn thắp hương không?",
+  "heard": "Chị có muốn thắt hương không?",
+  "ms": 1311
+ },
+ "south/m/t-temple-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi muốn, nhờ chị chỉ cho tôi cách làm.",
+  "heard": "Tôi muốn nhờ chị chỉ cho tôi cách làm.",
+  "ms": 2300
+ },
+ "south/f/t-temple-4": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Thắp một nén, vái ba lần.",
+  "heard": "Hát một nén với ba lần.",
+  "ms": 1358
+ },
+ "south/m/t-temple-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cảm ơn chị đã hướng dẫn.",
+  "heard": "Cảm ơn chị đã hướng dẫn.",
+  "ms": 1336
+ },
+ "south/m/t-wedding-1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Ồ, em cũng đến à? Ngồi đây với anh.",
+  "heard": "Ồ, em cũng đến nè, ngồi đây với anh.",
+  "ms": 2230
+ },
+ "south/f/t-wedding-1-r": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Vâng, em đến chung vui với cô dâu chú rể.",
+  "heard": "Vâng, em đến chung vui với cụ châu chữ sĩ.",
+  "ms": 2389
+ },
+ "south/m/t-wedding-2": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Phong bì để ở cổng đấy.",
+  "heard": "Phong bì để ổ cổng đấy.",
+  "ms": 1306
+ },
+ "south/f/t-wedding-2-r": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Em gửi rồi anh ạ.",
+  "heard": "Em gửi rồi anh nè!",
+  "ms": 996
+ },
+ "south/m/t-wedding-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nào, nâng ly chúc mừng!",
+  "heard": "Nào nâng ly, chúc mừng!",
+  "ms": 1206
+ },
+ "south/f/t-wedding-3-r": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Chúc hai bạn trăm năm hạnh phúc!",
+  "heard": "Chúc hai dạng trăm năm hạnh phúc!",
+  "ms": 1440
+ },
+ "south/m/t-wedding-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Bao giờ đến lượt em đây?",
+  "heard": "bao giờ đến lượt em đây?",
+  "ms": 1379
+ },
+ "south/f/t-wedding-4-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Dạ, chuyện đó còn để duyên số ạ.",
+  "heard": "Và chuyện đó còn để duyên số à?",
+  "ms": 1704
+ },
+ "south/m/t-street-1": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Hồi xưa phố này yên tĩnh lắm, không đông như bây giờ.",
+  "heard": "Hồi xưa cô này yên tỉnh lắm, không đông như bây giờ.",
+  "ms": 2646
+ },
+ "south/f/t-street-1-r": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Thế hồi đó người ta đi lại bằng gì hả bác?",
+  "heard": "Tiếng hồi đó người ta đi lại bằng gì hả bác?",
+  "ms": 2026
+ },
+ "south/m/t-street-2": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Chủ yếu là đi bộ với xe đạp thôi.",
+  "heard": "chủ yếu là đi bộn với xe đập thôi.",
+  "ms": 1876
+ },
+ "south/f/t-street-2-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chắc không khí trong lành hơn nhiều bác nhỉ.",
+  "heard": "Chắc không khí trong lành hơn nhiều bác nhỉ.",
+  "ms": 1941
+ },
+ "south/m/t-street-3": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Đúng vậy. Nhưng đời sống cũng vất vả.",
+  "heard": "Đúng vậy, nhưng đời sống cũng chất giả.",
+  "ms": 2127
+ },
+ "south/f/t-street-3-r": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Cháu nghe nói thời bao cấp thiếu thốn đủ thứ.",
+  "heard": "Cháu nghe nói về bao cấp chiếu thủng đủ thứ.",
+  "ms": 2021
+ },
+ "south/m/t-street-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ừ, xếp hàng từ sáng sớm để mua gạo.",
+  "heard": "Ừ, xếp hàng từ sáng sớm để mua gạo.",
+  "ms": 1994
+ },
+ "south/f/t-street-4-r": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Nghe bác kể cháu mới hiểu hơn.",
+  "heard": "Nha bác kể cho mới hiểu hơn.",
+  "ms": 1395
+ },
+ "south/f/t-debate-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Theo mình, chợ truyền thống rồi sẽ biến mất thôi.",
+  "heard": "Theo bình chờ truyền thống rồi sẽ đến mất hồi.",
+  "ms": 2101
+ },
+ "south/m/t-debate-1-r": {
+  "score": 0.82,
+  "kept": true,
+  "text": "Mình e là chưa hẳn, vì chợ còn là nơi giữ quan hệ xóm giềng.",
+  "heard": "Minh En là chưa hẳn, dư trợ còn là nơi dũ quan hệ xóm diện.",
+  "ms": 3226
+ },
+ "south/f/t-debate-2": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Nhưng siêu thị tiện hơn và vệ sinh hơn chứ.",
+  "heard": "Nhân sự thì tiện hơn và về sinh hơn chứ.",
+  "ms": 2093
+ },
+ "south/m/t-debate-2-r": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Đúng là vậy, có điều tiện lợi không phải là tất cả.",
+  "heard": "Rúng là vậy có điều tiện lời không phải là tất cả.",
+  "ms": 2571
+ },
+ "south/f/t-debate-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Thế theo bạn nên làm gì?",
+  "heard": "Thế theo bạn nên làm gì?",
+  "ms": 1292
+ },
+ "south/m/t-debate-3-r": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Nên cải tạo chợ cho sạch hơn mà vẫn giữ nếp cũ.",
+  "heard": "nên cải tạo trời cho sạch hơn mà vẫn giữ nếp cũ.",
+  "ms": 2857
+ },
+ "south/f/l-a2-01-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "ngã tư",
+  "heard": "Nhạc tư!"
+ },
+ "south/f/l-a2-01-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "ngã ba",
+  "heard": "Nha ba!"
+ },
+ "south/f/l-a2-01-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "đèn đỏ",
+  "heard": "Đến đó!"
+ },
+ "south/f/l-a2-01-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi qua",
+  "heard": "Đi qua!",
+  "ms": 549
+ },
+ "south/f/l-a2-01-5": {
+  "score": 0.59,
+  "kept": false,
+  "text": "đối diện",
+  "heard": "Lối chiền."
+ },
+ "south/f/l-a2-01-6": {
+  "score": 0.36,
+  "kept": false,
+  "text": "cách đây",
+  "heard": "Cảm ơn các bạn!"
+ },
+ "south/f/l-a2-01-b1": {
+  "score": 0.77,
+  "kept": false,
+  "text": "đến ngã tư thì rẽ phải",
+  "heard": "Đến là từ thì trẻ phải."
+ },
+ "south/f/l-a2-01-b2": {
+  "score": 0.9,
+  "kept": true,
+  "text": "hiệu thuốc ở đối diện trường học",
+  "heard": "hiểu thú ở đối diện trường học.",
+  "ms": 1508
+ },
+ "south/f/l-a2-02-1": {
+  "score": 0.0,
+  "kept": false,
+  "text": "vé",
+  "heard": "Nè!"
+ },
+ "south/f/l-a2-02-2": {
+  "score": 0.71,
+  "kept": false,
+  "text": "một chiều",
+  "heard": "Một kiểu."
  }
 }

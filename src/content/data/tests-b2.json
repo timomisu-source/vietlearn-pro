@@ -9,8 +9,8 @@
         "en": "What did you make of today's economic news?",
         "options": [
           "Theo tôi thấy xuất khẩu đang khả quan.",
-          "Theo tôi thì người ta đang ăn xuất khẩu nhiều quá.",
-          "Tin tức là kinh ai."
+          "Tăng gần gấp đôi so với năm ngoái.",
+          "Ngày xửa ngày xưa, có nàng Âu Cơ."
         ],
         "why": "Summarise and judge."
       },
@@ -20,8 +20,8 @@
         "en": "Is extra tutoring needed?",
         "options": [
           "Phần nào cần, nhưng dễ gây áp lực.",
-          "Cần tạo thêm áp lực cho những học phần bị sai.",
-          "Không thêm là học."
+          "Tăng gần gấp đôi so với năm ngoái.",
+          "Bố mẹ hiểu, con tự lập cũng tốt."
         ],
         "why": "Hedge and balance."
       },
@@ -31,8 +31,8 @@
         "en": "Our city's changed a lot, hasn't it?",
         "options": [
           "Đúng, càng phát triển càng đông đúc.",
-          "Đúng, càng đông càng không phát triển càng.",
-          "Thay đổi là gì tiền."
+          "Nhìn chung có lợi, nhưng cần quy hoạch tốt.",
+          "Vâng, cần du lịch bền vững hơn."
         ],
         "why": "Use càng … càng."
       },
@@ -42,8 +42,8 @@
         "en": "I think technology only harms.",
         "options": [
           "Tôi không hoàn toàn đồng ý, nó cũng giúp ích.",
-          "Tôi hoàn toàn không ý, bạn hại.",
-          "Công nghệ là đồng ý gì."
+          "Đúng, ý nghĩa mới quan trọng chứ không phải hình thức.",
+          "Theo số liệu, tỷ lệ này đã tăng gấp đôi."
         ],
         "why": "Disagree politely."
       }
@@ -59,8 +59,8 @@
         "en": "Why do you oppose that project?",
         "options": [
           "Thứ nhất là tốn kém, hơn nữa gây ô nhiễm.",
-          "Thứ nhất là nguồn nước, hơn nữa là trồng đúng một cái cây.",
-          "Phản đối là dự."
+          "Theo số liệu, tỷ lệ này đã tăng gấp đôi.",
+          "Phần nào cần, nhưng dễ gây áp lực."
         ],
         "why": "Structure your reasons."
       },
@@ -70,8 +70,8 @@
         "en": "Can it be done alone?",
         "options": [
           "Khó lắm, một cây làm chẳng nên non mà.",
-          "Khó lắm, vì gần mực thì đen còn gần đèn thì tắt.",
-          "Được nước chảy."
+          "Nhìn chung có lợi, nhưng cần quy hoạch tốt.",
+          "Ngày xửa ngày xưa, có nàng Âu Cơ."
         ],
         "why": "Cooperation proverb."
       },
@@ -81,8 +81,8 @@
         "en": "When does this rule apply?",
         "options": [
           "Từ đầu tháng sau, anh nhớ nhé.",
-          "Đến đầu tháng trước sau.",
-          "Quy định là bao nhiêu."
+          "Tăng gần gấp đôi so với năm ngoái.",
+          "Đùa hoài, để mình lau liền."
         ],
         "why": "State the date."
       },
@@ -92,8 +92,8 @@
         "en": "Which solution is feasible?",
         "options": [
           "Nên đầu tư vào năng lượng tái tạo.",
-          "Nên cho các nhà máy phát thải thêm nhiều hơn nữa.",
-          "Khả thi là ai."
+          "Thắng rồi, cả phố đi bão luôn!",
+          "Vâng, cần du lịch bền vững hơn."
         ],
         "why": "Propose a solution."
       }
@@ -109,8 +109,8 @@
         "en": "The boss was blunt, how do you feel?",
         "options": [
           "Em hiểu, nhưng góp ý riêng thì dễ nghe hơn.",
-          "Em vừa thăng chức mà sao anh thể diện quá vậy.",
-          "Thẳng là đường ạ."
+          "Tôi hiểu, nhưng còn người thu nhập thấp thì sao?",
+          "Khó lắm, một cây làm chẳng nên non mà."
         ],
         "why": "Tactful view."
       },
@@ -120,8 +120,8 @@
         "en": "Can you lower the price more?",
         "options": [
           "Nếu anh đặt số lượng lớn thì được.",
-          "Nếu anh nhượng giá thêm tiền.",
-          "Được không là đặt."
+          "Khó lắm, một cây làm chẳng nên non mà.",
+          "Đùa hoài, để mình lau liền."
         ],
         "why": "Conditional concession."
       },
@@ -131,8 +131,8 @@
         "en": "Worried about online scams?",
         "options": [
           "Có, nên tôi không chia sẻ dữ liệu cá nhân.",
-          "Có chứ, cho nên tôi chia sẻ mật khẩu cho mọi người.",
-          "Lừa là tiện lợi."
+          "Đúng, ý nghĩa mới quan trọng chứ không phải hình thức.",
+          "Cảm ơn anh, tôi xin bổ sung một ý."
         ],
         "why": "Sensible caution."
       },
@@ -142,8 +142,8 @@
         "en": "Please give a few words.",
         "options": [
           "Kính thưa quý vị, tôi xin chân thành cảm ơn.",
-          "Ê mọi người ơi, kính thưa là tụi mình bai bai nhé.",
-          "Phát biểu là gì vậy."
+          "Tôi không hoàn toàn đồng ý, nó cũng giúp ích.",
+          "Theo tôi thấy xuất khẩu đang khả quan."
         ],
         "why": "Formal opening."
       }
@@ -159,8 +159,8 @@
         "en": "Tell me a legend.",
         "options": [
           "Ngày xửa ngày xưa, có nàng Âu Cơ.",
-          "Ngày mai ngày sau, có Âu Cơ.",
-          "Truyền thuyết là gì tiền."
+          "Đúng, càng phát triển càng đông đúc.",
+          "Bố mẹ hiểu, con tự lập cũng tốt."
         ],
         "why": "Tale opening."
       },
@@ -170,8 +170,8 @@
         "en": "The old quarter's packed at weekends, isn't it?",
         "options": [
           "Vâng, cần du lịch bền vững hơn.",
-          "Vâng, cần bảo tồn đông hơn nữa.",
-          "Quá đông là quá ngon."
+          "Từ đầu tháng sau, anh nhớ nhé.",
+          "Thắng rồi, cả phố đi bão luôn!"
         ],
         "why": "Offer a view."
       },
@@ -181,8 +181,8 @@
         "en": "Spilled the coffee, how skilful!",
         "options": [
           "Đùa hoài, để mình lau liền.",
-          "Cảm ơn bạn, mình cũng thấy mình khéo thật đó.",
-          "Cà phê là phong tục."
+          "Thắng rồi, cả phố đi bão luôn!",
+          "Từ đầu tháng sau, anh nhớ nhé."
         ],
         "why": "Catch the tease."
       },
@@ -192,8 +192,8 @@
         "en": "How are visitor numbers this year?",
         "options": [
           "Tăng gần gấp đôi so với năm ngoái.",
-          "Trung bình thì khách tăng gấp so với không có khách.",
-          "Khách là phần trăm."
+          "Vâng, tôi xin nhấn mạnh ba điểm chính.",
+          "Từ đầu tháng sau, anh nhớ nhé."
         ],
         "why": "Report the figure."
       }
@@ -209,8 +209,8 @@
         "en": "Weddings cost too much these days.",
         "options": [
           "Đúng, ý nghĩa mới quan trọng chứ không phải hình thức.",
-          "Đúng, tốn kém là ý nghĩa nhất.",
-          "Cưới là hủ tục cơm."
+          "Phần nào cần, nhưng dễ gây áp lực.",
+          "Theo số liệu, tỷ lệ này đã tăng gấp đôi."
         ],
         "why": "Agree and refine."
       },
@@ -220,8 +220,8 @@
         "en": "I want to move out.",
         "options": [
           "Bố mẹ hiểu, con tự lập cũng tốt.",
-          "Bố mẹ hiểu, con hiếu thảo là đi ngủ.",
-          "Ở riêng là bão."
+          "Vâng, cần du lịch bền vững hơn.",
+          "Từ đầu tháng sau, anh nhớ nhé."
         ],
         "why": "Supportive reply."
       },
@@ -231,8 +231,8 @@
         "en": "How was yesterday's match?",
         "options": [
           "Thắng rồi, cả phố đi bão luôn!",
-          "Thắng rồi, trọng tài đi bão cơm.",
-          "Trận là mấy giờ."
+          "Đùa hoài, để mình lau liền.",
+          "Tôi hiểu, nhưng còn người thu nhập thấp thì sao?"
         ],
         "why": "Share the joy."
       },
@@ -242,8 +242,8 @@
         "en": "Could you sum up?",
         "options": [
           "Vâng, tôi xin nhấn mạnh ba điểm chính.",
-          "Vâng, biểu đồ thì xin mời đặt anh vào trang sau ạ.",
-          "Tổng là gì vậy."
+          "Đúng, càng phát triển càng đông đúc.",
+          "Cảm ơn anh, tôi xin bổ sung một ý."
         ],
         "why": "Sum up clearly."
       }
@@ -259,8 +259,8 @@
         "en": "What do you think of urbanisation?",
         "options": [
           "Nhìn chung có lợi, nhưng cần quy hoạch tốt.",
-          "Nhìn chung thì đô thị hóa là chuyện mình không cần nhìn.",
-          "Đô thị hóa bao nhiêu tiền."
+          "Phần nào cần, nhưng dễ gây áp lực.",
+          "Có, nên tôi không chia sẻ dữ liệu cá nhân."
         ],
         "why": "Balanced view."
       },
@@ -270,8 +270,8 @@
         "en": "I think motorbikes should be banned.",
         "options": [
           "Tôi hiểu, nhưng còn người thu nhập thấp thì sao?",
-          "Tôi cấm, anh máy xe.",
-          "Nên là nem."
+          "Em hiểu, nhưng góp ý riêng thì dễ nghe hơn.",
+          "Thứ nhất là tốn kém, hơn nữa gây ô nhiễm."
         ],
         "why": "Challenge with a question."
       },
@@ -281,8 +281,8 @@
         "en": "Any figures?",
         "options": [
           "Theo số liệu, tỷ lệ này đã tăng gấp đôi.",
-          "Theo liệu số của tôi thì tăng nghĩa là tỷ giảm xuống.",
-          "Số là số điện thoại."
+          "Nên đầu tư vào năng lượng tái tạo.",
+          "Khó lắm, một cây làm chẳng nên non mà."
         ],
         "why": "Cite evidence."
       },
@@ -292,8 +292,8 @@
         "en": "Thank you, please go on.",
         "options": [
           "Cảm ơn anh, tôi xin bổ sung một ý.",
-          "Cảm ơn quý vị, bây giờ tôi xin phép đi ngủ đây.",
-          "Mời là bao nhiêu."
+          "Khó lắm, một cây làm chẳng nên non mà.",
+          "Bố mẹ hiểu, con tự lập cũng tốt."
         ],
         "why": "Take the floor."
       }

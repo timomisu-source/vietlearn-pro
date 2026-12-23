@@ -1,14 +1,22 @@
-import { useCallback, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { award } from '@/app/progress';
-import { LEXEMES, type Lexeme } from '@/content/deck';
+import { useSettings } from '@/app/settings';
+import { LEXEMES, nearLevel, type Lexeme } from '@/content/deck';
 import { Lac } from '@/design/Mascot';
 import { Petals } from '@/design/Petals';
 import { Button, ButtonLink, PageHeader } from '@/design/ui';
 import { shuffle } from '@/engine/practice';
+import { cue } from '@/services/sfx';
 
 /** Everyday words with one meaning each, so no game has two right answers. */
 export const COMMON: readonly Lexeme[] = LEXEMES.filter((l) => l.id.startsWith('v-'));
-export const deal = (count: number, pool: readonly Lexeme[] = COMMON): Lexeme[] => shuffle(pool).slice(0, count);
+/** Words for a game: everyday ones for beginners, lesson words near the chosen level after that. */
+export function levelPool(): readonly Lexeme[] {
+  const level = useSettings.getState().startLevel;
+  if (level === 'A0' || level === 'A1') return COMMON;
+  return LEXEMES.filter((l) => l.level && nearLevel(l, level));
+}
+export const deal = (count: number, pool: readonly Lexeme[] = levelPool()): Lexeme[] => shuffle(pool).slice(0, count);
 
 export interface Result {
   /** 0 to 1, for XP. */
@@ -25,6 +33,7 @@ export function GameFrame({ id, title, how, children }: { id: string; title: str
   const [result, setResult] = useState<Result | null>(null);
   const onFinish = useCallback((r: Result) => {
     setResult(r);
+    cue(r.score >= 0.6 ? 'win' : 'chime');
     void award('game', `game:${id}`, Math.max(3, Math.round(15 * Math.max(0, Math.min(1, r.score)))));
   }, [id]);
   const again = () => { setResult(null); setRun(run + 1); };
@@ -50,12 +59,17 @@ export function GameFrame({ id, title, how, children }: { id: string; title: str
   );
 }
 
-export const Tile = ({ state = 'idle', className = '', ...props }: React.ComponentProps<'button'> & { state?: 'idle' | 'picked' | 'right' | 'wrong' }) => (
-  <button
-    type="button"
-    className={`min-h-14 rounded-xl border bg-card px-3 py-2 text-center transition ${
-      { idle: 'border-control hover:border-lacquer', picked: 'border-lacquer ring-2 ring-lacquer', right: 'border-jade ring-2 ring-jade', wrong: 'nudge border-lacquer ring-2 ring-lacquer' }[state]
-    } ${className}`}
-    {...props}
-  />
-);
+export function Tile({ state = 'idle', className = '', ...props }: React.ComponentProps<'button'> & { state?: 'idle' | 'picked' | 'right' | 'wrong' }) {
+  useEffect(() => {
+    if (state === 'right' || state === 'wrong') cue(state);
+  }, [state]);
+  return (
+    <button
+      type="button"
+      className={`min-h-14 rounded-xl border bg-card px-3 py-2 text-center transition ${
+        { idle: 'border-control hover:border-lacquer', picked: 'border-lacquer ring-2 ring-lacquer', right: 'border-jade ring-2 ring-jade', wrong: 'nudge border-lacquer ring-2 ring-lacquer' }[state]
+      } ${className}`}
+      {...props}
+    />
+  );
+}

@@ -9,6 +9,7 @@ import { Speak } from '@/design/Speak';
 import { Button, ButtonLink, PageHeader, Vi } from '@/design/ui';
 import { shuffle } from '@/engine/practice';
 import { say, stopAudio } from '@/services/audio';
+import { cue } from '@/services/sfx';
 
 export function ConversationPage() {
   const { id } = useParams();
@@ -43,10 +44,12 @@ function View({ scene }: { scene: Scenario }) {
 
   const choose = (reply: Reply) => {
     if (!reply.id) {
+      cue('wrong');
       setTried(reply);
       setSlips(slips + 1);
       return;
     }
+    cue(index + 1 === scene.turns.length ? 'win' : 'right');
     setTried(null);
     void say({ id: reply.id, text: reply.vi, dialect, speaker: mine }).then(() => undefined);
     setIndex(index + 1);

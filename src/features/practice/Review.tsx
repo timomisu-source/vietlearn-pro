@@ -43,7 +43,11 @@ export function Review() {
   };
   const addNew = () => {
     const known = new Set(cards.map((c) => c.lexemeId));
-    void learn(LEXEMES.filter((l) => !known.has(l.id)).slice(0, 10).map((l) => l.id)).then(() => setNow(Date.now()));
+    const level = useSettings.getState().startLevel;
+    // Past the first level, new cards start with the learner's own lesson words.
+    const fresh = LEXEMES.filter((l) => !known.has(l.id));
+    if (level !== 'A0') fresh.sort((a, b) => Number(b.level === level) - Number(a.level === level));
+    void learn(fresh.slice(0, 10).map((l) => l.id)).then(() => setNow(Date.now()));
   };
 
   // The buttons swap on every step, so keep focus on whichever is now the main one.

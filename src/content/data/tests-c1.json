@@ -9,8 +9,8 @@
         "en": "You changed how you address me, it feels odd.",
         "options": [
           "Xin lỗi, anh không cố ý xa cách đâu.",
-          "Tôi xưng hô bằng tiền, cô cần bao nhiêu cũng được.",
-          "Xưng hô bao nhiêu."
+          "Nhân hóa, vì trăng được tả biết nhớ.",
+          "Là người đọc, “giả” chỉ người."
         ],
         "why": "Reassure."
       },
@@ -20,8 +20,8 @@
         "en": "How should that period be seen?",
         "options": [
           "Nên lắng nghe nhiều góc nhìn và tư liệu.",
-          "Cho nên mình chỉ cần nghe một phía là đủ rồi bạn ạ.",
-          "Ra sao là đi đâu."
+          "Bình tĩnh, một điều nhịn chín điều lành.",
+          "Chưa chắc, mình nên xác thực nguồn tin."
         ],
         "why": "Balanced answer."
       },
@@ -31,8 +31,8 @@
         "en": "Is inflation worrying this year?",
         "options": [
           "Cũng đáng lưu ý, tuy nhiên chưa đến mức báo động.",
-          "Đáng lo phát lạm không.",
-          "Lạm là tên người."
+          "Chúng tôi hiểu, xin đề xuất giao trước một phần.",
+          "Bình tĩnh, một điều nhịn chín điều lành."
         ],
         "why": "Nuanced."
       },
@@ -42,8 +42,8 @@
         "en": "Is this place any good?",
         "options": [
           "Hơi bị ngon đấy, thử đi.",
-          "Quán đó hơi bị đau đấy, ăn thử đi.",
-          "Ăn được là cơ mà."
+          "Vì nó gợi cội nguồn của mỗi người.",
+          "Mình tìm cách nào có lý có tình đi."
         ],
         "why": "Slang praise."
       }
@@ -59,8 +59,8 @@
         "en": "I read Kieu but don't get “mệnh”.",
         "options": [
           "Mệnh là số phận, điều người ta khó cưỡng lại.",
-          "Mệnh ở đây là mạng wifi của nhà hàng xóm đó em.",
-          "Kiều là cầu."
+          "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến.",
+          "Chưa chắc, mình nên xác thực nguồn tin."
         ],
         "why": "Explain the term."
       },
@@ -70,8 +70,8 @@
         "en": "This plan is passable.",
         "options": [
           "Dạ, em sẽ chỉnh thêm cho tốt hơn ạ.",
-          "Dạ, cảm ơn lời khen tuyệt đối ạ.",
-          "Tạm là thêm giờ."
+          "Ở nhà chúng tôi chỉ nói tiếng Việt.",
+          "Là người đọc, “giả” chỉ người."
         ],
         "why": "Read the understatement."
       },
@@ -81,8 +81,8 @@
         "en": "My option is best, right?",
         "options": [
           "Em thiển nghĩ cũng nên cân nhắc thêm chi phí ạ.",
-          "Sai bét rồi ạ, ông nội nói gì cũng sai hết ạ.",
-          "Đúng không là nguồn."
+          "Mới chỉ có thể liên quan, chưa đủ bằng chứng.",
+          "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến."
         ],
         "why": "Tactful doubt."
       },
@@ -92,8 +92,8 @@
         "en": "Goodness, it's packed!",
         "options": [
           "Ừa, cuối tuần nào cũng dzậy đó.",
-          "Ừa, trời mùa đông Sài Gòn lạnh quá trời luôn.",
-          "Đông là phương hướng."
+          "Nhân hóa, vì trăng được tả biết nhớ.",
+          "Là người đọc, “giả” chỉ người."
         ],
         "why": "Southern reply."
       }
@@ -109,8 +109,8 @@
         "en": "Any shortcomings in the new policy?",
         "options": [
           "Vẫn còn vài điểm cần điều chỉnh khi thực thi.",
-          "Bất cập là rất đẹp ạ.",
-          "Chính sách là sách mới."
+          "Mệnh là số phận, điều người ta khó cưỡng lại.",
+          "Mình tìm cách nào có lý có tình đi."
         ],
         "why": "Measured critique."
       },
@@ -120,8 +120,8 @@
         "en": "Coffee makes you live longer, right?",
         "options": [
           "Mới chỉ có thể liên quan, chưa đủ bằng chứng.",
-          "Chắc chắn rồi, mình uống một ly là kiểm chứng xong.",
-          "Đúng chứ là cà phê."
+          "Ở nhà chúng tôi chỉ nói tiếng Việt.",
+          "Vâng, nhờ thanh bằng và vần nhịp nhàng."
         ],
         "why": "Hedge."
       },
@@ -131,8 +131,8 @@
         "en": "I'm determined to argue back with the boss.",
         "options": [
           "Bình tĩnh, một điều nhịn chín điều lành.",
-          "Cố lên, cứ gần mực thì sẽ có đèn thôi bạn ạ.",
-          "Sếp là vàng."
+          "Nên lắng nghe nhiều góc nhìn và tư liệu.",
+          "Chưa chắc, mình nên xác thực nguồn tin."
         ],
         "why": "Advise restraint."
       },
@@ -142,8 +142,8 @@
         "en": "What does “độc giả” mean?",
         "options": [
           "Là người đọc, “giả” chỉ người.",
-          "Là thuốc độc giả đó.",
-          "Là đọc một mình giá."
+          "Trong Nam, ốm nghĩa là gầy đó.",
+          "Hơi bị ngon đấy, thử đi."
         ],
         "why": "Explain roots."
       }
@@ -159,8 +159,8 @@
         "en": "This line sounds lovely, doesn't it?",
         "options": [
           "Vâng, nhờ thanh bằng và vần nhịp nhàng.",
-          "Vâng, nghe rất êm vì tai nghe của tôi nhỏ lắm.",
-          "Câu là cá."
+          "Xin ghi nhận, tôi sẽ bổ sung dẫn chứng.",
+          "Nhân hóa, vì trăng được tả biết nhớ."
         ],
         "why": "Notice form."
       },
@@ -170,8 +170,8 @@
         "en": "Is identity fading?",
         "options": [
           "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến.",
-          "Mai một nghĩa là ngày mai nó sẽ đến thôi bạn ạ.",
-          "Bản sắc là giấy tờ."
+          "Nên lắng nghe nhiều góc nhìn và tư liệu.",
+          "Nhân hóa, vì trăng được tả biết nhớ."
         ],
         "why": "Nuanced."
       },
@@ -181,8 +181,8 @@
         "en": "I'm transferring tomorrow.",
         "options": [
           "Em cảm ơn anh đã dìu dắt, chúc anh thành công.",
-          "Em tri ân, anh đừng đi bão.",
-          "Chúc anh mai một nhé."
+          "Chúng tôi hiểu, xin đề xuất giao trước một phần.",
+          "Chưa chắc, mình nên xác thực nguồn tin."
         ],
         "why": "Farewell."
       },
@@ -192,8 +192,8 @@
         "en": "Why open with a lullaby?",
         "options": [
           "Vì nó gợi cội nguồn của mỗi người.",
-          "Vì ngân hàng nào cũng có cội nguồn của nó mà.",
-          "Ru là thịt."
+          "Mình tìm cách nào có lý có tình đi.",
+          "Trong Nam, ốm nghĩa là gầy đó."
         ],
         "why": "Give a reason."
       }
@@ -209,8 +209,8 @@
         "en": "What device is “the moon misses someone”?",
         "options": [
           "Nhân hóa, vì trăng được tả biết nhớ.",
-          "Mình phải so sánh giá trước, vì trăng đắt lắm.",
-          "Biện pháp là phạt."
+          "Xin lỗi, anh không cố ý xa cách đâu.",
+          "Ở nhà chúng tôi chỉ nói tiếng Việt."
         ],
         "why": "Name the device."
       },
@@ -220,8 +220,8 @@
         "en": "We cannot move this deadline.",
         "options": [
           "Chúng tôi hiểu, xin đề xuất giao trước một phần.",
-          "Vậy bế tắc luôn đi.",
-          "Lùi là lui cơm."
+          "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến.",
+          "Nên lắng nghe nhiều góc nhìn và tư liệu."
         ],
         "why": "Offer a path."
       },
@@ -231,8 +231,8 @@
         "en": "Why was saying I'm “ốm” a compliment?",
         "options": [
           "Trong Nam, ốm nghĩa là gầy đó.",
-          "Ốm ở đây là rất bệnh, người ta đang khen bạn mà.",
-          "Ốm là một món ăn."
+          "Dạ, em sẽ chỉnh thêm cho tốt hơn ạ.",
+          "Hơi bị ngon đấy, thử đi."
         ],
         "why": "Regional meaning."
       },
@@ -242,8 +242,8 @@
         "en": "What is your position?",
         "options": [
           "Chúng tôi giữ chất lượng, còn giá thì có thể bàn.",
-          "Lập trường là ngôi trường học mới được lập ở gần nhà tôi.",
-          "Tôi không có lập."
+          "Cũng đáng lưu ý, tuy nhiên chưa đến mức báo động.",
+          "Mệnh là số phận, điều người ta khó cưỡng lại."
         ],
         "why": "State limits."
       }
@@ -259,8 +259,8 @@
         "en": "It's posted everywhere, so it must be true.",
         "options": [
           "Chưa chắc, mình nên xác thực nguồn tin.",
-          "Chắc đúng vì giật gân mà.",
-          "Tin là quảng đúng."
+          "Vẫn còn vài điểm cần điều chỉnh khi thực thi.",
+          "Ừa, cuối tuần nào cũng dzậy đó."
         ],
         "why": "Caution."
       },
@@ -270,8 +270,8 @@
         "en": "Your argument is weak in part two.",
         "options": [
           "Xin ghi nhận, tôi sẽ bổ sung dẫn chứng.",
-          "Anh thiên vị quá đấy nhé, lần sau mời anh đừng hỏi.",
-          "Phần hai là hai phần."
+          "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến.",
+          "Là người đọc, “giả” chỉ người."
         ],
         "why": "Accept critique."
       },
@@ -281,8 +281,8 @@
         "en": "How do you keep your children's Vietnamese?",
         "options": [
           "Ở nhà chúng tôi chỉ nói tiếng Việt.",
-          "Chúng tôi giữ tiếng Việt rất kỹ ở trong tủ.",
-          "Quê là xa giữ."
+          "Vâng, nhờ thanh bằng và vần nhịp nhàng.",
+          "Vì nó gợi cội nguồn của mỗi người."
         ],
         "why": "Answer plainly."
       },
@@ -292,8 +292,8 @@
         "en": "Following the rules would hurt our bond.",
         "options": [
           "Mình tìm cách nào có lý có tình đi.",
-          "Mình thiên vị có lý đi ăn.",
-          "Tình là tiền."
+          "Nên lắng nghe nhiều góc nhìn và tư liệu.",
+          "Ừa, cuối tuần nào cũng dzậy đó."
         ],
         "why": "Balance."
       }

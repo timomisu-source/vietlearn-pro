@@ -11,7 +11,7 @@ import { stripTone, toneOf } from '@/engine/vietnamese';
 import { Quiz, type Round } from '@/features/practice/Quiz';
 import { Panel, toRound } from '@/features/practice/rounds';
 import { say } from '@/services/audio';
-import { COMMON, deal, type GameProps } from './shared';
+import { COMMON, deal, levelPool, type GameProps } from './shared';
 
 function Rounds({ rounds, onFinish, question = 'Choose one' }: { rounds: Round[]; onFinish: GameProps['onFinish']; question?: string }) {
   return (
@@ -69,7 +69,7 @@ export function TonePainter({ onFinish }: GameProps) {
 
 export function EarPick({ onFinish }: GameProps) {
   const dialect = useSettings((s) => s.dialect);
-  const rounds = useMemo(() => deal(8).map((item) => toRound({ item, mode: 'listening', options: shuffle([item, ...deal(3, COMMON.filter((o) => o.id !== item.id && o.en !== item.en))]) }, dialect)), [dialect]);
+  const rounds = useMemo(() => deal(8).map((item) => toRound({ item, mode: 'listening', options: shuffle([item, ...deal(3, levelPool().filter((o) => o.id !== item.id && o.en !== item.en))]) }, dialect)), [dialect]);
   return <Rounds rounds={rounds} onFinish={onFinish} />;
 }
 

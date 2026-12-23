@@ -20,7 +20,7 @@ const greetingAt = (hour: number) => (hour >= 4 && hour < 11 ? 'Chào buổi sá
 export function Home() {
   const activities = useProgress((s) => s.activities);
   const status = useProgress((s) => s.status);
-  const { dialect, startLevel, dailyMinutes } = useSettings();
+  const { dialect, startLevel, dailyMinutes, reason } = useSettings();
   const cards = useProgress((s) => s.cards);
   const now = new Date();
   const today = localDay(now);
@@ -45,6 +45,8 @@ export function Home() {
     { done: quests.ear, to: '/play/tone-sniper', title: 'Play one Tone Sniper', detail: 'Ten words, about a minute' },
     { done: quests.culture, to: `/explore/${story?.id ?? ''}`, title: 'Read a story', detail: story?.title ?? '' },
   ];
+  // Travellers get what they need on the ground first.
+  if (reason === 'travel' && lesson) steps.unshift({ done: quests.voice, to: '/learn/phrases', title: 'Learn travel phrases', detail: 'What you need on the ground' });
   // A longer daily goal adds more to today's list.
   if (dailyMinutes >= 10) steps.push({ done: activities.some((a) => a.day === today && a.kind === 'roleplay'), to: '/talk', title: 'Have a conversation', detail: 'Choose your replies out loud' });
   if (dailyMinutes >= 20) {
