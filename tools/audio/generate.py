@@ -164,10 +164,12 @@ def record_phrases(tts, voices, shard, only_missing):
     have = set(json.loads((DATA / "clips.json").read_text("utf8")))
     names = {speaker: name for _, speaker, name in voices}
     dialect = shard
+    path = REPORTS / f"phrases-{shard}.json"
+    tried = set(json.loads(path.read_text("utf8"))) if only_missing and path.exists() else set()
     report = {}
     for speaker, clip, text in spoken_lines(dialect):
         key = f"{dialect}/{speaker}/{clip}"
-        if speaker not in names or (only_missing and key in have):
+        if speaker not in names or (only_missing and (key in have or key in tried)):
             continue
         print(key, flush=True)
         best = (-1.0, None, "")
@@ -184,7 +186,7 @@ def record_phrases(tts, voices, shard, only_missing):
         report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
         if match >= PHRASE_MATCH:
             report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
-        if len(report) % 20 == 0:
+        if len(report) % 5 == 0:
             write_report(f"phrases-{shard}", report)
     write_report(f"phrases-{shard}", report)
 

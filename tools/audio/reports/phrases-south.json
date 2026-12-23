@@ -964,5 +964,253 @@
   "text": "hôm qua",
   "heard": "Hôm qua!",
   "ms": 650
+ },
+ "south/f/v-buoi-sang": {
+  "score": 0.82,
+  "kept": true,
+  "text": "buổi sáng",
+  "heard": "Bụi sáng!",
+  "ms": 658
+ },
+ "south/f/v-buoi-chieu": {
+  "score": 0.74,
+  "kept": false,
+  "text": "buổi chiều",
+  "heard": "Mỗi chiều."
+ },
+ "south/f/v-buoi-toi": {
+  "score": 0.71,
+  "kept": false,
+  "text": "buổi tối",
+  "heard": "Bộ tối!"
+ },
+ "south/f/v-tuan": {
+  "score": 0.5,
+  "kept": false,
+  "text": "tuần",
+  "heard": "Tùng!"
+ },
+ "south/f/v-thang": {
+  "score": 0.6,
+  "kept": false,
+  "text": "tháng",
+  "heard": "Thanh"
+ },
+ "south/f/v-nam-moi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "năm mới",
+  "heard": "Năm mới!",
+  "ms": 593
+ },
+ "south/f/v-bay-gio": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bây giờ",
+  "heard": "Bây giờ!",
+  "ms": 573
+ },
+ "south/f/v-som": {
+  "score": 0.57,
+  "kept": false,
+  "text": "sớm",
+  "heard": "Shem"
+ },
+ "south/f/v-muon": {
+  "score": 0.0,
+  "kept": false,
+  "text": "trễ",
+  "heard": "J."
+ },
+ "south/f/v-nha": {
+  "score": 0.4,
+  "kept": false,
+  "text": "nhà",
+  "heard": "Nè!"
+ },
+ "south/f/v-cho": {
+  "score": 0.67,
+  "kept": false,
+  "text": "chợ",
+  "heard": "Chờ."
+ },
+ "south/f/v-truong-hoc": {
+  "score": 0.7,
+  "kept": false,
+  "text": "trường học",
+  "heard": "Chương học!"
+ },
+ "south/f/v-benh-vien": {
+  "score": 0.56,
+  "kept": false,
+  "text": "bệnh viện",
+  "heard": "Bên phiên."
+ },
+ "south/f/v-nha-hang": {
+  "score": 0.88,
+  "kept": true,
+  "text": "nhà hàng",
+  "heard": "Nhà Hành",
+  "ms": 744
+ },
+ "south/f/v-khach-san": {
+  "score": 0.47,
+  "kept": false,
+  "text": "khách sạn",
+  "heard": "Hơi sáng!"
+ },
+ "south/f/v-san-bay": {
+  "score": 0.71,
+  "kept": false,
+  "text": "sân bay",
+  "heard": "Xin bay."
+ },
+ "south/f/v-nha-ga": {
+  "score": 0.62,
+  "kept": false,
+  "text": "nhà ga",
+  "heard": "Nha gái!"
+ },
+ "south/f/v-cong-vien": {
+  "score": 1.0,
+  "kept": true,
+  "text": "công viên",
+  "heard": "Công viên!",
+  "ms": 544
+ },
+ "south/f/v-hieu-thuoc": {
+  "score": 0.47,
+  "kept": false,
+  "text": "nhà thuốc",
+  "heard": "Nhiệm tụ!"
+ },
+ "south/f/v-ngan-hang": {
+  "score": 0.62,
+  "kept": false,
+  "text": "ngân hàng",
+  "heard": "Nên hẹn!"
+ },
+ "south/f/v-chua": {
+  "score": 0.75,
+  "kept": false,
+  "text": "chùa",
+  "heard": "Chưa!"
+ },
+ "south/f/v-xe-may": {
+  "score": 0.33,
+  "kept": false,
+  "text": "xe máy",
+  "heard": "Sẽ mãi."
+ },
+ "south/f/v-o-to": {
+  "score": 0.67,
+  "kept": false,
+  "text": "xe hơi",
+  "heard": "Sẽ hơi."
+ },
+ "south/f/v-xe-buyt": {
+  "score": 0.67,
+  "kept": false,
+  "text": "xe buýt",
+  "heard": "Xe bì!"
+ },
+ "south/f/v-may-bay": {
+  "score": 0.57,
+  "kept": false,
+  "text": "máy bay",
+  "heard": "Bye bye."
+ },
+ "south/f/v-tau-hoa": {
+  "score": 0.46,
+  "kept": false,
+  "text": "xe lửa",
+  "heard": "Xin lỗi!"
+ },
+ "south/f/v-ve": {
+  "score": 0.0,
+  "kept": false,
+  "text": "vé",
+  "heard": "Dạ"
+ },
+ "south/f/v-ban-do": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bản đồ",
+  "heard": "bản đồ.",
+  "ms": 768
+ },
+ "south/f/v-re-trai": {
+  "score": 0.38,
+  "kept": false,
+  "text": "quẹo trái",
+  "heard": "Phụ gái!"
+ },
+ "south/f/v-re-phai": {
+  "score": 0.67,
+  "kept": false,
+  "text": "quẹo phải",
+  "heard": "Quay phai"
+ },
+ "south/f/v-di-thang": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi thẳng",
+  "heard": "Đi thẳng!",
+  "ms": 663
+ },
+ "south/f/v-gan": {
+  "score": 0.33,
+  "kept": false,
+  "text": "gần",
+  "heard": "Dân!"
+ },
+ "south/f/v-xa": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xa",
+  "heard": "xa",
+  "ms": 458
+ },
+ "south/f/v-tien": {
+  "score": 0.57,
+  "kept": false,
+  "text": "tiền",
+  "heard": "Tên."
+ },
+ "south/f/v-gia": {
+  "score": 0.4,
+  "kept": false,
+  "text": "giá",
+  "heard": "Gì?"
+ },
+ "south/f/v-dat": {
+  "score": 0.67,
+  "kept": false,
+  "text": "mắc",
+  "heard": "Mặc"
+ },
+ "south/f/v-re": {
+  "score": 0.0,
+  "kept": false,
+  "text": "rẻ",
+  "heard": "Shè"
+ },
+ "south/f/v-mua": {
+  "score": 0.67,
+  "kept": false,
+  "text": "mua",
+  "heard": "mùa."
+ },
+ "south/f/v-ban-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "bán",
+  "heard": "Ben?"
+ },
+ "south/f/v-ao": {
+  "score": 0.0,
+  "kept": false,
+  "text": "áo",
+  "heard": "Ơ?"
  }
 }
