@@ -1,0 +1,92 @@
+import { useRef, useState } from 'react';
+import { useProgress } from '@/app/progress';
+import { useSettings } from '@/app/settings';
+import { Button, Choices, DIALECT_OPTIONS, MINUTE_OPTIONS, PageHeader } from '@/design/ui';
+import { MAX_BACKUP_BYTES, parseBackup, toBackup } from '@/services/backup';
+import type { ProgressData } from '@/services/repository';
+
+const THEME_OPTIONS = [
+  { value: 'system', label: 'Match device' },
+  { value: 'light', label: 'Light' },
+  { value: 'dark', label: 'Dark' },
+] as const;
+
+type Pending = { kind: 'import'; data: ProgressData } | { kind: 'reset' } | null;
+
+export function SettingsPage() {
+  const { dialect, theme, dailyMinutes, update } = useSettings();
+  const progress = useProgress();
+  const file = useRef<HTMLInputElement>(null);
+  const [message, setMessage] = useState('');
+  const [pending, setPending] = useState<Pending>(null);
+
+  const save = () => {
+    const { activities, cards, legacyWords } = progress;
+    const now = new Date();
+    const blob = new Blob([JSON.stringify(toBackup({ activities, cards, legacyWords }, now))], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `vietlearn-progress-${now.toISOString().slice(0, 10)}.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    setMessage('Progress file saved.');
+  };
+
+  const choose = async (chosen: File | undefined) => {
+    if (file.current) file.current.value = '';
+    if (!chosen) return;
+    setPending(null);
+    const data = chosen.size <= MAX_BACKUP_BYTES ? parseBackup(await chosen.text()) : null;
+    if (!data) return setMessage('That isn’t a VietLearn Pro progress file. Nothing was changed.');
+    setMessage('');
+    setPending({ kind: 'import', data });
+  };
+
+  const confirm = async () => {
+    if (!pending) return;
+    const data = pending.kind === 'import' ? pending.data : { activities: [], cards: [], legacyWords: [] };
+    try {
+      await progress.replaceAll(data);
+      setMessage(pending.kind === 'import' ? 'Progress restored.' : 'Progress erased.');
+    } catch {
+      setMessage('This browser couldn’t save the change. Your progress is as it was.');
+    }
+    setPending(null);
+  };
+
+  return (
+    <div className="max-w-2xl">
+      <title>Settings · VietLearn Pro</title>
+      <PageHeader title="Settings" />
+      <div className="space-y-10">
+        <Choices legend="Accent" name="dialect" options={DIALECT_OPTIONS} value={dialect} onChange={(value) => update({ dialect: value })} />
+        <Choices legend="Daily goal" name="minutes" columns options={MINUTE_OPTIONS} value={dailyMinutes} onChange={(value) => update({ dailyMinutes: value })} />
+        <Choices legend="Appearance" name="theme" columns options={THEME_OPTIONS} value={theme} onChange={(value) => update({ theme: value })} />
+        <section className="border-t border-line pt-8">
+          <h2 className="text-2xl">Your progress file</h2>
+          <p className="mt-2 text-muted">Progress is stored in this browser only. Save a file to keep a copy or to move to another device.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Button variant="quiet" onClick={save}>Save a copy</Button>
+            <Button variant="quiet" onClick={() => file.current?.click()}>Restore from file</Button>
+            <Button variant="quiet" onClick={() => { setMessage(''); setPending({ kind: 'reset' }); }}>Erase progress</Button>
+          </div>
+          <input ref={file} type="file" accept="application/json,.json" className="hidden" aria-label="Progress file" onChange={(e) => void choose(e.target.files?.[0])} />
+          {pending && (
+            <div role="alert" className="mt-5 rounded-xl border-l-4 border-lacquer bg-card p-4">
+              <p className="font-semibold">
+                {pending.kind === 'import' ? 'Replace the progress in this browser with the file?' : 'Erase all progress in this browser?'}
+              </p>
+              <p className="text-muted">You can’t undo this. Save a copy first if you might want it back.</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Button onClick={() => void confirm()}>{pending.kind === 'import' ? 'Replace progress' : 'Erase progress'}</Button>
+                <Button variant="quiet" onClick={() => setPending(null)}>Cancel</Button>
+              </div>
+            </div>
+          )}
+          <p role="status" className="mt-4 min-h-7 font-semibold">{message}</p>
+        </section>
+      </div>
+    </div>
+  );
+}

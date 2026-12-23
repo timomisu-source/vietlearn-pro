@@ -1,0 +1,39 @@
+import { createBrowserRouter, redirect, type RouteObject } from 'react-router';
+import { AreaError, NotFound } from './errors';
+import { useSettings } from './settings';
+import { Shell } from './Shell';
+
+const Loading = () => <p role="status" className="p-6 text-muted">Loading…</p>;
+
+const requireOnboarding = () => (useSettings.getState().onboarded ? null : redirect('/welcome'));
+
+export const routes: RouteObject[] = [
+  {
+    path: '/welcome',
+    ErrorBoundary: AreaError,
+    HydrateFallback: Loading,
+    lazy: async () => ({ Component: (await import('@/features/welcome/Welcome')).Welcome }),
+  },
+  {
+    Component: Shell,
+    ErrorBoundary: AreaError,
+    HydrateFallback: Loading,
+    children: [
+      {
+        ErrorBoundary: AreaError,
+        children: [
+          { index: true, loader: requireOnboarding, lazy: async () => ({ Component: (await import('@/features/home/Home')).Home }) },
+          { path: 'learn', lazy: async () => ({ Component: (await import('@/features/learn/Learn')).Learn }) },
+          { path: 'learn/tones', lazy: async () => ({ Component: (await import('@/features/learn/ToneExplorer')).ToneExplorer }) },
+          { path: 'talk', lazy: async () => ({ Component: (await import('@/features/talk/Talk')).Talk }) },
+          { path: 'play', lazy: async () => ({ Component: (await import('@/features/play/Play')).Play }) },
+          { path: 'explore', lazy: async () => ({ Component: (await import('@/features/explore/Explore')).Explore }) },
+          { path: 'settings', lazy: async () => ({ Component: (await import('@/features/me/SettingsPage')).SettingsPage }) },
+          { path: '*', Component: NotFound },
+        ],
+      },
+    ],
+  },
+];
+
+export const createRouter = () => createBrowserRouter(routes);
