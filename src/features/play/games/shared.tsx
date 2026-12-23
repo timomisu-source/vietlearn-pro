@@ -1,3 +1,4 @@
+import { say } from '@/services/audio';
 import { LESSONS } from '@/content/lessons';
 import { LEVELS } from '@/content/types';
 import { SENTENCES } from '@/content/library';
@@ -86,3 +87,9 @@ export function sentencePool(): readonly { id: string; en: string; parts: readon
     .flatMap((l) => l.builds.map((b) => ({ id: b.id, en: b.en, parts: b.parts.map((vi) => ({ vi, en: '' })), also: b.also })));
 }
 
+
+/** A button that says a line, from our recording or the device's voice. */
+export function Hear({ id, text, label = text }: { id: string; text: string; label?: string }) {
+  const dialect = useSettings((s) => s.dialect);
+  return <Button variant="quiet" className="mt-2" aria-label={`Hear ${label}`} onClick={() => void say({ id, text, dialect })}>🔊 {label}</Button>;
+}

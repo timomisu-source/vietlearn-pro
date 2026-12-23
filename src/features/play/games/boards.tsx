@@ -12,7 +12,7 @@ import { Typed } from '@/features/practice/Typed';
 import { say } from '@/services/audio';
 import { cue } from '@/services/sfx';
 import { unmarked } from '@/engine/vietnamese';
-import { deal, Tile, type GameProps, sentencePool } from './shared';
+import { deal, Tile, type GameProps, sentencePool, Hear } from './shared';
 import type { Lexeme } from '@/content/deck';
 
 /** Face-down cards: find each Vietnamese word and its meaning. */
@@ -177,14 +177,16 @@ export function Scramble({ onFinish }: GameProps) {
 
 /** Which half of the country says it that way? */
 export function NorthSouth({ onFinish }: GameProps) {
-  const items = useMemo(() => shuffle(VOCAB.filter((w) => w.south).flatMap((w) => [{ text: w.text, region: 'north', other: w.south ?? '', en: w.en }, { text: w.south ?? '', region: 'south', other: w.text, en: w.en }])).slice(0, 10), []);
+  const items = useMemo(() => shuffle(VOCAB.filter((w) => w.south).flatMap((w) => [{ id: w.id, text: w.text, region: 'north' as const, other: w.south ?? '', en: w.en }, { id: w.id, text: w.south ?? '', region: 'south' as const, other: w.text, en: w.en }])).slice(0, 10), []);
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
   const [last, setLast] = useState('');
+  const [heard, setHeard] = useState<{ id: string; text: string; region: 'north' | 'south' }>();
   const item = items[index];
   const pick = (region: string) => {
     if (!item) return;
     const right = item.region === region;
+    setHeard(item);
     cue(right ? 'right' : 'wrong');
     setLast(`${right ? 'Yes.' : 'No.'} “${item.text}” (${item.en}) is ${item.region}ern; the other side says “${item.other}”.`);
     setScore(score + Number(right));
@@ -205,6 +207,7 @@ export function NorthSouth({ onFinish }: GameProps) {
           </div>
         </>
       )}
+      {heard && <Button variant="quiet" aria-label={`Hear ${heard.text}`} onClick={() => void say({ id: heard.id, text: heard.text, dialect: heard.region })}>🔊 {heard.text}</Button>}
       <p role="status" className="mt-4">{last}</p>
     </div>
   );
@@ -235,7 +238,7 @@ export function MarketPrice({ onFinish }: GameProps) {
       {price !== undefined && (
         <>
           <p className="text-sm font-semibold text-muted">{index + 1} of {prices.length}</p>
-          <div className="lacquer-panel mt-2 rounded-2xl p-5 text-center"><span className="text-sm">The seller says</span><Vi className="block font-display text-2xl font-bold">“{words}”</Vi></div>
+          <div className="lacquer-panel mt-2 rounded-2xl p-5 text-center"><span className="text-sm">The seller says</span><Vi className="block font-display text-2xl font-bold">“{words}”</Vi><Hear id={`price-${price}`} text={words} label="the price" /></div>
           <p aria-live="polite" className="my-3 text-center font-display text-4xl font-bold">{typed || '0'},000 ₫</p>
           <div className="grid grid-cols-3 gap-2">
             {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((d) => <Tile key={d} onClick={() => setTyped((typed + d).slice(0, 3))}>{d}</Tile>)}
@@ -252,6 +255,8 @@ export function MarketPrice({ onFinish }: GameProps) {
 
 const DISHES = [['phở bò', 'beef phở'], ['phở gà', 'chicken phở'], ['bún chả', 'grilled pork with noodles'], ['bánh mì', 'filled baguette']] as const;
 const EXTRAS = [['hành', 'spring onion'], ['ớt', 'chilli'], ['rau thơm', 'herbs'], ['trứng', 'egg'], ['chanh', 'lime']] as const;
+
+const CHEF: readonly string[] = [...DISHES, ...EXTRAS].map(([vi]) => vi);
 
 /** Read the order, make the dish. */
 export function PhoChef({ onFinish }: GameProps) {
@@ -281,6 +286,7 @@ export function PhoChef({ onFinish }: GameProps) {
           <div className="lacquer-panel rounded-2xl p-5">
             <p className="text-sm">Customer {index + 1} of {orders.length}</p>
             <Vi className="block font-display text-xl font-bold">“Cho tôi {order.dish[0]}, thêm {order.yes[0]}, không {order.no[0]} nhé.”</Vi>
+            <span className="flex flex-wrap gap-2">{[order.dish[0], order.yes[0], order.no[0]].map((t) => <Hear key={t} id={`chef-${CHEF.indexOf(t)}`} text={t} />)}</span>
           </div>
           <p className="mt-4 font-semibold">Dish</p>
           <div className="mt-2 grid grid-cols-2 gap-2">{DISHES.map(([vi]) => <Tile key={vi} state={dish === vi ? 'picked' : 'idle'} aria-pressed={dish === vi} onClick={() => setDish(vi)}><Vi>{vi}</Vi></Tile>)}</div>

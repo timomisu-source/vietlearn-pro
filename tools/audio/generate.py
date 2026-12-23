@@ -148,6 +148,8 @@ def spoken_lines(dialect):
         yield "f", f"number-{number['n']}", number[dialect]
     for index, face in enumerate(["bầu", "cua", "tôm", "cá", "gà", "nai"]):
         yield "f", f"baucua-{index}", face
+    for line in load("spoken"):
+        yield "f", line["id"], line[dialect]
     for p in load("phrases"):
         yield "f", p["id"], p[dialect]
     for p in load("proverbs"):

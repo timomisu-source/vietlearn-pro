@@ -35,7 +35,7 @@ export function Shell() {
         Skip to content
       </a>
       <header className="flex items-center justify-between px-5 pt-4 md:hidden">
-        <Link to="/" aria-label="VietLearn Pro, home"><Logo /></Link>
+        <Link to="/" aria-label="VietLearn Pro, home" className="inline-flex min-h-11 items-center"><Logo /></Link>
         <Link to="/settings" aria-label="Settings" className="grid size-12 place-items-center rounded-xl text-muted">
           <Settings aria-hidden="true" size={22} />
         </Link>

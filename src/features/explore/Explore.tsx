@@ -31,7 +31,7 @@ export function Explore() {
             <li key={story.id} className="settle relative pb-8 pl-7">
               <span aria-hidden="true" className="absolute -left-[9px] top-1.5 size-4 rounded-full border-2 border-paper bg-lacquer" />
               <p className="font-display text-2xl font-bold text-gold">{(story.year ?? 0) < 0 ? `c. ${-(story.year ?? 0)} BCE` : story.year}</p>
-              <Link to={`/explore/${story.id}`} viewTransition className="block py-1 text-lg font-semibold underline underline-offset-4">{story.title}</Link>
+              <Link to={`/explore/${story.id}`} viewTransition className="block py-2.5 text-lg font-semibold underline underline-offset-4">{story.title}</Link>
               <p className="text-muted">{story.teaser}</p>
             </li>
           ))}

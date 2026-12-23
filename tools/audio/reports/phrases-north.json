@@ -11274,5 +11274,311 @@
   "text": "thủ tục cần những giấy tờ gì",
   "heard": "Thủ tục cần những giấy tờ gì.",
   "ms": 1718
+ },
+ "north/f/l-b2-09-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "luận điểm",
+  "heard": "Luật điểm.",
+  "ms": 720
+ },
+ "north/f/l-b2-09-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "dẫn chứng",
+  "heard": "Dẫn chứng.",
+  "ms": 729
+ },
+ "north/f/l-b2-09-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chứng minh",
+  "heard": "Chứng minh!",
+  "ms": 639
+ },
+ "north/f/l-b2-09-4": {
+  "score": 0.75,
+  "kept": false,
+  "text": "phản bác",
+  "heard": "Phần bạc"
+ },
+ "north/f/l-b2-09-5": {
+  "score": 0.88,
+  "kept": true,
+  "text": "kết luận",
+  "heard": "Kết luân.",
+  "ms": 557
+ },
+ "north/f/l-b2-09-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hơn nữa",
+  "heard": "Hơn nữa!",
+  "ms": 621
+ },
+ "north/f/l-b2-09-b1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "thứ nhất nó tiết kiệm thời gian",
+  "heard": "Cứ nhất nó tiết kiệm thời gian.",
+  "ms": 1701
+ },
+ "north/f/l-b2-09-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hơn nữa có dẫn chứng rõ ràng",
+  "heard": "Hơn nữa, có dẫn chứng rõ ràng.",
+  "ms": 1854
+ },
+ "north/f/l-b2-10-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một cây làm chẳng nên non",
+  "heard": "một cây làm chẳng nên non.",
+  "ms": 1620
+ },
+ "north/f/l-b2-10-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nước chảy đá mòn",
+  "heard": "Nước chảy đá mòn.",
+  "ms": 1166
+ },
+ "north/f/l-b2-10-3": {
+  "score": 0.89,
+  "kept": true,
+  "text": "ăn quả nhớ kẻ trồng cây",
+  "heard": "Ăn quài như kẻ trồng cây.",
+  "ms": 1474
+ },
+ "north/f/l-b2-10-4": {
+  "score": 0.9,
+  "kept": true,
+  "text": "gần mực thì đen",
+  "heard": "gần mực thịt đen.",
+  "ms": 1067
+ },
+ "north/f/l-b2-10-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "uống nước nhớ nguồn",
+  "heard": "Uống nước nhớ nguồn.",
+  "ms": 1103
+ },
+ "north/f/l-b2-10-6": {
+  "score": 0.94,
+  "kept": true,
+  "text": "đi một ngày đàng, học một sàng khôn",
+  "heard": "đi một ngày đáng học một sang khôn.",
+  "ms": 2068
+ },
+ "north/f/l-b2-10-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nước chảy đá mòn",
+  "heard": "Nước chảy đá mòn.",
+  "ms": 1138
+ },
+ "north/f/l-b2-10-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "ăn quả nhớ kẻ trồng cây",
+  "heard": "Ăn quả nhứ kẻ trồng cây.",
+  "ms": 1556
+ },
+ "north/f/l-b2-11-1": {
+  "score": 0.79,
+  "kept": false,
+  "text": "trí tuệ nhân tạo",
+  "heard": "Chí tuổi nhân tạo."
+ },
+ "north/f/l-b2-11-2": {
+  "score": 0.2,
+  "kept": false,
+  "text": "dữ liệu",
+  "heard": "4-6"
+ },
+ "north/f/l-b2-11-3": {
+  "score": 0.81,
+  "kept": true,
+  "text": "quyền riêng tư",
+  "heard": "Quyền sinh tư.",
+  "ms": 926
+ },
+ "north/f/l-b2-11-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tự động hóa",
+  "heard": "tự động hóa",
+  "ms": 778
+ },
+ "north/f/l-b2-11-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "lừa đảo",
+  "heard": "lửa đau"
+ },
+ "north/f/l-b2-11-6": {
+  "score": 0.88,
+  "kept": true,
+  "text": "tiện lợi",
+  "heard": "tiện lời.",
+  "ms": 632
+ },
+ "north/f/l-b2-11-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "trí tuệ nhân tạo đang thay đổi nhiều công việc",
+  "heard": "Chí tuổi nhân tạo đang thay đổi nhiều công việc.",
+  "ms": 2460
+ },
+ "north/f/l-b2-11-b2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "hãy bảo vệ dữ liệu cá nhân",
+  "heard": "Hãy bảo vệ sứ liệu cá nhân.",
+  "ms": 1697
+ },
+ "north/f/l-b2-12-1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "cấp trên",
+  "heard": "Cấp chiên!"
+ },
+ "north/f/l-b2-12-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cấp dưới",
+  "heard": "Cấp dưới.",
+  "ms": 792
+ },
+ "north/f/l-b2-12-3": {
+  "score": 0.88,
+  "kept": true,
+  "text": "giữ thể diện",
+  "heard": "Giấu thể diện.",
+  "ms": 891
+ },
+ "north/f/l-b2-12-4": {
+  "score": 0.61,
+  "kept": false,
+  "text": "góp ý thẳng",
+  "heard": "Ngọc 2 thằng"
+ },
+ "north/f/l-b2-12-5": {
+  "score": 0.84,
+  "kept": true,
+  "text": "thăng chức",
+  "heard": "Tăng chúc!",
+  "ms": 532
+ },
+ "north/f/l-b2-12-6": {
+  "score": 0.67,
+  "kept": false,
+  "text": "gắn bó",
+  "heard": "Gần bỏ"
+ },
+ "north/f/l-b2-12-b1": {
+  "score": 0.83,
+  "kept": true,
+  "text": "tôi thích góp ý riêng hơn",
+  "heard": "Tôi kích góp ý siêu hơn.",
+  "ms": 1527
+ },
+ "north/f/l-b2-12-b2": {
+  "score": 0.91,
+  "kept": true,
+  "text": "chị ấy gắn bó với công ty mười năm",
+  "heard": "Chị ấy gắn bó với công ty 10 năm.",
+  "ms": 2239
+ },
+ "north/f/l-b2-13-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "đàm phán",
+  "heard": "Dạm phần"
+ },
+ "north/f/l-b2-13-2": {
+  "score": 0.82,
+  "kept": true,
+  "text": "nhượng bộ",
+  "heard": "Những bộ.",
+  "ms": 636
+ },
+ "north/f/l-b2-13-3": {
+  "score": 0.8,
+  "kept": true,
+  "text": "điều khoản",
+  "heard": "Điều khuân.",
+  "ms": 804
+ },
+ "north/f/l-b2-13-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đôi bên cùng có lợi",
+  "heard": "Đôi bên cùng có lợi.",
+  "ms": 1343
+ },
+ "north/f/l-b2-13-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hợp đồng",
+  "heard": "hợp đồng.",
+  "ms": 647
+ },
+ "north/f/l-b2-13-6": {
+  "score": 0.33,
+  "kept": false,
+  "text": "khả thi",
+  "heard": "Hẹn gặp lại!"
+ },
+ "north/f/l-b2-13-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nếu anh đặt nhiều hơn thì bên em có thể giảm giá",
+  "heard": "Nếu anh đặt nhiều hơn thì bên em có thể giảm giá.",
+  "ms": 2742
+ },
+ "north/f/l-b2-13-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "điều khoản này không khả thi",
+  "heard": "điều khoản này không khả thi.",
+  "ms": 1598
+ },
+ "north/f/l-b2-14-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "kính thưa",
+  "heard": "tính thưa",
+  "ms": 618
+ },
+ "north/f/l-b2-14-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "quý vị",
+  "heard": "Quý vị",
+  "ms": 589
+ },
+ "north/f/l-b2-14-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đại diện",
+  "heard": "đại diện.",
+  "ms": 798
+ },
+ "north/f/l-b2-14-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phát biểu",
+  "heard": "Phát biểu!",
+  "ms": 608
+ },
+ "north/f/l-b2-14-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chân thành cảm ơn",
+  "heard": "Chân thành cảm ơn!",
+  "ms": 1125
  }
 }

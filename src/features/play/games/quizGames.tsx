@@ -1,6 +1,7 @@
 import { unmarked } from '@/engine/vietnamese';
 /** Games that are a short run of choices, each asking for a different skill. */
 import { useMemo } from 'react';
+import { Link } from 'react-router';
 import { useSettings } from '@/app/settings';
 import { sentenceText, STORIES, WORDS } from '@/content/library';
 import { DECK_TOPICS } from '@/content/deck';
@@ -12,7 +13,7 @@ import { stripTone, toneOf } from '@/engine/vietnamese';
 import { Quiz, type Round } from '@/features/practice/Quiz';
 import { Panel, toRound } from '@/features/practice/rounds';
 import { say } from '@/services/audio';
-import { COMMON, deal, levelPool, type GameProps, sentencePool } from './shared';
+import { COMMON, deal, levelPool, type GameProps, sentencePool, Hear } from './shared';
 
 function Rounds({ rounds, onFinish, question = 'Choose one' }: { rounds: Round[]; onFinish: GameProps['onFinish']; question?: string }) {
   return (
@@ -38,7 +39,7 @@ export function FillGap({ onFinish }: GameProps) {
       prompt: <Panel><div>{big(s.parts.map((p, i) => (i === gap ? '_____' : p.vi)).join(' '))}<span className="mt-2 block">{s.en}</span></div></Panel>,
       options: choices(right, others),
       answer: right,
-      explain: () => <p><Vi className="font-semibold">{sentenceText(s.parts)}</Vi><span className="block text-muted">{s.parts[gap]?.en}</span></p>,
+      explain: () => <><p><Vi className="font-semibold">{sentenceText(s.parts)}</Vi><span className="block text-muted">{s.parts[gap]?.en}</span></p><Hear id={s.id} text={sentenceText(s.parts)} label="the sentence" /></>,
     };
   }), []);
   return <Rounds rounds={rounds} onFinish={onFinish} question="Which word fills the gap?" />;
@@ -104,7 +105,7 @@ export function Pronouns({ onFinish }: GameProps) {
     prompt: <Panel><span className="font-display text-2xl font-bold">{who}</span></Panel>,
     options: choices(word, shuffle(PEOPLE.map((p) => p[1]).filter((w) => w !== word)).slice(0, 3)),
     answer: word,
-    explain: () => <p>Call them <Vi className="font-semibold">{word}</Vi>.</p>,
+    explain: () => <><p>Call them <Vi className="font-semibold">{word}</Vi>.</p><Hear id={`v-${stripTone(word)}`} text={word} /></>,
   })), []);
   return <Rounds rounds={rounds} onFinish={onFinish} question="What do you call them?" />;
 }
@@ -124,14 +125,14 @@ export function Clock({ onFinish }: GameProps) {
       }
       const text = timeToVietnamese(h, m);
       return {
+        play: () => void say({ id: `clock-${h}-${m}`, text, dialect }),
         prompt: <Panel>{big(text)}</Panel>,
         options: choices(right, [...wrong]),
         answer: right,
         explain: () => <p><Vi>{text}</Vi> is {right}. {m === 30 && <><Vi>Rưỡi</Vi> means half past.</>}</p>,
       };
     });
-  }, []);
-  void dialect;
+  }, [dialect]);
   return <Rounds rounds={rounds} onFinish={onFinish} question="What time is it?" />;
 }
 
@@ -156,10 +157,10 @@ export function NumberEar({ onFinish }: GameProps) {
 export function Trivia({ onFinish }: GameProps) {
   // War and hardship stories are left out: they aren't quiz-show material.
   const rounds = useMemo(() => deal2(STORIES.filter((s) => !s.solemn), 8).map((s): Round => ({
-    prompt: <Panel><span className="font-display text-xl font-bold">{s.check.question}</span></Panel>,
+    prompt: <Panel><span><span className="block text-sm">From the story “{s.title}”</span><span className="font-display text-xl font-bold">{s.check.question}</span></span></Panel>,
     options: shuffle(s.check.options).map((t) => ({ id: t, label: t })),
     answer: s.check.options[0] ?? '',
-    explain: () => <p>{s.check.why}</p>,
+    explain: () => <><p>{s.check.why}</p><Link to={`/explore/${s.id}`} className="inline-block py-2 text-jade underline">Read the story</Link></>,
   })), []);
   return <Rounds rounds={rounds} onFinish={onFinish} />;
 }

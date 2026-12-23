@@ -91,7 +91,7 @@ function StoryView({ story }: { story: Story }) {
       <h2 className="mt-10 text-xl">Sources</h2>
       <ul className="mt-2 space-y-1">
         {story.sources.map((source) => (
-          <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer" className="inline-block py-1 text-jade underline underline-offset-4">{source.name}</a></li>
+          <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer" className="inline-block py-2.5 text-jade underline underline-offset-4">{source.name}</a></li>
         ))}
       </ul>
     </article>
