@@ -10968,5 +10968,311 @@
   "text": "đô thị hóa",
   "heard": "Đô tỷ hóa",
   "ms": 836
+ },
+ "north/f/l-b2-03-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thay đổi",
+  "heard": "Thay đổi.",
+  "ms": 800
+ },
+ "north/f/l-b2-03-5": {
+  "score": 0.83,
+  "kept": true,
+  "text": "truyền thống",
+  "heard": "Chuyền thống.",
+  "ms": 671
+ },
+ "north/f/l-b2-03-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hiện đại",
+  "heard": "Hiện đại.",
+  "ms": 580
+ },
+ "north/f/l-b2-03-b1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "thành phố càng phát triển thì càng đông đúc",
+  "heard": "Thành phố càng phát triển thì càng đông bức.",
+  "ms": 2027
+ },
+ "north/f/l-b2-03-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "người trẻ giữ truyền thống theo cách mới",
+  "heard": "người trẻ giữ truyền thống theo cách mới.",
+  "ms": 2130
+ },
+ "north/f/l-b2-04-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "áp lực",
+  "heard": "Upload."
+ },
+ "north/f/l-b2-04-2": {
+  "score": 0.21,
+  "kept": false,
+  "text": "học thêm",
+  "heard": "Hẹn gặp lại."
+ },
+ "north/f/l-b2-04-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "thành tích",
+  "heard": "Tạm biệt!"
+ },
+ "north/f/l-b2-04-4": {
+  "score": 0.82,
+  "kept": true,
+  "text": "kỹ năng mềm",
+  "heard": "tĩ năng mềm.",
+  "ms": 877
+ },
+ "north/f/l-b2-04-5": {
+  "score": 0.8,
+  "kept": true,
+  "text": "sáng tạo",
+  "heard": "Sẵn tạo",
+  "ms": 818
+ },
+ "north/f/l-b2-04-6": {
+  "score": 0.77,
+  "kept": false,
+  "text": "tự chủ",
+  "heard": "tự chụp."
+ },
+ "north/f/l-b2-04-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "một mặt thi công bằng mặt khác gây áp lực",
+  "heard": "một mặt thi công bằng mặt khác gây áp lực.",
+  "ms": 2309
+ },
+ "north/f/l-b2-04-b2": {
+  "score": 0.94,
+  "kept": true,
+  "text": "trẻ em cần thời gian để sáng tạo",
+  "heard": "Chẻ em cần thời gian để sáng tạo.",
+  "ms": 1981
+ },
+ "north/f/l-b2-05-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "theo tôi thấy",
+  "heard": "Theo tôi thấy...",
+  "ms": 874
+ },
+ "north/f/l-b2-05-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi cho rằng",
+  "heard": "tôi cho rằng",
+  "ms": 955
+ },
+ "north/f/l-b2-05-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phải công nhận là",
+  "heard": "Phải công nhận là...",
+  "ms": 1125
+ },
+ "north/f/l-b2-05-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chưa chắc",
+  "heard": "Chưa chắc!",
+  "ms": 543
+ },
+ "north/f/l-b2-05-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hoàn toàn",
+  "heard": "Hoàn toàn!",
+  "ms": 651
+ },
+ "north/f/l-b2-05-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phần nào",
+  "heard": "Phần nào?",
+  "ms": 714
+ },
+ "north/f/l-b2-05-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi đồng ý với bạn phần nào",
+  "heard": "Tôi đồng ý với bạn phần nào.",
+  "ms": 1695
+ },
+ "north/f/l-b2-05-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "điều đó chưa chắc đã đúng",
+  "heard": "Điều đó chưa chắc đã đúng.",
+  "ms": 1564
+ },
+ "north/f/l-b2-06-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "biến đổi khí hậu",
+  "heard": "Biến đổi khí hậu.",
+  "ms": 1093
+ },
+ "north/f/l-b2-06-2": {
+  "score": 0.89,
+  "kept": true,
+  "text": "nước biển dâng",
+  "heard": "Nước biển sân.",
+  "ms": 937
+ },
+ "north/f/l-b2-06-3": {
+  "score": 0.92,
+  "kept": true,
+  "text": "xâm nhập mặn",
+  "heard": "xâm nhập màn.",
+  "ms": 911
+ },
+ "north/f/l-b2-06-4": {
+  "score": 0.62,
+  "kept": false,
+  "text": "phát thải",
+  "heard": "Phải!"
+ },
+ "north/f/l-b2-06-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "năng lượng tái tạo",
+  "heard": "năng lượng tái tạo.",
+  "ms": 1143
+ },
+ "north/f/l-b2-06-6": {
+  "score": 0.5,
+  "kept": false,
+  "text": "giải pháp",
+  "heard": "Zai pha!"
+ },
+ "north/f/l-b2-06-b1": {
+  "score": 0.94,
+  "kept": true,
+  "text": "đồng bằng bị xâm nhập mặn",
+  "heard": "đồng bằng bị xâm nhập mạnh.",
+  "ms": 1517
+ },
+ "north/f/l-b2-06-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúng ta cần giải pháp lâu dài",
+  "heard": "Chúng ta cần giải pháp lâu dài.",
+  "ms": 1812
+ },
+ "north/f/l-b2-07-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bảo hiểm y tế",
+  "heard": "bảo hiểm y tế.",
+  "ms": 1028
+ },
+ "north/f/l-b2-07-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phòng bệnh",
+  "heard": "phòng bệnh.",
+  "ms": 757
+ },
+ "north/f/l-b2-07-3": {
+  "score": 0.8,
+  "kept": true,
+  "text": "tiêm chủng",
+  "heard": "Tiếm chung!",
+  "ms": 626
+ },
+ "north/f/l-b2-07-4": {
+  "score": 0.71,
+  "kept": false,
+  "text": "quá tải",
+  "heard": "Qua Tài"
+ },
+ "north/f/l-b2-07-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tư vấn",
+  "heard": "tư vấn.",
+  "ms": 567
+ },
+ "north/f/l-b2-07-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "tuổi thọ",
+  "heard": "đuổi thao."
+ },
+ "north/f/l-b2-07-b1": {
+  "score": 0.87,
+  "kept": true,
+  "text": "phòng bệnh hơn chữa bệnh",
+  "heard": "Còn bệnh hơn chứa bệnh.",
+  "ms": 1323
+ },
+ "north/f/l-b2-07-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn có bảo hiểm y tế không",
+  "heard": "Bạn có bảo hiểm y tế không?",
+  "ms": 1672
+ },
+ "north/f/l-b2-08-1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "quy định",
+  "heard": "Quý định.",
+  "ms": 491
+ },
+ "north/f/l-b2-08-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cấm",
+  "heard": "Cấm.",
+  "ms": 504
+ },
+ "north/f/l-b2-08-3": {
+  "score": 0.71,
+  "kept": false,
+  "text": "vi phạm",
+  "heard": "Vì pham!"
+ },
+ "north/f/l-b2-08-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "quyền",
+  "heard": "Quyên.",
+  "ms": 587
+ },
+ "north/f/l-b2-08-5": {
+  "score": 0.82,
+  "kept": true,
+  "text": "nghĩa vụ",
+  "heard": "Nghĩa phụ.",
+  "ms": 619
+ },
+ "north/f/l-b2-08-6": {
+  "score": 0.86,
+  "kept": true,
+  "text": "thủ tục",
+  "heard": "Thu tục!",
+  "ms": 548
+ },
+ "north/f/l-b2-08-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "việc này vi phạm quy định",
+  "heard": "việc này vý phạm quy định.",
+  "ms": 1540
+ },
+ "north/f/l-b2-08-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thủ tục cần những giấy tờ gì",
+  "heard": "Thủ tục cần những giấy tờ gì.",
+  "ms": 1718
  }
 }

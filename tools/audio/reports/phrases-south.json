@@ -9717,5 +9717,296 @@
   "kept": false,
   "text": "hương vị",
   "heard": "Ngưu bệnh."
+ },
+ "south/f/l-b1-22-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nước lèo",
+  "heard": "Nước lèo.",
+  "ms": 730
+ },
+ "south/f/l-b1-22-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "gia truyền",
+  "heard": "Gia truyền!",
+  "ms": 604
+ },
+ "south/f/l-b1-22-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bình dân",
+  "heard": "Bình dân!",
+  "ms": 619
+ },
+ "south/f/l-b1-22-5": {
+  "score": 0.47,
+  "kept": false,
+  "text": "nổi tiếng",
+  "heard": "Mời tình"
+ },
+ "south/f/l-b1-22-6": {
+  "score": 0.43,
+  "kept": false,
+  "text": "khẩu vị",
+  "heard": "Khô Phi"
+ },
+ "south/f/l-b1-22-b1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "nước dùng này rất đậm đà",
+  "heard": "Mức chiều này rất đậm đà."
+ },
+ "south/f/l-b1-22-b2": {
+  "score": 0.93,
+  "kept": true,
+  "text": "cái đó tùy khẩu vị mỗi người",
+  "heard": "Cái đó thì khẩu vị mỗi người.",
+  "ms": 1627
+ },
+ "south/f/l-b1-23-1": {
+  "score": 0.12,
+  "kept": false,
+  "text": "tiết kiệm",
+  "heard": "Bây giờ, hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+ },
+ "south/f/l-b1-23-2": {
+  "score": 0.29,
+  "kept": false,
+  "text": "xài",
+  "heard": "Shai!"
+ },
+ "south/f/l-b1-23-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đầu tư",
+  "heard": "Đầu tư.",
+  "ms": 563
+ },
+ "south/f/l-b1-23-4": {
+  "score": 0.33,
+  "kept": false,
+  "text": "vay",
+  "heard": "Bye!"
+ },
+ "south/f/l-b1-23-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "nợ",
+  "heard": "No."
+ },
+ "south/f/l-b1-23-6": {
+  "score": 0.55,
+  "kept": false,
+  "text": "giá cả",
+  "heard": "Dạ cả!"
+ },
+ "south/f/l-b1-23-b1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "mỗi tháng tôi tiết kiệm một ít",
+  "heard": "Mỗi tháng tôi thiết kiện 1 ít.",
+  "ms": 1424
+ },
+ "south/f/l-b1-23-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "giá cả ngày càng cao",
+  "heard": "Giá cả ngày càng cao.",
+  "ms": 1075
+ },
+ "south/f/l-b1-24-1": {
+  "score": 0.76,
+  "kept": false,
+  "text": "tình nguyện",
+  "heard": "tình huynh."
+ },
+ "south/f/l-b1-24-2": {
+  "score": 0.47,
+  "kept": false,
+  "text": "quyên góp",
+  "heard": "Vinh gặp!"
+ },
+ "south/f/l-b1-24-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "giúp đỡ",
+  "heard": "giúp đỡ.",
+  "ms": 643
+ },
+ "south/f/l-b1-24-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "đoàn kết",
+  "heard": "Đón kết!",
+  "ms": 550
+ },
+ "south/f/l-b1-24-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cộng đồng",
+  "heard": "Cộng đồng!",
+  "ms": 516
+ },
+ "south/f/l-b1-24-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "khó khăn",
+  "heard": "Khó khăn!",
+  "ms": 554
+ },
+ "south/f/l-b1-24-b1": {
+  "score": 0.94,
+  "kept": true,
+  "text": "chúng tôi quyên góp cho đồng bào",
+  "heard": "Chúng tôi quyền gấp cho đồng bào.",
+  "ms": 1592
+ },
+ "south/f/l-b1-24-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "mọi người giúp đỡ lẫn nhau",
+  "heard": "Mọi người giúp đỡ lận nhau.",
+  "ms": 1211
+ },
+ "south/f/l-b1-25-1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "đám cưới",
+  "heard": "Đãm cưới!",
+  "ms": 615
+ },
+ "south/f/l-b1-25-2": {
+  "score": 0.46,
+  "kept": false,
+  "text": "phong bì",
+  "heard": "For B."
+ },
+ "south/f/l-b1-25-3": {
+  "score": 0.75,
+  "kept": false,
+  "text": "mừng cưới",
+  "heard": "Mà cưới!"
+ },
+ "south/f/l-b1-25-4": {
+  "score": 0.46,
+  "kept": false,
+  "text": "cô dâu",
+  "heard": "Cô giao!"
+ },
+ "south/f/l-b1-25-5": {
+  "score": 0.83,
+  "kept": true,
+  "text": "chú rể",
+  "heard": "Chú Rê",
+  "ms": 581
+ },
+ "south/f/l-b1-25-6": {
+  "score": 0.62,
+  "kept": false,
+  "text": "đám giỗ",
+  "heard": "Đấm dỗ."
+ },
+ "south/f/l-b1-25-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "chúc mừng cô dâu chú rể",
+  "heard": "Chúc mừng cô dâu chú rẻ!",
+  "ms": 1462
+ },
+ "south/f/l-b1-25-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi được mời đi đám cưới",
+  "heard": "Tôi được mời đi đám cưới.",
+  "ms": 1258
+ },
+ "south/f/l-b1-26-1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "thi đậu",
+  "heard": "Thì đâu."
+ },
+ "south/f/l-b1-26-2": {
+  "score": 0.0,
+  "kept": false,
+  "text": "rớt",
+  "heard": "Giờ..."
+ },
+ "south/f/l-b1-26-3": {
+  "score": 0.13,
+  "kept": false,
+  "text": "học phí",
+  "heard": "Tạm biệt."
+ },
+ "south/f/l-b1-26-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "học bổng",
+  "heard": "a bóng"
+ },
+ "south/f/l-b1-26-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tự học",
+  "heard": "tự học.",
+  "ms": 465
+ },
+ "south/f/l-b1-26-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "tiến bộ",
+  "heard": "tính bộ."
+ },
+ "south/f/l-b1-26-b1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "tôi tự học tiếng Việt",
+  "heard": "Tôi từng học tiếng Việt.",
+  "ms": 1071
+ },
+ "south/f/l-b1-26-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn tiến bộ nhiều lắm",
+  "heard": "Bạn tiến bộ nhiều lắm.",
+  "ms": 1113
+ },
+ "south/f/l-b1-27-1": {
+  "score": 0.24,
+  "kept": false,
+  "text": "dân ca",
+  "heard": "Hẹn gặp lại!"
+ },
+ "south/f/l-b1-27-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "cải lương",
+  "heard": "Cảm ơn!"
+ },
+ "south/f/l-b1-27-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "múa rối nước",
+  "heard": "Một sợi nước!"
+ },
+ "south/f/l-b1-27-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "triển lãm",
+  "heard": "tình ấm."
+ },
+ "south/f/l-b1-27-5": {
+  "score": 0.56,
+  "kept": false,
+  "text": "buổi diễn",
+  "heard": "buồn dĩnh."
+ },
+ "south/f/l-b1-27-6": {
+  "score": 0.8,
+  "kept": true,
+  "text": "nghệ sĩ",
+  "heard": "Nghĩa sĩ!",
+  "ms": 638
  }
 }
