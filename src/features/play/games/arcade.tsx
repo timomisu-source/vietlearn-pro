@@ -35,6 +35,7 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
   const [q, setQ] = useState(question);
   const [count, setCount] = useState(0);
   const [lives, setLives] = useState(3);
+  const [missed, setMissed] = useState<Lexeme | null>(null);
   const over = lives <= 0 || (kind === 'rain' && count >= 15);
 
   const next = (right: boolean) => {
@@ -43,7 +44,9 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
     const left = right ? lives : lives - 1;
     setCount(total);
     setLives(left);
-    setQ(question());
+    // After a miss, the answer stays up long enough to read.
+    if (right) setQ(question());
+    else setMissed(q.item);
     if (right) void say({ id: q.item.id, text: q.item[dialect], dialect });
     if (left <= 0 || (kind === 'rain' && total >= 15)) {
       const good = kind === 'rain' ? total - (3 - left) : total;
@@ -53,22 +56,28 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
   const fall = pace === null ? 0 : Math.max(3500, 7000 - count * 250) * pace;
   const miss = useEffectEvent(() => next(false));
   useEffect(() => {
-    if (!fall || over) return;
+    if (!fall || over || missed) return;
     const timer = setTimeout(miss, fall);
     return () => clearTimeout(timer);
-  }, [fall, over, q]);
+  }, [fall, over, q, missed]);
+  useEffect(() => {
+    if (!missed) return;
+    const timer = setTimeout(() => { setMissed(null); setQ(question()); }, 2200);
+    return () => clearTimeout(timer);
+  }, [missed]);
 
   if (pace === null) return <Start onStart={(slow) => setPace(slow ? 2.2 : 1)} />;
   return (
     <div className="max-w-md">
       <p className="font-semibold">{kind === 'shuttle' ? 'Kicks' : 'Words'}: {count} · Lives: {'●'.repeat(Math.max(0, lives))}<span className="sr-only">{lives}</span></p>
       <div className="lacquer-panel relative mt-2 h-64 overflow-hidden rounded-2xl">
-        <div key={q.item.id + String(count) + String(lives)} className="falling absolute inset-x-0 text-center" style={{ animationDuration: `${fall}ms` }}>
+        <div key={q.item.id + String(count) + String(lives)} style={{ animationDuration: `${fall}ms`, animationPlayState: missed ? 'paused' : 'running' }} className="falling absolute inset-x-0 text-center">
           {kind === 'shuttle' && <span aria-hidden="true" className="block text-4xl">🪶</span>}
           <Vi className="inline-block rounded-full bg-[#faf4e6] px-4 py-1 font-display text-2xl font-bold text-[#7e1620]">{q.item[dialect]}</Vi>
         </div>
       </div>
-      {!over && <Options options={q.options} pick={(o) => next(o.id === q.item.id)} />}
+      <p role="status" className="mt-2 min-h-6 font-semibold">{missed && <><Vi>{missed[dialect]}</Vi> means {missed.en}.</>}</p>
+      {!over && <Options options={q.options} disabled={!!missed} pick={(o) => next(o.id === q.item.id)} />}
     </div>
   );
 }

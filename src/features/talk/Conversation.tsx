@@ -23,14 +23,22 @@ function View({ scene }: { scene: Scenario }) {
   const [slips, setSlips] = useState(0);
   const [english, setEnglish] = useState(false);
   const options = useMemo(() => scene.turns.map((t) => shuffle(t.replies)), [scene]);
-  const bottom = useRef<HTMLDivElement>(null);
+  const replies = useRef<HTMLDivElement>(null);
+  const feedback = useRef<HTMLParagraphElement>(null);
+  const ending = useRef<HTMLParagraphElement>(null);
   const turn = scene.turns[index];
   const mine = scene.speaker === 'f' ? 'm' : 'f';
 
   useEffect(() => {
     if (turn) void say({ id: turn.id, text: turn.vi, dialect, speaker: scene.speaker });
-    if (index > 0) bottom.current?.scrollIntoView?.({ block: 'nearest' });
-  }, [turn, index, dialect, scene.speaker]);
+  }, [turn, dialect, scene.speaker]);
+  // Keyboard and screen-reader users stay with the conversation as it moves on.
+  useEffect(() => {
+    if (index > 0) (replies.current ?? ending.current)?.focus();
+  }, [index]);
+  useEffect(() => {
+    if (tried) feedback.current?.scrollIntoView?.({ block: 'nearest' });
+  }, [tried]);
   useEffect(() => () => stopAudio(), []);
 
   const choose = (reply: Reply) => {
@@ -73,9 +81,9 @@ function View({ scene }: { scene: Scenario }) {
           ];
         })}
       </ol>
-      <div ref={bottom} className="scroll-mb-28">
+      <div>
         {turn ? (
-          <div role="group" aria-label="Choose your reply" className="mt-5 grid gap-3">
+          <div ref={replies} tabIndex={-1} role="group" aria-label="Choose your reply" className="mt-5 grid scroll-mb-28 gap-3 outline-none">
             <p className="text-sm font-semibold text-muted">Your reply ({index + 1} of {scene.turns.length})</p>
             {options[index]?.map((reply) => (
               <button key={reply.vi} type="button" onClick={() => choose(reply)}
@@ -86,7 +94,7 @@ function View({ scene }: { scene: Scenario }) {
             ))}
             <div role="status">
               {tried && (
-                <p className="settle rounded-xl border-l-4 border-lacquer bg-card p-4">
+                <p ref={feedback} className="settle scroll-mb-28 rounded-xl border-l-4 border-lacquer bg-card p-4">
                   <strong className="text-lacquer">Not quite.</strong> {tried.why} <span className="block text-muted">What you picked means: {tried.en} Try another.</span>
                 </p>
               )}
@@ -95,7 +103,7 @@ function View({ scene }: { scene: Scenario }) {
         ) : (
           <div className="settle mt-6 flex flex-wrap items-center gap-4">
             <Lac mood="cheer" className="w-20" />
-            <p className="text-lg font-semibold">{slips === 0 ? 'A clean conversation. Tuyệt vời!' : 'You got there. Run it again and it’ll feel easier.'}</p>
+            <p ref={ending} tabIndex={-1} className="scroll-mb-28 text-lg font-semibold outline-none">{slips === 0 ? 'A clean conversation. Tuyệt vời!' : 'You got there. Run it again and it’ll feel easier.'}</p>
             <Button onClick={() => { setIndex(0); setTried(null); setSlips(0); }}>Again</Button>
             <ButtonLink to="/talk" variant="quiet">More conversations</ButtonLink>
           </div>

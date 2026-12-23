@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { grade, learn, useProgress } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import { lexeme, LEXEMES } from '@/content/deck';
@@ -23,12 +23,15 @@ export function Review() {
   const dialect = useSettings((s) => s.dialect);
   const [shown, setShown] = useState(false);
   const [now, setNow] = useState(() => Date.now());
+  const panel = useRef<HTMLElement>(null);
+  const moved = useRef(false);
   const due = dueCards(cards, now).filter((c) => lexeme(c.lexemeId));
   const card = due[0];
   const item = card && lexeme(card.lexemeId);
   const count = (kind: ReturnType<typeof mastery>) => cards.filter((c) => mastery(c) === kind).length;
 
   const flip = () => {
+    moved.current = true;
     setShown(true);
     if (item) void say({ id: item.id, text: item[dialect], dialect });
   };
@@ -42,6 +45,11 @@ export function Review() {
     const known = new Set(cards.map((c) => c.lexemeId));
     void learn(LEXEMES.filter((l) => !known.has(l.id)).slice(0, 10).map((l) => l.id)).then(() => setNow(Date.now()));
   };
+
+  // The buttons swap on every step, so keep focus on whichever is now the main one.
+  useEffect(() => {
+    if (moved.current) panel.current?.querySelector<HTMLButtonElement>('[data-next]')?.focus();
+  }, [shown, card?.lexemeId]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -58,7 +66,7 @@ export function Review() {
       <PageHeader title="Flashcards">Say the Vietnamese to yourself, turn the card, then be honest. Easy words come back later; hard ones come back soon.</PageHeader>
       <p className="mb-6 text-sm font-semibold text-muted">{cards.length} in your deck · {due.length} due now · {count('learning')} learning · {count('mastered')} mastered</p>
       {card && item ? (
-        <section className="max-w-md" aria-live="polite">
+        <section ref={panel} className="max-w-md" aria-live="polite">
           <div key={card.lexemeId + String(shown)} className="flip-in lacquer-panel grid min-h-64 place-items-center rounded-3xl p-8 text-center">
             {shown ? (
               <div>
@@ -73,14 +81,14 @@ export function Review() {
           {shown ? (
             <div role="group" aria-label="How well did you remember it?" className="mt-4 grid grid-cols-4 gap-2">
               {GRADES.map((g) => (
-                <Button key={g.id} variant={g.id === 'good' ? 'primary' : 'quiet'} className="flex-col !gap-0 !px-1" onClick={() => answer(g.id)}>
+                <Button key={g.id} data-next={g.id === 'good' ? true : undefined} variant={g.id === 'good' ? 'primary' : 'quiet'} className="flex-col !gap-0 !px-1" onClick={() => answer(g.id)}>
                   {g.label}
                   <span className="text-xs font-normal">{gap(schedule(card, g.id, now).dueAt - now)}</span>
                 </Button>
               ))}
             </div>
           ) : (
-            <Button className="mt-4 w-full" onClick={flip}>Turn the card</Button>
+            <Button data-next className="mt-4 w-full" onClick={flip}>Turn the card</Button>
           )}
         </section>
       ) : (

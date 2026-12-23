@@ -11,7 +11,8 @@ const THEMES = ['All', ...new Set(SCENARIOS.map((s) => s.theme))];
 export function Talk() {
   const done = new Set(useProgress((s) => s.activities).map((a) => a.refId));
   const [theme, setTheme] = useState('All');
-  const shown = SCENARIOS.filter((s) => theme === 'All' || s.theme === theme).sort((a, b) => a.level.localeCompare(b.level));
+  const [level, setLevel] = useState('All levels');
+  const shown = SCENARIOS.filter((s) => (theme === 'All' || s.theme === theme) && (level === 'All levels' || s.level === level)).sort((a, b) => a.level.localeCompare(b.level));
   return (
     <>
       <title>Talk · VietLearn Pro</title>
@@ -25,6 +26,12 @@ export function Talk() {
           </button>
         ))}
       </div>
+      <label className="mb-4 flex items-center gap-3 font-semibold">Level
+        <select value={level} onChange={(e) => setLevel(e.target.value)} className="min-h-11 rounded-xl border border-control bg-card px-3">
+          {['All levels', ...[...new Set(SCENARIOS.map((s) => s.level))].sort()].map((l) => <option key={l}>{l}</option>)}
+        </select>
+      </label>
+      {shown.length === 0 && <p>No conversations at that level and theme yet. Try another.</p>}
       <ul className="grid gap-4 sm:grid-cols-2">
         {shown.map((s) => (
           <li key={s.id} className="lift rounded-2xl border border-line bg-card">

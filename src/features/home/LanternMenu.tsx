@@ -27,7 +27,7 @@ export function LanternMenu({ greeting }: { greeting: string }) {
         <p className="mt-2 text-lg">Pick a lantern. Where to today?</p>
       </div>
       <nav aria-label="Ways to learn" className="mt-4">
-        <ul className="grid grid-cols-3 lg:grid-cols-6">
+        <ul className="grid grid-cols-[repeat(auto-fit,minmax(6.5rem,1fr))] lg:grid-cols-6">
           {AVENUES.map(({ to, vi, title, detail, color }, i) => (
             <li key={to} className="relative text-center">
               <svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" className="absolute inset-x-0 top-0 h-5 w-full">
@@ -39,7 +39,7 @@ export function LanternMenu({ greeting }: { greeting: string }) {
                   <Vi className="absolute inset-x-3 top-[42%] -translate-y-1/2 font-display text-[1.3rem] font-bold leading-tight text-[#3a0a10]">{vi}</Vi>
                 </span>
                 <span className="mt-1 block font-semibold">{title}</span>
-                <span className="block text-sm leading-snug">{detail}</span>
+                <span className="block break-words text-sm leading-snug">{detail}</span>
               </Link>
             </li>
           ))}

@@ -19,7 +19,7 @@ const greetingAt = (hour: number) => (hour >= 4 && hour < 11 ? 'Chào buổi sá
 export function Home() {
   const activities = useProgress((s) => s.activities);
   const status = useProgress((s) => s.status);
-  const { dialect, startLevel } = useSettings();
+  const { dialect, startLevel, dailyMinutes } = useSettings();
   const cards = useProgress((s) => s.cards);
   const now = new Date();
   const today = localDay(now);
@@ -39,6 +39,12 @@ export function Home() {
     { done: quests.ear, to: '/play/tone-sniper', title: 'Play one Tone Sniper', detail: 'Ten words, about a minute' },
     { done: quests.culture, to: `/explore/${story?.id ?? ''}`, title: 'Read a story', detail: story?.title ?? '' },
   ];
+  // A longer daily goal adds more to today's list.
+  if (dailyMinutes >= 10) steps.push({ done: activities.some((a) => a.day === today && a.kind === 'roleplay'), to: '/talk', title: 'Have a conversation', detail: 'Choose your replies out loud' });
+  if (dailyMinutes >= 20) {
+    steps.push({ done: activities.filter((a) => a.day === today && a.kind === 'review').length >= 10, to: '/practice/review', title: 'Review ten flashcards', detail: 'Keep old words fresh' });
+    steps.push({ done: activities.some((a) => a.day === today && /^(read|episode):/.test(a.refId)), to: '/read', title: 'Read or listen', detail: 'One passage or episode' });
+  }
   const finished = steps.every((step) => step.done);
   const nextStep = steps.find((step) => !step.done);
   const due = dueCards(cards, now.getTime()).length;
@@ -66,7 +72,7 @@ export function Home() {
 
       <div className="mt-10 grid gap-x-12 gap-y-12 md:grid-cols-2">
         <section aria-labelledby="today-heading">
-          <h2 id="today-heading" className="text-2xl">{finished ? 'That’s today done' : 'Today, in five minutes'}</h2>
+          <h2 id="today-heading" className="text-2xl">{finished ? 'That’s today done' : `Today, in ${dailyMinutes} minutes`}</h2>
           {finished && <p className="mt-1 text-muted">Come back tomorrow, or keep going if you’re enjoying it.</p>}
           <ol className="mt-4 divide-y divide-line border-y border-line">
             {steps.map((step) => (
