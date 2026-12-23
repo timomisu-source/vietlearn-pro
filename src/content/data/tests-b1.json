@@ -1,0 +1,302 @@
+[
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t1-1",
+        "vi": "Chuyện gì xảy ra với bạn thế?",
+        "en": "What happened to you?",
+        "options": [
+          "Mình đang đi thì xe bị hỏng.",
+          "Mình thì đang hỏng xe nên đi xe đó cả ngày.",
+          "Chuyện là gì không."
+        ],
+        "why": "Scene then event."
+      },
+      {
+        "id": "l-b1-t1-2",
+        "vi": "Hồi nhỏ bạn thích làm gì?",
+        "en": "What did you enjoy as a child?",
+        "options": [
+          "Mình hay thả diều với bạn hàng xóm.",
+          "Mình sẽ thả diều vào ngày mai của tuần trước.",
+          "Mình nhỏ diều gì."
+        ],
+        "why": "Past habit."
+      },
+      {
+        "id": "l-b1-t1-3",
+        "vi": "Sao bạn đến muộn vậy?",
+        "en": "Why are you late?",
+        "options": [
+          "Tại vì đường tắc quá.",
+          "Nhờ đường tắc quá.",
+          "Đến muộn là lý."
+        ],
+        "why": "Tại vì for a bad cause."
+      },
+      {
+        "id": "l-b1-t1-4",
+        "vi": "Nếu mai mưa thì sao?",
+        "en": "What if it rains tomorrow?",
+        "options": [
+          "Thì mình đi bảo tàng vậy.",
+          "Thì mình đã đi trong mưa vào ngày chưa đến.",
+          "Nếu không sao thì nếu."
+        ],
+        "why": "Offer the alternative."
+      }
+    ]
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t2-1",
+        "vi": "Anh chị có kinh nghiệm gì?",
+        "en": "What experience do you have?",
+        "options": [
+          "Em đã làm hai năm ở khách sạn.",
+          "Em sẽ làm việc ở đó từ hai năm trước ạ.",
+          "Kinh nghiệm là em."
+        ],
+        "why": "State years and place."
+      },
+      {
+        "id": "l-b1-t2-2",
+        "vi": "Ai có ý kiến gì không?",
+        "en": "Any opinions?",
+        "options": [
+          "Em xin phép góp ý một chút.",
+          "Em xin lỗi ý kiến không.",
+          "Ý kiến ở đâu."
+        ],
+        "why": "Courteous opening."
+      },
+      {
+        "id": "l-b1-t2-3",
+        "vi": "Đơn hàng của tôi bị lỗi.",
+        "en": "My order is faulty.",
+        "options": [
+          "Chúng tôi thành thật xin lỗi, sẽ đổi ngay.",
+          "Lỗi là của anh thôi, tôi chẳng liên quan gì cả.",
+          "Cảm ơn anh bị lỗi."
+        ],
+        "why": "Apologise and fix."
+      },
+      {
+        "id": "l-b1-t2-4",
+        "vi": "Bao giờ xong việc này?",
+        "en": "When will this be done?",
+        "options": [
+          "Dạ, thứ Sáu em sẽ hoàn thành.",
+          "Dạ, thứ Sáu tuần trước thì em đang nộp ngày mai.",
+          "Dạ, xong là bao giờ."
+        ],
+        "why": "Sẽ + finish."
+      }
+    ]
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t3-1",
+        "vi": "Dạo này bạn ngủ có ngon không?",
+        "en": "Sleeping well lately?",
+        "options": [
+          "Không, căng thẳng nên khó ngủ.",
+          "Không, ngon nên căng ngủ.",
+          "Ngủ là thói gì."
+        ],
+        "why": "Cause then result."
+      },
+      {
+        "id": "l-b1-t3-2",
+        "vi": "Theo bạn, làm sao giảm rác?",
+        "en": "How can we cut rubbish?",
+        "options": [
+          "Mình nghĩ nên tái chế nhiều hơn.",
+          "Mình nghĩ là đường phố nên có nhiều rác hơn nữa.",
+          "Giảm là bao nhiêu."
+        ],
+        "why": "Suggest an action."
+      },
+      {
+        "id": "l-b1-t3-3",
+        "vi": "Mạng nhà bạn sao rồi?",
+        "en": "How's your internet?",
+        "options": [
+          "Mất mạng từ sáng, chán quá.",
+          "Mình đăng nhập rác từ sáng mà chưa ai đổ cả.",
+          "Mạng là sao rồi ai."
+        ],
+        "why": "Describe the problem."
+      },
+      {
+        "id": "l-b1-t3-4",
+        "vi": "Sao đi lâu thế?",
+        "en": "Why did it take so long?",
+        "options": [
+          "Kẹt xe giờ cao điểm mà.",
+          "Đèn đỏ ăn giờ cao.",
+          "Lâu là đi sao."
+        ],
+        "why": "Explain the delay."
+      }
+    ]
+  },
+  {
+    "id": "b1-4",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t4-1",
+        "vi": "Bạn hiểu câu “nói như vẹt” không?",
+        "en": "Do you know “parrot talk”?",
+        "options": [
+          "Là nói theo mà không hiểu gì.",
+          "Là nói về một con chim rất to ở sau nhà mình.",
+          "Là nói nhanh ăn."
+        ],
+        "why": "Meaning of the idiom."
+      },
+      {
+        "id": "l-b1-t4-2",
+        "vi": "Phim đó hay không?",
+        "en": "Was that film good?",
+        "options": [
+          "Cảm động lắm, đáng xem đấy.",
+          "Cốt truyện đáng phim không.",
+          "Hay là ai xem."
+        ],
+        "why": "Give a view."
+      },
+      {
+        "id": "l-b1-t4-3",
+        "vi": "Sao hôm qua em không đến?",
+        "en": "Why didn't you come yesterday?",
+        "options": [
+          "Em xin lỗi, chắc là hiểu lầm giờ hẹn.",
+          "Em xin lỗi, anh đền cho em cái khác ngay bây giờ đi.",
+          "Hôm qua là mai."
+        ],
+        "why": "Apologise and explain."
+      },
+      {
+        "id": "l-b1-t4-4",
+        "vi": "Ăn chè có mè không con?",
+        "en": "Sesame on your dessert?",
+        "options": [
+          "Dạ, cho con thêm mè.",
+          "Dạ, cho con thêm vé.",
+          "Mè là xe."
+        ],
+        "why": "Southern word for sesame."
+      }
+    ]
+  },
+  {
+    "id": "b1-5",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t5-1",
+        "vi": "Cuối tuần này em có rảnh đi tình nguyện không?",
+        "en": "Free to volunteer this weekend?",
+        "options": [
+          "Có chứ, mình đi quyên góp cùng nhau.",
+          "Có nợ, mình vay cùng nhau.",
+          "Rảnh là tình."
+        ],
+        "why": "Accept gladly."
+      },
+      {
+        "id": "l-b1-t5-2",
+        "vi": "Theo em tiết kiệm có khó không?",
+        "en": "Is saving hard?",
+        "options": [
+          "Khó, vì giá cả ngày càng cao.",
+          "Khó lắm, vì tiết kiệm là phải xài tiền mỗi ngày.",
+          "Không giá không khó nợ."
+        ],
+        "why": "Give a reason."
+      },
+      {
+        "id": "l-b1-t5-3",
+        "vi": "Món nước lèo này sao ngon vậy?",
+        "en": "Why is this broth so good?",
+        "options": [
+          "Công thức gia truyền đó em.",
+          "Công an phường là gia đình của em đó em ạ.",
+          "Ngon là nước đâu."
+        ],
+        "why": "Family recipe."
+      },
+      {
+        "id": "l-b1-t5-4",
+        "vi": "Công việc có hay làm thêm giờ không?",
+        "en": "Much overtime?",
+        "options": [
+          "Cũng nhiều, nhưng mình hài lòng.",
+          "Cũng giờ, hài lòng làm thêm không.",
+          "Thêm là bao nhiêu."
+        ],
+        "why": "Answer honestly."
+      }
+    ]
+  },
+  {
+    "id": "b1-6",
+    "level": "B1",
+    "turns": [
+      {
+        "id": "l-b1-t6-1",
+        "vi": "Bạn coi trọng điều gì nhất?",
+        "en": "What do you value most?",
+        "options": [
+          "Với mình, gia đình là quan trọng nhất.",
+          "Với mình, nhất là quan trọng gì.",
+          "Coi trọng bao nhiêu."
+        ],
+        "why": "State the priority."
+      },
+      {
+        "id": "l-b1-t6-2",
+        "vi": "Theo bạn phở đâu ngon hơn?",
+        "en": "Where is phở better?",
+        "options": [
+          "Cái đó tùy khẩu vị mỗi người.",
+          "Cái đó là khẩu hiệu, muốn mặc gì tùy không.",
+          "Phở ngon hơn là đâu gì."
+        ],
+        "why": "Graceful answer."
+      },
+      {
+        "id": "l-b1-t6-3",
+        "vi": "Lương tháng này bạn tiêu hết chưa?",
+        "en": "Spent all your salary?",
+        "options": [
+          "Chưa, mình tiết kiệm một ít.",
+          "Chưa, mình nợ tiết kiệm hết.",
+          "Lương là giá cả."
+        ],
+        "why": "Say what you do."
+      },
+      {
+        "id": "l-b1-t6-4",
+        "vi": "Mình thích đi du lịch một mình.",
+        "en": "I like travelling alone.",
+        "options": [
+          "Thế à? Sao bạn thích thế?",
+          "Thế à? Thế thì mình cũng không biết mình là ai.",
+          "Một mình bao nhiêu."
+        ],
+        "why": "React and follow up."
+      }
+    ]
+  }
+]

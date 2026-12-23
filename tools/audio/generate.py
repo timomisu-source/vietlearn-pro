@@ -136,12 +136,12 @@ def record_words(tts, voices, shard):
 
 def spoken_lines(dialect):
     """Every line that is spoken whole, as (speaker, clip id, text)."""
-    for lesson in load("lessons-a0") + load("lessons-a1"):
+    for lesson in load("lessons-a0") + load("lessons-a1") + load("lessons-a2") + load("lessons-b1") + load("lessons-b2") + load("lessons-c1") + load("lessons-c2"):
         for w in lesson["words"]:
             yield "f", w["id"], w["south"] if dialect == "south" and "south" in w else w["text"]
         for build in lesson["builds"]:
             yield "f", build["id"], " ".join(build["parts"])
-    for test in load("tests-a0") + load("tests-a1"):
+    for test in load("tests-a0") + load("tests-a1") + load("tests-a2") + load("tests-b1") + load("tests-b2") + load("tests-c1") + load("tests-c2"):
         for turn in test["turns"]:
             yield "f", turn["id"], turn["vi"]
     for p in load("phrases"):

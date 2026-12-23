@@ -1,0 +1,302 @@
+[
+  {
+    "id": "b2-1",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t1-1",
+        "vi": "Bạn thấy tin kinh tế hôm nay thế nào?",
+        "en": "What did you make of today's economic news?",
+        "options": [
+          "Theo tôi thấy xuất khẩu đang khả quan.",
+          "Theo tôi thì người ta đang ăn xuất khẩu nhiều quá.",
+          "Tin tức là kinh ai."
+        ],
+        "why": "Summarise and judge."
+      },
+      {
+        "id": "l-b2-t1-2",
+        "vi": "Học thêm có cần thiết không?",
+        "en": "Is extra tutoring needed?",
+        "options": [
+          "Phần nào cần, nhưng dễ gây áp lực.",
+          "Cần tạo thêm áp lực cho những học phần bị sai.",
+          "Không thêm là học."
+        ],
+        "why": "Hedge and balance."
+      },
+      {
+        "id": "l-b2-t1-3",
+        "vi": "Thành phố mình thay đổi nhiều quá nhỉ?",
+        "en": "Our city's changed a lot, hasn't it?",
+        "options": [
+          "Đúng, càng phát triển càng đông đúc.",
+          "Đúng, càng đông càng không phát triển càng.",
+          "Thay đổi là gì tiền."
+        ],
+        "why": "Use càng … càng."
+      },
+      {
+        "id": "l-b2-t1-4",
+        "vi": "Tôi nghĩ công nghệ chỉ có hại.",
+        "en": "I think technology only harms.",
+        "options": [
+          "Tôi không hoàn toàn đồng ý, nó cũng giúp ích.",
+          "Tôi hoàn toàn không ý, bạn hại.",
+          "Công nghệ là đồng ý gì."
+        ],
+        "why": "Disagree politely."
+      }
+    ]
+  },
+  {
+    "id": "b2-2",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t2-1",
+        "vi": "Sao anh lại phản đối dự án đó?",
+        "en": "Why do you oppose that project?",
+        "options": [
+          "Thứ nhất là tốn kém, hơn nữa gây ô nhiễm.",
+          "Thứ nhất là nguồn nước, hơn nữa là trồng đúng một cái cây.",
+          "Phản đối là dự."
+        ],
+        "why": "Structure your reasons."
+      },
+      {
+        "id": "l-b2-t2-2",
+        "vi": "Làm một mình có được không?",
+        "en": "Can it be done alone?",
+        "options": [
+          "Khó lắm, một cây làm chẳng nên non mà.",
+          "Khó lắm, vì gần mực thì đen còn gần đèn thì tắt.",
+          "Được nước chảy."
+        ],
+        "why": "Cooperation proverb."
+      },
+      {
+        "id": "l-b2-t2-3",
+        "vi": "Quy định này áp dụng từ bao giờ?",
+        "en": "When does this rule apply?",
+        "options": [
+          "Từ đầu tháng sau, anh nhớ nhé.",
+          "Đến đầu tháng trước sau.",
+          "Quy định là bao nhiêu."
+        ],
+        "why": "State the date."
+      },
+      {
+        "id": "l-b2-t2-4",
+        "vi": "Theo chị, giải pháp nào khả thi?",
+        "en": "Which solution is feasible?",
+        "options": [
+          "Nên đầu tư vào năng lượng tái tạo.",
+          "Nên cho các nhà máy phát thải thêm nhiều hơn nữa.",
+          "Khả thi là ai."
+        ],
+        "why": "Propose a solution."
+      }
+    ]
+  },
+  {
+    "id": "b2-3",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t3-1",
+        "vi": "Sếp góp ý thẳng quá, em thấy sao?",
+        "en": "The boss was blunt, how do you feel?",
+        "options": [
+          "Em hiểu, nhưng góp ý riêng thì dễ nghe hơn.",
+          "Em vừa thăng chức mà sao anh thể diện quá vậy.",
+          "Thẳng là đường ạ."
+        ],
+        "why": "Tactful view."
+      },
+      {
+        "id": "l-b2-t3-2",
+        "vi": "Giá này bên anh giảm thêm được không?",
+        "en": "Can you lower the price more?",
+        "options": [
+          "Nếu anh đặt số lượng lớn thì được.",
+          "Nếu anh nhượng giá thêm tiền.",
+          "Được không là đặt."
+        ],
+        "why": "Conditional concession."
+      },
+      {
+        "id": "l-b2-t3-3",
+        "vi": "Anh sợ bị lừa trên mạng không?",
+        "en": "Worried about online scams?",
+        "options": [
+          "Có, nên tôi không chia sẻ dữ liệu cá nhân.",
+          "Có chứ, cho nên tôi chia sẻ mật khẩu cho mọi người.",
+          "Lừa là tiện lợi."
+        ],
+        "why": "Sensible caution."
+      },
+      {
+        "id": "l-b2-t3-4",
+        "vi": "Xin mời anh phát biểu.",
+        "en": "Please give a few words.",
+        "options": [
+          "Kính thưa quý vị, tôi xin chân thành cảm ơn.",
+          "Ê mọi người ơi, kính thưa là tụi mình bai bai nhé.",
+          "Phát biểu là gì vậy."
+        ],
+        "why": "Formal opening."
+      }
+    ]
+  },
+  {
+    "id": "b2-4",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t4-1",
+        "vi": "Kể cho em nghe một truyền thuyết đi.",
+        "en": "Tell me a legend.",
+        "options": [
+          "Ngày xửa ngày xưa, có nàng Âu Cơ.",
+          "Ngày mai ngày sau, có Âu Cơ.",
+          "Truyền thuyết là gì tiền."
+        ],
+        "why": "Tale opening."
+      },
+      {
+        "id": "l-b2-t4-2",
+        "vi": "Phố cổ cuối tuần đông quá nhỉ?",
+        "en": "The old quarter's packed at weekends, isn't it?",
+        "options": [
+          "Vâng, cần du lịch bền vững hơn.",
+          "Vâng, cần bảo tồn đông hơn nữa.",
+          "Quá đông là quá ngon."
+        ],
+        "why": "Offer a view."
+      },
+      {
+        "id": "l-b2-t4-3",
+        "vi": "Làm đổ cà phê, khéo quá ha!",
+        "en": "Spilled the coffee, how skilful!",
+        "options": [
+          "Đùa hoài, để mình lau liền.",
+          "Cảm ơn bạn, mình cũng thấy mình khéo thật đó.",
+          "Cà phê là phong tục."
+        ],
+        "why": "Catch the tease."
+      },
+      {
+        "id": "l-b2-t4-4",
+        "vi": "Số khách năm nay ra sao?",
+        "en": "How are visitor numbers this year?",
+        "options": [
+          "Tăng gần gấp đôi so với năm ngoái.",
+          "Trung bình thì khách tăng gấp so với không có khách.",
+          "Khách là phần trăm."
+        ],
+        "why": "Report the figure."
+      }
+    ]
+  },
+  {
+    "id": "b2-5",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t5-1",
+        "vi": "Cưới hỏi bây giờ tốn kém quá.",
+        "en": "Weddings cost too much these days.",
+        "options": [
+          "Đúng, ý nghĩa mới quan trọng chứ không phải hình thức.",
+          "Đúng, tốn kém là ý nghĩa nhất.",
+          "Cưới là hủ tục cơm."
+        ],
+        "why": "Agree and refine."
+      },
+      {
+        "id": "l-b2-t5-2",
+        "vi": "Con muốn ra ở riêng.",
+        "en": "I want to move out.",
+        "options": [
+          "Bố mẹ hiểu, con tự lập cũng tốt.",
+          "Bố mẹ hiểu, con hiếu thảo là đi ngủ.",
+          "Ở riêng là bão."
+        ],
+        "why": "Supportive reply."
+      },
+      {
+        "id": "l-b2-t5-3",
+        "vi": "Trận hôm qua thế nào?",
+        "en": "How was yesterday's match?",
+        "options": [
+          "Thắng rồi, cả phố đi bão luôn!",
+          "Thắng rồi, trọng tài đi bão cơm.",
+          "Trận là mấy giờ."
+        ],
+        "why": "Share the joy."
+      },
+      {
+        "id": "l-b2-t5-4",
+        "vi": "Anh có thể tổng kết lại không?",
+        "en": "Could you sum up?",
+        "options": [
+          "Vâng, tôi xin nhấn mạnh ba điểm chính.",
+          "Vâng, biểu đồ thì xin mời đặt anh vào trang sau ạ.",
+          "Tổng là gì vậy."
+        ],
+        "why": "Sum up clearly."
+      }
+    ]
+  },
+  {
+    "id": "b2-6",
+    "level": "B2",
+    "turns": [
+      {
+        "id": "l-b2-t6-1",
+        "vi": "Chị nghĩ gì về đô thị hóa?",
+        "en": "What do you think of urbanisation?",
+        "options": [
+          "Nhìn chung có lợi, nhưng cần quy hoạch tốt.",
+          "Nhìn chung thì đô thị hóa là chuyện mình không cần nhìn.",
+          "Đô thị hóa bao nhiêu tiền."
+        ],
+        "why": "Balanced view."
+      },
+      {
+        "id": "l-b2-t6-2",
+        "vi": "Tôi nghĩ nên cấm xe máy.",
+        "en": "I think motorbikes should be banned.",
+        "options": [
+          "Tôi hiểu, nhưng còn người thu nhập thấp thì sao?",
+          "Tôi cấm, anh máy xe.",
+          "Nên là nem."
+        ],
+        "why": "Challenge with a question."
+      },
+      {
+        "id": "l-b2-t6-3",
+        "vi": "Có số liệu nào không?",
+        "en": "Any figures?",
+        "options": [
+          "Theo số liệu, tỷ lệ này đã tăng gấp đôi.",
+          "Theo liệu số của tôi thì tăng nghĩa là tỷ giảm xuống.",
+          "Số là số điện thoại."
+        ],
+        "why": "Cite evidence."
+      },
+      {
+        "id": "l-b2-t6-4",
+        "vi": "Xin cảm ơn, mời chị tiếp.",
+        "en": "Thank you, please go on.",
+        "options": [
+          "Cảm ơn anh, tôi xin bổ sung một ý.",
+          "Cảm ơn quý vị, bây giờ tôi xin phép đi ngủ đây.",
+          "Mời là bao nhiêu."
+        ],
+        "why": "Take the floor."
+      }
+    ]
+  }
+]

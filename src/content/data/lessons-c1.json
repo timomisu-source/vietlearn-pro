@@ -1,0 +1,3061 @@
+[
+ {
+  "id": "c1-01",
+  "level": "C1",
+  "title": "Registers of address",
+  "canDo": "Choose pronouns and particles for intimacy, distance or respect.",
+  "words": [
+   {
+    "id": "l-c1-01-1",
+    "text": "xưng hô",
+    "en": "forms of address"
+   },
+   {
+    "id": "l-c1-01-2",
+    "text": "thân mật",
+    "en": "intimate"
+   },
+   {
+    "id": "l-c1-01-3",
+    "text": "xã giao",
+    "en": "socially polite"
+   },
+   {
+    "id": "l-c1-01-4",
+    "text": "suồng sã",
+    "en": "overfamiliar"
+   },
+   {
+    "id": "l-c1-01-5",
+    "text": "quý ông",
+    "en": "gentleman (formal)"
+   },
+   {
+    "id": "l-c1-01-6",
+    "text": "bề trên",
+    "en": "one's senior"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Cooling down",
+    "body": "A partner who suddenly says tôi instead of em is often upset."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Switching from “anh–em” to “tôi–cô” in a quarrel signals…",
+    "options": [
+     "distance and anger",
+     "affection",
+     "a joke"
+    ],
+    "why": "Intimacy withdrawn."
+   },
+   {
+    "prompt": "“suồng sã” describes speech that is…",
+    "options": [
+     "too familiar",
+     "too formal",
+     "too quiet"
+    ],
+    "why": "Overfamiliar."
+   },
+   {
+    "prompt": "“xã giao” means talk that is…",
+    "options": [
+     "polite but superficial",
+     "deeply personal",
+     "legally binding"
+    ],
+    "why": "Social courtesy."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-01-b1",
+    "en": "The way we address each other shows closeness",
+    "parts": [
+     "cách xưng hô",
+     "thể hiện",
+     "mức độ",
+     "thân thiết"
+    ],
+    "why": "Mức độ: degree."
+   },
+   {
+    "id": "l-c1-01-b2",
+    "en": "He suddenly called himself “I” formally",
+    "parts": [
+     "anh ấy",
+     "bỗng",
+     "xưng",
+     "tôi"
+    ],
+    "why": "Bỗng: suddenly."
+   }
+  ],
+  "hook": {
+   "title": "Pronouns carry attitude",
+   "body": "Switching from anh–em to tôi–anh mid-talk can signal anger or distance."
+  },
+  "recap": "Xưng hô, thân mật, suồng sã."
+ },
+ {
+  "id": "c1-02",
+  "level": "C1",
+  "title": "Formal and literary connectors",
+  "canDo": "Link ideas in essays and speeches.",
+  "words": [
+   {
+    "id": "l-c1-02-1",
+    "text": "tuy nhiên",
+    "en": "however"
+   },
+   {
+    "id": "l-c1-02-2",
+    "text": "do đó",
+    "en": "consequently"
+   },
+   {
+    "id": "l-c1-02-3",
+    "text": "ngoài ra",
+    "en": "in addition"
+   },
+   {
+    "id": "l-c1-02-4",
+    "text": "mặc dù",
+    "en": "although"
+   },
+   {
+    "id": "l-c1-02-5",
+    "text": "bên cạnh đó",
+    "en": "alongside that"
+   },
+   {
+    "id": "l-c1-02-6",
+    "text": "suy cho cùng",
+    "en": "in the final analysis"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Register",
+    "body": "Với lại is chatty; hơn nữa and ngoài ra are formal."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "The formal “however” is…",
+    "options": [
+     "tuy nhiên",
+     "mà",
+     "thế là"
+    ],
+    "why": "Written register."
+   },
+   {
+    "prompt": "“suy cho cùng” means…",
+    "options": [
+     "ultimately",
+     "at first",
+     "for example"
+    ],
+    "why": "In the end."
+   },
+   {
+    "prompt": "“do đó” introduces…",
+    "options": [
+     "a consequence",
+     "a contrast",
+     "a time"
+    ],
+    "why": "Therefore."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-02-b1",
+    "en": "However the problem remains",
+    "parts": [
+     "tuy nhiên",
+     "vấn đề",
+     "vẫn còn",
+     "đó"
+    ],
+    "why": "Đó: there."
+   },
+   {
+    "id": "l-c1-02-b2",
+    "en": "Ultimately it is a question of trust",
+    "parts": [
+     "suy cho cùng",
+     "đó là",
+     "chuyện",
+     "niềm tin"
+    ],
+    "why": "Chuyện: matter."
+   }
+  ],
+  "hook": {
+   "title": "Written Vietnamese",
+   "body": "Essays favour tuy nhiên, do đó and ngoài ra over nhưng and với lại."
+  },
+  "recap": "Tuy nhiên, do đó, suy cho cùng."
+ },
+ {
+  "id": "c1-03",
+  "level": "C1",
+  "title": "Debating history respectfully",
+  "canDo": "Discuss contested events with care.",
+  "words": [
+   {
+    "id": "l-c1-03-1",
+    "text": "góc nhìn",
+    "en": "perspective"
+   },
+   {
+    "id": "l-c1-03-2",
+    "text": "tư liệu",
+    "en": "historical sources"
+   },
+   {
+    "id": "l-c1-03-3",
+    "text": "nhân chứng",
+    "en": "witness"
+   },
+   {
+    "id": "l-c1-03-4",
+    "text": "hòa giải",
+    "en": "reconciliation"
+   },
+   {
+    "id": "l-c1-03-5",
+    "text": "đau thương",
+    "en": "painful, grievous"
+   },
+   {
+    "id": "l-c1-03-6",
+    "text": "khách quan",
+    "en": "objective"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Careful framing",
+    "body": "“Theo nhiều tư liệu …” grounds a claim without taking sides."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“nhân chứng” is…",
+    "options": [
+     "a witness",
+     "a historian's desk",
+     "a soldier only"
+    ],
+    "why": "Saw it."
+   },
+   {
+    "prompt": "“hòa giải” means…",
+    "options": [
+     "reconciliation",
+     "victory",
+     "emigration"
+    ],
+    "why": "Making peace."
+   },
+   {
+    "prompt": "A careful way to present a claim…",
+    "options": [
+     "Theo một số tư liệu, …",
+     "Chắc chắn là anh sai.",
+     "Ai cũng biết rồi."
+    ],
+    "why": "Attribute it."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-03-b1",
+    "en": "There are many perspectives on that period",
+    "parts": [
+     "có",
+     "nhiều góc nhìn",
+     "về",
+     "giai đoạn đó"
+    ],
+    "why": "Giai đoạn: period."
+   },
+   {
+    "id": "l-c1-03-b2",
+    "en": "We need to listen to the witnesses",
+    "parts": [
+     "chúng ta",
+     "cần",
+     "lắng nghe",
+     "nhân chứng"
+    ],
+    "why": "Lắng nghe: listen closely."
+   }
+  ],
+  "hook": {
+   "title": "Many memories",
+   "body": "Families remember war and reunification differently. Listen first."
+  },
+  "recap": "Góc nhìn, khách quan, hòa giải."
+ },
+ {
+  "id": "c1-04",
+  "level": "C1",
+  "title": "Economics in discussion",
+  "canDo": "Discuss inflation, investment and labour.",
+  "words": [
+   {
+    "id": "l-c1-04-1",
+    "text": "lạm phát",
+    "en": "inflation"
+   },
+   {
+    "id": "l-c1-04-2",
+    "text": "đầu tư nước ngoài",
+    "en": "foreign investment"
+   },
+   {
+    "id": "l-c1-04-3",
+    "text": "lao động",
+    "en": "labour"
+   },
+   {
+    "id": "l-c1-04-4",
+    "text": "năng suất",
+    "en": "productivity"
+   },
+   {
+    "id": "l-c1-04-5",
+    "text": "phân hóa",
+    "en": "polarisation, divide"
+   },
+   {
+    "id": "l-c1-04-6",
+    "text": "bền vững",
+    "en": "sustainable"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Nominalising",
+    "body": "Sự phát triển (development), tính cạnh tranh (competitiveness)."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“lạm phát” is…",
+    "options": [
+     "inflation",
+     "taxation",
+     "export"
+    ],
+    "why": "Rising prices."
+   },
+   {
+    "prompt": "“sự phát triển” is…",
+    "options": [
+     "development",
+     "to develop quickly",
+     "developer only"
+    ],
+    "why": "Sự nominalises."
+   },
+   {
+    "prompt": "“năng suất” means…",
+    "options": [
+     "productivity",
+     "salary",
+     "strength of wind"
+    ],
+    "why": "Output per effort."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-04-b1",
+    "en": "Foreign investment creates many jobs",
+    "parts": [
+     "đầu tư nước ngoài",
+     "tạo ra",
+     "nhiều",
+     "việc làm"
+    ],
+    "why": "Tạo ra: create."
+   },
+   {
+    "id": "l-c1-04-b2",
+    "en": "The key is raising productivity",
+    "parts": [
+     "then chốt",
+     "là",
+     "nâng cao",
+     "năng suất"
+    ],
+    "why": "Then chốt: crux."
+   }
+  ],
+  "hook": {
+   "title": "Abstract nouns",
+   "body": "Sự, việc and tính turn verbs and adjectives into nouns."
+  },
+  "recap": "Lạm phát, năng suất, bền vững."
+ },
+ {
+  "id": "c1-05",
+  "level": "C1",
+  "title": "Northern colloquialisms",
+  "canDo": "Recognise casual Hanoi expressions.",
+  "words": [
+   {
+    "id": "l-c1-05-1",
+    "text": "thế á",
+    "en": "really?"
+   },
+   {
+    "id": "l-c1-05-2",
+    "text": "đỉnh",
+    "en": "top-notch, awesome"
+   },
+   {
+    "id": "l-c1-05-3",
+    "text": "hơi bị ngon",
+    "en": "really rather tasty"
+   },
+   {
+    "id": "l-c1-05-4",
+    "text": "cơ mà",
+    "en": "but then"
+   },
+   {
+    "id": "l-c1-05-5",
+    "text": "đấy nhé",
+    "en": "mind you"
+   },
+   {
+    "id": "l-c1-05-6",
+    "text": "chán đời",
+    "en": "fed up"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Hơi bị",
+    "body": "Literally “a bit”, but in slang it means “very”."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Phim này hơi bị hay” means…",
+    "options": [
+     "it's really good",
+     "it's slightly good",
+     "it's a bit bad"
+    ],
+    "why": "Slang intensifier."
+   },
+   {
+    "prompt": "“đỉnh” as slang means…",
+    "options": [
+     "brilliant",
+     "a mountain only",
+     "expensive"
+    ],
+    "why": "Peak."
+   },
+   {
+    "prompt": "“Cơ mà” adds…",
+    "options": [
+     "an afterthought or objection",
+     "a greeting",
+     "a number"
+    ],
+    "why": "But."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-05-b1",
+    "en": "This place is really great",
+    "parts": [
+     "chỗ này",
+     "hơi bị",
+     "đỉnh",
+     "đấy"
+    ],
+    "why": "Đấy adds emphasis."
+   },
+   {
+    "id": "l-c1-05-b2",
+    "en": "I'd love to but I'm broke",
+    "parts": [
+     "thích lắm",
+     "cơ mà",
+     "hết",
+     "tiền"
+    ],
+    "why": "Cơ mà."
+   }
+  ],
+  "hook": {
+   "title": "Street Hanoi",
+   "body": "Casual speech drops words and adds expressive particles."
+  },
+  "recap": "Hơi bị, đỉnh, cơ mà."
+ },
+ {
+  "id": "c1-06",
+  "level": "C1",
+  "title": "Southern colloquialisms",
+  "canDo": "Understand casual Saigon speech.",
+  "words": [
+   {
+    "id": "l-c1-06-1",
+    "text": "quá trời",
+    "en": "so much"
+   },
+   {
+    "id": "l-c1-06-2",
+    "text": "hổng",
+    "en": "not (casual)"
+   },
+   {
+    "id": "l-c1-06-3",
+    "text": "dzậy",
+    "en": "like that"
+   },
+   {
+    "id": "l-c1-06-4",
+    "text": "nghen",
+    "en": "okay? (softener)"
+   },
+   {
+    "id": "l-c1-06-5",
+    "text": "xạo",
+    "en": "fibbing"
+   },
+   {
+    "id": "l-c1-06-6",
+    "text": "bá cháy",
+    "en": "fantastic"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Sounds",
+    "body": "Hổng stands for không and dzậy for vậy in casual writing."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Đông quá trời” means…",
+    "options": [
+     "really crowded",
+     "the sky is big",
+     "not crowded"
+    ],
+    "why": "Intensifier."
+   },
+   {
+    "prompt": "“Nói xạo” is…",
+    "options": [
+     "telling fibs",
+     "speaking softly",
+     "giving a speech"
+    ],
+    "why": "Lie playfully."
+   },
+   {
+    "prompt": "“hổng biết” means…",
+    "options": [
+     "don't know",
+     "know well",
+     "want to know"
+    ],
+    "why": "Hổng = không."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-06-b1",
+    "en": "The food here is fantastic",
+    "parts": [
+     "đồ ăn ở đây",
+     "ngon",
+     "bá cháy"
+    ],
+    "why": "Bá cháy after."
+   },
+   {
+    "id": "l-c1-06-b2",
+    "en": "I'll go first, okay?",
+    "parts": [
+     "tui",
+     "đi",
+     "trước",
+     "nghen"
+    ],
+    "why": "Tui: casual I."
+   }
+  ],
+  "hook": {
+   "title": "Warm and direct",
+   "body": "Southern chat is full of hen, nghen, dzậy and quá trời."
+  },
+  "recap": "Quá trời, hổng, nghen."
+ },
+ {
+  "id": "c1-07",
+  "level": "C1",
+  "title": "Literature: Truyện Kiều",
+  "canDo": "Meet Vietnam's best-known poem.",
+  "words": [
+   {
+    "id": "l-c1-07-1",
+    "text": "thơ lục bát",
+    "en": "six–eight verse"
+   },
+   {
+    "id": "l-c1-07-2",
+    "text": "tài",
+    "en": "talent"
+   },
+   {
+    "id": "l-c1-07-3",
+    "text": "mệnh",
+    "en": "fate"
+   },
+   {
+    "id": "l-c1-07-4",
+    "text": "câu thơ",
+    "en": "line of verse"
+   },
+   {
+    "id": "l-c1-07-5",
+    "text": "ẩn dụ",
+    "en": "metaphor"
+   },
+   {
+    "id": "l-c1-07-6",
+    "text": "trích dẫn",
+    "en": "to quote"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The opening",
+    "body": "“Trăm năm trong cõi người ta, chữ tài chữ mệnh khéo là ghét nhau”: in a human lifetime, talent and fate seem to be at odds."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Truyện Kiều was written by…",
+    "options": [
+     "Nguyễn Du",
+     "Hồ Xuân Hương",
+     "Nguyễn Trãi"
+    ],
+    "why": "Nguyễn Du."
+   },
+   {
+    "prompt": "“Lục bát” alternates lines of…",
+    "options": [
+     "six and eight syllables",
+     "five and seven",
+     "four and four"
+    ],
+    "why": "Lục is six, bát eight."
+   },
+   {
+    "prompt": "The opening lines say talent and fate…",
+    "options": [
+     "are at odds",
+     "are the same",
+     "do not exist"
+    ],
+    "why": "Ghét nhau: dislike each other."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-07-b1",
+    "en": "This line is often quoted",
+    "parts": [
+     "câu thơ này",
+     "thường được",
+     "trích",
+     "dẫn"
+    ],
+    "why": "Được: passive."
+   },
+   {
+    "id": "l-c1-07-b2",
+    "en": "Kieu is a talented but unlucky girl",
+    "parts": [
+     "Kiều",
+     "là",
+     "cô gái",
+     "tài hoa mà bạc mệnh"
+    ],
+    "why": "Bạc mệnh: ill-fated."
+   }
+  ],
+  "hook": {
+   "title": "Nguyễn Du's masterpiece",
+   "body": "Written in six–eight verse in the early nineteenth century, its lines are still quoted daily."
+  },
+  "recap": "Tài, mệnh, lục bát."
+ },
+ {
+  "id": "c1-08",
+  "level": "C1",
+  "title": "Folk verse",
+  "canDo": "Read and interpret ca dao.",
+  "words": [
+   {
+    "id": "l-c1-08-1",
+    "text": "ca dao",
+    "en": "folk verse"
+   },
+   {
+    "id": "l-c1-08-2",
+    "text": "công cha",
+    "en": "a father's merit"
+   },
+   {
+    "id": "l-c1-08-3",
+    "text": "nghĩa mẹ",
+    "en": "a mother's love and care"
+   },
+   {
+    "id": "l-c1-08-4",
+    "text": "nguồn",
+    "en": "spring, source"
+   },
+   {
+    "id": "l-c1-08-5",
+    "text": "hình ảnh",
+    "en": "image"
+   },
+   {
+    "id": "l-c1-08-6",
+    "text": "truyền miệng",
+    "en": "oral transmission"
+   }
+  ],
+  "notes": [
+   {
+    "title": "A famous couplet",
+    "body": "“Công cha như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra.”"
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "The couplet compares a father's merit to…",
+    "options": [
+     "a great mountain",
+     "a river mouth",
+     "a rice field"
+    ],
+    "why": "Núi Thái Sơn."
+   },
+   {
+    "prompt": "A mother's care is like…",
+    "options": [
+     "water flowing from a spring",
+     "a mountain peak",
+     "the autumn moon"
+    ],
+    "why": "Nước trong nguồn."
+   },
+   {
+    "prompt": "“truyền miệng” means passed on…",
+    "options": [
+     "by word of mouth",
+     "by letter",
+     "by law"
+    ],
+    "why": "Oral."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-08-b1",
+    "en": "Folk verse was passed down orally",
+    "parts": [
+     "ca dao",
+     "được",
+     "truyền miệng",
+     "qua nhiều đời"
+    ],
+    "why": "Đời: generation."
+   },
+   {
+    "id": "l-c1-08-b2",
+    "en": "The images are simple but deep",
+    "parts": [
+     "hình ảnh",
+     "giản dị",
+     "mà",
+     "sâu sắc"
+    ],
+    "why": "Mà: yet."
+   }
+  ],
+  "hook": {
+   "title": "Songs of the fields",
+   "body": "Ca dao are anonymous folk verses, often in lục bát."
+  },
+  "recap": "Ca dao, giản dị, sâu sắc."
+ },
+ {
+  "id": "c1-09",
+  "level": "C1",
+  "title": "Irony and understatement",
+  "canDo": "Read between the words.",
+  "words": [
+   {
+    "id": "l-c1-09-1",
+    "text": "nói giảm",
+    "en": "understatement"
+   },
+   {
+    "id": "l-c1-09-2",
+    "text": "nói quá",
+    "en": "exaggeration"
+   },
+   {
+    "id": "l-c1-09-3",
+    "text": "ngụ ý",
+    "en": "implication"
+   },
+   {
+    "id": "l-c1-09-4",
+    "text": "khéo léo",
+    "en": "tactful, deft"
+   },
+   {
+    "id": "l-c1-09-5",
+    "text": "chê khéo",
+    "en": "to criticise gently"
+   },
+   {
+    "id": "l-c1-09-6",
+    "text": "ý tại ngôn ngoại",
+    "en": "meaning beyond the words"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Polite criticism",
+    "body": "“Cũng được, nhưng mà…” often means it needs work."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "A boss's “Cũng tạm được” likely means…",
+    "options": [
+     "it needs improvement",
+     "it is brilliant",
+     "it is finished forever"
+    ],
+    "why": "Understatement."
+   },
+   {
+    "prompt": "“ngụ ý” is…",
+    "options": [
+     "an implication",
+     "a signature",
+     "a bargain"
+    ],
+    "why": "Implied sense."
+   },
+   {
+    "prompt": "“chê khéo” is…",
+    "options": [
+     "gentle criticism",
+     "open insult",
+     "lavish praise"
+    ],
+    "why": "Tactful."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-09-b1",
+    "en": "He implied he did not agree",
+    "parts": [
+     "anh ấy",
+     "ngụ ý",
+     "là",
+     "không đồng ý"
+    ],
+    "why": "Ngụ ý là."
+   },
+   {
+    "id": "l-c1-09-b2",
+    "en": "She criticised it very tactfully",
+    "parts": [
+     "chị ấy",
+     "chê",
+     "rất",
+     "khéo"
+    ],
+    "why": "Khéo after."
+   }
+  ],
+  "hook": {
+   "title": "Saying less",
+   "body": "Cũng được can mean anything from fine to disappointing."
+  },
+  "recap": "Ngụ ý, khéo léo."
+ },
+ {
+  "id": "c1-10",
+  "level": "C1",
+  "title": "Sensitive disagreement",
+  "canDo": "Disagree with a senior without rupture.",
+  "words": [
+   {
+    "id": "l-c1-10-1",
+    "text": "mạn phép",
+    "en": "to venture, with permission"
+   },
+   {
+    "id": "l-c1-10-2",
+    "text": "e rằng",
+    "en": "I fear that"
+   },
+   {
+    "id": "l-c1-10-3",
+    "text": "liệu",
+    "en": "whether (softening a doubt)"
+   },
+   {
+    "id": "l-c1-10-4",
+    "text": "cân nhắc",
+    "en": "to weigh, consider"
+   },
+   {
+    "id": "l-c1-10-5",
+    "text": "chưa thỏa đáng",
+    "en": "not quite satisfactory"
+   },
+   {
+    "id": "l-c1-10-6",
+    "text": "thiển nghĩ",
+    "en": "in my humble opinion"
+   }
+  ],
+  "notes": [
+   {
+    "title": "As a question",
+    "body": "“Liệu ta có nên cân nhắc …?” raises doubt without contradicting."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“E rằng” introduces…",
+    "options": [
+     "a worry, politely",
+     "a celebration",
+     "an order"
+    ],
+    "why": "I'm afraid."
+   },
+   {
+    "prompt": "“thiển nghĩ” is…",
+    "options": [
+     "humble “I think”",
+     "a loud claim",
+     "a refusal to speak"
+    ],
+    "why": "Modest."
+   },
+   {
+    "prompt": "The softest challenge is…",
+    "options": [
+     "Liệu ta có nên cân nhắc thêm?",
+     "Sai rồi.",
+     "Không được."
+    ],
+    "why": "Question form."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-10-b1",
+    "en": "I'm afraid the schedule is too tight",
+    "parts": [
+     "em e rằng",
+     "tiến độ",
+     "hơi",
+     "gấp"
+    ],
+    "why": "E rằng."
+   },
+   {
+    "id": "l-c1-10-b2",
+    "en": "May I venture a different view?",
+    "parts": [
+     "em",
+     "xin mạn phép",
+     "có ý kiến",
+     "khác"
+    ],
+    "why": "Mạn phép."
+   }
+  ],
+  "hook": {
+   "title": "Wrap the no",
+   "body": "Thank, concede, then offer your view as a question."
+  },
+  "recap": "E rằng, thiển nghĩ, cân nhắc."
+ },
+ {
+  "id": "c1-11",
+  "level": "C1",
+  "title": "Law and policy argument",
+  "canDo": "Discuss how policy affects people.",
+  "words": [
+   {
+    "id": "l-c1-11-1",
+    "text": "tác động",
+    "en": "impact"
+   },
+   {
+    "id": "l-c1-11-2",
+    "text": "đối tượng",
+    "en": "target group"
+   },
+   {
+    "id": "l-c1-11-3",
+    "text": "thực thi",
+    "en": "to enforce"
+   },
+   {
+    "id": "l-c1-11-4",
+    "text": "bất cập",
+    "en": "shortcoming"
+   },
+   {
+    "id": "l-c1-11-5",
+    "text": "điều chỉnh",
+    "en": "to adjust"
+   },
+   {
+    "id": "l-c1-11-6",
+    "text": "đồng thuận",
+    "en": "consensus"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Formal criticism",
+    "body": "“Còn nhiều bất cập” is the standard polite critique."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“bất cập” means…",
+    "options": [
+     "shortcomings",
+     "abundance",
+     "new law"
+    ],
+    "why": "Gaps."
+   },
+   {
+    "prompt": "“đồng thuận” is…",
+    "options": [
+     "consensus",
+     "conflict",
+     "coin"
+    ],
+    "why": "Agreement."
+   },
+   {
+    "prompt": "“thực thi” means…",
+    "options": [
+     "enforce",
+     "draft",
+     "abolish"
+    ],
+    "why": "Carry out."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-11-b1",
+    "en": "The policy has many shortcomings",
+    "parts": [
+     "chính sách",
+     "còn",
+     "nhiều",
+     "bất cập"
+    ],
+    "why": "Còn: still has."
+   },
+   {
+    "id": "l-c1-11-b2",
+    "en": "It needs adjusting to reality",
+    "parts": [
+     "cần",
+     "điều chỉnh",
+     "cho phù hợp",
+     "thực tế"
+    ],
+    "why": "Phù hợp: fitting."
+   }
+  ],
+  "hook": {
+   "title": "Who benefits, who pays",
+   "body": "Good argument names both."
+  },
+  "recap": "Tác động, bất cập, điều chỉnh."
+ },
+ {
+  "id": "c1-12",
+  "level": "C1",
+  "title": "Science and health discussion",
+  "canDo": "Explain evidence and uncertainty.",
+  "words": [
+   {
+    "id": "l-c1-12-1",
+    "text": "nghiên cứu",
+    "en": "research"
+   },
+   {
+    "id": "l-c1-12-2",
+    "text": "cho thấy",
+    "en": "to show"
+   },
+   {
+    "id": "l-c1-12-3",
+    "text": "có thể liên quan",
+    "en": "may be related"
+   },
+   {
+    "id": "l-c1-12-4",
+    "text": "bằng chứng",
+    "en": "evidence"
+   },
+   {
+    "id": "l-c1-12-5",
+    "text": "giả thuyết",
+    "en": "hypothesis"
+   },
+   {
+    "id": "l-c1-12-6",
+    "text": "kiểm chứng",
+    "en": "to verify"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Caution",
+    "body": "“Nghiên cứu cho thấy có thể…” keeps claims honest."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“giả thuyết” is…",
+    "options": [
+     "hypothesis",
+     "proof",
+     "law"
+    ],
+    "why": "Proposed explanation."
+   },
+   {
+    "prompt": "“kiểm chứng” means…",
+    "options": [
+     "verify",
+     "publish",
+     "guess"
+    ],
+    "why": "Test."
+   },
+   {
+    "prompt": "“có thể liên quan” signals…",
+    "options": [
+     "a possible link",
+     "a proven cause",
+     "no link"
+    ],
+    "why": "Hedge."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-12-b1",
+    "en": "Research shows a possible link",
+    "parts": [
+     "nghiên cứu",
+     "cho thấy",
+     "có thể",
+     "liên quan"
+    ],
+    "why": "Hedged."
+   },
+   {
+    "id": "l-c1-12-b2",
+    "en": "More evidence is needed",
+    "parts": [
+     "cần",
+     "thêm",
+     "bằng chứng",
+     "nữa"
+    ],
+    "why": "Nữa: more."
+   }
+  ],
+  "hook": {
+   "title": "Hedging claims",
+   "body": "Researchers say suggests and may, not proves."
+  },
+  "recap": "Bằng chứng, kiểm chứng."
+ },
+ {
+  "id": "c1-13",
+  "level": "C1",
+  "title": "Sino-Vietnamese roots",
+  "canDo": "Unpack compound words from their parts.",
+  "words": [
+   {
+    "id": "l-c1-13-1",
+    "text": "quốc gia",
+    "en": "nation"
+   },
+   {
+    "id": "l-c1-13-2",
+    "text": "quốc tế",
+    "en": "international"
+   },
+   {
+    "id": "l-c1-13-3",
+    "text": "gia đình",
+    "en": "family"
+   },
+   {
+    "id": "l-c1-13-4",
+    "text": "học giả",
+    "en": "scholar"
+   },
+   {
+    "id": "l-c1-13-5",
+    "text": "tác giả",
+    "en": "author"
+   },
+   {
+    "id": "l-c1-13-6",
+    "text": "độc giả",
+    "en": "reader (of publications)"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Roots",
+    "body": "Quốc is country, gia is house, giả is a person who does."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“giả” in học giả and tác giả means…",
+    "options": [
+     "a person who does",
+     "fake",
+     "price"
+    ],
+    "why": "Agent suffix."
+   },
+   {
+    "prompt": "“quốc” means…",
+    "options": [
+     "country",
+     "house",
+     "reading"
+    ],
+    "why": "Nation."
+   },
+   {
+    "prompt": "“độc giả” is a…",
+    "options": [
+     "reader",
+     "writer",
+     "single house"
+    ],
+    "why": "Đọc + person."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-13-b1",
+    "en": "The author thanks readers",
+    "parts": [
+     "tác giả",
+     "cảm ơn",
+     "quý",
+     "độc giả"
+    ],
+    "why": "Quý: esteemed."
+   },
+   {
+    "id": "l-c1-13-b2",
+    "en": "This is an international problem",
+    "parts": [
+     "đây",
+     "là",
+     "vấn đề",
+     "quốc tế"
+    ],
+    "why": "Adjective after."
+   }
+  ],
+  "hook": {
+   "title": "Hidden building blocks",
+   "body": "Knowing roots lets you guess new words."
+  },
+  "recap": "Quốc, gia, giả."
+ },
+ {
+  "id": "c1-14",
+  "level": "C1",
+  "title": "Proverbs in real talk",
+  "canDo": "Deploy tục ngữ at the right moment.",
+  "words": [
+   {
+    "id": "l-c1-14-1",
+    "text": "tục ngữ",
+    "en": "proverb"
+   },
+   {
+    "id": "l-c1-14-2",
+    "text": "đúng lúc",
+    "en": "at the right moment"
+   },
+   {
+    "id": "l-c1-14-3",
+    "text": "lời hay ý đẹp",
+    "en": "fine words"
+   },
+   {
+    "id": "l-c1-14-4",
+    "text": "một điều nhịn chín điều lành",
+    "en": "one restraint brings nine good things"
+   },
+   {
+    "id": "l-c1-14-5",
+    "text": "lời nói gói vàng",
+    "en": "a kind word is worth gold"
+   },
+   {
+    "id": "l-c1-14-6",
+    "text": "chọn mặt gửi vàng",
+    "en": "choose carefully whom you trust"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Meaning first",
+    "body": "“Một điều nhịn, chín điều lành” counsels patience in conflict."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Một điều nhịn, chín điều lành” advises…",
+    "options": [
+     "holding back in a quarrel",
+     "fasting",
+     "bargaining hard"
+    ],
+    "why": "Restraint."
+   },
+   {
+    "prompt": "“chọn mặt gửi vàng” is about…",
+    "options": [
+     "trusting the right person",
+     "buying jewellery",
+     "make-up"
+    ],
+    "why": "Trust."
+   },
+   {
+    "prompt": "“Lời nói gói vàng” values…",
+    "options": [
+     "kind speech",
+     "silence only",
+     "wealth"
+    ],
+    "why": "Words are precious."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-14-b1",
+    "en": "Restraint brings peace",
+    "parts": [
+     "một điều nhịn",
+     "là",
+     "chín điều",
+     "lành"
+    ],
+    "why": "Proverb."
+   },
+   {
+    "id": "l-c1-14-b2",
+    "en": "She chose her partner carefully",
+    "parts": [
+     "chị ấy",
+     "biết",
+     "chọn mặt",
+     "gửi vàng"
+    ],
+    "why": "Biết: knew to."
+   }
+  ],
+  "hook": {
+   "title": "Timing matters",
+   "body": "A proverb quoted to a senior can sound like a lecture."
+  },
+  "recap": "Tục ngữ phải đúng lúc."
+ },
+ {
+  "id": "c1-15",
+  "level": "C1",
+  "title": "The six-tone voice in poetry",
+  "canDo": "Hear how tone shapes verse.",
+  "words": [
+   {
+    "id": "l-c1-15-1",
+    "text": "thanh bằng",
+    "en": "level tones (ngang, huyền)"
+   },
+   {
+    "id": "l-c1-15-2",
+    "text": "thanh trắc",
+    "en": "sharp tones (the other four)"
+   },
+   {
+    "id": "l-c1-15-3",
+    "text": "vần",
+    "en": "rhyme"
+   },
+   {
+    "id": "l-c1-15-4",
+    "text": "nhịp",
+    "en": "rhythm"
+   },
+   {
+    "id": "l-c1-15-5",
+    "text": "êm tai",
+    "en": "pleasing to the ear"
+   },
+   {
+    "id": "l-c1-15-6",
+    "text": "ngân nga",
+    "en": "to intone, hum"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Rule of thumb",
+    "body": "In lục bát the sixth syllable of each line usually takes a level tone."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Level tones are…",
+    "options": [
+     "ngang and huyền",
+     "sắc and nặng",
+     "hỏi and ngã"
+    ],
+    "why": "Bằng."
+   },
+   {
+    "prompt": "“vần” is…",
+    "options": [
+     "rhyme",
+     "volume",
+     "chapter"
+    ],
+    "why": "Sound echo."
+   },
+   {
+    "prompt": "“êm tai” means…",
+    "options": [
+     "pleasant to hear",
+     "too loud",
+     "silent"
+    ],
+    "why": "Smooth."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-15-b1",
+    "en": "The rhyme is very natural",
+    "parts": [
+     "vần",
+     "điệu",
+     "rất",
+     "tự nhiên"
+    ],
+    "why": "Vần điệu."
+   },
+   {
+    "id": "l-c1-15-b2",
+    "en": "She hummed a lullaby",
+    "parts": [
+     "bà",
+     "ngân nga",
+     "một",
+     "khúc hát ru"
+    ],
+    "why": "Hát ru: lullaby."
+   }
+  ],
+  "hook": {
+   "title": "Flat and sharp",
+   "body": "Vietnamese poetry divides tones into level (bằng) and sharp (trắc) and alternates them."
+  },
+  "recap": "Bằng, trắc, vần, nhịp."
+ },
+ {
+  "id": "c1-16",
+  "level": "C1",
+  "title": "Humanities: identity",
+  "canDo": "Discuss belonging and change.",
+  "words": [
+   {
+    "id": "l-c1-16-1",
+    "text": "bản sắc",
+    "en": "identity, character"
+   },
+   {
+    "id": "l-c1-16-2",
+    "text": "giá trị",
+    "en": "value"
+   },
+   {
+    "id": "l-c1-16-3",
+    "text": "tiếp biến",
+    "en": "to absorb and transform"
+   },
+   {
+    "id": "l-c1-16-4",
+    "text": "toàn cầu hóa",
+    "en": "globalisation"
+   },
+   {
+    "id": "l-c1-16-5",
+    "text": "mai một",
+    "en": "to fade away"
+   },
+   {
+    "id": "l-c1-16-6",
+    "text": "cội nguồn",
+    "en": "roots"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Both sides",
+    "body": "“Tiếp biến” frames foreign influence as something a culture reshapes."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“mai một” describes a tradition that is…",
+    "options": [
+     "fading",
+     "booming",
+     "brand new"
+    ],
+    "why": "Wearing away."
+   },
+   {
+    "prompt": "“bản sắc” is…",
+    "options": [
+     "identity",
+     "bank",
+     "drawing"
+    ],
+    "why": "Character."
+   },
+   {
+    "prompt": "“cội nguồn” means…",
+    "options": [
+     "roots, origins",
+     "water tap",
+     "market"
+    ],
+    "why": "Source."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-16-b1",
+    "en": "Globalisation is both a chance and a challenge",
+    "parts": [
+     "toàn cầu hóa",
+     "vừa là cơ hội",
+     "vừa là",
+     "thách thức"
+    ],
+    "why": "Vừa … vừa."
+   },
+   {
+    "id": "l-c1-16-b2",
+    "en": "We should not lose our identity",
+    "parts": [
+     "chúng ta",
+     "không nên",
+     "đánh mất",
+     "bản sắc"
+    ],
+    "why": "Đánh mất: lose."
+   }
+  ],
+  "hook": {
+   "title": "What makes a culture",
+   "body": "Abstract talk needs nominals like bản sắc and giá trị."
+  },
+  "recap": "Bản sắc, cội nguồn."
+ },
+ {
+  "id": "c1-17",
+  "level": "C1",
+  "title": "Speeches of thanks and farewell",
+  "canDo": "Speak warmly at a farewell.",
+  "words": [
+   {
+    "id": "l-c1-17-1",
+    "text": "tri ân",
+    "en": "to show gratitude"
+   },
+   {
+    "id": "l-c1-17-2",
+    "text": "chia tay",
+    "en": "to part"
+   },
+   {
+    "id": "l-c1-17-3",
+    "text": "kỷ niệm khó phai",
+    "en": "unfading memories"
+   },
+   {
+    "id": "l-c1-17-4",
+    "text": "dìu dắt",
+    "en": "to mentor"
+   },
+   {
+    "id": "l-c1-17-5",
+    "text": "chúc anh chị em",
+    "en": "I wish you all"
+   },
+   {
+    "id": "l-c1-17-6",
+    "text": "thành công rực rỡ",
+    "en": "brilliant success"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Shape",
+    "body": "Memory, thanks, wish: three short movements."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“dìu dắt” is…",
+    "options": [
+     "mentor, guide",
+     "leave behind",
+     "compete"
+    ],
+    "why": "Lead by the hand."
+   },
+   {
+    "prompt": "“tri ân” means…",
+    "options": [
+     "express gratitude",
+     "analyse",
+     "apply"
+    ],
+    "why": "Gratitude."
+   },
+   {
+    "prompt": "“chia tay” is…",
+    "options": [
+     "say goodbye",
+     "share food",
+     "shake dust"
+    ],
+    "why": "Part."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-17-b1",
+    "en": "I'm grateful for your guidance",
+    "parts": [
+     "em",
+     "biết ơn",
+     "sự dìu dắt",
+     "của anh"
+    ],
+    "why": "Sự + verb."
+   },
+   {
+    "id": "l-c1-17-b2",
+    "en": "I wish you brilliant success",
+    "parts": [
+     "chúc anh",
+     "gặt hái",
+     "thành công",
+     "rực rỡ"
+    ],
+    "why": "Gặt hái: reap."
+   }
+  ],
+  "hook": {
+   "title": "Heart and form",
+   "body": "Recall a memory, thank, wish."
+  },
+  "recap": "Tri ân, dìu dắt."
+ },
+ {
+  "id": "c1-18",
+  "level": "C1",
+  "title": "Analysing a short text",
+  "canDo": "State theme, technique and effect.",
+  "words": [
+   {
+    "id": "l-c1-18-1",
+    "text": "chủ đề",
+    "en": "theme"
+   },
+   {
+    "id": "l-c1-18-2",
+    "text": "giọng điệu",
+    "en": "tone of voice (of a text)"
+   },
+   {
+    "id": "l-c1-18-3",
+    "text": "biện pháp tu từ",
+    "en": "rhetorical device"
+   },
+   {
+    "id": "l-c1-18-4",
+    "text": "nhân hóa",
+    "en": "personification"
+   },
+   {
+    "id": "l-c1-18-5",
+    "text": "so sánh",
+    "en": "comparison, simile"
+   },
+   {
+    "id": "l-c1-18-6",
+    "text": "gợi",
+    "en": "to evoke"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Formula",
+    "body": "“Tác giả dùng … để gợi …” states device and effect."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“nhân hóa” is…",
+    "options": [
+     "personification",
+     "simile",
+     "rhyme"
+    ],
+    "why": "Giving things human traits."
+   },
+   {
+    "prompt": "“giọng điệu” of a text is its…",
+    "options": [
+     "tone",
+     "length",
+     "price"
+    ],
+    "why": "Voice."
+   },
+   {
+    "prompt": "“gợi” means…",
+    "options": [
+     "evoke",
+     "delete",
+     "count"
+    ],
+    "why": "Call up."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-18-b1",
+    "en": "The author uses comparison to evoke longing",
+    "parts": [
+     "tác giả",
+     "dùng so sánh",
+     "để gợi",
+     "nỗi nhớ"
+    ],
+    "why": "Để gợi."
+   },
+   {
+    "id": "l-c1-18-b2",
+    "en": "The tone is gentle but sad",
+    "parts": [
+     "giọng điệu",
+     "nhẹ nhàng",
+     "mà",
+     "buồn"
+    ],
+    "why": "Mà: yet."
+   }
+  ],
+  "hook": {
+   "title": "Three moves",
+   "body": "What it says, how it says it, what it does to the reader."
+  },
+  "recap": "Chủ đề, giọng điệu, gợi."
+ },
+ {
+  "id": "c1-19",
+  "level": "C1",
+  "title": "Negotiation under pressure",
+  "canDo": "Keep composure while holding a position.",
+  "words": [
+   {
+    "id": "l-c1-19-1",
+    "text": "giới hạn",
+    "en": "limit"
+   },
+   {
+    "id": "l-c1-19-2",
+    "text": "lập trường",
+    "en": "position"
+   },
+   {
+    "id": "l-c1-19-3",
+    "text": "thiện chí",
+    "en": "goodwill"
+   },
+   {
+    "id": "l-c1-19-4",
+    "text": "bế tắc",
+    "en": "deadlock"
+   },
+   {
+    "id": "l-c1-19-5",
+    "text": "tháo gỡ",
+    "en": "to untangle, resolve"
+   },
+   {
+    "id": "l-c1-19-6",
+    "text": "cam kết",
+    "en": "commitment"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Goodwill",
+    "body": "“Với thiện chí hợp tác” opens a concession gracefully."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“bế tắc” is…",
+    "options": [
+     "deadlock",
+     "success",
+     "holiday"
+    ],
+    "why": "Stuck."
+   },
+   {
+    "prompt": "“thiện chí” means…",
+    "options": [
+     "goodwill",
+     "free goods",
+     "strength"
+    ],
+    "why": "Good intent."
+   },
+   {
+    "prompt": "“tháo gỡ” is…",
+    "options": [
+     "resolve difficulties",
+     "take photos",
+     "pay taxes"
+    ],
+    "why": "Untangle."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-19-b1",
+    "en": "We are at a deadlock",
+    "parts": [
+     "hai bên",
+     "đang",
+     "bế",
+     "tắc"
+    ],
+    "why": "Đang."
+   },
+   {
+    "id": "l-c1-19-b2",
+    "en": "We commit to delivering on time",
+    "parts": [
+     "chúng tôi",
+     "cam kết",
+     "giao",
+     "đúng hạn"
+    ],
+    "why": "Cam kết."
+   }
+  ],
+  "hook": {
+   "title": "Calm firmness",
+   "body": "Acknowledge pressure, restate limits, offer a path."
+  },
+  "recap": "Thiện chí, tháo gỡ."
+ },
+ {
+  "id": "c1-20",
+  "level": "C1",
+  "title": "Regional vocabulary in depth",
+  "canDo": "Handle words that change meaning across regions.",
+  "words": [
+   {
+    "id": "l-c1-20-1",
+    "text": "ốm",
+    "en": "ill (North), thin (South)"
+   },
+   {
+    "id": "l-c1-20-2",
+    "text": "mắm",
+    "en": "fermented fish sauce or paste"
+   },
+   {
+    "id": "l-c1-20-3",
+    "text": "chén",
+    "en": "cup (North), bowl (South)"
+   },
+   {
+    "id": "l-c1-20-4",
+    "text": "té",
+    "en": "to fall (South)"
+   },
+   {
+    "id": "l-c1-20-5",
+    "text": "hòm",
+    "en": "chest (North), coffin (South)"
+   },
+   {
+    "id": "l-c1-20-6",
+    "text": "mần",
+    "en": "to do (Central and South)"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Check context",
+    "body": "“Anh ấy ốm” may mean ill in Hanoi and skinny in Saigon."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "A southerner saying “Chị ốm quá” probably means…",
+    "options": [
+     "you're so thin",
+     "you're very ill",
+     "you're late"
+    ],
+    "why": "Ốm = gầy."
+   },
+   {
+    "prompt": "“hòm” in the South usually means…",
+    "options": [
+     "coffin",
+     "mailbox",
+     "suitcase"
+    ],
+    "why": "Take care."
+   },
+   {
+    "prompt": "“mần chi” means…",
+    "options": [
+     "doing what",
+     "eating what",
+     "where to"
+    ],
+    "why": "Mần = làm."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-20-b1",
+    "en": "I slipped and fell",
+    "parts": [
+     "tui",
+     "bị",
+     "trượt",
+     "té"
+    ],
+    "why": "Té: fall."
+   },
+   {
+    "id": "l-c1-20-b2",
+    "en": "She looks thinner lately",
+    "parts": [
+     "dạo này",
+     "chị ấy",
+     "trông",
+     "ốm hơn"
+    ],
+    "why": "Southern sense."
+   }
+  ],
+  "hook": {
+   "title": "False friends at home",
+   "body": "The same word can mean different things North and South."
+  },
+  "recap": "You've finished C1. Xuất sắc!"
+ },
+ {
+  "id": "c1-21",
+  "level": "C1",
+  "title": "Media literacy",
+  "canDo": "Separate fact, opinion and advertising.",
+  "words": [
+   {
+    "id": "l-c1-21-1",
+    "text": "quảng cáo",
+    "en": "advertisement"
+   },
+   {
+    "id": "l-c1-21-2",
+    "text": "tin giả",
+    "en": "fake news"
+   },
+   {
+    "id": "l-c1-21-3",
+    "text": "nguồn tin",
+    "en": "source of information"
+   },
+   {
+    "id": "l-c1-21-4",
+    "text": "giật gân",
+    "en": "sensational"
+   },
+   {
+    "id": "l-c1-21-5",
+    "text": "xác thực",
+    "en": "to authenticate"
+   },
+   {
+    "id": "l-c1-21-6",
+    "text": "định hướng",
+    "en": "to steer (opinion)"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Ask who says",
+    "body": "“Nguồn tin từ đâu?” is the first question."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“giật gân” describes a headline that is…",
+    "options": [
+     "sensational",
+     "accurate",
+     "short only"
+    ],
+    "why": "Startling."
+   },
+   {
+    "prompt": "“xác thực” means…",
+    "options": [
+     "verify as real",
+     "advertise",
+     "delete"
+    ],
+    "why": "Authenticate."
+   },
+   {
+    "prompt": "“tin giả” is…",
+    "options": [
+     "fake news",
+     "good news",
+     "old news"
+    ],
+    "why": "False."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-21-b1",
+    "en": "Check the source before sharing",
+    "parts": [
+     "hãy",
+     "kiểm tra",
+     "nguồn tin",
+     "trước khi chia sẻ"
+    ],
+    "why": "Trước khi: before."
+   },
+   {
+    "id": "l-c1-21-b2",
+    "en": "That headline is too sensational",
+    "parts": [
+     "tiêu đề đó",
+     "quá",
+     "giật",
+     "gân"
+    ],
+    "why": "Giật gân."
+   }
+  ],
+  "hook": {
+   "title": "Read with care",
+   "body": "Sponsored articles often look like news."
+  },
+  "recap": "Nguồn tin, xác thực."
+ },
+ {
+  "id": "c1-22",
+  "level": "C1",
+  "title": "Philosophy of everyday life",
+  "canDo": "Discuss fate, effort and contentment.",
+  "words": [
+   {
+    "id": "l-c1-22-1",
+    "text": "duyên",
+    "en": "destined affinity"
+   },
+   {
+    "id": "l-c1-22-2",
+    "text": "nghiệp",
+    "en": "karma"
+   },
+   {
+    "id": "l-c1-22-3",
+    "text": "an phận",
+    "en": "content with one's lot"
+   },
+   {
+    "id": "l-c1-22-4",
+    "text": "phấn đấu",
+    "en": "to strive"
+   },
+   {
+    "id": "l-c1-22-5",
+    "text": "buông bỏ",
+    "en": "to let go"
+   },
+   {
+    "id": "l-c1-22-6",
+    "text": "tri túc",
+    "en": "being content with enough"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Duyên nợ",
+    "body": "“Có duyên” can mean fated, or simply charming."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“duyên” refers to…",
+    "options": [
+     "a destined connection",
+     "a debt of money",
+     "a type of boat"
+    ],
+    "why": "Affinity."
+   },
+   {
+    "prompt": "“phấn đấu” is…",
+    "options": [
+     "strive",
+     "surrender",
+     "sleep"
+    ],
+    "why": "Work hard toward."
+   },
+   {
+    "prompt": "“buông bỏ” means…",
+    "options": [
+     "let go",
+     "hold tight",
+     "buy"
+    ],
+    "why": "Release."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-22-b1",
+    "en": "Perhaps we were fated to meet",
+    "parts": [
+     "có lẽ",
+     "chúng ta",
+     "có duyên",
+     "gặp nhau"
+    ],
+    "why": "Duyên."
+   },
+   {
+    "id": "l-c1-22-b2",
+    "en": "She is striving for her goal",
+    "parts": [
+     "chị ấy",
+     "đang",
+     "phấn đấu",
+     "vì mục tiêu"
+    ],
+    "why": "Vì: for."
+   }
+  ],
+  "hook": {
+   "title": "Duyên and nợ",
+   "body": "Vietnamese often explain meetings as duyên, a destined link."
+  },
+  "recap": "Duyên, nghiệp, buông bỏ."
+ },
+ {
+  "id": "c1-23",
+  "level": "C1",
+  "title": "Administrative language",
+  "canDo": "Understand notices from offices.",
+  "words": [
+   {
+    "id": "l-c1-23-1",
+    "text": "theo quy định",
+    "en": "in accordance with regulations"
+   },
+   {
+    "id": "l-c1-23-2",
+    "text": "yêu cầu",
+    "en": "to require"
+   },
+   {
+    "id": "l-c1-23-3",
+    "text": "hoàn tất",
+    "en": "to finalise"
+   },
+   {
+    "id": "l-c1-23-4",
+    "text": "thời gian tiếp nhận",
+    "en": "hours for receiving files"
+   },
+   {
+    "id": "l-c1-23-5",
+    "text": "hồ sơ hợp lệ",
+    "en": "a valid application"
+   },
+   {
+    "id": "l-c1-23-6",
+    "text": "chịu trách nhiệm",
+    "en": "to bear responsibility"
+   }
+  ],
+  "notes": [
+   {
+    "title": "No subject",
+    "body": "“Yêu cầu xuất trình giấy tờ” drops who requires whom."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“hợp lệ” means…",
+    "options": [
+     "valid",
+     "late",
+     "secret"
+    ],
+    "why": "In order."
+   },
+   {
+    "prompt": "“xuất trình” is to…",
+    "options": [
+     "present for inspection",
+     "print",
+     "hide"
+    ],
+    "why": "Show."
+   },
+   {
+    "prompt": "“chịu trách nhiệm” is…",
+    "options": [
+     "be responsible",
+     "be excused",
+     "be promoted"
+    ],
+    "why": "Answer for."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-23-b1",
+    "en": "Please complete the file as required",
+    "parts": [
+     "đề nghị",
+     "hoàn tất",
+     "hồ sơ",
+     "theo quy định"
+    ],
+    "why": "Đề nghị: please."
+   },
+   {
+    "id": "l-c1-23-b2",
+    "en": "The applicant is responsible for the information",
+    "parts": [
+     "người nộp đơn",
+     "chịu trách nhiệm",
+     "về",
+     "thông tin"
+    ],
+    "why": "Về: for."
+   }
+  ],
+  "hook": {
+   "title": "Dense prose",
+   "body": "Official notices pack verbs and nouns with few pronouns."
+  },
+  "recap": "Theo quy định, hợp lệ."
+ },
+ {
+  "id": "c1-24",
+  "level": "C1",
+  "title": "Arts criticism",
+  "canDo": "Praise and critique a work with nuance.",
+  "words": [
+   {
+    "id": "l-c1-24-1",
+    "text": "tinh tế",
+    "en": "refined, subtle"
+   },
+   {
+    "id": "l-c1-24-2",
+    "text": "sáo mòn",
+    "en": "clichéd"
+   },
+   {
+    "id": "l-c1-24-3",
+    "text": "phá cách",
+    "en": "unconventional"
+   },
+   {
+    "id": "l-c1-24-4",
+    "text": "chiều sâu",
+    "en": "depth"
+   },
+   {
+    "id": "l-c1-24-5",
+    "text": "ám ảnh",
+    "en": "haunting"
+   },
+   {
+    "id": "l-c1-24-6",
+    "text": "trau chuốt",
+    "en": "polished"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Ám ảnh",
+    "body": "In reviews, haunting can be praise."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“sáo mòn” criticises something as…",
+    "options": [
+     "clichéd",
+     "too new",
+     "too short"
+    ],
+    "why": "Worn-out."
+   },
+   {
+    "prompt": "“tinh tế” is…",
+    "options": [
+     "subtle, refined",
+     "rough",
+     "cheap"
+    ],
+    "why": "Delicate."
+   },
+   {
+    "prompt": "“phá cách” means…",
+    "options": [
+     "breaking convention",
+     "following rules",
+     "breaking glass"
+    ],
+    "why": "Unconventional."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-24-b1",
+    "en": "The film has real depth",
+    "parts": [
+     "bộ phim",
+     "thực sự",
+     "có",
+     "chiều sâu"
+    ],
+    "why": "Thực sự."
+   },
+   {
+    "id": "l-c1-24-b2",
+    "en": "The writing is polished but clichéd",
+    "parts": [
+     "câu chữ",
+     "trau chuốt",
+     "nhưng",
+     "sáo mòn"
+    ],
+    "why": "Nhưng."
+   }
+  ],
+  "hook": {
+   "title": "Beyond hay or dở",
+   "body": "Critics name mood, craft and originality."
+  },
+  "recap": "Tinh tế, chiều sâu."
+ },
+ {
+  "id": "c1-25",
+  "level": "C1",
+  "title": "Workplace diplomacy",
+  "canDo": "Deliver bad news kindly.",
+  "words": [
+   {
+    "id": "l-c1-25-1",
+    "text": "ghi nhận",
+    "en": "to acknowledge"
+   },
+   {
+    "id": "l-c1-25-2",
+    "text": "đáng tiếc",
+    "en": "regrettably"
+   },
+   {
+    "id": "l-c1-25-3",
+    "text": "chưa đạt",
+    "en": "not yet up to standard"
+   },
+   {
+    "id": "l-c1-25-4",
+    "text": "lộ trình",
+    "en": "roadmap"
+   },
+   {
+    "id": "l-c1-25-5",
+    "text": "đồng hành",
+    "en": "to accompany, support"
+   },
+   {
+    "id": "l-c1-25-6",
+    "text": "cải thiện",
+    "en": "to improve"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Chưa",
+    "body": "Saying chưa đạt rather than không đạt leaves the door open."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“chưa đạt” implies…",
+    "options": [
+     "not yet, but possible",
+     "never possible",
+     "already passed"
+    ],
+    "why": "Hope remains."
+   },
+   {
+    "prompt": "“đồng hành” means…",
+    "options": [
+     "support someone along the way",
+     "travel alone",
+     "fire someone"
+    ],
+    "why": "Walk with."
+   },
+   {
+    "prompt": "“ghi nhận” is…",
+    "options": [
+     "acknowledge",
+     "write off",
+     "forbid"
+    ],
+    "why": "Recognise."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-25-b1",
+    "en": "We acknowledge your effort",
+    "parts": [
+     "chúng tôi",
+     "ghi nhận",
+     "nỗ lực",
+     "của bạn"
+    ],
+    "why": "Nỗ lực: effort."
+   },
+   {
+    "id": "l-c1-25-b2",
+    "en": "Regrettably the result is not yet there",
+    "parts": [
+     "đáng tiếc là",
+     "kết quả",
+     "chưa",
+     "đạt"
+    ],
+    "why": "Chưa đạt."
+   }
+  ],
+  "hook": {
+   "title": "Sandwiching",
+   "body": "Recognise effort, state the issue, offer support."
+  },
+  "recap": "Ghi nhận, đồng hành."
+ },
+ {
+  "id": "c1-26",
+  "level": "C1",
+  "title": "Satire and humour",
+  "canDo": "Catch jokes aimed at society.",
+  "words": [
+   {
+    "id": "l-c1-26-1",
+    "text": "trào phúng",
+    "en": "satirical"
+   },
+   {
+    "id": "l-c1-26-2",
+    "text": "châm biếm",
+    "en": "to satirise"
+   },
+   {
+    "id": "l-c1-26-3",
+    "text": "dí dỏm",
+    "en": "witty"
+   },
+   {
+    "id": "l-c1-26-4",
+    "text": "quan lại",
+    "en": "officials (historical)"
+   },
+   {
+    "id": "l-c1-26-5",
+    "text": "ứng đối",
+    "en": "quick-witted reply"
+   },
+   {
+    "id": "l-c1-26-6",
+    "text": "thâm thúy",
+    "en": "profound and pointed"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Thâm thúy",
+    "body": "A joke that stings on second thought is thâm thúy."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Trạng Quỳnh stories are known for…",
+    "options": [
+     "wit against the powerful",
+     "ghosts",
+     "recipes"
+    ],
+    "why": "Satire."
+   },
+   {
+    "prompt": "“châm biếm” is…",
+    "options": [
+     "satirise",
+     "compliment",
+     "sew"
+    ],
+    "why": "Mock pointedly."
+   },
+   {
+    "prompt": "“dí dỏm” means…",
+    "options": [
+     "witty",
+     "dull",
+     "angry"
+    ],
+    "why": "Clever and light."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-26-b1",
+    "en": "The story satirises greedy officials",
+    "parts": [
+     "truyện",
+     "châm biếm",
+     "quan lại",
+     "tham lam"
+    ],
+    "why": "Tham lam: greedy."
+   },
+   {
+    "id": "l-c1-26-b2",
+    "en": "His reply was witty and pointed",
+    "parts": [
+     "câu đáp",
+     "của ông",
+     "dí dỏm mà",
+     "thâm thúy"
+    ],
+    "why": "Mà joins."
+   }
+  ],
+  "hook": {
+   "title": "Trạng tales",
+   "body": "Folk heroes such as Trạng Quỳnh mock the powerful with wit."
+  },
+  "recap": "Trào phúng, thâm thúy."
+ },
+ {
+  "id": "c1-27",
+  "level": "C1",
+  "title": "Migration and belonging",
+  "canDo": "Discuss living far from home.",
+  "words": [
+   {
+    "id": "l-c1-27-1",
+    "text": "kiều bào",
+    "en": "overseas compatriots"
+   },
+   {
+    "id": "l-c1-27-2",
+    "text": "xa xứ",
+    "en": "far from home"
+   },
+   {
+    "id": "l-c1-27-3",
+    "text": "quê cha đất tổ",
+    "en": "ancestral homeland"
+   },
+   {
+    "id": "l-c1-27-4",
+    "text": "hội nhập",
+    "en": "integration"
+   },
+   {
+    "id": "l-c1-27-5",
+    "text": "giữ tiếng",
+    "en": "to keep the language"
+   },
+   {
+    "id": "l-c1-27-6",
+    "text": "nỗi nhớ nhà",
+    "en": "homesickness"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Sensitive",
+    "body": "Reasons for leaving differ; ask gently and listen."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“kiều bào” are…",
+    "options": [
+     "overseas Vietnamese",
+     "foreign tourists",
+     "border guards"
+    ],
+    "why": "Compatriots abroad."
+   },
+   {
+    "prompt": "“xa xứ” means…",
+    "options": [
+     "far from home",
+     "very expensive",
+     "in the suburbs"
+    ],
+    "why": "Away."
+   },
+   {
+    "prompt": "“quê cha đất tổ” is…",
+    "options": [
+     "ancestral homeland",
+     "father's office",
+     "rice field for sale"
+    ],
+    "why": "Roots."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-27-b1",
+    "en": "Many children abroad still speak Vietnamese",
+    "parts": [
+     "nhiều trẻ em xa xứ",
+     "vẫn",
+     "nói",
+     "tiếng Việt"
+    ],
+    "why": "Vẫn."
+   },
+   {
+    "id": "l-c1-27-b2",
+    "en": "Tet brings homesickness",
+    "parts": [
+     "Tết",
+     "gợi",
+     "nỗi",
+     "nhớ nhà"
+    ],
+    "why": "Gợi: evoke."
+   }
+  ],
+  "hook": {
+   "title": "Far from the homeland",
+   "body": "Overseas Vietnamese communities keep language and food alive."
+  },
+  "recap": "Xa xứ, giữ tiếng."
+ },
+ {
+  "id": "c1-28",
+  "level": "C1",
+  "title": "Ethics dilemmas",
+  "canDo": "Weigh competing duties.",
+  "words": [
+   {
+    "id": "l-c1-28-1",
+    "text": "lý lẽ",
+    "en": "reasoning"
+   },
+   {
+    "id": "l-c1-28-2",
+    "text": "tình nghĩa",
+    "en": "bonds of affection and duty"
+   },
+   {
+    "id": "l-c1-28-3",
+    "text": "công bằng",
+    "en": "fair"
+   },
+   {
+    "id": "l-c1-28-4",
+    "text": "thiên vị",
+    "en": "biased"
+   },
+   {
+    "id": "l-c1-28-5",
+    "text": "lương tâm",
+    "en": "conscience"
+   },
+   {
+    "id": "l-c1-28-6",
+    "text": "khó xử",
+    "en": "awkward, in a dilemma"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The phrase",
+    "body": "“Có lý có tình” praises a solution that is both just and humane."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“có lý có tình” describes something…",
+    "options": [
+     "both reasonable and humane",
+     "legal but cruel",
+     "purely emotional"
+    ],
+    "why": "Balance."
+   },
+   {
+    "prompt": "“thiên vị” is…",
+    "options": [
+     "biased",
+     "fair",
+     "heavenly"
+    ],
+    "why": "Favouring."
+   },
+   {
+    "prompt": "“khó xử” is feeling…",
+    "options": [
+     "caught in a dilemma",
+     "relieved",
+     "sleepy"
+    ],
+    "why": "Hard to handle."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-28-b1",
+    "en": "We need a fair and humane solution",
+    "parts": [
+     "cần",
+     "một cách giải quyết",
+     "có lý",
+     "có tình"
+    ],
+    "why": "The phrase."
+   },
+   {
+    "id": "l-c1-28-b2",
+    "en": "My conscience would not allow it",
+    "parts": [
+     "lương tâm tôi",
+     "không",
+     "cho",
+     "phép"
+    ],
+    "why": "Cho phép."
+   }
+  ],
+  "hook": {
+   "title": "Lý and tình",
+   "body": "Vietnamese talk of balancing reason (lý) with feeling (tình)."
+  },
+  "recap": "Lý, tình, công bằng."
+ },
+ {
+  "id": "c1-29",
+  "level": "C1",
+  "title": "Panel moderation",
+  "canDo": "Chair a discussion fairly.",
+  "words": [
+   {
+    "id": "l-c1-29-1",
+    "text": "điều phối",
+    "en": "to moderate"
+   },
+   {
+    "id": "l-c1-29-2",
+    "text": "xin mời",
+    "en": "please (inviting)"
+   },
+   {
+    "id": "l-c1-29-3",
+    "text": "tạm gác lại",
+    "en": "to set aside for now"
+   },
+   {
+    "id": "l-c1-29-4",
+    "text": "đúc kết",
+    "en": "to draw together"
+   },
+   {
+    "id": "l-c1-29-5",
+    "text": "diễn giả",
+    "en": "speaker"
+   },
+   {
+    "id": "l-c1-29-6",
+    "text": "khán giả",
+    "en": "audience"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Interrupting kindly",
+    "body": "“Xin phép cắt ngang một chút” softens an interruption."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“tạm gác lại” means…",
+    "options": [
+     "set aside for now",
+     "delete forever",
+     "emphasise"
+    ],
+    "why": "Park it."
+   },
+   {
+    "prompt": "“diễn giả” is a…",
+    "options": [
+     "speaker",
+     "viewer",
+     "cleaner"
+    ],
+    "why": "Presenter."
+   },
+   {
+    "prompt": "“đúc kết” is…",
+    "options": [
+     "draw conclusions together",
+     "cast metal only",
+     "leave"
+    ],
+    "why": "Distil."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-29-b1",
+    "en": "Let us set this question aside",
+    "parts": [
+     "chúng ta",
+     "tạm gác",
+     "vấn đề này",
+     "lại"
+    ],
+    "why": "Gác lại."
+   },
+   {
+    "id": "l-c1-29-b2",
+    "en": "May I interrupt briefly?",
+    "parts": [
+     "xin phép",
+     "cắt ngang",
+     "một",
+     "chút"
+    ],
+    "why": "Xin phép."
+   }
+  ],
+  "hook": {
+   "title": "Hold the floor",
+   "body": "Invite, limit, summarise."
+  },
+  "recap": "Điều phối, đúc kết."
+ },
+ {
+  "id": "c1-30",
+  "level": "C1",
+  "title": "C1 review: a seminar",
+  "canDo": "Argue, concede and conclude in a formal setting.",
+  "words": [
+   {
+    "id": "l-c1-30-1",
+    "text": "tham luận",
+    "en": "seminar paper"
+   },
+   {
+    "id": "l-c1-30-2",
+    "text": "phản biện",
+    "en": "critical response"
+   },
+   {
+    "id": "l-c1-30-3",
+    "text": "luận cứ",
+    "en": "supporting argument"
+   },
+   {
+    "id": "l-c1-30-4",
+    "text": "thấu đáo",
+    "en": "thorough"
+   },
+   {
+    "id": "l-c1-30-5",
+    "text": "rút ra",
+    "en": "to draw out (a conclusion)"
+   },
+   {
+    "id": "l-c1-30-6",
+    "text": "xin ghi nhận",
+    "en": "I gratefully note"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Accepting critique",
+    "body": "“Tôi xin ghi nhận và sẽ xem xét thấu đáo” is graceful."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“phản biện” is…",
+    "options": [
+     "critical response",
+     "applause",
+     "translation"
+    ],
+    "why": "Critique."
+   },
+   {
+    "prompt": "“thấu đáo” means…",
+    "options": [
+     "thorough",
+     "hasty",
+     "colourful"
+    ],
+    "why": "Complete."
+   },
+   {
+    "prompt": "A graceful reply to criticism…",
+    "options": [
+     "Tôi xin ghi nhận và sẽ xem xét thêm.",
+     "Anh chẳng hiểu gì.",
+     "Thôi khỏi nói."
+    ],
+    "why": "Accept and consider."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-c1-30-b1",
+    "en": "Thank you for your critique",
+    "parts": [
+     "xin cảm ơn",
+     "ý kiến",
+     "phản biện",
+     "của anh"
+    ],
+    "why": "Formal."
+   },
+   {
+    "id": "l-c1-30-b2",
+    "en": "From this we can draw a conclusion",
+    "parts": [
+     "từ đó",
+     "có thể",
+     "rút ra",
+     "kết luận"
+    ],
+    "why": "Rút ra."
+   }
+  ],
+  "hook": {
+   "title": "Everything together",
+   "body": "Use register, hedges, evidence and grace."
+  },
+  "recap": "Phản biện, thấu đáo."
+ }
+]

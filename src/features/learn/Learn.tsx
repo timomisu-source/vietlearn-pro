@@ -18,7 +18,7 @@ export function Learn() {
     <>
       <title>Learn · VietLearn Pro</title>
       <PageHeader title="Your path, north to south">
-        Seven levels, each named for a stop on the way from Hà Nội to Cà Mau. A0 and A1 are ready now; the other levels are being written one at a time.
+        Seven levels, each named for a stop on the way from Hà Nội to Cà Mau. Every level has thirty lessons, with a test after every five.
       </PageHeader>
       <p className="mb-8 flex flex-wrap gap-3">
         {next && <ButtonLink to={`/learn/${next.id}`}>{done.size === 0 ? 'Start lesson 1' : `Continue: ${next.title}`}</ButtonLink>}

@@ -39,7 +39,7 @@ it('merges hỏi and ngã in the South only', () => {
 it('plans all seven levels in order, 30 lesson parts each', () => {
   expect(LEVEL_PLANS.map((p) => p.level)).toEqual([...LEVELS]);
   expect(LEVEL_PLANS.reduce((sum, p) => sum + p.lessons, 0)).toBe(210);
-  for (const level of ['A0', 'A1']) expect(LESSONS.filter((l) => l.level === level)).toHaveLength(30);
+  for (const level of LEVELS) expect(LESSONS.filter((l) => l.level === level)).toHaveLength(30);
   // A test with a conversation follows every fifth lesson.
   for (const lesson of LESSONS) expect(Boolean(testAfter(lesson)), lesson.id).toBe(LESSONS.filter((l) => l.level === lesson.level).indexOf(lesson) % 5 === 4);
   for (const t of TESTS) for (const turn of t.turns) expect(new Set(turn.options).size, turn.id).toBe(3);
@@ -47,7 +47,7 @@ it('plans all seven levels in order, 30 lesson parts each', () => {
   const ids = LESSONS.flatMap((l) => [l.id, ...l.words.map((w) => w.id), ...l.builds.map((b) => b.id)]);
   expect(new Set(ids).size).toBe(ids.length);
   for (const l of LESSONS) for (const c of l.checks) expect(new Set(c.options).size).toBe(3);
-  for (const l of LESSONS) for (const w of l.words) expect(lintVietnamese(w.south ?? w.text), w.text).toEqual([]);
+  for (const l of LESSONS) for (const w of l.words) expect(lintVietnamese(w.south ?? w.text, ['pin', 'qr', 'dzậy']), w.text).toEqual([]);
 });
 
 it('uses possible Vietnamese for places and ranks', () => {

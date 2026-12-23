@@ -2862,5 +2862,3722 @@
   "kept": false,
   "text": "phở bò",
   "heard": "Bởi bò!"
+ },
+ "south/f/l-a0-30-5": {
+  "score": 0.43,
+  "kept": false,
+  "text": "trà đá",
+  "heard": "Chào đen!"
+ },
+ "south/f/l-a0-30-6": {
+  "score": 0.95,
+  "kept": true,
+  "text": "chúc một ngày tốt lành",
+  "heard": "Chúc một ngày tốt lạnh!",
+  "ms": 1082
+ },
+ "south/f/l-a0-30-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "một phở bò và một trà đá",
+  "heard": "Một phở bò và một trò đá.",
+  "ms": 1369
+ },
+ "south/f/l-a0-30-b2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "tôi đi bộ ra chợ",
+  "heard": "Tôi đi bộ xa chờ.",
+  "ms": 1073
+ },
+ "south/f/v-biet": {
+  "score": 0.33,
+  "kept": false,
+  "text": "biết",
+  "heard": "Đi!"
+ },
+ "south/f/v-to": {
+  "score": 0.5,
+  "kept": false,
+  "text": "bự",
+  "heard": "BỐ!"
+ },
+ "south/f/v-nho": {
+  "score": 0.67,
+  "kept": false,
+  "text": "nhỏ",
+  "heard": "Nha!"
+ },
+ "south/f/v-nong": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nóng",
+  "heard": "Nóng.",
+  "ms": 441
+ },
+ "south/f/v-lanh": {
+  "score": 0.57,
+  "kept": false,
+  "text": "lạnh",
+  "heard": "Lên!"
+ },
+ "south/f/v-ngon": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ngon",
+  "heard": "Ngon!",
+  "ms": 430
+ },
+ "south/f/v-dep": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đẹp",
+  "heard": "Đẹp!",
+  "ms": 352
+ },
+ "south/f/v-moi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "mới",
+  "heard": "Mới!",
+  "ms": 476
+ },
+ "south/f/v-cu": {
+  "score": 0.67,
+  "kept": false,
+  "text": "cũ",
+  "heard": "Cũng"
+ },
+ "south/f/v-nhanh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nhanh",
+  "heard": "Nhanh!",
+  "ms": 436
+ },
+ "south/f/v-cham": {
+  "score": 0.75,
+  "kept": false,
+  "text": "chậm",
+  "heard": "Chấm!"
+ },
+ "south/f/v-vui": {
+  "score": 0.8,
+  "kept": true,
+  "text": "vui",
+  "heard": "Ui!",
+  "ms": 405
+ },
+ "south/f/v-buon": {
+  "score": 0.57,
+  "kept": false,
+  "text": "buồn",
+  "heard": "Bôn!"
+ },
+ "south/f/v-met": {
+  "score": 1.0,
+  "kept": true,
+  "text": "mệt",
+  "heard": "Mệt!",
+  "ms": 406
+ },
+ "south/f/v-doi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đói",
+  "heard": "Đói!",
+  "ms": 448
+ },
+ "south/f/v-khat": {
+  "score": 0.33,
+  "kept": false,
+  "text": "khát",
+  "heard": "Hả?"
+ },
+ "south/f/v-cay": {
+  "score": 0.67,
+  "kept": false,
+  "text": "cay",
+  "heard": "Cây!"
+ },
+ "south/f/v-troi": {
+  "score": 0.29,
+  "kept": false,
+  "text": "trời",
+  "heard": "Tạy"
+ },
+ "south/f/v-mua-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "mưa",
+  "heard": "mưa",
+  "ms": 478
+ },
+ "south/f/v-nang": {
+  "score": 0.75,
+  "kept": false,
+  "text": "nắng",
+  "heard": "Nẵng"
+ },
+ "south/f/v-gio": {
+  "score": 0.0,
+  "kept": false,
+  "text": "gió",
+  "heard": "Dạ."
+ },
+ "south/f/v-song": {
+  "score": 0.5,
+  "kept": false,
+  "text": "sông",
+  "heard": "Xong."
+ },
+ "south/f/v-bien": {
+  "score": 0.5,
+  "kept": false,
+  "text": "biển",
+  "heard": "Bình"
+ },
+ "south/f/v-nui": {
+  "score": 0.67,
+  "kept": false,
+  "text": "núi",
+  "heard": "Núy?"
+ },
+ "south/f/v-cay-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cây",
+  "heard": "Cây!",
+  "ms": 691
+ },
+ "south/f/v-hoa": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bông",
+  "heard": "Bông!",
+  "ms": 347
+ },
+ "south/f/v-con-cho": {
+  "score": 1.0,
+  "kept": true,
+  "text": "con chó",
+  "heard": "Con chó!",
+  "ms": 626
+ },
+ "south/f/v-con-meo": {
+  "score": 0.71,
+  "kept": false,
+  "text": "con mèo",
+  "heard": "Con mêu."
+ },
+ "south/f/v-con-trau": {
+  "score": 0.5,
+  "kept": false,
+  "text": "con trâu",
+  "heard": "Con chào!"
+ },
+ "south/f/v-con-chim": {
+  "score": 0.71,
+  "kept": false,
+  "text": "con chim",
+  "heard": "Công chìm!"
+ },
+ "south/f/v-mat-trang": {
+  "score": 0.78,
+  "kept": false,
+  "text": "mặt trăng",
+  "heard": "Mặt chăng!"
+ },
+ "south/f/v-lua": {
+  "score": 0.67,
+  "kept": false,
+  "text": "lúa",
+  "heard": "Lùa."
+ },
+ "south/f/v-lang": {
+  "score": 0.75,
+  "kept": false,
+  "text": "làng",
+  "heard": "Lêng"
+ },
+ "south/f/s-01": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi tên là Lan",
+  "heard": "Tôi tên là Lan",
+  "ms": 798
+ },
+ "south/f/s-02": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi là người Mỹ",
+  "heard": "Tôi là người Mỹ.",
+  "ms": 841
+ },
+ "south/f/s-03": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đây là mẹ tôi",
+  "heard": "Đây là mẹ tôi.",
+  "ms": 1064
+ },
+ "south/f/s-04": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi thích cà phê",
+  "heard": "Tôi thích cà phê",
+  "ms": 870
+ },
+ "south/f/s-05": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cảm ơn chị rất nhiều",
+  "heard": "Cảm ơn chị rất nhiều.",
+  "ms": 1145
+ },
+ "south/f/s-06": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh khỏe không",
+  "heard": "Anh khỏe không?",
+  "ms": 815
+ },
+ "south/f/s-07": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi không hiểu",
+  "heard": "Tôi không hiểu.",
+  "ms": 746
+ },
+ "south/f/s-08": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cái này là cái gì",
+  "heard": "Cái này là cái gì?",
+  "ms": 1056
+ },
+ "south/f/s-09": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Cho tôi một bát phở bò",
+  "heard": "Chào tôi 1 bát phở bò!",
+  "ms": 1288
+ },
+ "south/f/s-10": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cái áo này bao nhiêu tiền",
+  "heard": "Cái áo này bao nhiêu tiền?",
+  "ms": 1101
+ },
+ "south/f/s-11": {
+  "score": 0.85,
+  "kept": true,
+  "text": "Nhà vệ sinh ở đâu",
+  "heard": "Nhà vị xin ở đâu?",
+  "ms": 973
+ },
+ "south/f/s-12": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Tôi muốn đi chợ",
+  "heard": "Tôi muốn đi chờ.",
+  "ms": 859
+ },
+ "south/f/s-13": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Hôm nay trời nóng quá",
+  "heard": "Hôm nay trời nóng quá!",
+  "ms": 1019
+ },
+ "south/f/s-14": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em đang học tiếng Việt",
+  "heard": "Em đang học tiếng Việt.",
+  "ms": 1172
+ },
+ "south/f/s-15": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Gia đình tôi có bốn người",
+  "heard": "gia đình tôi có bốn người.",
+  "ms": 1362
+ },
+ "south/f/s-16": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Món này ngon lắm",
+  "heard": "món này ngon lắm!",
+  "ms": 918
+ },
+ "south/f/s-17": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Bây giờ là bảy giờ",
+  "heard": "Bây giờ là bảy chờ.",
+  "ms": 981
+ },
+ "south/f/s-18": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chị nói chậm được không",
+  "heard": "Chị nói chậm được không?",
+  "ms": 1122
+ },
+ "south/f/s-19": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ngày mai chúng tôi sẽ đi Huế",
+  "heard": "Ngày mai chúng tôi sẽ đi Huế.",
+  "ms": 1469
+ },
+ "south/f/s-20": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi đã ăn cơm rồi",
+  "heard": "Tôi đã ăn cơm rồi.",
+  "ms": 1023
+ },
+ "south/f/s-21": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Trà đá rẻ hơn cà phê",
+  "heard": "Chà đá rẻ hơn cà phê.",
+  "ms": 1329
+ },
+ "south/f/s-22": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Vì trời mưa nên tôi ở nhà",
+  "heard": "Vì trời mưa nên tôi ở nhà.",
+  "ms": 1540
+ },
+ "south/f/s-23": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh ấy làm việc ở bệnh viện",
+  "heard": "Anh ấy làm việc ở bệnh viện.",
+  "ms": 1339
+ },
+ "south/f/s-24": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Tôi chưa bao giờ đến Đà Lạt",
+  "heard": "Tôi chưa bao giờ đến Đà Lạc.",
+  "ms": 1346
+ },
+ "south/f/s-25": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Theo tôi phở buổi sáng là ngon nhất",
+  "heard": "theo tôi phở mùi sáng là ngon nhất",
+  "ms": 1462
+ },
+ "south/f/s-26": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nếu có thời gian tôi sẽ học nấu ăn",
+  "heard": "nếu có thời gian tôi sẽ học nấu ăn.",
+  "ms": 1845
+ },
+ "south/f/s-27": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Càng học tôi càng thích",
+  "heard": "Càng hợp tôi, càng thích.",
+  "ms": 1071
+ },
+ "south/f/s-28": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Mặc dù bận chị ấy vẫn tập mỗi ngày",
+  "heard": "mà dù bận chi ấy vẫn tập mỗi ngày.",
+  "ms": 1913
+ },
+ "south/f/r-lan-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Xin chào",
+  "heard": "Xin chào!",
+  "ms": 610
+ },
+ "south/f/r-lan-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi là Lan",
+  "heard": "Tôi là Lan",
+  "ms": 574
+ },
+ "south/f/r-lan-3": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Tôi là sinh viên",
+  "heard": "To lã sinh viên.",
+  "ms": 938
+ },
+ "south/f/r-lan-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi ở Hà Nội",
+  "heard": "Tôi ở Hà Nội.",
+  "ms": 920
+ },
+ "south/f/r-lan-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi thích trà",
+  "heard": "Tôi thích trà!",
+  "ms": 715
+ },
+ "south/f/r-family-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Gia đình tôi có bốn người",
+  "heard": "gia đình tôi có bốn người\".",
+  "ms": 1385
+ },
+ "south/f/r-family-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Bố tôi là bác sĩ",
+  "heard": "Bố tôi là bác sĩ.",
+  "ms": 1096
+ },
+ "south/f/r-family-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Mẹ tôi là cô giáo",
+  "heard": "Mẹ tôi là cô giáo.",
+  "ms": 1203
+ },
+ "south/f/r-family-4": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Em gái tôi năm tuổi",
+  "heard": "Em gái tôi 5 tuổi.",
+  "ms": 1132
+ },
+ "south/f/r-family-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nhà tôi có một con mèo",
+  "heard": "Nhà tôi có một con mèo.",
+  "ms": 1293
+ },
+ "south/f/r-pho-1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Buổi sáng tôi thường ăn phở",
+  "heard": "Bùi sáng tôi khường ăn phở.",
+  "ms": 1432
+ },
+ "south/f/r-pho-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Quán ở gần nhà tôi",
+  "heard": "Quán ở gần nhà tôi.",
+  "ms": 1093
+ },
+ "south/f/r-pho-3": {
+  "score": 0.62,
+  "kept": false,
+  "text": "Một bát phở giá bốn mươi nghìn đồng",
+  "heard": "Bộ bắt phở giá 40.000 đồng."
+ },
+ "south/f/r-pho-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cô chủ rất vui",
+  "heard": "cô chủ rất vui.",
+  "ms": 973
+ },
+ "south/f/r-pho-5": {
+  "score": 0.81,
+  "kept": true,
+  "text": "Tôi uống thêm một cốc trà đá",
+  "heard": "tôi uống kênh 1 cốc trà đá",
+  "ms": 1499
+ },
+ "south/f/r-market-1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Chị Hoa đi chợ",
+  "heard": "Chỉ hoa đi chờ.",
+  "ms": 938
+ },
+ "south/f/r-market-2": {
+  "score": 0.73,
+  "kept": false,
+  "text": "Chị muốn mua xoài",
+  "heard": "Chị muốn mùa sầm."
+ },
+ "south/f/r-market-3": {
+  "score": 0.62,
+  "kept": false,
+  "text": "Người bán nói ba mươi nghìn một cân",
+  "heard": "Người bán nói 30.000 quốc cân."
+ },
+ "south/f/r-market-4": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Chị Hoa nói đắt quá",
+  "heard": "Chị Hoa nói đắc quá.",
+  "ms": 1043
+ },
+ "south/f/r-market-5": {
+  "score": 0.63,
+  "kept": false,
+  "text": "Cuối cùng chị trả hai mươi lăm nghìn",
+  "heard": "cuối cùng chị trả 25.000."
+ },
+ "south/f/r-weekend-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Hôm qua là chủ nhật",
+  "heard": "Hôm qua là chủ nhật.",
+  "ms": 1131
+ },
+ "south/f/r-weekend-2": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Tôi định đi công viên",
+  "heard": "Tôi đến đi công viên.",
+  "ms": 1033
+ },
+ "south/f/r-weekend-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nhưng trời mưa to cả ngày",
+  "heard": "nhưng trời mưa to cả ngày.",
+  "ms": 1302
+ },
+ "south/f/r-weekend-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Vì vậy tôi ở nhà và nấu canh chua",
+  "heard": "Vì vậy, tôi ở nhà và nấu canh chua.",
+  "ms": 1832
+ },
+ "south/f/r-weekend-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Buổi tối bạn tôi đến ăn cùng",
+  "heard": "Buổi tối bạn tôi đến ăn cùng.",
+  "ms": 1432
+ },
+ "south/f/l-a1-01-1": {
+  "score": 0.57,
+  "kept": false,
+  "text": "tuổi",
+  "heard": "Tuy!"
+ },
+ "south/f/l-a1-01-2": {
+  "score": 0.57,
+  "kept": false,
+  "text": "nghề",
+  "heard": "Nhi."
+ },
+ "south/f/l-a1-01-3": {
+  "score": 0.56,
+  "kept": false,
+  "text": "giáo viên",
+  "heard": "Giao phim!"
+ },
+ "south/f/l-a1-01-4": {
+  "score": 0.35,
+  "kept": false,
+  "text": "sinh viên",
+  "heard": "Xin tình."
+ },
+ "south/f/l-a1-01-5": {
+  "score": 0.06,
+  "kept": false,
+  "text": "kỹ sư",
+  "heard": "Hẹn gặp lại trong video này!"
+ },
+ "south/f/l-a1-01-6": {
+  "score": 0.67,
+  "kept": false,
+  "text": "làm",
+  "heard": "Lâm!"
+ },
+ "south/f/l-a1-01-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi là kỹ sư",
+  "heard": "Tôi là kỹ sư.",
+  "ms": 977
+ },
+ "south/f/l-a1-01-b2": {
+  "score": 0.64,
+  "kept": false,
+  "text": "tôi hai mươi tuổi",
+  "heard": "Tôi 20 tuổi."
+ },
+ "south/f/l-a1-02-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "anh trai",
+  "heard": "An chai"
+ },
+ "south/f/l-a1-02-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chị gái",
+  "heard": "Chị gái.",
+  "ms": 484
+ },
+ "south/f/l-a1-02-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "em trai",
+  "heard": "And I"
+ },
+ "south/f/l-a1-02-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "em gái",
+  "heard": "Em gái?",
+  "ms": 541
+ },
+ "south/f/l-a1-02-5": {
+  "score": 0.83,
+  "kept": true,
+  "text": "ông bà",
+  "heard": "Ông bẹ!",
+  "ms": 532
+ },
+ "south/f/l-a1-02-6": {
+  "score": 0.8,
+  "kept": true,
+  "text": "anh chị em",
+  "heard": "Anh chỉ êm.",
+  "ms": 704
+ },
+ "south/f/l-a1-02-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi có một chị gái",
+  "heard": "Tôi có một chị gái.",
+  "ms": 985
+ },
+ "south/f/l-a1-02-b2": {
+  "score": 0.98,
+  "kept": true,
+  "text": "ông bà tôi sống ở Huế",
+  "heard": "Ông bà tôi sống ở khuế.",
+  "ms": 1242
+ },
+ "south/f/l-a1-03-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "của",
+  "heard": "Qua."
+ },
+ "south/f/l-a1-03-2": {
+  "score": 0.62,
+  "kept": false,
+  "text": "của tôi",
+  "heard": "Cô Tội."
+ },
+ "south/f/l-a1-03-3": {
+  "score": 0.63,
+  "kept": false,
+  "text": "điện thoại",
+  "heard": "Biến hoài."
+ },
+ "south/f/l-a1-03-4": {
+  "score": 0.35,
+  "kept": false,
+  "text": "chìa khóa",
+  "heard": "Chị quán"
+ },
+ "south/f/l-a1-03-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ví",
+  "heard": "Vì..."
+ },
+ "south/f/l-a1-03-6": {
+  "score": 0.33,
+  "kept": false,
+  "text": "túi",
+  "heard": "Tuy?"
+ },
+ "south/f/l-a1-03-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đây là ví của tôi",
+  "heard": "Đây là ví của tôi.",
+  "ms": 1237
+ },
+ "south/f/l-a1-03-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "điện thoại của bạn ở đâu",
+  "heard": "Điện thoại của bạn ở đâu?",
+  "ms": 1285
+ },
+ "south/f/l-a1-04-1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "mấy giờ",
+  "heard": "Bây giờ!"
+ },
+ "south/f/l-a1-04-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "giờ",
+  "heard": "Giờ.",
+  "ms": 396
+ },
+ "south/f/l-a1-04-3": {
+  "score": 0.44,
+  "kept": false,
+  "text": "phút",
+  "heard": "Phóng"
+ },
+ "south/f/l-a1-04-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "rưỡi",
+  "heard": "Chào y!"
+ },
+ "south/f/l-a1-04-5": {
+  "score": 0.29,
+  "kept": false,
+  "text": "kém",
+  "heard": "Kênh!"
+ },
+ "south/f/l-a1-04-6": {
+  "score": 0.75,
+  "kept": false,
+  "text": "đúng giờ",
+  "heard": "Đúng rồi"
+ },
+ "south/f/l-a1-04-b1": {
+  "score": 0.87,
+  "kept": true,
+  "text": "bây giờ là chín giờ",
+  "heard": "Bây giờ là chính chờ.",
+  "ms": 1164
+ },
+ "south/f/l-a1-04-b2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "sáu giờ tối",
+  "heard": "6 giờ tuổi."
+ },
+ "south/f/l-a1-05-1": {
+  "score": 0.71,
+  "kept": false,
+  "text": "thứ Hai",
+  "heard": "Thứ hãy..."
+ },
+ "south/f/l-a1-05-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "thứ Ba",
+  "heard": "Tụi bà!"
+ },
+ "south/f/l-a1-05-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "thứ Tư",
+  "heard": "Tụi tụ!"
+ },
+ "south/f/l-a1-05-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "thứ Sáu",
+  "heard": "Giờ sáu"
+ },
+ "south/f/l-a1-05-5": {
+  "score": 0.62,
+  "kept": false,
+  "text": "thứ Bảy",
+  "heard": "Cứ bày!"
+ },
+ "south/f/l-a1-05-6": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Chúa nhật",
+  "heard": "Chú Nhật",
+  "ms": 557
+ },
+ "south/f/l-a1-05-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cuối tuần",
+  "heard": "Cuối tuần.",
+  "ms": 517
+ },
+ "south/f/l-a1-05-b1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "hẹn gặp thứ Sáu",
+  "heard": "Hẹn gặp thứ 6!",
+  "ms": 930
+ },
+ "south/f/l-a1-05-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hôm nay là thứ mấy",
+  "heard": "Hôm nay là thứ mấy.",
+  "ms": 1043
+ },
+ "south/f/l-a1-06-1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "ngày",
+  "heard": "Này!",
+  "ms": 433
+ },
+ "south/f/l-a1-06-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "tháng",
+  "heard": "Thần"
+ },
+ "south/f/l-a1-06-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "năm",
+  "heard": "Năm.",
+  "ms": 454
+ },
+ "south/f/l-a1-06-4": {
+  "score": 0.71,
+  "kept": false,
+  "text": "sinh nhật",
+  "heard": "Xin nhập!"
+ },
+ "south/f/l-a1-06-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "tuần sau",
+  "heard": "Tụn sâu!"
+ },
+ "south/f/l-a1-06-6": {
+  "score": 0.32,
+  "kept": false,
+  "text": "tháng trước",
+  "heard": "Tạm chức!"
+ },
+ "south/f/l-a1-06-b1": {
+  "score": 0.85,
+  "kept": true,
+  "text": "hôm nay là ngày năm tháng sáu",
+  "heard": "Hôm nay là ngày 5 tháng 6.",
+  "ms": 1464
+ },
+ "south/f/l-a1-06-b2": {
+  "score": 0.86,
+  "kept": true,
+  "text": "sinh nhật tôi vào tháng tư",
+  "heard": "Xin nhạc tôi vào tháng tư.",
+  "ms": 1433
+ },
+ "south/f/l-a1-07-1": {
+  "score": 0.29,
+  "kept": false,
+  "text": "thức dậy",
+  "heard": "Cứu gì?"
+ },
+ "south/f/l-a1-07-2": {
+  "score": 0.62,
+  "kept": false,
+  "text": "ăn sáng",
+  "heard": "Ông Sheng"
+ },
+ "south/f/l-a1-07-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "đi làm",
+  "heard": "Ví lệm!"
+ },
+ "south/f/l-a1-07-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "về nhà",
+  "heard": "Vì nha!"
+ },
+ "south/f/l-a1-07-5": {
+  "score": 0.62,
+  "kept": false,
+  "text": "ăn tối",
+  "heard": "Anh tôi?"
+ },
+ "south/f/l-a1-07-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "đi ngủ",
+  "heard": "Đừng ngủ!"
+ },
+ "south/f/l-a1-07-7": {
+  "score": 0.2,
+  "kept": false,
+  "text": "rồi",
+  "heard": "Biểu lý"
+ },
+ "south/f/l-a1-07-b1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "tôi thức dậy lúc sáu giờ",
+  "heard": "Tôi thức dậy lúc 6 giờ.",
+  "ms": 1311
+ },
+ "south/f/l-a1-07-b2": {
+  "score": 0.95,
+  "kept": true,
+  "text": "tôi ăn sáng rồi đi làm",
+  "heard": "Tôi an sáng rồi đi làm.",
+  "ms": 1196
+ },
+ "south/f/l-a1-08-1": {
+  "score": 0.29,
+  "kept": false,
+  "text": "đang",
+  "heard": "Ben!"
+ },
+ "south/f/l-a1-08-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đã",
+  "heard": "Đã.",
+  "ms": 533
+ },
+ "south/f/l-a1-08-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "sẽ",
+  "heard": "Shèi"
+ },
+ "south/f/l-a1-08-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "chưa",
+  "heard": "Giờ"
+ },
+ "south/f/l-a1-08-5": {
+  "score": 0.46,
+  "kept": false,
+  "text": "vừa mới",
+  "heard": "Vì mấy."
+ },
+ "south/f/l-a1-08-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ăn cơm chưa",
+  "heard": "Ăn cơm chưa?",
+  "ms": 793
+ },
+ "south/f/l-a1-08-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ngày mai tôi sẽ đi",
+  "heard": "Ngày mai, tôi sẽ đi.",
+  "ms": 1015
+ },
+ "south/f/l-a1-08-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn ăn cơm chưa",
+  "heard": "Bạn ăn cơm chưa?",
+  "ms": 921
+ },
+ "south/f/l-a1-09-1": {
+  "score": 0.83,
+  "kept": true,
+  "text": "một ký",
+  "heard": "Một kỷ.",
+  "ms": 617
+ },
+ "south/f/l-a1-09-2": {
+  "score": 0.25,
+  "kept": false,
+  "text": "xoài",
+  "heard": "Shai!"
+ },
+ "south/f/l-a1-09-3": {
+  "score": 0.4,
+  "kept": false,
+  "text": "chuối",
+  "heard": "Chú ý!"
+ },
+ "south/f/l-a1-09-4": {
+  "score": 0.33,
+  "kept": false,
+  "text": "cam",
+  "heard": "Kém!"
+ },
+ "south/f/l-a1-09-5": {
+  "score": 0.44,
+  "kept": false,
+  "text": "rau muống",
+  "heard": "Chào mừng!"
+ },
+ "south/f/l-a1-09-6": {
+  "score": 0.4,
+  "kept": false,
+  "text": "tươi",
+  "heard": "Ư"
+ },
+ "south/f/l-a1-09-b1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "bán cho tôi một cân cam",
+  "heard": "Bán cho tôi 1 cân cam.",
+  "ms": 1330
+ },
+ "south/f/l-a1-09-b2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "chuối này rất tươi",
+  "heard": "Chứ này rất tươi!",
+  "ms": 952
+ },
+ "south/f/l-a1-10-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "bớt",
+  "heard": "Bên"
+ },
+ "south/f/l-a1-10-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "giảm giá",
+  "heard": "Giảm giá!",
+  "ms": 737
+ },
+ "south/f/l-a1-10-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đồng ý",
+  "heard": "Đồng ý!",
+  "ms": 662
+ },
+ "south/f/l-a1-10-4": {
+  "score": 0.71,
+  "kept": false,
+  "text": "đắt quá",
+  "heard": "Đắc quả!"
+ },
+ "south/f/l-a1-10-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "được không",
+  "heard": "Được không?",
+  "ms": 569
+ },
+ "south/f/l-a1-10-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thôi",
+  "heard": "Thôi!",
+  "ms": 448
+ },
+ "south/f/l-a1-10-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bớt cho tôi một chút",
+  "heard": "Bớt cho tôi một chút.",
+  "ms": 1150
+ },
+ "south/f/l-a1-10-b2": {
+  "score": 0.83,
+  "kept": true,
+  "text": "bốn mươi nghìn được không",
+  "heard": "Bốn mới nhạc được không?",
+  "ms": 958
+ },
+ "south/f/l-a1-11-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "màu đỏ",
+  "heard": "Bầu đó"
+ },
+ "south/f/l-a1-11-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "màu xanh",
+  "heard": "Màu sân!"
+ },
+ "south/f/l-a1-11-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "màu đen",
+  "heard": "Màu đen!",
+  "ms": 541
+ },
+ "south/f/l-a1-11-4": {
+  "score": 0.78,
+  "kept": false,
+  "text": "màu trắng",
+  "heard": "Bầu trắng"
+ },
+ "south/f/l-a1-11-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "lớn",
+  "heard": "lưng"
+ },
+ "south/f/l-a1-11-6": {
+  "score": 0.4,
+  "kept": false,
+  "text": "nhỏ",
+  "heard": "Nè!"
+ },
+ "south/f/l-a1-11-7": {
+  "score": 0.0,
+  "kept": false,
+  "text": "áo",
+  "heard": "Ơu?"
+ },
+ "south/f/l-a1-11-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi muốn cái áo màu trắng",
+  "heard": "Tôi muốn cái áo màu trắng.",
+  "ms": 1274
+ },
+ "south/f/l-a1-11-b2": {
+  "score": 0.77,
+  "kept": false,
+  "text": "có cái lớn hơn không",
+  "heard": "Cọc cái lưỡng hừng không?"
+ },
+ "south/f/l-a1-12-1": {
+  "score": 0.29,
+  "kept": false,
+  "text": "muốn",
+  "heard": "Bốm!"
+ },
+ "south/f/l-a1-12-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cần",
+  "heard": "Cần.",
+  "ms": 436
+ },
+ "south/f/l-a1-12-3": {
+  "score": 0.0,
+  "kept": false,
+  "text": "phải",
+  "heard": "Bye!"
+ },
+ "south/f/l-a1-12-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "mua",
+  "heard": "Mùa"
+ },
+ "south/f/l-a1-12-5": {
+  "score": 0.33,
+  "kept": false,
+  "text": "nghỉ",
+  "heard": "Ní"
+ },
+ "south/f/l-a1-12-6": {
+  "score": 0.82,
+  "kept": true,
+  "text": "đổi tiền",
+  "heard": "Đổi tiếng.",
+  "ms": 631
+ },
+ "south/f/l-a1-12-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "tôi muốn nghỉ",
+  "heard": "Tôi muốn nghĩ",
+  "ms": 753
+ },
+ "south/f/l-a1-12-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi phải đi làm",
+  "heard": "Tôi phải đi làm.",
+  "ms": 850
+ },
+ "south/f/l-a1-13-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "biết",
+  "heard": "Bì"
+ },
+ "south/f/l-a1-13-2": {
+  "score": 0.33,
+  "kept": false,
+  "text": "có thể",
+  "heard": "Của kỳ."
+ },
+ "south/f/l-a1-13-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "bơi",
+  "heard": "Bye!"
+ },
+ "south/f/l-a1-13-4": {
+  "score": 0.83,
+  "kept": true,
+  "text": "nấu ăn",
+  "heard": "Đấu ăn!",
+  "ms": 596
+ },
+ "south/f/l-a1-13-5": {
+  "score": 0.48,
+  "kept": false,
+  "text": "chụp hình",
+  "heard": "Chúc hôm nay."
+ },
+ "south/f/l-a1-13-6": {
+  "score": 0.35,
+  "kept": false,
+  "text": "hút thuốc",
+  "heard": "Cũng tốt."
+ },
+ "south/f/l-a1-13-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi biết nấu ăn",
+  "heard": "Tôi biết nấu ăn.",
+  "ms": 863
+ },
+ "south/f/l-a1-13-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn có thể giúp tôi không",
+  "heard": "Bạn có thể giúp tôi không?",
+  "ms": 1278
+ },
+ "south/f/l-a1-14-1": {
+  "score": 0.0,
+  "kept": false,
+  "text": "ai",
+  "heard": "Ê!"
+ },
+ "south/f/l-a1-14-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "khi nào",
+  "heard": "Khi nào?",
+  "ms": 552
+ },
+ "south/f/l-a1-14-3": {
+  "score": 0.57,
+  "kept": false,
+  "text": "tại sao",
+  "heard": "Tạy xào!"
+ },
+ "south/f/l-a1-14-4": {
+  "score": 0.29,
+  "kept": false,
+  "text": "sao",
+  "heard": "Chào!"
+ },
+ "south/f/l-a1-14-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bao lâu",
+  "heard": "Bao lâu?",
+  "ms": 515
+ },
+ "south/f/l-a1-14-6": {
+  "score": 0.57,
+  "kept": false,
+  "text": "cái nào",
+  "heard": "Đấy nào!"
+ },
+ "south/f/l-a1-14-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "khi nào bạn đi",
+  "heard": "Khi nào bạn đi?",
+  "ms": 820
+ },
+ "south/f/l-a1-14-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn thích cái nào",
+  "heard": "Bạn thích cái nào?",
+  "ms": 961
+ },
+ "south/f/l-a1-15-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "trời",
+  "heard": "Trời!",
+  "ms": 417
+ },
+ "south/f/l-a1-15-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "nắng",
+  "heard": "Đang!"
+ },
+ "south/f/l-a1-15-3": {
+  "score": 0.0,
+  "kept": false,
+  "text": "mưa",
+  "heard": "Biết!"
+ },
+ "south/f/l-a1-15-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "lạnh",
+  "heard": "lần"
+ },
+ "south/f/l-a1-15-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "mát",
+  "heard": "Mắt!"
+ },
+ "south/f/l-a1-15-6": {
+  "score": 0.53,
+  "kept": false,
+  "text": "nóng quá",
+  "heard": "Lâm quá!"
+ },
+ "south/f/l-a1-15-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hôm nay trời nóng quá",
+  "heard": "Hôm nay trời nóng quá!",
+  "ms": 1143
+ },
+ "south/f/l-a1-15-b2": {
+  "score": 0.87,
+  "kept": true,
+  "text": "ngày mai trời sẽ mưa",
+  "heard": "Ngày mai chờ sẽ mưa.",
+  "ms": 1046
+ },
+ "south/f/l-a1-16-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "mệt",
+  "heard": "Mệt!",
+  "ms": 339
+ },
+ "south/f/l-a1-16-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "đói",
+  "heard": "Đãi!"
+ },
+ "south/f/l-a1-16-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "khát",
+  "heard": "Hả?"
+ },
+ "south/f/l-a1-16-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "vui",
+  "heard": "Bui!"
+ },
+ "south/f/l-a1-16-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "nhức đầu",
+  "heard": "Nhiếp đồ!"
+ },
+ "south/f/l-a1-16-6": {
+  "score": 0.46,
+  "kept": false,
+  "text": "bị bệnh",
+  "heard": "Vì bận."
+ },
+ "south/f/l-a1-16-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "tôi hơi mệt",
+  "heard": "Tôi thơi mệt",
+  "ms": 739
+ },
+ "south/f/l-a1-16-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi bị đau đầu",
+  "heard": "Tôi bị đau đầu.",
+  "ms": 822
+ },
+ "south/f/l-a1-17-1": {
+  "score": 0.75,
+  "kept": false,
+  "text": "thuốc",
+  "heard": "Thu!"
+ },
+ "south/f/l-a1-17-2": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ho",
+  "heard": "Hạ."
+ },
+ "south/f/l-a1-17-3": {
+  "score": 0.29,
+  "kept": false,
+  "text": "sốt",
+  "heard": "show"
+ },
+ "south/f/l-a1-17-4": {
+  "score": 0.4,
+  "kept": false,
+  "text": "đau bụng",
+  "heard": "Đã boom!"
+ },
+ "south/f/l-a1-17-5": {
+  "score": 0.83,
+  "kept": true,
+  "text": "dị ứng",
+  "heard": "dễ ứng",
+  "ms": 664
+ },
+ "south/f/l-a1-17-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ngày ba lần",
+  "heard": "Ngày ba lần",
+  "ms": 664
+ },
+ "south/f/l-a1-17-b1": {
+  "score": 0.84,
+  "kept": true,
+  "text": "tôi cần thuốc ho",
+  "heard": "Tôi cần thúc hả?",
+  "ms": 1034
+ },
+ "south/f/l-a1-17-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "uống sau khi ăn",
+  "heard": "Uống sau khi ăn.",
+  "ms": 847
+ },
+ "south/f/l-a1-18-1": {
+  "score": 0.46,
+  "kept": false,
+  "text": "xe máy",
+  "heard": "Sẵn mạy!"
+ },
+ "south/f/l-a1-18-2": {
+  "score": 0.36,
+  "kept": false,
+  "text": "xe ôm",
+  "heard": "Sao um!"
+ },
+ "south/f/l-a1-18-3": {
+  "score": 0.42,
+  "kept": false,
+  "text": "xe buýt",
+  "heard": "Xin tạm biệt!"
+ },
+ "south/f/l-a1-18-4": {
+  "score": 0.44,
+  "kept": false,
+  "text": "dừng",
+  "heard": "Nhưng"
+ },
+ "south/f/l-a1-18-5": {
+  "score": 0.0,
+  "kept": false,
+  "text": "quẹo",
+  "heard": "Will."
+ },
+ "south/f/l-a1-18-6": {
+  "score": 0.57,
+  "kept": false,
+  "text": "địa chỉ",
+  "heard": "Đi chạy."
+ },
+ "south/f/l-a1-18-b1": {
+  "score": 0.79,
+  "kept": false,
+  "text": "cho tôi đến địa chỉ này",
+  "heard": "Chào tôi đến ý chuyện này."
+ },
+ "south/f/l-a1-18-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "anh dừng ở đây nhé",
+  "heard": "Anh dừng ở đây nhé!",
+  "ms": 966
+ },
+ "south/f/l-a1-19-1": {
+  "score": 0.59,
+  "kept": false,
+  "text": "khách sạn",
+  "heard": "Khởi sân"
+ },
+ "south/f/l-a1-19-2": {
+  "score": 0.8,
+  "kept": true,
+  "text": "phòng",
+  "heard": "Phong!",
+  "ms": 336
+ },
+ "south/f/l-a1-19-3": {
+  "score": 0.71,
+  "kept": false,
+  "text": "đặt phòng",
+  "heard": "Đã phong!"
+ },
+ "south/f/l-a1-19-4": {
+  "score": 0.76,
+  "kept": false,
+  "text": "nhận phòng",
+  "heard": "Nhiệp phòng."
+ },
+ "south/f/l-a1-19-5": {
+  "score": 0.71,
+  "kept": false,
+  "text": "trả phòng",
+  "heard": "Cả phong."
+ },
+ "south/f/l-a1-19-6": {
+  "score": 0.53,
+  "kept": false,
+  "text": "khăn tắm",
+  "heard": "Cám tắm!"
+ },
+ "south/f/l-a1-19-7": {
+  "score": 0.53,
+  "kept": false,
+  "text": "mật khẩu",
+  "heard": "Một câu."
+ },
+ "south/f/l-a1-19-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "còn phòng không",
+  "heard": "Còn phòng không?",
+  "ms": 840
+ },
+ "south/f/l-a1-19-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi muốn nhận phòng",
+  "heard": "Tôi muốn nhận phòng.",
+  "ms": 1048
+ },
+ "south/f/l-a1-20-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thực đơn",
+  "heard": "Thực đơn!",
+  "ms": 514
+ },
+ "south/f/l-a1-20-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cơm",
+  "heard": "Cơm!",
+  "ms": 409
+ },
+ "south/f/l-a1-20-3": {
+  "score": 0.5,
+  "kept": false,
+  "text": "canh",
+  "heard": "Kênh!"
+ },
+ "south/f/l-a1-20-4": {
+  "score": 0.29,
+  "kept": false,
+  "text": "thịt",
+  "heard": "Hết!"
+ },
+ "south/f/l-a1-20-5": {
+  "score": 0.0,
+  "kept": false,
+  "text": "cá",
+  "heard": "Đã"
+ },
+ "south/f/l-a1-20-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "ăn chay",
+  "heard": "An chạy!"
+ },
+ "south/f/l-a1-20-7": {
+  "score": 0.75,
+  "kept": false,
+  "text": "nước mắm",
+  "heard": "Nước bấm."
+ },
+ "south/f/l-a1-20-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đừng cho nước mắm",
+  "heard": "Đừng cho nước mắm!",
+  "ms": 898
+ },
+ "south/f/l-a1-20-b2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "một bát canh và một đĩa cơm",
+  "heard": "1 bát canh và 1 đĩa cơm.",
+  "ms": 1463
+ },
+ "south/f/l-a1-21-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "hóa đơn",
+  "heard": "Hoa đường!"
+ },
+ "south/f/l-a1-21-2": {
+  "score": 0.82,
+  "kept": true,
+  "text": "tiền mặt",
+  "heard": "Tiếng mặt.",
+  "ms": 577
+ },
+ "south/f/l-a1-21-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "thẻ",
+  "heard": "Hẹn"
+ },
+ "south/f/l-a1-21-4": {
+  "score": 0.6,
+  "kept": false,
+  "text": "chuyển khoản",
+  "heard": "Jun Kwon"
+ },
+ "south/f/l-a1-21-5": {
+  "score": 0.4,
+  "kept": false,
+  "text": "tiền thối",
+  "heard": "Đi coi."
+ },
+ "south/f/l-a1-21-6": {
+  "score": 0.53,
+  "kept": false,
+  "text": "lần sau",
+  "heard": "Rừng sâu!"
+ },
+ "south/f/l-a1-21-b1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "anh tính tiền cho tôi",
+  "heard": "Anh tính tiện cho tôi.",
+  "ms": 1090
+ },
+ "south/f/l-a1-21-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "lần sau tôi sẽ đến nữa",
+  "heard": "Lần sau tôi sẽ đến nữa.",
+  "ms": 1466
+ },
+ "south/f/l-a1-22-1": {
+  "score": 0.43,
+  "kept": false,
+  "text": "trong",
+  "heard": "Chào mừng!"
+ },
+ "south/f/l-a1-22-2": {
+  "score": 0.12,
+  "kept": false,
+  "text": "trên",
+  "heard": "Xin chào tạm biệt và hẹn gặp lại trong video này."
+ },
+ "south/f/l-a1-22-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "dưới",
+  "heard": "Dưới",
+  "ms": 556
+ },
+ "south/f/l-a1-22-4": {
+  "score": 0.75,
+  "kept": false,
+  "text": "bên cạnh",
+  "heard": "Bên kênh."
+ },
+ "south/f/l-a1-22-5": {
+  "score": 0.22,
+  "kept": false,
+  "text": "trước",
+  "heard": "Chụp"
+ },
+ "south/f/l-a1-22-6": {
+  "score": 0.0,
+  "kept": false,
+  "text": "sau",
+  "heard": "Chào!"
+ },
+ "south/f/l-a1-22-7": {
+  "score": 0.5,
+  "kept": false,
+  "text": "ở giữa",
+  "heard": "Ở chưa?"
+ },
+ "south/f/l-a1-22-b1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "chìa khóa ở trong túi",
+  "heard": "chia khóa ở trong túi.",
+  "ms": 1250
+ },
+ "south/f/l-a1-22-b2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "ngân hàng ở bên cạnh chợ",
+  "heard": "nâng hàng ở bên cạnh chợ.",
+  "ms": 1440
+ },
+ "south/f/l-a1-23-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "ngân hàng",
+  "heard": "Đừng hành!"
+ },
+ "south/f/l-a1-23-2": {
+  "score": 0.62,
+  "kept": false,
+  "text": "bưu điện",
+  "heard": "Bụi Đing!"
+ },
+ "south/f/l-a1-23-3": {
+  "score": 0.42,
+  "kept": false,
+  "text": "bệnh viện",
+  "heard": "Ben Thuyền."
+ },
+ "south/f/l-a1-23-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "nhà ga",
+  "heard": "Nhiều ca!"
+ },
+ "south/f/l-a1-23-5": {
+  "score": 0.86,
+  "kept": true,
+  "text": "sân bay",
+  "heard": "Sần bay.",
+  "ms": 610
+ },
+ "south/f/l-a1-23-6": {
+  "score": 0.67,
+  "kept": false,
+  "text": "bảo tàng",
+  "heard": "Bỗ càng!"
+ },
+ "south/f/l-a1-23-b1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "đi đến nhà ga thế nào",
+  "heard": "Đi đến nhà ca thế nào?",
+  "ms": 1226
+ },
+ "south/f/l-a1-23-b2": {
+  "score": 0.8,
+  "kept": true,
+  "text": "bưu điện thì xa",
+  "heard": "Lưu đỉnh thì xa.",
+  "ms": 988
+ },
+ "south/f/l-a1-24-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "đọc sách",
+  "heard": "Đẹp sạch!"
+ },
+ "south/f/l-a1-24-2": {
+  "score": 0.57,
+  "kept": false,
+  "text": "du lịch",
+  "heard": "Yêu lực"
+ },
+ "south/f/l-a1-24-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "nghe nhạc",
+  "heard": "Viên nhạc!"
+ },
+ "south/f/l-a1-24-4": {
+  "score": 0.5,
+  "kept": false,
+  "text": "chơi",
+  "heard": "Giơi!"
+ },
+ "south/f/l-a1-24-5": {
+  "score": 0.48,
+  "kept": false,
+  "text": "thường xuyên",
+  "heard": "Từng sinh!"
+ },
+ "south/f/l-a1-24-6": {
+  "score": 0.73,
+  "kept": false,
+  "text": "thỉnh thoảng",
+  "heard": "Hình thẳng!"
+ },
+ "south/f/l-a1-24-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "không bao giờ",
+  "heard": "Không bao giờ.",
+  "ms": 655
+ },
+ "south/f/l-a1-24-b1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "tôi thường xuyên nghe nhạc",
+  "heard": "Tôi thường xuyến nghe nhật.",
+  "ms": 1068
+ },
+ "south/f/l-a1-24-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi thích đi du lịch",
+  "heard": "Tôi thích đi du lịch.",
+  "ms": 981
+ },
+ "south/f/l-a1-25-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "hơn",
+  "heard": "Hẳn."
+ },
+ "south/f/l-a1-25-2": {
+  "score": 0.44,
+  "kept": false,
+  "text": "nhất",
+  "heard": "Nhanh!"
+ },
+ "south/f/l-a1-25-3": {
+  "score": 0.17,
+  "kept": false,
+  "text": "bằng",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-a1-25-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "cao",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-a1-25-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nhanh",
+  "heard": "Nhanh!",
+  "ms": 434
+ },
+ "south/f/l-a1-25-6": {
+  "score": 0.29,
+  "kept": false,
+  "text": "chậm",
+  "heard": "Yum!"
+ },
+ "south/f/l-a1-25-b1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "xe buýt chậm hơn taxi",
+  "heard": "Sao biết chậm hơn tắc xì?"
+ },
+ "south/f/l-a1-25-b2": {
+  "score": 0.82,
+  "kept": true,
+  "text": "phở này ngon nhất",
+  "heard": "Quả này ngon nhất!",
+  "ms": 850
+ },
+ "south/f/l-a1-26-1": {
+  "score": 0.33,
+  "kept": false,
+  "text": "mời",
+  "heard": "Bơi!"
+ },
+ "south/f/l-a1-26-2": {
+  "score": 0.71,
+  "kept": false,
+  "text": "đi cùng",
+  "heard": "Vì cùng."
+ },
+ "south/f/l-a1-26-3": {
+  "score": 0.29,
+  "kept": false,
+  "text": "rảnh",
+  "heard": "Dân!"
+ },
+ "south/f/l-a1-26-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "bận",
+  "heard": "Bừng!"
+ },
+ "south/f/l-a1-26-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hẹn",
+  "heard": "Hẹn!",
+  "ms": 399
+ },
+ "south/f/l-a1-26-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "để lần khác",
+  "heard": "Để lần khác.",
+  "ms": 731
+ },
+ "south/f/l-a1-26-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "mình mời bạn uống cà phê",
+  "heard": "Mình mời bạn uống cà phê.",
+  "ms": 1364
+ },
+ "south/f/l-a1-26-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xin lỗi tối nay mình bận",
+  "heard": "Xin lỗi, tối nay mình bận.",
+  "ms": 1443
+ },
+ "south/f/l-a1-27-1": {
+  "score": 0.57,
+  "kept": false,
+  "text": "a lô",
+  "heard": "Alo"
+ },
+ "south/f/l-a1-27-2": {
+  "score": 0.33,
+  "kept": false,
+  "text": "gọi",
+  "heard": "Vai!"
+ },
+ "south/f/l-a1-27-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nhắn tin",
+  "heard": "Nhắn tin",
+  "ms": 677
+ },
+ "south/f/l-a1-27-4": {
+  "score": 0.33,
+  "kept": false,
+  "text": "gặp",
+  "heard": "Dạp"
+ },
+ "south/f/l-a1-27-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chờ một chút",
+  "heard": "Chờ một chút.",
+  "ms": 666
+ },
+ "south/f/l-a1-27-6": {
+  "score": 0.48,
+  "kept": false,
+  "text": "số điện thoại",
+  "heard": "Số định quay."
+ },
+ "south/f/l-a1-27-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "số điện thoại của bạn là gì",
+  "heard": "số điện thoại của bạn là gì?",
+  "ms": 1407
+ },
+ "south/f/l-a1-27-b2": {
+  "score": 0.95,
+  "kept": true,
+  "text": "tối nay tôi sẽ gọi bạn",
+  "heard": "Tối nay, tôi sẽ gọi bàn.",
+  "ms": 1406
+ },
+ "south/f/l-a1-28-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "vì",
+  "heard": "Vì.",
+  "ms": 411
+ },
+ "south/f/l-a1-28-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nên",
+  "heard": "Nên!",
+  "ms": 400
+ },
+ "south/f/l-a1-28-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nhưng",
+  "heard": "Nhưng",
+  "ms": 508
+ },
+ "south/f/l-a1-28-4": {
+  "score": 0.0,
+  "kept": false,
+  "text": "và",
+  "heard": "Đẹp!"
+ },
+ "south/f/l-a1-28-5": {
+  "score": 0.27,
+  "kept": false,
+  "text": "hoặc",
+  "heard": "Hẹn gặp lại!"
+ },
+ "south/f/l-a1-28-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nếu",
+  "heard": "Nếu",
+  "ms": 470
+ },
+ "south/f/l-a1-28-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi ở nhà vì trời mưa",
+  "heard": "tôi ở nhà vì trời mưa.",
+  "ms": 1285
+ },
+ "south/f/l-a1-28-b2": {
+  "score": 0.9,
+  "kept": true,
+  "text": "tôi thích phở nhưng không thích cay",
+  "heard": "Tui vì thích phở nhưng không thích cây.",
+  "ms": 1630
+ },
+ "south/f/l-a1-29-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tết",
+  "heard": "Tết!",
+  "ms": 382
+ },
+ "south/f/l-a1-29-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúc mừng năm mới",
+  "heard": "Chúc mừng năm mới!",
+  "ms": 856
+ },
+ "south/f/l-a1-29-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúc mừng sinh nhật",
+  "heard": "Chúc mừng sinh nhật!",
+  "ms": 838
+ },
+ "south/f/l-a1-29-4": {
+  "score": 0.35,
+  "kept": false,
+  "text": "sức khỏe",
+  "heard": "Chúc quen!"
+ },
+ "south/f/l-a1-29-5": {
+  "score": 0.6,
+  "kept": false,
+  "text": "lì xì",
+  "heard": "Lê xê!"
+ },
+ "south/f/l-a1-29-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "may mắn",
+  "heard": "Mời mắn!"
+ },
+ "south/f/l-a1-29-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "cháu chúc mừng năm mới ông",
+  "heard": "Chào chúc mừng năm mới ông!",
+  "ms": 1344
+ },
+ "south/f/l-a1-29-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúc bạn nhiều sức khỏe",
+  "heard": "Chúc bạn nhiều sức khỏe!",
+  "ms": 1203
+ },
+ "south/f/l-a1-30-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "cả ngày",
+  "heard": "Cảm ơn."
+ },
+ "south/f/l-a1-30-2": {
+  "score": 0.57,
+  "kept": false,
+  "text": "kế hoạch",
+  "heard": "Kiếm ạ!"
+ },
+ "south/f/l-a1-30-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi chơi",
+  "heard": "Đi chơi!",
+  "ms": 510
+ },
+ "south/f/l-a1-30-4": {
+  "score": 0.73,
+  "kept": false,
+  "text": "thú vị",
+  "heard": "Cú vị"
+ },
+ "south/f/l-a1-30-5": {
+  "score": 0.88,
+  "kept": true,
+  "text": "đáng nhớ",
+  "heard": "Đang nhớ!",
+  "ms": 746
+ },
+ "south/f/l-a1-30-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "về sớm",
+  "heard": "Về sớm!",
+  "ms": 600
+ },
+ "south/f/l-a1-30-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "thứ Bảy chúng tôi đi chơi",
+  "heard": "Thứ 7 chúng tôi đi chơi.",
+  "ms": 1371
+ },
+ "south/f/l-a1-30-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đó là một ngày đáng nhớ",
+  "heard": "Đó là một ngày đáng nhớ.",
+  "ms": 1236
+ },
+ "south/f/r-grab-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ở Sài Gòn có rất nhiều xe máy",
+  "heard": "Ở Sài Gòn có rất nhiều xe máy.",
+  "ms": 1493
+ },
+ "south/f/r-grab-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Lần đầu tôi rất sợ sang đường",
+  "heard": "Lần đầu, tôi rất sợ sang đường.",
+  "ms": 1460
+ },
+ "south/f/r-grab-3": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Một bà cụ cười và nắm tay tôi",
+  "heard": "Bộ ba cô cười và nắm tay tôi.",
+  "ms": 1736
+ },
+ "south/f/r-grab-4": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Bà bảo cứ đi chậm và đều",
+  "heard": "Bà bảo cứ đi chậm vào điều.",
+  "ms": 1588
+ },
+ "south/f/r-grab-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đừng chạy và đừng dừng đột ngột",
+  "heard": "đừng chạy và đừng dừng đột ngột.",
+  "ms": 1610
+ },
+ "south/f/r-tet-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Gần Tết mọi người đều muốn về quê",
+  "heard": "gần tét mọi người đề múng về quê.",
+  "ms": 1579
+ },
+ "south/f/r-tet-2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Vé tàu và vé máy bay hết rất nhanh",
+  "heard": "Đế tàu và vế máy bay hết trức nhanh.",
+  "ms": 1701
+ },
+ "south/f/r-tet-3": {
+  "score": 0.83,
+  "kept": true,
+  "text": "Năm nay anh Minh mua được vé xe khách",
+  "heard": "Năm nay anh mình mua đủ vết à khách.",
+  "ms": 1732
+ },
+ "south/f/r-tet-4": {
+  "score": 0.83,
+  "kept": true,
+  "text": "Chuyến đi dài hơn mười hai tiếng",
+  "heard": "chuyến đi dài hơn 12 tiếng.",
+  "ms": 1428
+ },
+ "south/f/r-tet-5": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Nhưng khi thấy mẹ đứng chờ ở cửa anh quên hết mệt mỏi",
+  "heard": "nhưng khi thấy mẹ đứng chờ ở cựu Anh Quyên hết mệt mỏi.",
+  "ms": 2662
+ },
+ "south/f/r-coffee-1": {
+  "score": 0.85,
+  "kept": true,
+  "text": "Đầu ngõ nhà tôi có một quán cà phê nhỏ",
+  "heard": "Đồng ngỏ nhà tôi có 1 quán cà phê nhỏ.",
+  "ms": 2078
+ },
+ "south/f/r-coffee-2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Ông chủ dậy từ năm giờ sáng",
+  "heard": "Ông chủ dậy từ 5 giờ sáng.",
+  "ms": 1632
+ },
+ "south/f/r-coffee-3": {
+  "score": 0.72,
+  "kept": false,
+  "text": "Khách ngồi ghế thấp bên vỉa hè",
+  "heard": "các ngồi kế thức bên phía hè."
+ },
+ "south/f/r-coffee-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Họ uống chậm và nói chuyện rất lâu",
+  "heard": "Họ uống chậm và nói chuyện rất lâu.",
+  "ms": 1738
+ },
+ "south/f/r-coffee-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ở đây không ai vội",
+  "heard": "Ở đây không ai vội.",
+  "ms": 1159
+ },
+ "south/f/r-village-1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Trong ký ức của nhiều người Việt làng quê gắn liền với cây đa giếng nước sân đình",
+  "heard": "Trong kiếp của nhiều người việc lạng quê gắn liền với cây đa dính nước sân định.",
+  "ms": 3516
+ },
+ "south/f/r-village-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Dưới gốc đa người nông dân nghỉ chân sau buổi làm đồng",
+  "heard": "dưới góc đa người lông dân, nghỉ chân sau buổi làm đồng.",
+  "ms": 2472
+ },
+ "south/f/r-village-3": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Ngày nay nhiều người trẻ rời làng lên thành phố kiếm sống",
+  "heard": "Ngày nay, nhiều người trẻ rồi làng lên thành phố kiến sống.",
+  "ms": 2451
+ },
+ "south/f/r-village-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tuy nhiên mỗi khi nhắc đến quê hương họ vẫn nhớ bóng cây ấy",
+  "heard": "Tuy nhiên, mỗi khi nhắc đến quê hương, họ vẫn nhớ bóng cây ấy.",
+  "ms": 2708
+ },
+ "south/f/r-screen-1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Nhiều gia đình nhận ra rằng điện thoại đang chiếm bữa cơm tối",
+  "heard": "nhiều gia đình nhận ra rằng điện thoại đang chiếm buộc cơm tối.",
+  "ms": 2868
+ },
+ "south/f/r-screen-2": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Chị Thảo đề nghị cả nhà cất điện thoại khi ăn",
+  "heard": "Chị Thảo đề nghị cá nhà cứu tiền thoại khi ăn.",
+  "ms": 2341
+ },
+ "south/f/r-screen-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Lúc đầu các con phản đối",
+  "heard": "lúc đầu các con phản đối.",
+  "ms": 1393
+ },
+ "south/f/r-screen-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Sau vài tuần chúng lại là người nhắc bố mẹ",
+  "heard": "Sau vài tuần chúng lại là người nhắc bố mẹ.",
+  "ms": 1855
+ },
+ "south/m/e-hello-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "Chào chị!",
+  "heard": "Giao chì!"
+ },
+ "south/f/e-hello-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chào em! Em tên là gì?",
+  "heard": "Chào em, em tên là gì?",
+  "ms": 1248
+ },
+ "south/m/e-hello-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em tên là Nam.",
+  "heard": "Em tên là Nam.",
+  "ms": 955
+ },
+ "south/f/e-hello-4": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Chị là Hoa. Rất vui được gặp em.",
+  "heard": "Chị La Hoa rất vui được gặp em.",
+  "ms": 1912
+ },
+ "south/m/e-hello-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em cũng rất vui.",
+  "heard": "Em cũng rất vui.",
+  "ms": 1059
+ },
+ "south/f/e-coffee-1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Anh uống gì ạ?",
+  "heard": "Anh uống gì à?",
+  "ms": 969
+ },
+ "south/m/e-coffee-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Cho tôi một cà phê sữa đá.",
+  "heard": "cho tôi một cà phê sửa đá.",
+  "ms": 1642
+ },
+ "south/f/e-coffee-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh có muốn ít đường không?",
+  "heard": "Anh có muốn ít đường không?",
+  "ms": 1271
+ },
+ "south/m/e-coffee-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Có, ít đường thôi.",
+  "heard": "có ít đường thôi",
+  "ms": 953
+ },
+ "south/f/e-coffee-5": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Vâng, anh đợi một chút.",
+  "heard": "Vâng, anh để một chút.",
+  "ms": 1138
+ },
+ "south/m/e-coffee-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cảm ơn chị.",
+  "heard": "Cảm ơn Chị.",
+  "ms": 727
+ },
+ "south/m/e-price-1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Cái áo này bao nhiêu tiền?",
+  "heard": "Cái ấu này bao nhiêu tiền?",
+  "ms": 1379
+ },
+ "south/f/e-price-2": {
+  "score": 0.49,
+  "kept": false,
+  "text": "Hai trăm nghìn em ạ.",
+  "heard": "200 nghìn ngay mạc."
+ },
+ "south/m/e-price-3": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Đắt quá chị ơi. Bớt một chút được không?",
+  "heard": "Đắt qua chị ơi, bớt một chút được không?",
+  "ms": 2425
+ },
+ "south/f/e-price-4": {
+  "score": 0.55,
+  "kept": false,
+  "text": "Thôi, một trăm tám mươi nhé.",
+  "heard": "Thôi 108 người nhé!"
+ },
+ "south/m/e-price-5": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Vâng, em lấy cái này.",
+  "heard": "Dừng em lấy cái ngày.",
+  "ms": 1311
+ },
+ "south/m/e-taxi-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chị đi đâu?",
+  "heard": "Chị đi đâu.",
+  "ms": 655
+ },
+ "south/f/e-taxi-2": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Anh cho tôi ra ga Hà Nội.",
+  "heard": "Anh cho tôi ra cao Hà Nội",
+  "ms": 1322
+ },
+ "south/m/e-taxi-3": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Vâng. Đường này hơi đông.",
+  "heard": "gần đường này hơi đông.",
+  "ms": 1530
+ },
+ "south/f/e-taxi-4": {
+  "score": 0.81,
+  "kept": true,
+  "text": "Khoảng bao lâu thì đến?",
+  "heard": "Quảm bao lâu thì đến?",
+  "ms": 1000
+ },
+ "south/m/e-taxi-5": {
+  "score": 0.55,
+  "kept": false,
+  "text": "Khoảng hai mươi phút.",
+  "heard": "Quảng 20 phút."
+ },
+ "south/f/e-taxi-6": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Anh rẽ trái ở đây được không?",
+  "heard": "Anh dễ trái ở đây được không?",
+  "ms": 1372
+ },
+ "south/m/e-taxi-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Được chứ.",
+  "heard": "Được chứ?",
+  "ms": 572
+ },
+ "south/f/e-weather-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cuối tuần này anh làm gì?",
+  "heard": "Cuối tuần này anh làm gì?",
+  "ms": 1191
+ },
+ "south/m/e-weather-2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Anh định đi biển.",
+  "heard": "Anh đánh vi biển.",
+  "ms": 1014
+ },
+ "south/f/e-weather-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nhưng nghe nói trời sẽ mưa to.",
+  "heard": "Nhưng nghe nói trời sẽ mưa to.",
+  "ms": 1506
+ },
+ "south/m/e-weather-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "Thế à? Vậy anh ở nhà xem phim.",
+  "heard": "Ké à, dậy anh ở nhà xem film.",
+  "ms": 1986
+ },
+ "south/f/e-weather-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em qua xem cùng được không?",
+  "heard": "Em qua xem cùng được không?",
+  "ms": 1286
+ },
+ "south/m/e-weather-6": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Được, nhớ mang đồ ăn nhé!",
+  "heard": "Được, nhớ mang đồ ăn nha!",
+  "ms": 1446
+ },
+ "south/f/e-doctor-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chào anh, anh bị làm sao?",
+  "heard": "Chào anh, anh bị làm sao?",
+  "ms": 1219
+ },
+ "south/m/e-doctor-2": {
+  "score": 0.77,
+  "kept": false,
+  "text": "Tôi bị đau họng và hơi sốt.",
+  "heard": "Tôi bị cao hộng ra hơi xốt."
+ },
+ "south/f/e-doctor-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh bị từ bao giờ?",
+  "heard": "Anh bị từ bao giờ?",
+  "ms": 952
+ },
+ "south/m/e-doctor-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Từ tối hôm qua.",
+  "heard": "từ tối hôm qua.",
+  "ms": 1022
+ },
+ "south/f/e-doctor-5": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Anh có bị dị ứng thuốc nào không?",
+  "heard": "Anh có bị gì ứng thuốc nào không?",
+  "ms": 1478
+ },
+ "south/m/e-doctor-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Không, tôi không bị.",
+  "heard": "Không, tôi không bị.",
+  "ms": 975
+ },
+ "south/f/e-doctor-7": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh uống nhiều nước ấm. Nếu không đỡ thì nên đi khám.",
+  "heard": "Anh uống nhiều nước ấm, nếu không đỡ thì nên đi khám.",
+  "ms": 2569
+ },
+ "south/m/e-job-1": {
+  "score": 0.81,
+  "kept": true,
+  "text": "Nghe nói em mới đổi việc à?",
+  "heard": "Nghia nóng với em mới đủ việc à",
+  "ms": 1479
+ },
+ "south/f/e-job-2": {
+  "score": 0.99,
+  "kept": true,
+  "text": "Vâng, em làm ở một công ty du lịch được hai tháng rồi.",
+  "heard": "Vân, em làm ở một công ty du lịch được hai tháng rồi.",
+  "ms": 2889
+ },
+ "south/m/e-job-3": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Công việc thế nào?",
+  "heard": "Công việc kế nào?",
+  "ms": 894
+ },
+ "south/f/e-job-4": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Bận nhưng thú vị. Em được gặp nhiều người.",
+  "heard": "Vẫn những thú vị em được gặp nhiều người.",
+  "ms": 2081
+ },
+ "south/m/e-job-5": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Đồng nghiệp có dễ chịu không?",
+  "heard": "Công nghiệp tón dễ chịu không?",
+  "ms": 1659
+ },
+ "south/f/e-job-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Rất dễ chịu. Ai cũng giúp em.",
+  "heard": "Rất dễ chịu, ai cũng giúp em.",
+  "ms": 1678
+ },
+ "south/f/e-home-1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Anh định ở thành phố lâu dài à?",
+  "heard": "Anh định ở thành phố Lâu Chai à?",
+  "ms": 1412
+ },
+ "south/m/e-home-2": {
+  "score": 0.99,
+  "kept": true,
+  "text": "Anh cũng chưa chắc. Ở đây nhiều cơ hội, nhưng chi phí cao quá.",
+  "heard": "Anh cũng chưa chắc ở đây nhiều cơ hội nhưng chi phía cao quá.\"",
+  "ms": 3200
+ },
+ "south/f/e-home-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Theo em, quê mình bây giờ cũng phát triển rồi.",
+  "heard": "Theo em, quê mình bây giờ cũng phát triển rồi.",
+  "ms": 2196
+ },
+ "south/m/e-home-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đúng là thế, có điều khó tìm việc đúng chuyên môn.",
+  "heard": "Đúng là thế, có điều khó tìm việc đúng chuyên môn.",
+  "ms": 2487
+ },
+ "south/f/e-home-5": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Hay là anh làm việc từ xa?",
+  "heard": "Hả là anh làm việc từ xa?",
+  "ms": 1395
+ },
+ "south/m/e-home-6": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Ý kiến hay đấy. Để anh suy nghĩ thêm.",
+  "heard": "Ý kiến này đây, để anh suy nghĩ thêm.",
+  "ms": 2195
+ },
+ "south/f/t-hello-1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Chào em! Em mới chuyển đến à?",
+  "heard": "Chào em, em mới chuyển đến nè!",
+  "ms": 1619
+ },
+ "south/m/t-hello-1-r": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Dạ vâng, em mới đến hôm qua.",
+  "heard": "và dân em mới đến hôm qua.",
+  "ms": 1602
+ },
+ "south/f/t-hello-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Em tên là gì?",
+  "heard": "Em tên là G",
+  "ms": 867
+ },
+ "south/m/t-hello-2-r": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Em tên là Mai. Còn chị ạ?",
+  "heard": "Em tên là Mai Công Chí ạ.",
+  "ms": 1347
+ },
+ "south/f/t-hello-3": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Chị là Hương. Em là người nước nào?",
+  "heard": "Chị Đà Khương, em là người nước nào?",
+  "ms": 1715
+ },
+ "south/m/t-hello-3-r": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Em là người Úc ạ.",
+  "heard": "Em là người Úc Tạp.",
+  "ms": 1139
+ },
+ "south/f/t-hello-4": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Hay quá! Có gì cần thì gọi chị nhé.",
+  "heard": "Hay quá! Có gì cần kênh gọi chị nhé!",
+  "ms": 1971
+ },
+ "south/m/t-hello-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em cảm ơn chị nhiều ạ.",
+  "heard": "Em cảm ơn chị nhiều ạ.",
+  "ms": 1327
+ },
+ "south/f/t-cafe-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em uống gì?",
+  "heard": "Em uống gì?",
+  "ms": 708
+ },
+ "south/m/t-cafe-1-r": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Cho em một cà phê sữa đá.",
+  "heard": "cho em một cà phê sửa đá",
+  "ms": 1533
+ },
+ "south/f/t-cafe-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Uống ở đây hay mang đi?",
+  "heard": "Uống ở đây hay mang đi.",
+  "ms": 1202
+ },
+ "south/m/t-cafe-2-r": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Em uống ở đây ạ.",
+  "heard": "em uống ở đây dạ.",
+  "ms": 1048
+ },
+ "south/f/t-cafe-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ít đường hay nhiều đường?",
+  "heard": "ít đường hay nhiều đường.",
+  "ms": 1041
+ },
+ "south/m/t-cafe-3-r": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Ít đường thôi ạ.",
+  "heard": "ít đường thôi nha.",
+  "ms": 913
+ },
+ "south/f/t-cafe-4": {
+  "score": 0.42,
+  "kept": false,
+  "text": "Của em hai mươi lăm nghìn.",
+  "heard": "của em 25.000"
+ },
+ "south/m/t-cafe-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em gửi tiền ạ.",
+  "heard": "Em gửi tiền ạ.",
+  "ms": 909
+ },
+ "south/f/t-pho-1": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Cháu ăn phở gì?",
+  "heard": "Cháu hôn phở gì.",
+  "ms": 916
+ },
+ "south/m/t-pho-1-r": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Cho cháu một bát phở bò tái.",
+  "heard": "cho cháu một bát bờ mò tái.",
+  "ms": 1488
+ },
+ "south/f/t-pho-2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Có ăn hành không?",
+  "heard": "Cô ăn hành khôm!",
+  "ms": 829
+ },
+ "south/m/t-pho-2-r": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Cháu không ăn hành ạ.",
+  "heard": "Cháu không ăn hành nạc.",
+  "ms": 1103
+ },
+ "south/f/t-pho-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Có thêm quẩy không?",
+  "heard": "Có thêm quẩy không?",
+  "ms": 1042
+ },
+ "south/m/t-pho-3-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Dạ, cho cháu hai cái ạ.",
+  "heard": "Dạ, cho cháu 2 cái ạ.",
+  "ms": 1756
+ },
+ "south/f/t-pho-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ăn ngon không cháu?",
+  "heard": "Ăn ngon không cháu.",
+  "ms": 1068
+ },
+ "south/m/t-pho-4-r": {
+  "score": 0.8,
+  "kept": true,
+  "text": "Ngon lắm bác ạ!",
+  "heard": "ngon lắm bất kạp",
+  "ms": 970
+ },
+ "south/f/t-market-1": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Mua xoài đi em, ngọt lắm!",
+  "heard": "Mùa xoài đi em, mọc lắm!",
+  "ms": 1466
+ },
+ "south/m/t-market-1-r": {
+  "score": 0.83,
+  "kept": true,
+  "text": "Xoài bao nhiêu tiền một cân ạ?",
+  "heard": "xoài bao nhiêu tiền 1 cơ ngạc?",
+  "ms": 1461
+ },
+ "south/f/t-market-2": {
+  "score": 0.42,
+  "kept": false,
+  "text": "Bốn mươi nghìn một cân.",
+  "heard": "40 ngàn buộc ưng"
+ },
+ "south/m/t-market-2-r": {
+  "score": 0.75,
+  "kept": false,
+  "text": "Hơi đắt chị ạ. Ba mươi được không?",
+  "heard": "Thới đắt chị ăn, 30 được không?"
+ },
+ "south/f/t-market-3": {
+  "score": 0.68,
+  "kept": false,
+  "text": "Thôi, ba mươi lăm, bán mở hàng.",
+  "heard": "Thôi, 35 bán mỡ hàng"
+ },
+ "south/m/t-market-3-r": {
+  "score": 0.77,
+  "kept": false,
+  "text": "Vâng, chị cân cho em hai cân.",
+  "heard": "Chân chỉ cần cho em 2 cân."
+ },
+ "south/f/t-market-4": {
+  "score": 0.53,
+  "kept": false,
+  "text": "Đây, bảy mươi nghìn.",
+  "heard": "Đề bảnh này ngàn."
+ },
+ "south/m/t-market-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em gửi chị. Em cảm ơn!",
+  "heard": "Em gửi chị, em cảm ơn.",
+  "ms": 1773
+ },
+ "south/m/t-taxi-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chào chị, chị đi đâu?",
+  "heard": "Chào chị, chị đi đâu?",
+  "ms": 1189
+ },
+ "south/f/t-taxi-1-r": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Anh cho tôi đến chợ Bến Thành.",
+  "heard": "Anh cho tôi đến chợ bín hành.",
+  "ms": 1437
+ },
+ "south/m/t-taxi-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đi đường này được không?",
+  "heard": "Đi đường này được không?",
+  "ms": 1048
+ },
+ "south/f/t-taxi-2-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Được, anh đi đường nào nhanh nhất.",
+  "heard": "Được anh đi đường nào nhanh nhất?",
+  "ms": 1566
+ },
+ "south/m/t-taxi-3": {
+  "score": 0.82,
+  "kept": true,
+  "text": "Đến ngã tư rẽ phải nhé?",
+  "heard": "đến ngã tư rẻ phần nha.",
+  "ms": 1462
+ },
+ "south/f/t-taxi-3-r": {
+  "score": 0.67,
+  "kept": false,
+  "text": "Không, rẽ trái anh ạ.",
+  "heard": "Thông, dễ chết anh nạ!"
+ },
+ "south/m/t-taxi-4": {
+  "score": 0.58,
+  "kept": false,
+  "text": "Đến nơi rồi. Tám mươi nghìn.",
+  "heard": "đến nơi trồi 80.000."
+ },
+ "south/f/t-taxi-4-r": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Gửi anh. Anh giữ tiền thừa nhé.",
+  "heard": "Gửi anh, anh giữ tình khưa nhé!",
+  "ms": 1516
+ },
+ "south/m/t-lost-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em tìm gì đấy?",
+  "heard": "Em tìm gì đấy?",
+  "ms": 905
+ },
+ "south/f/t-lost-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh ơi, bưu điện ở đâu ạ?",
+  "heard": "Anh ơi, bưu điện ở đâu ạ?",
+  "ms": 1488
+ },
+ "south/m/t-lost-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Em đi thẳng, rồi rẽ phải.",
+  "heard": "Em đi thẳng, rồi sẽ phải.",
+  "ms": 1755
+ },
+ "south/f/t-lost-2-r": {
+  "score": 0.83,
+  "kept": true,
+  "text": "Đi thẳng rồi rẽ phải ạ?",
+  "heard": "Đi thẳng trôi trẻ phải à?",
+  "ms": 1276
+ },
+ "south/m/t-lost-3": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Đúng rồi. Gần thôi.",
+  "heard": "Đúng rồi, cần thôi.",
+  "ms": 986
+ },
+ "south/f/t-lost-3-r": {
+  "score": 0.79,
+  "kept": false,
+  "text": "Đi bộ mất bao lâu ạ?",
+  "heard": "bị bồ mất bao lâu à?"
+ },
+ "south/m/t-lost-4": {
+  "score": 0.79,
+  "kept": false,
+  "text": "Khoảng năm phút.",
+  "heard": "Thoảng 5 phút."
+ },
+ "south/f/t-lost-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Dạ, em cảm ơn anh!",
+  "heard": "Dạ, em cảm ơn anh.",
+  "ms": 1117
+ },
+ "south/f/t-hotel-1": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Anh có đặt phòng trước không ạ?",
+  "heard": "Anh có đặt phòng trước không à?",
+  "ms": 1335
+ },
+ "south/m/t-hotel-1-r": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Có, tôi đặt tên Nam.",
+  "heard": "Chó tôi đặt tên Nam.",
+  "ms": 1162
+ },
+ "south/f/t-hotel-2": {
+  "score": 0.85,
+  "kept": true,
+  "text": "Anh ở mấy đêm?",
+  "heard": "Anh ở mấy tên.",
+  "ms": 805
+ },
+ "south/m/t-hotel-2-r": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Tôi ở hai đêm.",
+  "heard": "Tôi ảo khai đêm.",
+  "ms": 1013
+ },
+ "south/f/t-hotel-3": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Anh cho em xin hộ chiếu ạ.",
+  "heard": "Anh cho em xin hồ chí ạ!",
+  "ms": 1295
+ },
+ "south/m/t-hotel-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đây, chị giữ lâu không?",
+  "heard": "Đây chị giữ lâu không?",
+  "ms": 1181
+ },
+ "south/f/t-hotel-4": {
+  "score": 0.78,
+  "kept": false,
+  "text": "Bữa sáng từ sáu giờ đến chín giờ.",
+  "heard": "Bơi sáng từ 6 giờ đến 9 giờ."
+ },
+ "south/m/t-hotel-4-r": {
+  "score": 0.78,
+  "kept": false,
+  "text": "Bữa sáng ở tầng mấy ạ?",
+  "heard": "Mùi sáng ở tầm mấy ạ."
+ },
+ "south/f/t-pharmacy-1": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Anh bị làm sao ạ?",
+  "heard": "Anh bị làm sao à?",
+  "ms": 986
+ },
+ "south/m/t-pharmacy-1-r": {
+  "score": 0.82,
+  "kept": true,
+  "text": "Tôi bị đau họng và ho.",
+  "heard": "Tôi bị đau hổng chạy ho.",
+  "ms": 1406
+ },
+ "south/f/t-pharmacy-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh bị lâu chưa?",
+  "heard": "Anh bị lâu chưa?",
+  "ms": 1040
+ },
+ "south/m/t-pharmacy-2-r": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Được hai ngày rồi.",
+  "heard": "được hành ngày rồi.",
+  "ms": 1006
+ },
+ "south/f/t-pharmacy-3": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Anh có sốt không?",
+  "heard": "Anh có suốt không?",
+  "ms": 975
+ },
+ "south/m/t-pharmacy-3-r": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Hơi sốt, nhất là buổi tối.",
+  "heard": "Hời sốt nhất là bụi tối.",
+  "ms": 1489
+ },
+ "south/f/t-pharmacy-4": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Thuốc này uống ngày ba lần, sau ăn.",
+  "heard": "Tút này uống ngày 3 lần, sau ăn.",
+  "ms": 1785
+ },
+ "south/m/t-pharmacy-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ngày ba lần, sau khi ăn, đúng không chị?",
+  "heard": "Ngày ba lần sau khi ăn đúng không chị?",
+  "ms": 2052
+ },
+ "south/m/t-phone-1": {
+  "score": 0.78,
+  "kept": false,
+  "text": "A lô, ai đấy?",
+  "heard": "À lồn ai đấy!"
+ },
+ "south/f/t-phone-1-r": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Cháu chào bác, cháu là Linh ạ.",
+  "heard": "Cháu, chào bác, cháu là Lina.",
+  "ms": 1530
+ },
+ "south/m/t-phone-2": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Cháu gọi có việc gì?",
+  "heard": "Chỗng gọi có việc gì?",
+  "ms": 1207
+ },
+ "south/f/t-phone-2-r": {
+  "score": 0.83,
+  "kept": true,
+  "text": "Bác cho cháu gặp bạn Minh ạ.",
+  "heard": "Bắt cho cháu gặp bạn Minna.",
+  "ms": 1507
+ },
+ "south/m/t-phone-3": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Minh đang tắm.",
+  "heard": "Mình đang tắm.",
+  "ms": 883
+ },
+ "south/f/t-phone-3-r": {
+  "score": 0.78,
+  "kept": false,
+  "text": "Thế lát nữa cháu gọi lại ạ.",
+  "heard": "Thế lát nữa cho quà lại A."
+ },
+ "south/m/t-phone-4": {
+  "score": 0.79,
+  "kept": false,
+  "text": "Ừ, cháu gọi sau nhé.",
+  "heard": "Từ cháu gọi xong nhé!"
+ },
+ "south/f/t-phone-4-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Vâng ạ, cháu chào bác.",
+  "heard": "Vân Hà cháu chào bác!",
+  "ms": 1027
+ },
+ "south/f/t-family-1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Cháu ngồi đây, ăn cơm với bà.",
+  "heard": "Chẳng ngồi đây, ăn cơm với bà.",
+  "ms": 1495
+ },
+ "south/m/t-family-1-r": {
+  "score": 0.77,
+  "kept": false,
+  "text": "Cháu mời bà ăn cơm ạ.",
+  "heard": "Cháu mời bạn cơ mặt."
+ },
+ "south/f/t-family-2": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Cháu bao nhiêu tuổi rồi?",
+  "heard": "Chào bao nhiêu tuổi rồi!",
+  "ms": 1234
+ },
+ "south/m/t-family-2-r": {
+  "score": 0.62,
+  "kept": false,
+  "text": "Cháu hai mươi lăm tuổi ạ.",
+  "heard": "Cháu 25 tuổi dạ."
+ },
+ "south/f/t-family-3": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Ăn thêm đi, gầy quá!",
+  "heard": "Ăn thêm đi kệ quá!",
+  "ms": 1201
+ },
+ "south/m/t-family-3-r": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Dạ, cháu no rồi ạ. Ngon lắm bà ạ.",
+  "heard": "và cháu no rồi ạp, ngon lắm bà.",
+  "ms": 2325
+ },
+ "south/f/t-family-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Lần sau lại đến nhé.",
+  "heard": "Lần sau lại đến nhé!",
+  "ms": 1213
+ },
+ "south/m/t-family-4-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Vâng ạ, cháu cảm ơn bà.",
+  "heard": "Vâng à cháu cảm ơn ba",
+  "ms": 1233
+ },
+ "south/m/t-tet-1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Năm mới, em đến chơi à!",
+  "heard": "Năm mới em đến chơi ạ!",
+  "ms": 1351
+ },
+ "south/f/t-tet-1-r": {
+  "score": 0.81,
+  "kept": true,
+  "text": "Năm mới em chúc thầy sức khỏe dồi dào.",
+  "heard": "Năm mới, em chúc thị sức khỏe vừa giao.",
+  "ms": 1907
+ },
+ "south/m/t-tet-2": {
+  "score": 0.97,
+  "kept": true,
+  "text": "Cảm ơn em. Thầy chúc em học giỏi.",
+  "heard": "Cảm ơn em, thay chúc em học giỏi.",
+  "ms": 1969
+ },
+ "south/f/t-tet-2-r": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Em cảm ơn thầy ạ.",
+  "heard": "Em cảm ơn Thầy à!",
+  "ms": 938
+ },
+ "south/m/t-tet-3": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Em ăn mứt, uống trà đi.",
+  "heard": "Em ăn mức uống chà đi.",
+  "ms": 1357
+ },
+ "south/f/t-tet-3-r": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Dạ, em xin ạ.",
+  "heard": "Dạ, em xin à!",
+  "ms": 958
+ },
+ "south/m/t-tet-4": {
+  "score": 0.91,
+  "kept": true,
+  "text": "Tết này em có về quê không?",
+  "heard": "Tích này em có về quê không?",
+  "ms": 1507
+ },
+ "south/f/t-tet-4-r": {
+  "score": 0.76,
+  "kept": false,
+  "text": "Mồng ba em mới về ạ.",
+  "heard": "Mộng ba em mới kìa!"
+ },
+ "south/f/t-office-1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Chào bạn, bạn là nhân viên mới phải không?",
+  "heard": "Chào bạn, bạn là dân viên mới phải không?",
+  "ms": 2101
+ },
+ "south/m/t-office-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đúng rồi, mình tên là An.",
+  "heard": "Đúng rồi, mình tên là An.",
+  "ms": 1277
+ },
+ "south/f/t-office-2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Bạn làm ở bộ phận nào?",
+  "heard": "Bán làm ở một phần nào?",
+  "ms": 1347
+ },
+ "south/m/t-office-2-r": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Mình làm ở phòng kinh doanh.",
+  "heard": "Mình nằm ở phòng kinh doanh.",
+  "ms": 1373
+ },
+ "south/f/t-office-3": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Trưa nay đi ăn cùng cả nhóm nhé?",
+  "heard": "Chưa đây đi ăn cùng cả nhóm nhé!",
+  "ms": 1496
+ },
+ "south/m/t-office-3-r": {
+  "score": 0.8,
+  "kept": true,
+  "text": "Hay quá, mấy giờ đi vậy?",
+  "heard": "Hay quá! Mấy chờ đi chạy",
+  "ms": 1390
+ },
+ "south/f/t-office-4": {
+  "score": 0.63,
+  "kept": false,
+  "text": "Mười hai giờ, gặp ở cửa.",
+  "heard": "12h gặp ở cửa"
+ },
+ "south/m/t-office-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ok, mình sẽ đúng giờ.",
+  "heard": "Ok, mình sẽ đúng giờ.",
+  "ms": 1439
+ },
+ "south/f/t-interview-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em hãy giới thiệu về bản thân.",
+  "heard": "Em hãy giới thiệu về bản thân.",
+  "ms": 1362
+ },
+ "south/m/t-interview-1-r": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Dạ, em tốt nghiệp ngành du lịch và đã làm hướng dẫn viên hai năm.",
+  "heard": "Dạ, em tốt nghiệp ngành chú lịch và đã làm hướng dẫn chiên hai năm.",
+  "ms": 3411
+ },
+ "south/f/t-interview-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Vì sao em muốn làm ở đây?",
+  "heard": "Vì sau em muốn làm ở đây.",
+  "ms": 1275
+ },
+ "south/m/t-interview-2-r": {
+  "score": 0.98,
+  "kept": true,
+  "text": "Vì em muốn phát triển lâu dài trong môi trường chuyên nghiệp.",
+  "heard": "vì em muốn phát triển nâu dài trong môi trường chuyên nghiệp.\"",
+  "ms": 2299
+ },
+ "south/f/t-interview-3": {
+  "score": 0.86,
+  "kept": true,
+  "text": "Điểm yếu của em là gì?",
+  "heard": "Diệp yếu của em là gì?",
+  "ms": 1216
+ },
+ "south/m/t-interview-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em đôi khi quá cẩn thận, nên đang học cách quản lý thời gian.",
+  "heard": "Em đôi khi quá cẩn thận nên đang học cách quản lý thời gian.",
+  "ms": 3108
+ },
+ "south/f/t-interview-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em có câu hỏi nào không?",
+  "heard": "Em có câu hỏi nào không?",
+  "ms": 1246
+ },
+ "south/m/t-interview-4-r": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Dạ, công việc này có được đào tạo thêm không ạ?",
+  "heard": "Và công việc này có được đào tạo thêm không mà?",
+  "ms": 2445
+ },
+ "south/m/t-rent-1": {
+  "score": 0.72,
+  "kept": false,
+  "text": "Phòng này rộng hai mươi mét vuông.",
+  "heard": "phòng này trọng 2 nơi máy chung"
+ },
+ "south/f/t-rent-1-r": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Giá thuê một tháng là bao nhiêu ạ?",
+  "heard": "Giới thương một tháng là bao nhiêu à?",
+  "ms": 1489
+ },
+ "south/m/t-rent-2": {
+  "score": 0.74,
+  "kept": false,
+  "text": "Ba triệu rưỡi, chưa kể điện nước.",
+  "heard": "3 triệu trụi chưa cải định nước."
+ },
+ "south/f/t-rent-2-r": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Tiền điện tính thế nào hả anh?",
+  "heard": "Thiên điện tính thế nào hả anh?",
+  "ms": 1435
+ },
+ "south/m/t-rent-3": {
+  "score": 0.75,
+  "kept": false,
+  "text": "Tính theo số, bốn nghìn một số.",
+  "heard": "tính theo số 4 nhạc 1 số."
+ },
+ "south/f/t-rent-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh bớt cho em một chút được không?",
+  "heard": "Anh bớt cho em một chút được không?",
+  "ms": 1513
+ },
+ "south/m/t-rent-4": {
+  "score": 0.62,
+  "kept": false,
+  "text": "Ký hợp đồng một năm thì bớt hai trăm.",
+  "heard": "Tiếp hộp đồng 1 năm thì bước 200."
+ },
+ "south/f/t-rent-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Để em suy nghĩ rồi trả lời anh sau.",
+  "heard": "Để em suy nghĩ rồi trả lời anh sau.",
+  "ms": 1848
+ },
+ "south/m/t-barber-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em cắt kiểu gì?",
+  "heard": "Em cắt kiểu gì?",
+  "ms": 892
+ },
+ "south/f/t-barber-1-r": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Anh cắt ngắn hai bên thôi ạ.",
+  "heard": "Anh cắt nhắn hai bên thôi à",
+  "ms": 1485
+ },
+ "south/m/t-barber-2": {
+  "score": 0.73,
+  "kept": false,
+  "text": "Phía trên để dài nhé?",
+  "heard": "Phía trên đã chạy nhá!"
+ },
+ "south/f/t-barber-2-r": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Vâng, tỉa một chút thôi.",
+  "heard": "Vâng, tệ một chút thôi.",
+  "ms": 1238
+ },
+ "south/m/t-barber-3": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Gội đầu không em?",
+  "heard": "Gọi đầu không em?",
+  "ms": 982
+ },
+ "south/f/t-barber-3-r": {
+  "score": 0.84,
+  "kept": true,
+  "text": "Dạ có, nước ấm anh nhé.",
+  "heard": "Và có nước ấm hành nhé!",
+  "ms": 1385
+ },
+ "south/m/t-barber-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Xong rồi, em xem được chưa?",
+  "heard": "Xong rồi, em xem được chưa?",
+  "ms": 1693
+ },
+ "south/f/t-barber-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đẹp lắm, em cảm ơn anh.",
+  "heard": "Đẹp lắm, em cảm ơn anh.",
+  "ms": 1387
+ },
+ "south/f/t-weather-1": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Mưa to quá nhỉ!",
+  "heard": "Đưa tao quán nhỉ!",
+  "ms": 1009
+ },
+ "south/m/t-weather-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Vâng, mưa từ sáng đến giờ.",
+  "heard": "Vâng, mưa từ sáng đến giờ.",
+  "ms": 1548
+ },
+ "south/f/t-weather-2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Em có mang áo mưa không?",
+  "heard": "Em có mang áo mưu không?",
+  "ms": 1296
+ },
+ "south/m/t-weather-2-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em quên mất rồi.",
+  "heard": "Em quên mất rồi",
+  "ms": 1026
+ },
+ "south/f/t-weather-3": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Chị cho em mượn ô nhé.",
+  "heard": "Chỉ cho em mượn ngôi nhé!",
+  "ms": 1187
+ },
+ "south/m/t-weather-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ôi, em cảm ơn chị nhiều.",
+  "heard": "Ôi, em cảm ơn chị nhiều.",
+  "ms": 1632
+ },
+ "south/f/t-weather-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Mai trả chị cũng được.",
+  "heard": "Mai trả chị cũng được.",
+  "ms": 1257
+ },
+ "south/m/t-weather-4-r": {
+  "score": 0.79,
+  "kept": false,
+  "text": "Vâng, mai em mang trả chị.",
+  "heard": "Dân, mai em mang cháu chị."
+ },
+ "south/f/t-vegetarian-1": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Quán chị hôm nay có nhiều món ngon.",
+  "heard": "Quảng trị hôm nay có nhiều món ngon.",
+  "ms": 1481
+ },
+ "south/m/t-vegetarian-1-r": {
+  "score": 0.87,
+  "kept": true,
+  "text": "Em ăn chay, quán có món chay không ạ?",
+  "heard": "Em ăn chai quán có muốn chai không à?",
+  "ms": 1876
+ },
+ "south/f/t-vegetarian-2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Có đậu phụ sốt cà chua và rau xào.",
+  "heard": "có đậu vụ sốt cài chua và đậu xào.",
+  "ms": 1768
+ },
+ "south/m/t-vegetarian-2-r": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Rau xào có nước mắm không chị?",
+  "heard": "trao sào có nước mắm không chị?",
+  "ms": 1694
+ },
+ "south/f/t-vegetarian-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chị xào bằng nước tương cho em nhé.",
+  "heard": "Chị xào bằng nước tương cho em nhé!",
+  "ms": 1538
+ },
+ "south/m/t-vegetarian-3-r": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Vâng, thế thì tốt quá.",
+  "heard": "Dừng thế thì tốt quá.",
+  "ms": 1289
+ },
+ "south/f/t-vegetarian-4": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Em có ăn cay được không?",
+  "heard": "Em có ăn cây được không?",
+  "ms": 1219
+ },
+ "south/m/t-vegetarian-4-r": {
+  "score": 0.96,
+  "kept": true,
+  "text": "Em ăn cay được một chút.",
+  "heard": "Em ăn cây được một chút",
+  "ms": 1353
+ },
+ "south/f/t-bank-1": {
+  "score": 0.95,
+  "kept": true,
+  "text": "Anh cần giao dịch gì ạ?",
+  "heard": "Anh cần giáo dịch gì ạ?",
+  "ms": 1137
+ },
+ "south/m/t-bank-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi muốn mở tài khoản.",
+  "heard": "Tôi muốn mở tài khoản.",
+  "ms": 1117
+ },
+ "south/f/t-bank-2": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Anh cho em xin giấy tờ tùy thân.",
+  "heard": "Anh cho em xin dý tờ tùy thân.",
+  "ms": 1520
+ },
+ "south/m/t-bank-2-r": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Đây là hộ chiếu của tôi.",
+  "heard": "Đây là hầu chiếu của tôi.",
+  "ms": 1364
+ },
+ "south/f/t-bank-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh có muốn đăng ký ngân hàng trên điện thoại không?",
+  "heard": "Anh có muốn đăng ký ngân hàng trên điện thoại không?",
+  "ms": 2126
+ },
+ "south/m/t-bank-3-r": {
+  "score": 0.98,
+  "kept": true,
+  "text": "Có, phí hàng tháng là bao nhiêu?",
+  "heard": "có phía hàng tháng là bao nhiêu?",
+  "ms": 1550
+ },
+ "south/f/t-bank-4": {
+  "score": 0.64,
+  "kept": false,
+  "text": "Miễn phí anh ạ.",
+  "heard": "Mình thí an áp."
+ },
+ "south/m/t-bank-4-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Vậy thì đăng ký giúp tôi.",
+  "heard": "Vậy thì đăng ký giúp tôi.",
+  "ms": 1388
+ },
+ "south/m/t-post-1": {
+  "score": 0.58,
+  "kept": false,
+  "text": "Chị gửi gì ạ?",
+  "heard": "Chị cửa chìa"
+ },
+ "south/f/t-post-1-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi muốn gửi hộp này đi Úc.",
+  "heard": "Tôi muốn gửi hộp này đi Úc.",
+  "ms": 1198
+ },
+ "south/m/t-post-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Bên trong có gì?",
+  "heard": "Bên trong có gì?",
+  "ms": 1048
+ },
+ "south/f/t-post-2-r": {
+  "score": 0.82,
+  "kept": true,
+  "text": "Có quần áo và một ít trà.",
+  "heard": "có quần áo và một ích cha.",
+  "ms": 1416
+ },
+ "south/m/t-post-3": {
+  "score": 0.92,
+  "kept": true,
+  "text": "Gửi nhanh hay gửi thường?",
+  "heard": "Rồi nhanh hay gửi thường.",
+  "ms": 1262
+ },
+ "south/f/t-post-3-r": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Gửi thường mất bao lâu?",
+  "heard": "gửi thường mất bao lâu?",
+  "ms": 1096
+ },
+ "south/m/t-post-4": {
+  "score": 0.89,
+  "kept": true,
+  "text": "Khoảng ba tuần.",
+  "heard": "khoảng 3 tuần.",
+  "ms": 745
+ },
+ "south/f/t-post-4-r": {
+  "score": 0.93,
+  "kept": true,
+  "text": "Thế tôi gửi nhanh vậy.",
+  "heard": "Thế tôi gửi nhận vậy.",
+  "ms": 1179
  }
 }

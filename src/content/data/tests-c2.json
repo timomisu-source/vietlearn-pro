@@ -1,0 +1,302 @@
+[
+  {
+    "id": "c2-1",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t1-1",
+        "vi": "Ông ấy đúng là Từ Hải thời nay!",
+        "en": "He's a modern Từ Hải!",
+        "options": [
+          "Ý là khen ông ấy gan dạ, hào hiệp nhỉ.",
+          "Ý là ông ấy chuyên đi lừa tình người khác hả?",
+          "Từ Hải là món ăn."
+        ],
+        "why": "Allusion to a hero."
+      },
+      {
+        "id": "l-c2-t1-2",
+        "vi": "Nhà tôi chật, mời anh ghé tệ xá chơi.",
+        "en": "My home is small, do visit.",
+        "options": [
+          "Dạ, được đến thăm là quý lắm ạ.",
+          "Dạ, nghe anh nói thì nhà anh tệ thật đấy ạ.",
+          "Tệ xá là nhà vệ sinh."
+        ],
+        "why": "Return the courtesy."
+      },
+      {
+        "id": "l-c2-t1-3",
+        "vi": "Cụ nhà tôi vừa đi xa.",
+        "en": "My old one has just gone far away.",
+        "options": [
+          "Xin chia buồn cùng gia đình ạ.",
+          "Cụ đi du lịch ở đâu thế?",
+          "Đi xa vui nhỉ."
+        ],
+        "why": "Catch the euphemism."
+      },
+      {
+        "id": "l-c2-t1-4",
+        "vi": "Giỏi nhỉ, đến đúng lúc hết việc.",
+        "en": "Well done, arriving just as the work's finished.",
+        "options": [
+          "Em xin lỗi, lần sau em đến sớm hơn.",
+          "Cảm ơn anh đã khen, lần sau em đến muộn nữa.",
+          "Hết việc là nghỉ lễ."
+        ],
+        "why": "Hear the sarcasm."
+      }
+    ]
+  },
+  {
+    "id": "c2-2",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t2-1",
+        "vi": "Câu “cốt ở yên dân” hiểu thế nào?",
+        "en": "How do you read “rests on the people's peace”?",
+        "options": [
+          "Nhân nghĩa trước hết là lo cho dân được yên.",
+          "Là cốt sao cho người dân lúc nào cũng ngủ yên.",
+          "Yên dân là tên làng."
+        ],
+        "why": "Interpret."
+      },
+      {
+        "id": "l-c2-t2-2",
+        "vi": "Sao Chí Phèo hỏi “ai cho tao lương thiện”?",
+        "en": "Why does Chí Phèo ask that?",
+        "options": [
+          "Vì xã hội đã đẩy hắn đến đường cùng.",
+          "Vì hắn muốn vay tiền.",
+          "Lương thiện là lương tháng."
+        ],
+        "why": "Explain the theme."
+      },
+      {
+        "id": "l-c2-t2-3",
+        "vi": "Nghe bài này sao buồn thế.",
+        "en": "This song sounds so sad.",
+        "options": [
+          "Giai điệu da diết, gợi bao hoài niệm.",
+          "Da diết nghĩa là da của ca sĩ dày lắm đấy.",
+          "Buồn vì bài đắt."
+        ],
+        "why": "Describe mood."
+      },
+      {
+        "id": "l-c2-t2-4",
+        "vi": "Thơ Mới khác thơ cũ ở đâu?",
+        "en": "How does New Poetry differ?",
+        "options": [
+          "Nó phá khuôn luật để nói về cái tôi.",
+          "Nó mới được in hôm qua nên gọi là thơ mới.",
+          "Cũ là củ khoai."
+        ],
+        "why": "Form and self."
+      }
+    ]
+  },
+  {
+    "id": "c2-3",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t3-1",
+        "vi": "Răng bữa ni trời lạnh rứa?",
+        "en": "(Huế) Why is it so cold today?",
+        "options": [
+          "Ừ, chắc gió mùa về rồi.",
+          "Răng đau thì đi nha sĩ.",
+          "Rứa là rửa bát."
+        ],
+        "why": "Understand Central speech."
+      },
+      {
+        "id": "l-c2-t3-2",
+        "vi": "Đố bạn: “cá đối” nói lái là gì?",
+        "en": "Spoonerise “cá đối”.",
+        "options": [
+          "Là “cối đá” chứ gì.",
+          "Là “cá đuối” chứ gì.",
+          "Là “đối cá” chứ gì."
+        ],
+        "why": "Nói lái."
+      },
+      {
+        "id": "l-c2-t3-3",
+        "vi": "Anh ấy bảo ai không đồng ý là không yêu nước.",
+        "en": "He says whoever disagrees doesn't love the country.",
+        "options": [
+          "Lập luận đó có vẻ ngụy biện.",
+          "Lập luận đó rất đối chiếu.",
+          "Yêu nước là uống nước."
+        ],
+        "why": "Spot the fallacy."
+      },
+      {
+        "id": "l-c2-t3-4",
+        "vi": "Nghiên cứu của chị có hạn chế gì?",
+        "en": "What are your study's limits?",
+        "options": [
+          "Phạm vi còn hẹp, mới khảo sát một tỉnh.",
+          "Hạn chế của em là hạn nộp bài vào đúng hôm nay ạ.",
+          "Không có gì là phương pháp."
+        ],
+        "why": "State limits."
+      }
+    ]
+  },
+  {
+    "id": "c2-4",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t4-1",
+        "vi": "Bài của em ngắn nhỉ.",
+        "en": "Your piece is short, isn't it.",
+        "options": [
+          "Dạ, em muốn cô đọng, đi thẳng vào vấn đề.",
+          "Dạ, em cũng thấy là em dài dòng lắm ạ.",
+          "Ngắn là cô ạ."
+        ],
+        "why": "Defend concisely."
+      },
+      {
+        "id": "l-c2-t4-2",
+        "vi": "Hai anh em tôi giận nhau cả tuần rồi.",
+        "en": "My sibling and I have been cross all week.",
+        "options": [
+          "Chắc có khúc mắc gì, anh thử nói chuyện xem.",
+          "Giận là thương, anh cứ công kích đi.",
+          "Tuần là tủi thân."
+        ],
+        "why": "Soothe."
+      },
+      {
+        "id": "l-c2-t4-3",
+        "vi": "Thấy bạn nói tiếng Việt, tôi thương quá.",
+        "en": "Hearing your Vietnamese, I'm so touched.",
+        "options": [
+          "Cảm ơn bác, cháu còn phải học nhiều ạ.",
+          "Bác đừng thương cháu, vì cháu cũng có tiền rồi.",
+          "Thương là buôn bán ạ."
+        ],
+        "why": "Modest thanks."
+      },
+      {
+        "id": "l-c2-t4-4",
+        "vi": "Nào, cạn ly chúc nhau phát tài!",
+        "en": "Come, bottoms up to prosperity!",
+        "options": [
+          "Em xin phép uống tùy sức, chúc anh an khang!",
+          "Em cạn lời rồi, anh muốn làm gì thì tùy anh.",
+          "Phát tài là phát bài."
+        ],
+        "why": "Gracious reply."
+      }
+    ]
+  },
+  {
+    "id": "c2-5",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t5-1",
+        "vi": "Vở chèo tối qua thế nào?",
+        "en": "How was last night's chèo?",
+        "options": [
+          "Anh hề diễn duyên lắm, khán giả cười suốt.",
+          "Anh hề đi ngủ sớm lắm.",
+          "Chèo là đi thuyền nhé."
+        ],
+        "why": "Comment on the show."
+      },
+      {
+        "id": "l-c2-t5-2",
+        "vi": "Xin ông cho cháu chữ gì đầu năm?",
+        "en": "What character would you like?",
+        "options": [
+          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ.",
+          "Dạ, cháu xin ông mấy tờ tiền lẻ để đi chợ ạ.",
+          "Chữ là tiền ạ."
+        ],
+        "why": "Ask for calligraphy."
+      },
+      {
+        "id": "l-c2-t5-3",
+        "vi": "Gia đình chị đoàn tụ sau bao lâu?",
+        "en": "After how long did your family reunite?",
+        "options": [
+          "Gần hai mươi năm, mừng rơi nước mắt.",
+          "Cứ hai mươi nghìn đồng một lần đoàn tụ ạ.",
+          "Đoàn tụ là đoàn tàu."
+        ],
+        "why": "Answer gently."
+      },
+      {
+        "id": "l-c2-t5-4",
+        "vi": "Thôi, hai anh đừng đôi co nữa.",
+        "en": "You two, stop bickering.",
+        "options": [
+          "Ừ, dĩ hòa vi quý, mình bỏ qua đi.",
+          "Ừ, đôi co vui mà, cãi tiếp.",
+          "Hòa là hoa."
+        ],
+        "why": "De-escalate."
+      }
+    ]
+  },
+  {
+    "id": "c2-6",
+    "level": "C2",
+    "turns": [
+      {
+        "id": "l-c2-t6-1",
+        "vi": "Anh nhận lời mời của chúng tôi chứ?",
+        "en": "Will you accept our invitation?",
+        "options": [
+          "Rất tiếc, tôi chưa có điều kiện, xin hẹn dịp khác.",
+          "Không đi đâu cả, chúng tôi nói thế là thế thôi, đừng mời nữa.",
+          "Mời là mười."
+        ],
+        "why": "Graceful refusal."
+      },
+      {
+        "id": "l-c2-t6-2",
+        "vi": "Bài luận của em sao rồi ạ?",
+        "en": "How was my essay?",
+        "options": [
+          "Mạch lạc, kết bài để lại dư âm.",
+          "Bài của em nhiều mạch máu lắm em ạ.",
+          "Bài là bài hát đấy."
+        ],
+        "why": "Praise structure."
+      },
+      {
+        "id": "l-c2-t6-3",
+        "vi": "Tối nay có bản tin gì đáng chú ý?",
+        "en": "What's notable in tonight's bulletin?",
+        "options": [
+          "Dự báo bão vào miền Trung, cần lưu ý.",
+          "Bản tin là bản đồ ạ.",
+          "Tối nay là sáng mai."
+        ],
+        "why": "Summarise."
+      },
+      {
+        "id": "l-c2-t6-4",
+        "vi": "Cụ còn thuộc bài thơ ấy không ạ?",
+        "en": "Do you still know that poem by heart?",
+        "options": [
+          "Còn chứ, học từ nhỏ, quên sao được.",
+          "Thuộc là một vị thuốc bắc đấy cháu ạ.",
+          "Cụ thuộc địa."
+        ],
+        "why": "Affirm."
+      }
+    ]
+  }
+]

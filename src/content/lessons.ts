@@ -1,6 +1,16 @@
 /** Lessons, kept apart from the rest of the content so only the pages that teach them load it. */
 import a0 from './data/lessons-a0.json';
 import a1 from './data/lessons-a1.json';
+import a2 from './data/lessons-a2.json';
+import b1 from './data/lessons-b1.json';
+import b2 from './data/lessons-b2.json';
+import c1 from './data/lessons-c1.json';
+import c2 from './data/lessons-c2.json';
+import testsA2 from './data/tests-a2.json';
+import testsB1 from './data/tests-b1.json';
+import testsB2 from './data/tests-b2.json';
+import testsC1 from './data/tests-c1.json';
+import testsC2 from './data/tests-c2.json';
 import testsA0 from './data/tests-a0.json';
 import testsA1 from './data/tests-a1.json';
 import { WORDS } from './library';
@@ -28,7 +38,7 @@ export interface Lesson {
   recap: string;
 }
 
-export const LESSONS: readonly Lesson[] = [...a0, ...a1] as readonly Lesson[];
+export const LESSONS: readonly Lesson[] = [...a0, ...a1, ...a2, ...b1, ...b2, ...c1, ...c2] as readonly Lesson[];
 
 /** The conversation part of the test that follows every fifth lesson. */
 export interface LevelTest {
@@ -39,7 +49,7 @@ export interface LevelTest {
   turns: readonly { id: string; vi: string; en: string; options: readonly string[]; why: string }[];
 }
 
-export const TESTS: readonly LevelTest[] = [...testsA0, ...testsA1] as readonly LevelTest[];
+export const TESTS: readonly LevelTest[] = [...testsA0, ...testsA1, ...testsA2, ...testsB1, ...testsB2, ...testsC1, ...testsC2] as readonly LevelTest[];
 
 /** A test is passed at this share of right answers. */
 export const PASS = 0.7;
