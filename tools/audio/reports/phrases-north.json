@@ -2913,10 +2913,12 @@
   "heard": "Nguyên Một."
  },
  "north/f/l-a0-19-2": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười lăm",
-  "heard": "15"
+  "heard": "15.",
+  "again": true,
+  "ms": 629
  },
  "north/f/l-a0-19-3": {
   "score": 1.0,
@@ -4803,10 +4805,12 @@
   "ms": 1116
  },
  "north/f/l-a1-01-b2": {
-  "score": 0.64,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tôi hai mươi tuổi",
-  "heard": "tôi 20 tuổi."
+  "heard": "Tôi 20 tuổi.",
+  "again": true,
+  "ms": 1042
  },
  "north/f/l-a1-02-1": {
   "score": 0.75,
@@ -8159,7 +8163,9 @@
   "score": 0.5,
   "kept": false,
   "text": "xong",
-  "heard": "sóng."
+  "heard": "sóng.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-07-b1": {
   "score": 0.87,
@@ -8289,7 +8295,9 @@
   "score": 0.75,
   "kept": false,
   "text": "thuê",
-  "heard": "Thuy"
+  "heard": "Thuy",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-10-2": {
   "score": 0.71,
@@ -8342,13 +8350,18 @@
   "score": 0.57,
   "kept": false,
   "text": "hỏng",
-  "heard": "HẳN!"
+  "heard": "HẳN!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-11-2": {
   "score": 0.4,
-  "kept": false,
+  "kept": true,
   "text": "sửa",
-  "heard": "Sự"
+  "heard": "Sự",
+  "retried": true,
+  "tone": 0.78,
+  "ms": 494
  },
  "north/f/l-a2-11-3": {
   "score": 0.88,
@@ -8372,9 +8385,12 @@
  },
  "north/f/l-a2-11-6": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "thợ",
-  "heard": "Thở."
+  "heard": "Thở.",
+  "retried": true,
+  "tone": 0.86,
+  "ms": 417
  },
  "north/f/l-a2-11-b1": {
   "score": 0.94,
@@ -8510,7 +8526,9 @@
   "score": 0.67,
   "kept": false,
   "text": "mặn",
-  "heard": "mân."
+  "heard": "mân.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-14-3": {
   "score": 1.0,
@@ -8523,13 +8541,17 @@
   "score": 0.75,
   "kept": false,
   "text": "đắng",
-  "heard": "ĐẠNG!"
+  "heard": "ĐẠNG!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-14-5": {
   "score": 0.29,
   "kept": false,
   "text": "giòn",
-  "heard": "Sơn"
+  "heard": "Sơn",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-14-6": {
   "score": 1.0,
@@ -8554,9 +8576,12 @@
  },
  "north/f/l-a2-15-1": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "tỏi",
-  "heard": "Tòi!"
+  "heard": "Tòi!",
+  "retried": true,
+  "tone": 0.7,
+  "ms": 389
  },
  "north/f/l-a2-15-2": {
   "score": 1.0,
@@ -8576,13 +8601,17 @@
   "score": 0.33,
   "kept": false,
   "text": "xào",
-  "heard": "Sao?"
+  "heard": "Sao?",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-15-5": {
   "score": 0.5,
   "kept": false,
   "text": "luộc",
-  "heard": "Luật"
+  "heard": "Luật",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-15-6": {
   "score": 1.0,
@@ -8608,7 +8637,9 @@
   "score": 0.33,
   "kept": false,
   "text": "thử",
-  "heard": "Khu."
+  "heard": "Khu.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-16-2": {
   "score": 1.0,
@@ -8621,13 +8652,17 @@
   "score": 0.5,
   "kept": false,
   "text": "rộng",
-  "heard": "Xong."
+  "heard": "Xong.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-16-4": {
   "score": 0.55,
   "kept": false,
   "text": "vừa",
-  "heard": "Vừa khai..."
+  "heard": "Vừa khai...",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-16-5": {
   "score": 0.83,
@@ -8661,19 +8696,25 @@
   "score": 0.67,
   "kept": false,
   "text": "nhầm",
-  "heard": "Nhiệm!"
+  "heard": "Nhiệm!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-17-2": {
   "score": 0.0,
   "kept": false,
   "text": "thiếu",
-  "heard": "Pew!"
+  "heard": "Pew!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-17-3": {
   "score": 0.75,
   "kept": false,
   "text": "thừa",
-  "heard": "Thưa."
+  "heard": "Thưa.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-17-4": {
   "score": 0.75,
@@ -8718,21 +8759,29 @@
  },
  "north/f/l-a2-18-2": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "nhờ",
-  "heard": "Như..."
+  "heard": "Như...",
+  "retried": true,
+  "tone": 1.0,
+  "ms": 497
  },
  "north/f/l-a2-18-3": {
   "score": 0.44,
-  "kept": false,
+  "kept": true,
   "text": "phiền",
-  "heard": "viên"
+  "heard": "viên",
+  "retried": true,
+  "tone": 0.93,
+  "ms": 430
  },
  "north/f/l-a2-18-4": {
   "score": 0.25,
   "kept": false,
   "text": "giùm",
-  "heard": "zoom"
+  "heard": "zoom",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-18-5": {
   "score": 0.71,
@@ -8763,9 +8812,12 @@
  },
  "north/f/l-a2-19-1": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "nên",
-  "heard": "Bên."
+  "heard": "Bên.",
+  "retried": true,
+  "tone": 0.48,
+  "ms": 585
  },
  "north/f/l-a2-19-2": {
   "score": 1.0,
@@ -8778,13 +8830,17 @@
   "score": 0.0,
   "kept": false,
   "text": "thử",
-  "heard": "2"
+  "heard": "2",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-19-4": {
   "score": 0.73,
   "kept": false,
   "text": "khuyên",
-  "heard": "Quyên."
+  "heard": "Quyên.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-19-5": {
   "score": 0.75,
@@ -8841,7 +8897,9 @@
   "score": 0.0,
   "kept": false,
   "text": "phí",
-  "heard": "Vì"
+  "heard": "Vì",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-20-6": {
   "score": 0.82,
@@ -8897,9 +8955,12 @@
  },
  "north/f/l-a2-21-6": {
   "score": 0.75,
-  "kept": false,
+  "kept": true,
   "text": "nặng",
-  "heard": "Nẵng."
+  "heard": "Nẵng.",
+  "retried": true,
+  "tone": 0.96,
+  "ms": 417
  },
  "north/f/l-a2-21-b1": {
   "score": 0.9,
@@ -9000,13 +9061,17 @@
   "score": 0.44,
   "kept": false,
   "text": "giống",
-  "heard": "Dũng"
+  "heard": "Dũng",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-23-6": {
   "score": 0.33,
   "kept": false,
   "text": "khác",
-  "heard": "Ok."
+  "heard": "Ok.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-23-b1": {
   "score": 1.0,
@@ -9164,7 +9229,9 @@
   "score": 0.33,
   "kept": false,
   "text": "sai",
-  "heard": "Xài."
+  "heard": "Xài.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-26-b1": {
   "score": 1.0,
@@ -9184,7 +9251,9 @@
   "score": 0.4,
   "kept": false,
   "text": "cứu",
-  "heard": "Cũ?"
+  "heard": "Cũ?",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-27-2": {
   "score": 0.86,
@@ -9209,9 +9278,12 @@
  },
  "north/f/l-a2-27-5": {
   "score": 0.75,
-  "kept": false,
+  "kept": true,
   "text": "cháy",
-  "heard": "Chạy?"
+  "heard": "Chạy?",
+  "retried": true,
+  "tone": 0.61,
+  "ms": 595
  },
  "north/f/l-a2-27-6": {
   "score": 1.0,
@@ -9257,7 +9329,9 @@
   "score": 0.75,
   "kept": false,
   "text": "rừng",
-  "heard": "Dừng..."
+  "heard": "Dừng...",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-28-5": {
   "score": 0.5,
@@ -9288,15 +9362,20 @@
  },
  "north/f/l-a2-29-1": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "đội",
-  "heard": "Đôi!"
+  "heard": "Đôi!",
+  "retried": true,
+  "tone": 0.96,
+  "ms": 407
  },
  "north/f/l-a2-29-2": {
   "score": 0.67,
   "kept": false,
   "text": "thắng",
-  "heard": "Tẵng"
+  "heard": "Tẵng",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a2-29-3": {
   "score": 1.0,
@@ -9396,9 +9475,12 @@
  },
  "north/f/l-b1-01-1": {
   "score": 0.6,
-  "kept": false,
+  "kept": true,
   "text": "chuyện",
-  "heard": "chân."
+  "heard": "chân.",
+  "retried": true,
+  "tone": 0.44,
+  "ms": 501
  },
  "north/f/l-b1-01-2": {
   "score": 0.31,
@@ -9424,7 +9506,9 @@
   "score": 0.33,
   "kept": false,
   "text": "xui",
-  "heard": "Suy!"
+  "heard": "Suy!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-01-6": {
   "score": 1.0,
@@ -9472,7 +9556,9 @@
   "score": 0.4,
   "kept": false,
   "text": "nhớ",
-  "heard": "Nó."
+  "heard": "Nó.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-02-5": {
   "score": 0.5,
@@ -9505,7 +9591,9 @@
   "score": 0.0,
   "kept": false,
   "text": "do",
-  "heard": "Đó."
+  "heard": "Đó.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-03-2": {
   "score": 0.43,
@@ -9515,9 +9603,12 @@
  },
  "north/f/l-b1-03-3": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "nhờ",
-  "heard": "nhớ."
+  "heard": "nhớ.",
+  "retried": true,
+  "tone": 1.0,
+  "ms": 484
  },
  "north/f/l-b1-03-4": {
   "score": 1.0,
@@ -9564,7 +9655,9 @@
   "score": 0.0,
   "kept": false,
   "text": "thì",
-  "heard": "KÝ"
+  "heard": "KÝ",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-04-3": {
   "score": 1.0,
@@ -9583,13 +9676,17 @@
   "score": 0.5,
   "kept": false,
   "text": "dù",
-  "heard": "Dũ."
+  "heard": "Dũ.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-04-6": {
   "score": 0.33,
   "kept": false,
   "text": "vẫn",
-  "heard": "Bân"
+  "heard": "Bân",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-04-b1": {
   "score": 1.0,
@@ -9622,19 +9719,26 @@
   "score": 0.4,
   "kept": false,
   "text": "kể",
-  "heard": "Kìa."
+  "heard": "Kìa.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-05-4": {
   "score": 0.75,
   "kept": false,
   "text": "nhắn",
-  "heard": "Nhan!"
+  "heard": "Nhan!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-05-5": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "bảo",
-  "heard": "Bào!"
+  "heard": "Bào!",
+  "retried": true,
+  "tone": 1.0,
+  "ms": 392
  },
  "north/f/l-b1-05-6": {
   "score": 0.88,
@@ -10001,7 +10105,9 @@
   "score": 0.0,
   "kept": false,
   "text": "rác",
-  "heard": "Dạ."
+  "heard": "Dạ.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-12-4": {
   "score": 0.71,
@@ -10067,7 +10173,9 @@
   "score": 0.57,
   "kept": false,
   "text": "quét",
-  "heard": "Quê?"
+  "heard": "Quê?",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-13-6": {
   "score": 1.0,
@@ -10113,9 +10221,12 @@
  },
  "north/f/l-b1-14-4": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "phạt",
-  "heard": "Phải."
+  "heard": "Phải.",
+  "retried": true,
+  "tone": 0.7,
+  "ms": 395
  },
  "north/f/l-b1-14-5": {
   "score": 0.82,
@@ -10152,9 +10263,12 @@
  },
  "north/f/l-b1-15-2": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "báo",
-  "heard": "Bao?"
+  "heard": "Bao?",
+  "retried": true,
+  "tone": 0.7,
+  "ms": 571
  },
  "north/f/l-b1-15-3": {
   "score": 0.86,
@@ -10367,7 +10481,9 @@
   "score": 0.67,
   "kept": false,
   "text": "lỗi",
-  "heard": "Lối!"
+  "heard": "Lối!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-19-2": {
   "score": 0.36,
@@ -10384,9 +10500,12 @@
  },
  "north/f/l-b1-19-4": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "đền",
-  "heard": "Đên."
+  "heard": "Đên.",
+  "retried": true,
+  "tone": 0.99,
+  "ms": 531
  },
  "north/f/l-b1-19-5": {
   "score": 0.86,
@@ -10420,37 +10539,49 @@
   "score": 0.33,
   "kept": false,
   "text": "bát",
-  "heard": "Bye!"
+  "heard": "Bye!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-2": {
   "score": 0.67,
   "kept": false,
   "text": "lợn",
-  "heard": "Lần"
+  "heard": "Lần",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-3": {
   "score": 0.4,
   "kept": false,
   "text": "ngô",
-  "heard": "Vô"
+  "heard": "Vô",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-4": {
   "score": 0.33,
   "kept": false,
   "text": "dứa",
-  "heard": "Sựa!"
+  "heard": "Sựa!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-5": {
   "score": 0.75,
   "kept": false,
   "text": "vừng",
-  "heard": "Vâng!"
+  "heard": "Vâng!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-6": {
   "score": 0.44,
   "kept": false,
   "text": "giọng",
-  "heard": "Xong."
+  "heard": "Xong.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-20-b1": {
   "score": 0.96,
@@ -10597,13 +10728,18 @@
   "score": 0.33,
   "kept": false,
   "text": "vay",
-  "heard": "Bye!"
+  "heard": "Bye!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-23-5": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "nợ",
-  "heard": "nở."
+  "heard": "nở.",
+  "retried": true,
+  "tone": 0.88,
+  "ms": 424
  },
  "north/f/l-b1-23-6": {
   "score": 0.18,
@@ -10744,7 +10880,9 @@
   "score": 0.4,
   "kept": false,
   "text": "trượt",
-  "heard": "Tuyệt."
+  "heard": "Tuyệt.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b1-26-3": {
   "score": 1.0,
@@ -11029,7 +11167,9 @@
   "score": 0.29,
   "kept": false,
   "text": "giảm",
-  "heard": "Xam!"
+  "heard": "Xam!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b2-01-5": {
   "score": 0.84,
@@ -11553,10 +11693,11 @@
   "heard": "Chí tuổi nhân tạo."
  },
  "north/f/l-b2-11-2": {
-  "score": 0.2,
+  "score": 0.5,
   "kept": false,
   "text": "dữ liệu",
-  "heard": "4-6"
+  "heard": "Zoliu!",
+  "again": true
  },
  "north/f/l-b2-11-3": {
   "score": 0.81,
@@ -11620,10 +11761,11 @@
   "ms": 891
  },
  "north/f/l-b2-12-4": {
-  "score": 0.61,
+  "score": 0.73,
   "kept": false,
   "text": "góp ý thẳng",
-  "heard": "Ngọc 2 thằng"
+  "heard": "Cóp y thằng.",
+  "again": true
  },
  "north/f/l-b2-12-5": {
   "score": 0.84,
@@ -11856,10 +11998,12 @@
   "ms": 545
  },
  "north/f/l-b2-16-b1": {
-  "score": 0.58,
-  "kept": false,
+  "score": 0.81,
+  "kept": true,
   "text": "doanh số tăng hai mươi phần trăm",
-  "heard": "Doanh số tăng 20%"
+  "heard": "doanh số tăng 20%.",
+  "again": true,
+  "ms": 1852
  },
  "north/f/l-b2-16-b2": {
   "score": 0.84,
@@ -12100,7 +12244,9 @@
   "score": 0.67,
   "kept": false,
   "text": "dai",
-  "heard": "Sai."
+  "heard": "Sai.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-b2-21-5": {
   "score": 0.86,
@@ -12838,9 +12984,12 @@
  },
  "north/f/l-c1-05-2": {
   "score": 0.75,
-  "kept": false,
+  "kept": true,
   "text": "đỉnh",
-  "heard": "Đình."
+  "heard": "Đình.",
+  "retried": true,
+  "tone": 0.97,
+  "ms": 475
  },
  "north/f/l-c1-05-3": {
   "score": 1.0,
@@ -12891,27 +13040,36 @@
  },
  "north/f/l-c1-06-2": {
   "score": 0.75,
-  "kept": false,
+  "kept": true,
   "text": "hổng",
-  "heard": "Hồng."
+  "heard": "Hồng.",
+  "retried": true,
+  "tone": 0.81,
+  "ms": 451
  },
  "north/f/l-c1-06-3": {
   "score": 0.0,
   "kept": false,
   "text": "dzậy",
-  "heard": "Để sạch tìm."
+  "heard": "Để sạch tìm.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-06-4": {
   "score": 0.5,
   "kept": false,
   "text": "nghen",
-  "heard": "Nên"
+  "heard": "Nên",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-06-5": {
   "score": 0.33,
   "kept": false,
   "text": "xạo",
-  "heard": "Sao?"
+  "heard": "Sao?",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-06-6": {
   "score": 0.86,
@@ -12952,7 +13110,9 @@
   "score": 0.75,
   "kept": false,
   "text": "mệnh",
-  "heard": "Mình."
+  "heard": "Mình.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-07-4": {
   "score": 1.0,
@@ -13010,9 +13170,12 @@
  },
  "north/f/l-c1-08-4": {
   "score": 0.25,
-  "kept": false,
+  "kept": true,
   "text": "nguồn",
-  "heard": "môn."
+  "heard": "môn.",
+  "retried": true,
+  "tone": 0.86,
+  "ms": 531
  },
  "north/f/l-c1-08-5": {
   "score": 1.0,
@@ -13112,7 +13275,9 @@
   "score": 0.57,
   "kept": false,
   "text": "liệu",
-  "heard": "Lưu."
+  "heard": "Lưu.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-10-4": {
   "score": 0.67,
@@ -13380,9 +13545,12 @@
  },
  "north/f/l-c1-15-3": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "vần",
-  "heard": "Vân"
+  "heard": "Vân",
+  "retried": true,
+  "tone": 0.45,
+  "ms": 517
  },
  "north/f/l-c1-15-4": {
   "score": 1.0,
@@ -13634,9 +13802,12 @@
  },
  "north/f/l-c1-20-1": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "ốm",
-  "heard": "Ôm"
+  "heard": "Ôm",
+  "retried": true,
+  "tone": 0.54,
+  "ms": 417
  },
  "north/f/l-c1-20-2": {
   "score": 1.0,
@@ -13656,19 +13827,26 @@
   "score": 0.2,
   "kept": false,
   "text": "té",
-  "heard": "Tạm biệt!"
+  "heard": "Tạm biệt!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-20-5": {
   "score": 0.67,
   "kept": false,
   "text": "hòm",
-  "heard": "Hôm."
+  "heard": "Hôm.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-20-6": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "mần",
-  "heard": "Mân"
+  "heard": "Mân",
+  "retried": true,
+  "tone": 0.74,
+  "ms": 476
  },
  "north/f/l-c1-20-b1": {
   "score": 0.84,
@@ -13740,7 +13918,9 @@
   "score": 0.25,
   "kept": false,
   "text": "duyên",
-  "heard": "Vin"
+  "heard": "Vin",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c1-22-2": {
   "score": 0.91,
@@ -14386,9 +14566,12 @@
  },
  "north/f/l-c2-04-2": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "mất",
-  "heard": "Mặt."
+  "heard": "Mặt.",
+  "retried": true,
+  "tone": 0.64,
+  "ms": 378
  },
  "north/f/l-c2-04-3": {
   "score": 1.0,
@@ -14494,13 +14677,17 @@
   "score": 0.33,
   "kept": false,
   "text": "hịch",
-  "heard": "Hi!"
+  "heard": "Hi!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-06-3": {
   "score": 0.67,
   "kept": false,
   "text": "cáo",
-  "heard": "Cão."
+  "heard": "Cão.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-06-4": {
   "score": 0.89,
@@ -14821,15 +15008,20 @@
  },
  "north/f/l-c2-12-4": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "bển",
-  "heard": "Bên."
+  "heard": "Bên.",
+  "retried": true,
+  "tone": 0.98,
+  "ms": 573
  },
  "north/f/l-c2-12-5": {
   "score": 0.67,
   "kept": false,
   "text": "chừ",
-  "heard": "Chú."
+  "heard": "Chú.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-12-6": {
   "score": 0.78,
@@ -14967,13 +15159,18 @@
   "score": 0.29,
   "kept": false,
   "text": "giận",
-  "heard": "Sân."
+  "heard": "Sân.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-15-3": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "hờn",
-  "heard": "Hân"
+  "heard": "Hân",
+  "retried": true,
+  "tone": 0.99,
+  "ms": 555
  },
  "north/f/l-c2-15-4": {
   "score": 0.82,
@@ -15237,10 +15434,11 @@
   "heard": "Sũ PIC!"
  },
  "north/f/l-c2-20-3": {
-  "score": 0.44,
+  "score": 0.62,
   "kept": false,
   "text": "dài dòng",
-  "heard": "Sai sáng 1"
+  "heard": "Sài Sông",
+  "again": true
  },
  "north/f/l-c2-20-4": {
   "score": 0.74,
@@ -15359,13 +15557,17 @@
   "score": 0.67,
   "kept": false,
   "text": "lộc",
-  "heard": "Lộp."
+  "heard": "Lộp.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-22-6": {
   "score": 0.57,
   "kept": false,
   "text": "thọ",
-  "heard": "Thao."
+  "heard": "Thao.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-22-b1": {
   "score": 0.91,
@@ -15385,13 +15587,18 @@
   "score": 0.75,
   "kept": false,
   "text": "chèo",
-  "heard": "Chào."
+  "heard": "Chào.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-23-2": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "tuồng",
-  "heard": "tuân."
+  "heard": "tuân.",
+  "retried": true,
+  "tone": 0.97,
+  "ms": 592
  },
  "north/f/l-c2-23-3": {
   "score": 1.0,
@@ -15404,7 +15611,9 @@
   "score": 0.4,
   "kept": false,
   "text": "hề",
-  "heard": "Hey!"
+  "heard": "Hey!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-c2-23-5": {
   "score": 1.0,
@@ -15906,10 +16115,12 @@
   "ms": 1121
  },
  "north/f/l-a0-t4-3": {
-  "score": 0.48,
-  "kept": false,
+  "score": 0.85,
+  "kept": true,
   "text": "Của em ba mươi nghìn.",
-  "heard": "của em 30.000."
+  "heard": "của em 30.000.",
+  "again": true,
+  "ms": 1142
  },
  "north/f/l-a0-t4-4": {
   "score": 1.0,
@@ -16038,10 +16249,11 @@
   "ms": 1018
  },
  "north/f/l-a1-t3-2": {
-  "score": 0.38,
+  "score": 0.76,
   "kept": false,
   "text": "Năm mươi nghìn một cân.",
-  "heard": "50.000 một kênh."
+  "heard": "50.000 một kênh.",
+  "again": true
  },
  "north/f/l-a1-t3-3": {
   "score": 1.0,
@@ -16991,19 +17203,26 @@
   "score": 0.08,
   "kept": false,
   "text": "hai",
-  "heard": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+  "heard": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/number-3": {
   "score": 0.4,
   "kept": false,
   "text": "ba",
-  "heard": "Bye!"
+  "heard": "Bye!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/number-4": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "bốn",
-  "heard": "Bồn."
+  "heard": "Bồn.",
+  "retried": true,
+  "tone": 0.5,
+  "ms": 594
  },
  "north/f/number-5": {
   "score": 1.0,
@@ -17021,39 +17240,54 @@
  },
  "north/f/number-7": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "bảy",
-  "heard": "Bye!"
+  "heard": "Bye!",
+  "retried": true,
+  "tone": 0.83,
+  "ms": 453
  },
  "north/f/number-8": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "tám",
-  "heard": "Tạm"
+  "heard": "Tạm",
+  "retried": true,
+  "tone": 0.67,
+  "ms": 428
  },
  "north/f/number-9": {
   "score": 0.29,
-  "kept": false,
+  "kept": true,
   "text": "chín",
-  "heard": "Jin"
+  "heard": "Jin",
+  "retried": true,
+  "tone": 0.42,
+  "ms": 448
  },
  "north/f/number-10": {
   "score": 0.0,
   "kept": false,
   "text": "mười",
-  "heard": "10"
+  "heard": "10",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/number-11": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười một",
-  "heard": "11"
+  "heard": "11",
+  "again": true,
+  "ms": 595
  },
  "north/f/number-12": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai",
-  "heard": "12"
+  "heard": "12.",
+  "again": true,
+  "ms": 711
  },
  "north/f/number-13": {
   "score": 0.92,
@@ -17063,16 +17297,20 @@
   "ms": 661
  },
  "north/f/number-14": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười bốn",
-  "heard": "14"
+  "heard": "14",
+  "again": true,
+  "ms": 726
  },
  "north/f/number-15": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười lăm",
-  "heard": "15"
+  "heard": "15.",
+  "again": true,
+  "ms": 623
  },
  "north/f/number-16": {
   "score": 0.25,
@@ -17088,10 +17326,12 @@
   "ms": 602
  },
  "north/f/number-18": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười tám",
-  "heard": "18"
+  "heard": "18.",
+  "again": true,
+  "ms": 651
  },
  "north/f/number-19": {
   "score": 0.71,
@@ -17173,10 +17413,11 @@
   "ms": 657
  },
  "north/f/number-31": {
-  "score": 0.0,
+  "score": 0.57,
   "kept": false,
   "text": "ba mươi mốt",
-  "heard": "31"
+  "heard": "Đà mưu mút.",
+  "again": true
  },
  "north/f/number-32": {
   "score": 0.6,
@@ -17241,16 +17482,19 @@
   "heard": "Bốn mốt mốt."
  },
  "north/f/number-57": {
-  "score": 0.13,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm mươi bảy",
-  "heard": "5.7"
+  "heard": "57",
+  "again": true,
+  "ms": 775
  },
  "north/f/number-73": {
-  "score": 0.14,
+  "score": 0.53,
   "kept": false,
   "text": "bảy mươi ba",
-  "heard": "7.3"
+  "heard": "Ơi mì ba",
+  "again": true
  },
  "north/f/number-89": {
   "score": 0.72,
@@ -17266,28 +17510,36 @@
   "ms": 1119
  },
  "north/f/number-121": {
-  "score": 0.21,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một trăm hai mươi mốt",
-  "heard": "120 mút"
+  "heard": "121",
+  "again": true,
+  "ms": 1129
  },
  "north/f/number-137": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một trăm ba mươi bảy",
-  "heard": "137."
+  "heard": "137",
+  "again": true,
+  "ms": 1107
  },
  "north/f/number-153": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một trăm năm mươi ba",
-  "heard": "153"
+  "heard": "153.",
+  "again": true,
+  "ms": 1182
  },
  "north/f/number-169": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một trăm sáu mươi chín",
-  "heard": "169"
+  "heard": "169",
+  "again": true,
+  "ms": 1332
  },
  "north/f/number-185": {
   "score": 0.76,
@@ -17296,16 +17548,20 @@
   "heard": "Một chăm tám minh lâm."
  },
  "north/f/number-201": {
-  "score": 0.6,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm linh một",
-  "heard": "2 chăm linh 1."
+  "heard": "201",
+  "again": true,
+  "ms": 1005
  },
  "north/f/number-217": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm mười bảy",
-  "heard": "217"
+  "heard": "217",
+  "again": true,
+  "ms": 1002
  },
  "north/f/number-233": {
   "score": 0.67,
@@ -17314,34 +17570,44 @@
   "heard": "Hai chăm bà mì bà."
  },
  "north/f/number-249": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm bốn mươi chín",
-  "heard": "249"
+  "heard": "249.",
+  "again": true,
+  "ms": 1402
  },
  "north/f/number-265": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm sáu mươi lăm",
-  "heard": "265"
+  "heard": "265.",
+  "again": true,
+  "ms": 1306
  },
  "north/f/number-281": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm tám mươi mốt",
-  "heard": "281"
+  "heard": "281",
+  "again": true,
+  "ms": 1168
  },
  "north/f/number-297": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai trăm chín mươi bảy",
-  "heard": "297"
+  "heard": "297",
+  "again": true,
+  "ms": 1222
  },
  "north/f/number-313": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba trăm mười ba",
-  "heard": "313"
+  "heard": "313",
+  "again": true,
+  "ms": 1037
  },
  "north/f/number-329": {
   "score": 0.68,
@@ -17350,16 +17616,20 @@
   "heard": "Bà chăm hai bây chín."
  },
  "north/f/number-345": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba trăm bốn mươi lăm",
-  "heard": "345"
+  "heard": "345",
+  "again": true,
+  "ms": 1175
  },
  "north/f/number-361": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba trăm sáu mươi mốt",
-  "heard": "361"
+  "heard": "361.",
+  "again": true,
+  "ms": 1146
  },
  "north/f/number-377": {
   "score": 0.5,
@@ -17368,46 +17638,60 @@
   "heard": "Na chăm bệnh đi bệnh."
  },
  "north/f/number-393": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba trăm chín mươi ba",
-  "heard": "393"
+  "heard": "393",
+  "again": true,
+  "ms": 1274
  },
  "north/f/number-409": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm linh chín",
-  "heard": "409"
+  "heard": "409",
+  "again": true,
+  "ms": 1230
  },
  "north/f/number-425": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm hai mươi lăm",
-  "heard": "425"
+  "heard": "425",
+  "again": true,
+  "ms": 1178
  },
  "north/f/number-441": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm bốn mươi mốt",
-  "heard": "441"
+  "heard": "441",
+  "again": true,
+  "ms": 1230
  },
  "north/f/number-457": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm năm mươi bảy",
-  "heard": "457"
+  "heard": "457",
+  "again": true,
+  "ms": 1188
  },
  "north/f/number-473": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm bảy mươi ba",
-  "heard": "473"
+  "heard": "473",
+  "again": true,
+  "ms": 1275
  },
  "north/f/number-489": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn trăm tám mươi chín",
-  "heard": "489"
+  "heard": "489",
+  "again": true,
+  "ms": 1380
  },
  "north/f/number-505": {
   "score": 0.82,
@@ -17417,46 +17701,60 @@
   "ms": 1145
  },
  "north/f/number-521": {
-  "score": 0.44,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm trăm hai mươi mốt",
-  "heard": "Năm chăm 21"
+  "heard": "521",
+  "again": true,
+  "ms": 1265
  },
  "north/f/number-537": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm trăm ba mươi bảy",
-  "heard": "537"
+  "heard": "537",
+  "again": true,
+  "ms": 1211
  },
  "north/f/number-553": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm trăm năm mươi ba",
-  "heard": "553"
+  "heard": "553",
+  "again": true,
+  "ms": 1260
  },
  "north/f/number-569": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm trăm sáu mươi chín",
-  "heard": "569"
+  "heard": "569",
+  "again": true,
+  "ms": 1389
  },
  "north/f/number-585": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm trăm tám mươi lăm",
-  "heard": "585"
+  "heard": "585",
+  "again": true,
+  "ms": 1293
  },
  "north/f/number-601": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm linh một",
-  "heard": "601"
+  "heard": "601",
+  "again": true,
+  "ms": 1107
  },
  "north/f/number-617": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm mười bảy",
-  "heard": "617"
+  "heard": "617",
+  "again": true,
+  "ms": 1178
  },
  "north/f/number-633": {
   "score": 0.56,
@@ -17465,148 +17763,196 @@
   "heard": "Sấu châm bà mì bà."
  },
  "north/f/number-649": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm bốn mươi chín",
-  "heard": "649"
+  "heard": "649",
+  "again": true,
+  "ms": 1418
  },
  "north/f/number-665": {
-  "score": 0.21,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm sáu mươi lăm",
-  "heard": "660 năm"
+  "heard": "665",
+  "again": true,
+  "ms": 1519
  },
  "north/f/number-681": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm tám mươi mốt",
-  "heard": "681"
+  "heard": "681",
+  "again": true,
+  "ms": 1369
  },
  "north/f/number-697": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu trăm chín mươi bảy",
-  "heard": "697"
+  "heard": "697",
+  "again": true,
+  "ms": 1363
  },
  "north/f/number-713": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm mười ba",
-  "heard": "713"
+  "heard": "713.",
+  "again": true,
+  "ms": 1070
  },
  "north/f/number-729": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm hai mươi chín",
-  "heard": "729"
+  "heard": "729",
+  "again": true,
+  "ms": 1333
  },
  "north/f/number-745": {
-  "score": 0.21,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm bốn mươi lăm",
-  "heard": "740 năm"
+  "heard": "745",
+  "again": true,
+  "ms": 1249
  },
  "north/f/number-761": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm sáu mươi mốt",
-  "heard": "761."
+  "heard": "761.",
+  "again": true,
+  "ms": 1120
  },
  "north/f/number-777": {
-  "score": 0.08,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm bảy mươi bảy",
-  "heard": "707-7"
+  "heard": "777",
+  "again": true,
+  "ms": 1310
  },
  "north/f/number-793": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy trăm chín mươi ba",
-  "heard": "793"
+  "heard": "793",
+  "again": true,
+  "ms": 1267
  },
  "north/f/number-809": {
-  "score": 0.17,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm linh chín",
-  "heard": "8.0.9"
+  "heard": "809",
+  "again": true,
+  "ms": 1088
  },
  "north/f/number-825": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm hai mươi lăm",
-  "heard": "825"
+  "heard": "825",
+  "again": true,
+  "ms": 1251
  },
  "north/f/number-841": {
-  "score": 0.21,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm bốn mươi mốt",
-  "heard": "840 mút"
+  "heard": "841",
+  "again": true,
+  "ms": 1212
  },
  "north/f/number-857": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm năm mươi bảy",
-  "heard": "857"
+  "heard": "857",
+  "again": true,
+  "ms": 1227
  },
  "north/f/number-873": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm bảy mươi ba",
-  "heard": "873"
+  "heard": "873.",
+  "again": true,
+  "ms": 1224
  },
  "north/f/number-889": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám trăm tám mươi chín",
-  "heard": "889"
+  "heard": "889",
+  "again": true,
+  "ms": 1360
  },
  "north/f/number-905": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm linh năm",
-  "heard": "905"
+  "heard": "905",
+  "again": true,
+  "ms": 1208
  },
  "north/f/number-921": {
-  "score": 0.08,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm hai mươi mốt",
-  "heard": "9.21"
+  "heard": "921",
+  "again": true,
+  "ms": 1085
  },
  "north/f/number-937": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm ba mươi bảy",
-  "heard": "937"
+  "heard": "937",
+  "again": true,
+  "ms": 1232
  },
  "north/f/number-953": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm năm mươi ba",
-  "heard": "953"
+  "heard": "953",
+  "again": true,
+  "ms": 1230
  },
  "north/f/number-969": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm sáu mươi chín",
-  "heard": "969"
+  "heard": "969",
+  "again": true,
+  "ms": 1463
  },
  "north/f/number-985": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín trăm tám mươi lăm",
-  "heard": "985"
+  "heard": "985",
+  "again": true,
+  "ms": 1332
  },
  "north/f/baucua-0": {
   "score": 0.4,
   "kept": false,
   "text": "bầu",
-  "heard": "Bộ."
+  "heard": "Bộ.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/baucua-1": {
   "score": 0.67,
   "kept": false,
   "text": "cua",
-  "heard": "Qua!"
+  "heard": "Qua!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/baucua-2": {
   "score": 1.0,
@@ -17617,21 +17963,29 @@
  },
  "north/f/baucua-3": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "cá",
-  "heard": "Cả?"
+  "heard": "Cả?",
+  "retried": true,
+  "tone": 0.73,
+  "ms": 443
  },
  "north/f/baucua-4": {
   "score": 0.0,
-  "kept": false,
+  "kept": true,
   "text": "gà",
-  "heard": "Dạ."
+  "heard": "Dạ.",
+  "retried": true,
+  "tone": 0.62,
+  "ms": 519
  },
  "north/f/baucua-5": {
   "score": 0.33,
   "kept": false,
   "text": "nai",
-  "heard": "Nãy."
+  "heard": "Nãy.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/clock-1-0": {
   "score": 0.77,
@@ -17640,22 +17994,28 @@
   "heard": "Một sờ."
  },
  "north/f/clock-1-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một giờ năm phút",
-  "heard": "1 giờ 5 phút."
+  "heard": "1 giờ 5 phút.",
+  "again": true,
+  "ms": 1075
  },
  "north/f/clock-1-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một giờ mười lăm phút",
-  "heard": "1 giờ 15 phút."
+  "heard": "1 giờ 15 phút.",
+  "again": true,
+  "ms": 1288
  },
  "north/f/clock-1-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một giờ hai mươi phút",
-  "heard": "1 giờ 20 phút."
+  "heard": "1 giờ 20 phút.",
+  "again": true,
+  "ms": 1114
  },
  "north/f/clock-1-30": {
   "score": 0.42,
@@ -17664,10 +18024,12 @@
   "heard": "Một sớm dưới"
  },
  "north/f/clock-1-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "một giờ bốn mươi lăm phút",
-  "heard": "1 giờ 45 phút"
+  "heard": "1 giờ 45 phút.",
+  "again": true,
+  "ms": 1397
  },
  "north/f/clock-2-0": {
   "score": 0.57,
@@ -17676,22 +18038,28 @@
   "heard": "Hai sâu!"
  },
  "north/f/clock-2-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai giờ năm phút",
-  "heard": "2 giờ 5 phút."
+  "heard": "2 giờ 5 phút.",
+  "again": true,
+  "ms": 1078
  },
  "north/f/clock-2-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai giờ mười lăm phút",
-  "heard": "2 giờ 15 phút."
+  "heard": "2 giờ 15 phút.",
+  "again": true,
+  "ms": 1210
  },
  "north/f/clock-2-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai giờ hai mươi phút",
-  "heard": "2 giờ 20 phút"
+  "heard": "2 giờ 20 phút",
+  "again": true,
+  "ms": 1283
  },
  "north/f/clock-2-30": {
   "score": 0.42,
@@ -17700,10 +18068,12 @@
   "heard": "Hai dầu dưới"
  },
  "north/f/clock-2-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai giờ bốn mươi lăm phút",
-  "heard": "2 giờ 45 phút."
+  "heard": "2 giờ 45 phút.",
+  "again": true,
+  "ms": 1454
  },
  "north/f/clock-3-0": {
   "score": 0.33,
@@ -17712,22 +18082,28 @@
   "heard": "Bắt sụ"
  },
  "north/f/clock-3-5": {
-  "score": 0.74,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba giờ năm phút",
-  "heard": "3 giờ 5 phút."
+  "heard": "3 giờ 5 phút.",
+  "again": true,
+  "ms": 1068
  },
  "north/f/clock-3-15": {
-  "score": 0.61,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba giờ mười lăm phút",
-  "heard": "3 giờ 15 phút."
+  "heard": "3 giờ 15 phút.",
+  "again": true,
+  "ms": 1105
  },
  "north/f/clock-3-20": {
-  "score": 0.61,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba giờ hai mươi phút",
-  "heard": "3 giờ 20 phút."
+  "heard": "3 giờ 20 phút.",
+  "again": true,
+  "ms": 1227
  },
  "north/f/clock-3-30": {
   "score": 0.52,
@@ -17736,10 +18112,12 @@
   "heard": "Ba sợi sư lý?"
  },
  "north/f/clock-3-45": {
-  "score": 0.54,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba giờ bốn mươi lăm phút",
-  "heard": "3 giờ 45 phút."
+  "heard": "3 giờ 45 phút.",
+  "again": true,
+  "ms": 1436
  },
  "north/f/clock-4-0": {
   "score": 0.77,
@@ -17755,16 +18133,20 @@
   "ms": 1065
  },
  "north/f/clock-4-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn giờ mười lăm phút",
-  "heard": "4 giờ 15 phút."
+  "heard": "4 giờ 15 phút.",
+  "again": true,
+  "ms": 1360
  },
  "north/f/clock-4-20": {
-  "score": 0.72,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn giờ hai mươi phút",
-  "heard": "Bốn giờ 20 phút."
+  "heard": "4 giờ 20 phút",
+  "again": true,
+  "ms": 1147
  },
  "north/f/clock-4-30": {
   "score": 0.7,
@@ -17773,82 +18155,107 @@
   "heard": "Bốn sở sưỡi."
  },
  "north/f/clock-4-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn giờ bốn mươi lăm phút",
-  "heard": "4 giờ 45 phút."
+  "heard": "4 giờ 45 phút",
+  "again": true,
+  "ms": 1383
  },
  "north/f/clock-5-0": {
-  "score": 0.67,
+  "score": 0.62,
   "kept": false,
   "text": "năm giờ",
-  "heard": "5 giờ."
+  "heard": "Năm sử",
+  "again": true
  },
  "north/f/clock-5-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm giờ năm phút",
-  "heard": "5 giờ 5 phút."
+  "heard": "5 giờ 5 phút.",
+  "again": true,
+  "ms": 1153
  },
  "north/f/clock-5-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm giờ mười lăm phút",
-  "heard": "5 giờ 15 phút."
+  "heard": "5 giờ 15 phút.",
+  "again": true,
+  "ms": 1290
  },
  "north/f/clock-5-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm giờ hai mươi phút",
-  "heard": "5 giờ 20 phút."
+  "heard": "5 giờ 20 phút",
+  "again": true,
+  "ms": 1244
  },
  "north/f/clock-5-30": {
-  "score": 0.64,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "năm giờ rưỡi",
-  "heard": "5 giờ dưới."
+  "heard": "5 giờ dưới.",
+  "again": true,
+  "ms": 825
  },
  "north/f/clock-5-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm giờ bốn mươi lăm phút",
-  "heard": "5 giờ 45 phút."
+  "heard": "5 giờ 45 phút",
+  "again": true,
+  "ms": 1452
  },
  "north/f/clock-6-0": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu giờ",
-  "heard": "6 giờ."
+  "heard": "6 giờ.",
+  "again": true,
+  "ms": 843
  },
  "north/f/clock-6-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu giờ năm phút",
-  "heard": "6 giờ 5 phút"
+  "heard": "6 giờ 5 phút.",
+  "again": true,
+  "ms": 1124
  },
  "north/f/clock-6-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu giờ mười lăm phút",
-  "heard": "6 giờ 15 phút."
+  "heard": "6 giờ 15 phút.",
+  "again": true,
+  "ms": 1439
  },
  "north/f/clock-6-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu giờ hai mươi phút",
-  "heard": "6 giờ 20 phút."
+  "heard": "6 giờ 20 phút",
+  "again": true,
+  "ms": 1319
  },
  "north/f/clock-6-30": {
-  "score": 0.64,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "sáu giờ rưỡi",
-  "heard": "6 giờ dưới."
+  "heard": "6 giờ dưới.",
+  "again": true,
+  "ms": 1014
  },
  "north/f/clock-6-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sáu giờ bốn mươi lăm phút",
-  "heard": "6 giờ 45 phút."
+  "heard": "6 giờ 45 phút.",
+  "again": true,
+  "ms": 1525
  },
  "north/f/clock-7-0": {
   "score": 0.46,
@@ -17864,28 +18271,35 @@
   "ms": 1063
  },
  "north/f/clock-7-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy giờ mười lăm phút",
-  "heard": "7 giờ 15 phút."
+  "heard": "7 giờ 15 phút.",
+  "again": true,
+  "ms": 1220
  },
  "north/f/clock-7-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy giờ hai mươi phút",
-  "heard": "7 giờ 20 phút."
+  "heard": "7 giờ 20 phút.",
+  "again": true,
+  "ms": 1204
  },
  "north/f/clock-7-30": {
-  "score": 0.0,
+  "score": 0.43,
   "kept": false,
   "text": "bảy giờ rưỡi",
-  "heard": "7h30"
+  "heard": "7h30",
+  "again": true
  },
  "north/f/clock-7-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảy giờ bốn mươi lăm phút",
-  "heard": "7 giờ 45 phút."
+  "heard": "7 giờ 45 phút.",
+  "again": true,
+  "ms": 1476
  },
  "north/f/clock-8-0": {
   "score": 0.67,
@@ -17894,34 +18308,44 @@
   "heard": "Đáng giờ!"
  },
  "north/f/clock-8-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám giờ năm phút",
-  "heard": "8 giờ 5 phút."
+  "heard": "8 giờ 5 phút.",
+  "again": true,
+  "ms": 1038
  },
  "north/f/clock-8-15": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám giờ mười lăm phút",
-  "heard": "8 giờ 15 phút."
+  "heard": "8 giờ 15 phút.",
+  "again": true,
+  "ms": 1210
  },
  "north/f/clock-8-20": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám giờ hai mươi phút",
-  "heard": "8 giờ 20 phút."
+  "heard": "8 giờ 20 phút",
+  "again": true,
+  "ms": 1174
  },
  "north/f/clock-8-30": {
-  "score": 0.64,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "tám giờ rưỡi",
-  "heard": "8 giờ dưới."
+  "heard": "8 giờ dưới.",
+  "again": true,
+  "ms": 905
  },
  "north/f/clock-8-45": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tám giờ bốn mươi lăm phút",
-  "heard": "8 giờ 45 phút."
+  "heard": "8 giờ 45 phút",
+  "again": true,
+  "ms": 1410
  },
  "north/f/clock-9-0": {
   "score": 0.75,
@@ -17937,52 +18361,67 @@
   "ms": 1111
  },
  "north/f/clock-9-15": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín giờ mười lăm phút",
-  "heard": "9 giờ 15 phút."
+  "heard": "9 giờ 15 phút.",
+  "again": true,
+  "ms": 1291
  },
  "north/f/clock-9-20": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín giờ hai mươi phút",
-  "heard": "9 giờ 20 phút."
+  "heard": "9 giờ 20 phút",
+  "again": true,
+  "ms": 1292
  },
  "north/f/clock-9-30": {
-  "score": 0.61,
+  "score": 0.72,
   "kept": false,
   "text": "chín giờ rưỡi",
-  "heard": "9 giờ dưới."
+  "heard": "Chín sở dưỡi.",
+  "again": true
  },
  "north/f/clock-9-45": {
-  "score": 0.51,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín giờ bốn mươi lăm phút",
-  "heard": "9 giờ 45 phút."
+  "heard": "9 giờ 45 phút.",
+  "again": true,
+  "ms": 1459
  },
  "north/f/clock-10-0": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ",
-  "heard": "10 giờ"
+  "heard": "10 giờ",
+  "again": true,
+  "ms": 666
  },
  "north/f/clock-10-5": {
-  "score": 0.79,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ năm phút",
-  "heard": "Người giờ 5 phút."
+  "heard": "10 giờ 5 phút.",
+  "again": true,
+  "ms": 1012
  },
  "north/f/clock-10-15": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ mười lăm phút",
-  "heard": "10 giờ 15 phút."
+  "heard": "10 giờ 15 phút.",
+  "again": true,
+  "ms": 1210
  },
  "north/f/clock-10-20": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ hai mươi phút",
-  "heard": "10 giờ 20 phút."
+  "heard": "10 giờ 20 phút",
+  "again": true,
+  "ms": 1156
  },
  "north/f/clock-10-30": {
   "score": 0.4,
@@ -17991,82 +18430,107 @@
   "heard": "Mời sâu dưới!"
  },
  "north/f/clock-10-45": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ bốn mươi lăm phút",
-  "heard": "10 giờ 45 phút"
+  "heard": "10 giờ 45 phút.",
+  "again": true,
+  "ms": 1296
  },
  "north/f/clock-11-0": {
-  "score": 0.0,
+  "score": 0.76,
   "kept": false,
   "text": "mười một giờ",
-  "heard": "11h"
+  "heard": "11h",
+  "again": true
  },
  "north/f/clock-11-5": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười một giờ năm phút",
-  "heard": "11 giờ 5 phút."
+  "heard": "11 giờ 5 phút.",
+  "again": true,
+  "ms": 1359
  },
  "north/f/clock-11-15": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "mười một giờ mười lăm phút",
-  "heard": "11 giờ 15 phút"
+  "heard": "11h15 phút",
+  "again": true,
+  "ms": 1364
  },
  "north/f/clock-11-20": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười một giờ hai mươi phút",
-  "heard": "11 giờ 20 phút"
+  "heard": "11 giờ 20 phút",
+  "again": true,
+  "ms": 1403
  },
  "north/f/clock-11-30": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "mười một giờ rưỡi",
-  "heard": "11 giờ dưới"
+  "heard": "11 giờ dưới.",
+  "again": true,
+  "ms": 1004
  },
  "north/f/clock-11-45": {
-  "score": 0.45,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười một giờ bốn mươi lăm phút",
-  "heard": "11 giờ 45 phút."
+  "heard": "11 giờ 45 phút",
+  "again": true,
+  "ms": 1700
  },
  "north/f/clock-12-0": {
-  "score": 0.44,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai giờ",
-  "heard": "12 giờ."
+  "heard": "12 giờ",
+  "again": true,
+  "ms": 874
  },
  "north/f/clock-12-5": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai giờ năm phút",
-  "heard": "12 giờ 5 phút"
+  "heard": "12 giờ 5 phút",
+  "again": true,
+  "ms": 1264
  },
  "north/f/clock-12-15": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai giờ mười lăm phút",
-  "heard": "12 giờ 15 phút."
+  "heard": "12 giờ 15 phút.",
+  "again": true,
+  "ms": 1483
  },
  "north/f/clock-12-20": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai giờ hai mươi phút",
-  "heard": "12 giờ 20 phút."
+  "heard": "12 giờ 20 phút",
+  "again": true,
+  "ms": 1606
  },
  "north/f/clock-12-30": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "mười hai giờ rưỡi",
-  "heard": "12 giờ dưới."
+  "heard": "12 giờ dưới.",
+  "again": true,
+  "ms": 1119
  },
  "north/f/clock-12-45": {
-  "score": 0.45,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười hai giờ bốn mươi lăm phút",
-  "heard": "12 giờ 45 phút"
+  "heard": "12 giờ 45 phút",
+  "again": true,
+  "ms": 1602
  },
  "north/f/price-5": {
   "score": 1.0,
@@ -18083,10 +18547,11 @@
   "ms": 600
  },
  "north/f/price-15": {
-  "score": 0.1,
+  "score": 0.79,
   "kept": false,
   "text": "mười lăm nghìn",
-  "heard": "15.000"
+  "heard": "15.000",
+  "again": true
  },
  "north/f/price-20": {
   "score": 0.74,
@@ -18101,16 +18566,19 @@
   "heard": "Hẹn gặp lại."
  },
  "north/f/price-30": {
-  "score": 0.11,
+  "score": 0.77,
   "kept": false,
   "text": "ba mươi nghìn",
-  "heard": "30.000"
+  "heard": "30.000",
+  "again": true
  },
  "north/f/price-35": {
-  "score": 0.09,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "ba mươi lăm nghìn",
-  "heard": "35.000"
+  "heard": "35.000",
+  "again": true,
+  "ms": 928
  },
  "north/f/price-40": {
   "score": 0.79,
@@ -18119,22 +18587,26 @@
   "heard": "Bốn người nhìn"
  },
  "north/f/price-45": {
-  "score": 0.08,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "bốn mươi lăm nghìn",
-  "heard": "45.000"
+  "heard": "45.000",
+  "again": true,
+  "ms": 1043
  },
  "north/f/price-50": {
-  "score": 0.1,
+  "score": 0.79,
   "kept": false,
   "text": "năm mươi nghìn",
-  "heard": "50.000."
+  "heard": "50.000",
+  "again": true
  },
  "north/f/price-55": {
-  "score": 0.08,
+  "score": 0.76,
   "kept": false,
   "text": "năm mươi lăm nghìn",
-  "heard": "55.000"
+  "heard": "Năm mấy lăm ghin!",
+  "again": true
  },
  "north/f/price-60": {
   "score": 0.64,
@@ -18143,46 +18615,58 @@
   "heard": "Stáu nghỉnh!"
  },
  "north/f/price-65": {
-  "score": 0.08,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "sáu mươi lăm nghìn",
-  "heard": "65.000"
+  "heard": "65.000",
+  "again": true,
+  "ms": 1087
  },
  "north/f/price-70": {
-  "score": 0.1,
+  "score": 0.79,
   "kept": false,
   "text": "bảy mươi nghìn",
-  "heard": "70.000."
+  "heard": "70.000",
+  "again": true
  },
  "north/f/price-75": {
-  "score": 0.38,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "bảy mươi lăm nghìn",
-  "heard": "7VNH ĐĂNG ĐIÌN"
+  "heard": "75.000",
+  "again": true,
+  "ms": 951
  },
  "north/f/price-80": {
-  "score": 0.1,
+  "score": 0.79,
   "kept": false,
   "text": "tám mươi nghìn",
-  "heard": "80.000."
+  "heard": "80.000.",
+  "again": true
  },
  "north/f/price-85": {
-  "score": 0.36,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "tám mươi lăm nghìn",
-  "heard": "Tấm được 85.000."
+  "heard": "85.000.",
+  "again": true,
+  "ms": 883
  },
  "north/f/price-90": {
-  "score": 0.1,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "chín mươi nghìn",
-  "heard": "90.000"
+  "heard": "90.000",
+  "again": true,
+  "ms": 959
  },
  "north/f/price-95": {
-  "score": 0.08,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "chín mươi lăm nghìn",
-  "heard": "95.000"
+  "heard": "95.000",
+  "again": true,
+  "ms": 1021
  },
  "north/f/price-100": {
   "score": 0.64,
@@ -18465,9 +18949,12 @@
  },
  "north/f/chef-5": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "ớt",
-  "heard": "ƠT!"
+  "heard": "ƠT!",
+  "retried": true,
+  "tone": 0.97,
+  "ms": 356
  },
  "north/f/chef-6": {
   "score": 0.88,
@@ -18480,13 +18967,17 @@
   "score": 0.6,
   "kept": false,
   "text": "trứng",
-  "heard": "Chứng."
+  "heard": "Chứng.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/chef-8": {
   "score": 0.6,
   "kept": false,
   "text": "chanh",
-  "heard": "Chẳng!"
+  "heard": "Chẳng!",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/bye": {
   "score": 0.76,
@@ -18704,9 +19195,12 @@
  },
  "north/f/story-ben-canh-vinh": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "vịnh",
-  "heard": "Bình!"
+  "heard": "Bình!",
+  "retried": true,
+  "tone": 0.59,
+  "ms": 556
  },
  "north/f/story-bong-da": {
   "score": 1.0,

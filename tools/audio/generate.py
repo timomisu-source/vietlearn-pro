@@ -4,7 +4,7 @@ Single words: several takes are recorded, the pitch of each is measured, and the
 take closest to the textbook tone wins. A word whose takes all miss is left out.
 Phrases: a speech recogniser writes down what it hears, and that must match.
 
-Single syllables among the phrases can have a second go with --only retry.
+Single syllables among the phrases can have a second go with --only retry, longer lines with --only again.
 
 Usage: python tools/audio/generate.py --dialect south [--only words|phrases|retry]
 Needs ffmpeg and tools/audio/requirements.txt.
@@ -106,6 +106,37 @@ def plain(text):
     return " ".join(re.findall(r"\w+", unicodedata.normalize("NFC", text).lower()))
 
 
+DIGITS = ["không", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín"]
+
+
+def number_words(n, south):
+    """A number the recogniser wrote in figures, back in words."""
+    if n >= 1000:
+        rest = n % 1000
+        head = f"{number_words(n // 1000, south)} {'ngàn' if south else 'nghìn'}"
+        return head if not rest else f"{head} {'không trăm ' if rest < 100 else ''}{number_words(rest, south)}"
+    if n >= 100:
+        rest = n % 100
+        head = f"{DIGITS[n // 100]} trăm"
+        if not rest:
+            return head
+        return f"{head} {('lẻ ' if south else 'linh ') + DIGITS[rest] if rest < 10 else number_words(rest, south)}"
+    if n < 10:
+        return DIGITS[n]
+    tens, unit = divmod(n, 10)
+    head = "mười" if tens == 1 else f"{DIGITS[tens]} mươi"
+    if not unit:
+        return head
+    last = "lăm" if unit == 5 else "mốt" if unit == 1 and tens > 1 else DIGITS[unit]
+    return f"{head} {last}"
+
+
+def likeness(text, heard):
+    """How close what was heard is to the line, with figures read out either way."""
+    spellings = [re.sub(r"\d{1,6}", lambda m: number_words(int(m[0]), south), heard) for south in (False, True)]
+    return max(difflib.SequenceMatcher(None, plain(text), plain(s)).ratio() for s in [heard, *spellings])
+
+
 def record_words(tts, voices, shard):
     words = load("words")
     report = {}
@@ -173,7 +204,7 @@ def spoken_lines(dialect):
             yield answer, turn["replies"][0]["id"], turn["replies"][0]["vi"]
 
 
-def record_phrases(tts, voices, shard, only_missing):
+def record_phrases(tts, voices, shard, only_missing, again=False):
     from faster_whisper import WhisperModel
 
     listener = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
@@ -183,7 +214,13 @@ def record_phrases(tts, voices, shard, only_missing):
     path = REPORTS / f"phrases-{shard}.json"
     tried = set(json.loads(path.read_text("utf8"))) if only_missing and path.exists() else set()
     report = {}
-    for speaker, clip, text in spoken_lines(dialect):
+    old = json.loads(path.read_text("utf8")) if again else {}
+    # A second go at longer lines that failed, those heard with figures first.
+    lines = list(spoken_lines(dialect))
+    if again:
+        lines = [line for line in lines if (e := old.get(f"{dialect}/{line[0]}/{line[1]}")) and not e["kept"] and "again" not in e and len(plain(e["text"]).split()) > 1]
+        lines.sort(key=lambda line: not re.search(r"\d", old[f"{dialect}/{line[0]}/{line[1]}"]["heard"]))
+    for speaker, clip, text in lines:
         key = f"{dialect}/{speaker}/{clip}"
         if speaker not in names or (only_missing and (key in have or key in tried)):
             continue
@@ -193,13 +230,15 @@ def record_phrases(tts, voices, shard, only_missing):
             wave = np.asarray(tts.infer(text, voice=names[speaker], temperature=0.6)).squeeze()
             heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
             heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0]).strip()
-            match = difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio()
+            match = likeness(text, heard)
             if match > best[0]:
                 best = (match, wave, heard)
             if match == 1:
                 break
         match, wave, heard = best
         report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
+        if again:
+            report[key]["again"] = True
         if match >= PHRASE_MATCH:
             report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
         if len(report) % 5 == 0:
@@ -280,7 +319,7 @@ def write_manifest(dialect):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--only", choices=["words", "phrases", "retry"])
+    parser.add_argument("--only", choices=["words", "phrases", "retry", "again"])
     parser.add_argument("--dialect", choices=["north", "south"], default="south")
     parser.add_argument("--speaker", choices=["f", "m"], help="only this speaker")
     parser.add_argument("--missing", action="store_true", help="skip lines that already have a clip")
@@ -293,6 +332,8 @@ if __name__ == "__main__":
     engine = Vieneu()
     if args.only == "retry":
         retry_words(engine, chosen, args.dialect)
+    elif args.only == "again":
+        record_phrases(engine, chosen, args.dialect, False, again=True)
     else:
         if args.only != "phrases":
             record_words(engine, chosen, args.dialect)
