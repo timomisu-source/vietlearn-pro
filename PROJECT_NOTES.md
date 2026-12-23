@@ -692,3 +692,12 @@ Second round, 20 simulated learners (one agent, not real people): level-aware ga
 | 2026-12-23 | 21 stories, 30 games, 30 conversations, flashcards, quizzes, reading, episodes, badges, mascot | Content and game passes |
 | 2026-12-23 | Security check and simulated-learner pass, with fixes | Security agent, learner agent |
 | 2026-12-23 | A0: 30 lesson parts and the lesson player | Educator, Linguist, Architect |
+
+## Round 3: 15 more simulated learners (desktop and phone)
+
+Fixed: answers hidden behind the bottom bar on short phones; listening questions with no sound now show the word; natural alternative word orders are accepted; the reading word pop-up closes on tap or Escape; off-topic wrong replies in B1 to C2 tests rewritten; higher levels get harder sentence games; capital letters no longer give away the first word; 320px overflow; keyboard focus in sentence building; shuttlecock has a winning score; numbers and dice now have recordings queued.
+
+Lạc is now the teacher in every lesson and test, with Vietnamese sayings, and shows the chosen wrong answer beside the right one with the reason.
+
+Still open: some games have sound effects but no spoken Vietnamese; small tap targets on a few links; a few trivia questions assume you read the story; many voice lines fail the quality check; a native speaker should review the Vietnamese.
+
