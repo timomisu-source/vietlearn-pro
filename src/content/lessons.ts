@@ -1,6 +1,8 @@
 /** Lessons, kept apart from the rest of the content so only the pages that teach them load it. */
 import a0 from './data/lessons-a0.json';
 import a1 from './data/lessons-a1.json';
+import testsA0 from './data/tests-a0.json';
+import testsA1 from './data/tests-a1.json';
 import { WORDS } from './library';
 import type { Level } from './types';
 
@@ -27,6 +29,30 @@ export interface Lesson {
 }
 
 export const LESSONS: readonly Lesson[] = [...a0, ...a1] as readonly Lesson[];
+
+/** The conversation part of the test that follows every fifth lesson. */
+export interface LevelTest {
+  /** Level and block, such as a0-1 for lessons 1 to 5. */
+  id: string;
+  level: Level;
+  /** The first option is the right reply. */
+  turns: readonly { id: string; vi: string; en: string; options: readonly string[]; why: string }[];
+}
+
+export const TESTS: readonly LevelTest[] = [...testsA0, ...testsA1] as readonly LevelTest[];
+
+/** A test is passed at this share of right answers. */
+export const PASS = 0.7;
+export const PASS_XP = 30;
+
+/** The five lessons a test covers. */
+export function covered(test: LevelTest): readonly Lesson[] {
+  const block = Number(test.id.split('-')[1]);
+  return LESSONS.filter((l) => l.level === test.level).slice((block - 1) * 5, block * 5);
+}
+
+/** The test that falls due after this lesson, if it closes a block of five. */
+export const testAfter = (lesson: Lesson): LevelTest | undefined => TESTS.find((t) => covered(t).at(-1)?.id === lesson.id);
 
 /** Single syllables with a pitch-checked recording are spoken with that one. */
 export const clipId = (word: LessonWord, text: string): string => WORDS.find((w) => w.text === text)?.id ?? word.id;

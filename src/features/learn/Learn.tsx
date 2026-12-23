@@ -1,15 +1,16 @@
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, ClipboardCheck } from 'lucide-react';
 import { Link } from 'react-router';
 import { useSettings } from '@/app/settings';
 import { useProgress } from '@/app/progress';
 import { LEVEL_PLANS } from '@/content/curriculum';
-import { LESSONS, type Lesson } from '@/content/lessons';
+import { LESSONS, PASS_XP, testAfter, type Lesson } from '@/content/lessons';
 import { ButtonLink, PageHeader } from '@/design/ui';
 
 export function Learn() {
   const startLevel = useSettings((s) => s.startLevel);
   const activities = useProgress((s) => s.activities);
   const done = new Set(activities.map((a) => a.refId));
+  const passed = new Set(activities.filter((a) => a.refId.startsWith('test:') && a.xp >= PASS_XP).map((a) => a.refId));
   const open = LESSONS.filter((l) => !done.has(`lesson:${l.id}`));
   const next = open.find((l) => l.level === startLevel) ?? open[0];
 
@@ -44,7 +45,7 @@ export function Learn() {
                 <ButtonLink to="/learn/phrases" variant="quiet" className="ml-3 mt-4">First phrases</ButtonLink>
               </>
             )}
-            <LevelLessons level={plan.level} done={done} next={next} />
+            <LevelLessons level={plan.level} done={done} passed={passed} next={next} />
           </li>
         ))}
       </ol>
@@ -52,7 +53,7 @@ export function Learn() {
   );
 }
 
-function LevelLessons({ level, done, next }: { level: string; done: ReadonlySet<string>; next: Lesson | undefined }) {
+function LevelLessons({ level, done, passed, next }: { level: string; done: ReadonlySet<string>; passed: ReadonlySet<string>; next: Lesson | undefined }) {
   const lessons = LESSONS.filter((l) => l.level === level);
   if (lessons.length === 0) return null;
   return (
@@ -61,16 +62,28 @@ function LevelLessons({ level, done, next }: { level: string; done: ReadonlySet<
         All {lessons.length} lessons in {level} · {lessons.filter((l) => done.has(`lesson:${l.id}`)).length} done
       </summary>
       <ol className="mt-2 divide-y divide-line">
-        {lessons.map((lesson, n) => (
-          <li key={lesson.id}>
+        {lessons.map((lesson, n) => {
+          const test = testAfter(lesson);
+          const ok = test && passed.has(`test:${test.id}`);
+          return (
+          <li key={lesson.id} className="divide-y divide-line">
             <Link to={`/learn/${lesson.id}`} viewTransition className="flex min-h-12 items-center gap-3 py-2">
               <span className={`grid size-8 shrink-0 place-items-center rounded-full border-2 text-sm font-bold ${done.has(`lesson:${lesson.id}`) ? 'border-jade text-jade' : lesson === next ? 'border-lacquer text-lacquer' : 'border-line text-muted'}`}>
                 {done.has(`lesson:${lesson.id}`) ? <Check aria-hidden="true" size={16} /> : n + 1}
               </span>
               <span>{lesson.title}{done.has(`lesson:${lesson.id}`) && <span className="sr-only"> (done)</span>}</span>
             </Link>
+            {test && (
+              <Link to={`/test/${test.id}`} viewTransition className="flex min-h-12 items-center gap-3 py-2 font-semibold">
+                <span className={`grid size-8 shrink-0 place-items-center rounded-lg border-2 ${ok ? 'border-jade text-jade' : 'border-gold text-gold'}`}>
+                  {ok ? <Check aria-hidden="true" size={16} /> : <ClipboardCheck aria-hidden="true" size={16} />}
+                </span>
+                <span>Test: lessons {n - 3} to {n + 1}{ok && <span className="sr-only"> (passed)</span>}</span>
+              </Link>
+            )}
           </li>
-        ))}
+          );
+        })}
       </ol>
     </details>
   );

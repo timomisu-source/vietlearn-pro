@@ -1,5 +1,5 @@
 import { lessonSchema } from '@/content/schema';
-import { LESSONS } from '@/content/lessons';
+import { LESSONS, testAfter, TESTS } from '@/content/lessons';
 import { expect, it } from 'vitest';
 import { LEVEL_PLANS } from '@/content/curriculum';
 import { lexemeSchema, scenarioSchema } from '@/content/schema';
@@ -40,6 +40,9 @@ it('plans all seven levels in order, 30 lesson parts each', () => {
   expect(LEVEL_PLANS.map((p) => p.level)).toEqual([...LEVELS]);
   expect(LEVEL_PLANS.reduce((sum, p) => sum + p.lessons, 0)).toBe(210);
   for (const level of ['A0', 'A1']) expect(LESSONS.filter((l) => l.level === level)).toHaveLength(30);
+  // A test with a conversation follows every fifth lesson.
+  for (const lesson of LESSONS) expect(Boolean(testAfter(lesson)), lesson.id).toBe(LESSONS.filter((l) => l.level === lesson.level).indexOf(lesson) % 5 === 4);
+  for (const t of TESTS) for (const turn of t.turns) expect(new Set(turn.options).size, turn.id).toBe(3);
   for (const lesson of LESSONS) lessonSchema.parse(lesson);
   const ids = LESSONS.flatMap((l) => [l.id, ...l.words.map((w) => w.id), ...l.builds.map((b) => b.id)]);
   expect(new Set(ids).size).toBe(ids.length);

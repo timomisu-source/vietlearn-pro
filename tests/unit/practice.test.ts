@@ -1,4 +1,4 @@
-import { LESSONS } from '@/content/lessons';
+import { LESSONS, TESTS } from '@/content/lessons';
 import { readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { CLIPS, EPISODES, PHRASE_GROUPS, PHRASES, PROVERBS, READINGS, SCENARIOS, SENTENCES, sentenceText, STORIES, VOCAB, WORDS } from '@/content/library';
@@ -29,6 +29,7 @@ const allIds = [
   ...EPISODES.flatMap((e) => e.lines.map((x) => x.id)),
   ...SCENARIOS.flatMap((s) => s.turns.flatMap((t) => [t.id, `${t.id}-r`])),
   ...LESSONS.flatMap((l) => [...l.words, ...l.builds].map((x) => x.id)),
+  ...TESTS.flatMap((t) => t.turns.map((x) => x.id)),
 ];
 
 it('gives every item its own id, so recordings never clash', () => {

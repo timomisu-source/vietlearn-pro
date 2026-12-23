@@ -3,7 +3,7 @@ import { useParams } from 'react-router';
 import { award, learn } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import { NotFound } from '@/app/errors';
-import { clipId, LESSONS, type Lesson } from '@/content/lessons';
+import { clipId, LESSONS, testAfter, type Lesson } from '@/content/lessons';
 import { Lac } from '@/design/Mascot';
 import { Petals } from '@/design/Petals';
 import { Speak } from '@/design/Speak';
@@ -29,6 +29,7 @@ function View({ lesson }: { lesson: Lesson }) {
   const number = level.indexOf(lesson) + 1;
   const following = LESSONS[LESSONS.indexOf(lesson) + 1];
   const finished = stage >= STAGES.length;
+  const test = testAfter(lesson);
 
   useEffect(() => {
     if (stage > 0) heading.current?.focus();
@@ -126,7 +127,8 @@ function View({ lesson }: { lesson: Lesson }) {
           <p className="text-lg">{lesson.recap}</p>
           <p className="mt-2 text-muted">{lesson.words.length} words are now in your flashcards.</p>
           <p className="mt-5 flex flex-wrap gap-3">
-            {following && <ButtonLink to={`/learn/${following.id}`}>Next: {following.title}</ButtonLink>}
+            {test && <ButtonLink to={`/test/${test.id}`}>Take the test on these five lessons</ButtonLink>}
+            {following && <ButtonLink to={`/learn/${following.id}`} variant={test ? 'quiet' : 'primary'}>Next: {following.title}</ButtonLink>}
             <ButtonLink to="/learn" variant="quiet">All lessons</ButtonLink>
           </p>
         </div>

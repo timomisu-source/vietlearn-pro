@@ -17,7 +17,7 @@ for (const theme of ['light', 'dark'] as const) {
     const errors = watchErrors(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded(theme));
-    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/learn/a0-01', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/explore/war', '/explore?view=timeline', '/practice', '/practice/review', '/practice/quiz', '/practice/mistakes', '/practice/speak', '/talk/cafe', '/read', '/read/pho', '/listen/coffee', '/badges', '/play/memory', '/play/o-an-quan', '/play/co-tuong', '/play/co-caro', '/settings', '/nowhere']) {
+    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/learn/a0-01', '/test/a0-1', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/explore/war', '/explore?view=timeline', '/practice', '/practice/review', '/practice/quiz', '/practice/mistakes', '/practice/speak', '/talk/cafe', '/read', '/read/pho', '/listen/coffee', '/badges', '/play/memory', '/play/o-an-quan', '/play/co-tuong', '/play/co-caro', '/settings', '/nowhere']) {
       await page.goto(path);
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
@@ -157,5 +157,22 @@ test('a lesson can be finished and adds its words', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Lesson complete' })).toBeFocused();
   await expect(page.getByText('6 words are now in your flashcards.')).toBeVisible();
   await expect(page.getByRole('link', { name: /^Next: Two tones/ })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('a test after five lessons includes a conversation and records a pass', async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded('light'));
+  await page.goto('/test/a0-1');
+  await page.getByRole('button', { name: 'Start the test' }).click();
+  let conversation = false;
+  const retry = page.getByRole('button', { name: 'Take it again' });
+  for (let i = 0; i < 20 && !(await retry.isVisible()); i += 1) {
+    conversation ||= await page.getByText('Conversation: they say').isVisible();
+    await page.keyboard.press('1');
+    await page.getByRole('button', { name: /^(Next|See how you did)$/ }).click();
+  }
+  await expect(retry).toBeVisible();
+  expect(conversation).toBe(true);
   expect(errors).toEqual([]);
 });

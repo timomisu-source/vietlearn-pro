@@ -1,0 +1,302 @@
+[
+ {
+  "id": "a0-1",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t1-1",
+    "vi": "Xin chào!",
+    "en": "Hello!",
+    "options": [
+     "Xin chào!",
+     "Tạm biệt!",
+     "Không có gì."
+    ],
+    "why": "Answer a greeting with a greeting."
+   },
+   {
+    "id": "l-a0-t1-2",
+    "vi": "Cảm ơn bạn!",
+    "en": "Thank you!",
+    "options": [
+     "Không có gì.",
+     "Xin lỗi.",
+     "Cảm ơn."
+    ],
+    "why": "“Không có gì” means you're welcome."
+   },
+   {
+    "id": "l-a0-t1-3",
+    "vi": "Đây là cá hay cà?",
+    "en": "Is this a fish or an eggplant?",
+    "options": [
+     "Đây là cá.",
+     "Đây là ca.",
+     "Đây là cả."
+    ],
+    "why": "Cá rises: fish."
+   },
+   {
+    "id": "l-a0-t1-4",
+    "vi": "Ba hay bà?",
+    "en": "Three, or grandmother?",
+    "options": [
+     "Bà.",
+     "Ba.",
+     "Bả."
+    ],
+    "why": "Grandmother falls: bà."
+   }
+  ]
+ },
+ {
+  "id": "a0-2",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t2-1",
+    "vi": "Bạn ăn phở không?",
+    "en": "Do you eat phở?",
+    "options": [
+     "Có, phở ngon.",
+     "Có, pho ngon.",
+     "Phở không đi."
+    ],
+    "why": "Keep the hỏi tone on phở."
+   },
+   {
+    "id": "l-a0-t2-2",
+    "vi": "Đây là gì?",
+    "en": "What is this?",
+    "options": [
+     "Đây là sách.",
+     "Đây là sạch.",
+     "Sách là đây gì."
+    ],
+    "why": "Sách is book; sạch is clean."
+   },
+   {
+    "id": "l-a0-t2-3",
+    "vi": "Cái này tốt không?",
+    "en": "Is this good?",
+    "options": [
+     "Tốt lắm.",
+     "Tốt không lắm là.",
+     "Một."
+    ],
+    "why": "Lắm means very."
+   },
+   {
+    "id": "l-a0-t2-4",
+    "vi": "Bạn đi đâu?",
+    "en": "Where are you going?",
+    "options": [
+     "Tôi đi chợ.",
+     "Tôi đi chờ.",
+     "Chợ tôi gì."
+    ],
+    "why": "Chợ is market."
+   }
+  ]
+ },
+ {
+  "id": "a0-3",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t3-1",
+    "vi": "Chào em!",
+    "en": "Hello! (from an older man)",
+    "options": [
+     "Em chào anh ạ.",
+     "Anh chào em ạ.",
+     "Tạm biệt em."
+    ],
+    "why": "You are em, he is anh."
+   },
+   {
+    "id": "l-a0-t3-2",
+    "vi": "Bạn tên là gì?",
+    "en": "What is your name?",
+    "options": [
+     "Tôi tên là Lan.",
+     "Tôi là gì.",
+     "Bạn tên là Lan."
+    ],
+    "why": "Answer with tôi tên là."
+   },
+   {
+    "id": "l-a0-t3-3",
+    "vi": "Chị khỏe không?",
+    "en": "Are you well? (to you, a woman)",
+    "options": [
+     "Chị khỏe, cảm ơn em.",
+     "Em không chị.",
+     "Khỏe không chị."
+    ],
+    "why": "She answers about herself as chị."
+   },
+   {
+    "id": "l-a0-t3-4",
+    "vi": "Cháu chào bà chưa?",
+    "en": "Have you greeted grandma?",
+    "options": [
+     "Cháu chào bà ạ.",
+     "Chào bạn bà.",
+     "Bà chào cháu ạ."
+    ],
+    "why": "Say who you are, then whom you greet."
+   }
+  ]
+ },
+ {
+  "id": "a0-4",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t4-1",
+    "vi": "Em uống gì?",
+    "en": "What will you drink?",
+    "options": [
+     "Cho em một cà phê sữa đá.",
+     "Em là cà phê.",
+     "Em không uống gì bao nhiêu."
+    ],
+    "why": "Start an order with cho em."
+   },
+   {
+    "id": "l-a0-t4-2",
+    "vi": "Bao nhiêu tuổi rồi?",
+    "en": "How old now?",
+    "options": [
+     "Em hai mươi lăm tuổi.",
+     "Em hai mươi lăm nghìn.",
+     "Em hai lăm giờ."
+    ],
+    "why": "Tuổi is age."
+   },
+   {
+    "id": "l-a0-t4-3",
+    "vi": "Của em ba mươi nghìn.",
+    "en": "That's thirty thousand.",
+    "options": [
+     "Đây ạ, em gửi anh.",
+     "Em gửi anh ba nghìn.",
+     "Ba mươi tuổi ạ."
+    ],
+    "why": "Hand it over politely."
+   },
+   {
+    "id": "l-a0-t4-4",
+    "vi": "Ăn thêm không?",
+    "en": "Want more?",
+    "options": [
+     "Không ạ, em no rồi.",
+     "Không ạ, em đói rồi.",
+     "Có ạ, không."
+    ],
+    "why": "No means full."
+   }
+  ]
+ },
+ {
+  "id": "a0-5",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t5-1",
+    "vi": "Nhà vệ sinh ở đâu?",
+    "en": "Where is the toilet?",
+    "options": [
+     "Ở bên trái.",
+     "Là cái này.",
+     "Hai mươi nghìn."
+    ],
+    "why": "Ở đâu asks where."
+   },
+   {
+    "id": "l-a0-t5-2",
+    "vi": "Bạn đến từ đâu?",
+    "en": "Where are you from?",
+    "options": [
+     "Tôi đến từ Úc.",
+     "Tôi đi đến Úc.",
+     "Đến từ tôi đâu."
+    ],
+    "why": "Đến từ is come from."
+   },
+   {
+    "id": "l-a0-t5-3",
+    "vi": "Đây là ai?",
+    "en": "Who is this?",
+    "options": [
+     "Đây là mẹ tôi.",
+     "Đây là cái tôi.",
+     "Tôi là đây mẹ."
+    ],
+    "why": "Owner comes after: mẹ tôi."
+   },
+   {
+    "id": "l-a0-t5-4",
+    "vi": "Gia đình bạn có mấy người?",
+    "en": "How many in your family?",
+    "options": [
+     "Có bốn người.",
+     "Có bốn con mèo người.",
+     "Bốn giờ."
+    ],
+    "why": "Người counts people."
+   }
+  ]
+ },
+ {
+  "id": "a0-6",
+  "level": "A0",
+  "turns": [
+   {
+    "id": "l-a0-t6-1",
+    "vi": "Hẹn gặp lại nhé!",
+    "en": "See you again!",
+    "options": [
+     "Vâng, hẹn gặp lại!",
+     "Không có gì.",
+     "Xin lỗi, ở đâu?"
+    ],
+    "why": "Return the farewell."
+   },
+   {
+    "id": "l-a0-t6-2",
+    "vi": "Bạn thích uống trà không?",
+    "en": "Do you like tea?",
+    "options": [
+     "Có, tôi rất thích.",
+     "Có, tôi không thích.",
+     "Trà ở đâu."
+    ],
+    "why": "Rất thích is like very much."
+   },
+   {
+    "id": "l-a0-t6-3",
+    "vi": "Bạn hiểu không?",
+    "en": "Do you understand?",
+    "options": [
+     "Xin nói chậm được không?",
+     "Nói nhanh được không?",
+     "Hiểu không bạn."
+    ],
+    "why": "Ask for slower speech."
+   },
+   {
+    "id": "l-a0-t6-4",
+    "vi": "Chúc một ngày tốt lành!",
+    "en": "Have a nice day!",
+    "options": [
+     "Cảm ơn, bạn cũng vậy.",
+     "Tạm biệt ngày.",
+     "Không, cảm ơn lành."
+    ],
+    "why": "Cũng vậy means you too."
+   }
+  ]
+ }
+]

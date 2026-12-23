@@ -30,7 +30,7 @@ OUT = ROOT / "public/audio"
 REPORTS = ROOT / "tools/audio/reports"
 RATE = 48_000
 WORD_TAKES = 10
-PHRASE_TAKES = 4
+PHRASE_TAKES = 2
 PHRASE_MATCH = 0.8
 MARKS = {"\u0300": "huyen", "\u0301": "sac", "\u0309": "hoi", "\u0303": "nga", "\u0323": "nang"}
 
@@ -141,6 +141,9 @@ def spoken_lines(dialect):
             yield "f", w["id"], w["south"] if dialect == "south" and "south" in w else w["text"]
         for build in lesson["builds"]:
             yield "f", build["id"], " ".join(build["parts"])
+    for test in load("tests-a0") + load("tests-a1"):
+        for turn in test["turns"]:
+            yield "f", turn["id"], turn["vi"]
     for p in load("phrases"):
         yield "f", p["id"], p[dialect]
     for p in load("proverbs"):
@@ -225,7 +228,7 @@ def retry_words(tts, voices, shard):
             continue
         print(key, flush=True)
         best = (0.0, None)
-        for _ in range(WORD_TAKES):
+        for _ in range(WORD_TAKES // 2):
             wave = np.asarray(tts.infer(f"{entry['text']}.", voice=names[speaker], temperature=0.7)).squeeze()
             st, seconds = contour(wave)
             if st is None:
