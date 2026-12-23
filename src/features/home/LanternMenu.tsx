@@ -6,12 +6,12 @@ import { LanternShape, type LanternColor } from '@/design/Lantern';
 import { Vi } from '@/design/ui';
 
 const AVENUES: readonly { to: string; vi: string; title: string; detail: string; color: LanternColor }[] = [
-  { to: '/learn/tones', vi: 'Nghe', title: 'Listen', detail: 'Hear the six tones', color: 'gold' },
-  { to: '/learn/phrases', vi: 'Nói', title: 'Speak', detail: 'Say your first phrases', color: 'red' },
-  { to: '/play', vi: 'Chơi', title: 'Play', detail: 'Train your ear', color: 'jade' },
-  { to: '/explore', vi: 'Khám phá', title: 'Explore', detail: 'Food, history, life', color: 'lotus' },
-  { to: '/learn', vi: 'Học', title: 'Learn', detail: 'See the whole path', color: 'orange' },
-  { to: '/talk', vi: 'Trò chuyện', title: 'Converse', detail: 'Coming soon', color: 'blue' },
+  { to: '/learn', vi: 'Học', title: 'Learn', detail: 'Tones, phrases, path', color: 'orange' },
+  { to: '/practice', vi: 'Ôn', title: 'Practice', detail: 'Cards and quizzes', color: 'gold' },
+  { to: '/talk', vi: 'Nói', title: 'Talk', detail: '30 conversations', color: 'red' },
+  { to: '/read', vi: 'Đọc', title: 'Read', detail: 'Passages, episodes', color: 'blue' },
+  { to: '/play', vi: 'Chơi', title: 'Play', detail: 'Games and classics', color: 'jade' },
+  { to: '/explore', vi: 'Đi', title: 'Explore', detail: 'Food, history, life', color: 'lotus' },
 ];
 
 /** The front door: Hội An at dusk, one lantern for each way to learn. */

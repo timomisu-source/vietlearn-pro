@@ -2,6 +2,9 @@ import type { Dialect, Tone } from '@/content/types';
 import type { Activity } from './progress';
 import { toneOf } from './vietnamese';
 
+/** A whole number from 0 up to, not including, `n`. */
+export const randomInt = (n: number): number => Math.floor(Math.random() * n);
+
 export type Random = () => number;
 
 export function shuffle<T>(items: readonly T[], random: Random = Math.random): T[] {

@@ -12,10 +12,44 @@ function Blossom({ x, y, size, fill, heart }: { x: number; y: number; size: numb
   );
 }
 
+
+const GOLD = '#e3b65a', CREAM = '#faf4e6', PINK = '#f3a6bd', GREEN = '#4f9a7c', DARK = '#1d0508', RED = '#c8323c';
+const line = { fill: 'none', stroke: GOLD, strokeWidth: 4, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
+const bowl = (x: number, y: number, fill: string) => (
+  <g transform={`translate(${x} ${y})`}>
+    <path d="M-52 0h104c-4 30-24 44-52 44S-48 30-52 0z" fill={fill} />
+    <ellipse rx={52} ry={11} fill="#f6d9a0" />
+    <path d="M-30 0q10-8 20 0t20 0t20 0" stroke="#fff" strokeWidth={3} fill="none" />
+  </g>
+);
+const steam = (x: number, y: number) => <path className="ambient drift" d={`M${x} ${y}q-10-12 0-22t0-20M${x + 26} ${y}q-10-12 0-22t0-20`} stroke={CREAM} strokeWidth={3} fill="none" opacity={0.6} strokeLinecap="round" />;
+
+/** One drawing per story, 320 by 144. */
+const SCENES: Record<string, React.ReactNode> = {
+  pho: <>{steam(146, 58)}{bowl(160, 76, RED)}<path d="M196 40l54-28M206 48l54-28" {...line} /></>,
+  'banh-mi': <><path d="M70 92c0-34 40-52 90-52s90 18 90 52c0 10-10 16-22 16H92c-12 0-22-6-22-16z" fill="#d9963f" /><path d="M76 92c30-14 138-14 168 0" stroke={GREEN} strokeWidth={10} fill="none" /><path d="M86 82q74-18 148 0" stroke={RED} strokeWidth={6} fill="none" /><path d="M120 54l10 16M156 48l10 16M192 54l10 16" stroke="#f6d9a0" strokeWidth={4} /></>,
+  'bun-cha': <>{steam(96, 54)}{bowl(110, 72, '#7e1620')}<g fill="#8a4a22"><circle cx={96} cy={72} r={9} /><circle cx={122} cy={74} r={9} /></g><g fill={GREEN}><ellipse cx={230} cy={92} rx={40} ry={16} /><ellipse cx={214} cy={76} rx={20} ry={10} /><ellipse cx={244} cy={72} rx={22} ry={11} /></g></>,
+  coffee: <><path d="M128 34h64l-6 18h-52z" fill="#c9c9c9" /><path d="M140 22h40v12h-40z" fill="#a8a8a8" /><path d="M122 56h76l-8 70h-60z" fill="none" stroke={CREAM} strokeWidth={4} /><path d="M128 92h64l-4 30h-56z" fill="#3b1d0f" /><path d="M130 112h60l-1 10h-58z" fill={CREAM} /><circle className="ambient drip" cx={160} cy={62} r={4} fill="#7a4524" /></>,
+  regions: <><path d="M172 12c22 8 24 24 6 36s2 26 14 40-2 40-42 46c16-18 20-30 6-42s-6-30 4-38-26-6-24-24 20-24 36-18z" fill={GREEN} /><g fill={GOLD}><circle cx={158} cy={30} r={6} /><circle cx={166} cy={74} r={6} /><circle cx={160} cy={116} r={6} /></g></>,
+  table: <><ellipse cx={160} cy={96} rx={120} ry={34} fill="#6b3a1a" />{bowl(160, 66, '#2b5fa0')}<g fill={CREAM}><circle cx={74} cy={94} r={17} /><circle cx={246} cy={94} r={17} /></g><path d="M214 118l60-20M220 126l60-20" {...line} /></>,
+  dynasties: <><path d="M0 106h320v38H0z" fill="#14414a" />{[60, 100, 140, 180, 220, 260].map((x) => <path key={x} d={`M${x} 140l6-52 6 52z`} fill="#8b6a4a" />)}<path d="M96 96h128l-18 22h-92z" fill="#5a2c14" /><path d="M160 96V26l52 56h-52" fill={RED} /></>,
+  nguyen: <><path d="M46 128V84h228v44" fill="#7e1620" /><path d="M140 128v-24q20-22 40 0v24z" fill={DARK} /><path d="M30 86q20-4 30-24h200q10 20 30 24zM92 60q12-4 18-20h100q6 16 18 20z" fill={GOLD} /><path d="M160 40V14h24l-8 8 8 8h-24" fill={RED} /></>,
+  'hue-court': <><ellipse cx={104} cy={96} rx={42} ry={14} fill={DARK} /><path d="M62 62h84v34H62z" fill={RED} /><ellipse cx={104} cy={62} rx={42} ry={14} fill="#f6d9a0" /><path d="M150 26l-30 30M170 44l-36 22" {...line} /><path d="M236 20v74" {...line} /><ellipse cx={236} cy={106} rx={24} ry={26} fill="#a5672c" /><path d="M228 22h16M228 36h16" {...line} /></>,
+  independence: <><path d="M60 130h200M84 130v-20h152v20" {...line} /><path d="M160 110V16" {...line} /><path className="ambient flag" d="M162 18h86v52h-86z" fill={RED} /><path d="M205 28l5 13h14l-11 9 4 14-12-8-12 8 4-14-11-9h14z" fill="#ffdf4d" /></>,
+  war: <><path d="M160 130c-2-30-2-50 0-70" stroke={GREEN} strokeWidth={5} fill="none" /><Blossom x={160} y={52} size={2.4} fill={CREAM} heart={GOLD} /><path d="M160 104q-30-4-40-26 30 0 40 26zM160 92q28-2 38-24-28 0-38 24z" fill={GREEN} /></>,
+  'after-war': <><path d="M0 100q40-14 80 0t80 0t80 0t80 0v44H0z" fill="#14414a" /><path d="M96 92h128l-22 26h-84z" fill="#6b3a1a" /><path d="M160 92V34l40 48h-40M154 92V46l-34 38h34" fill={CREAM} /><circle cx={262} cy={34} r={16} fill={GOLD} /></>,
+  'doi-moi': <><path d="M0 116h320v28H0z" fill="#2f6b3f" />{[50, 90, 130, 170, 210, 250].map((x) => <path key={x} d={`M${x} 124q0-40 22-64M${x} 124q-4-30-18-44`} {...line} />)}<g fill={GOLD}>{[72, 112, 152, 192, 232, 272].map((x) => <ellipse key={x} cx={x} cy={58} rx={5} ry={11} transform={`rotate(35 ${x} 58)`} />)}</g></>,
+  'mid-autumn': <><circle cx={226} cy={56} r={40} fill="#fff0b8" /><path d="M222 82c0-20 6-28 6-36M208 50c4-18 36-18 40 0z" stroke="#c8962e" strokeWidth={4} fill="#c8962e" /><path className="ambient sway" d="M96 30l12 34h36l-29 21 11 34-30-21-30 21 11-34-29-21h36z" fill={RED} stroke={GOLD} strokeWidth={3} /></>,
+  'ao-dai': <><circle cx={160} cy={24} r={13} fill="#f1c9a5" /><path d="M132 24l28-20 28 20z" fill="#e9d29a" /><path d="M150 38h20l10 28-6 2 18 66q-32 8-64 0l18-66-6-2z" fill={PINK} /><path d="M160 76l8 56" stroke={CREAM} strokeWidth={3} /><Blossom x={76} y={92} size={1.6} fill={PINK} heart="#b0436a" /><Blossom x={246} y={60} size={1.3} fill={PINK} heart="#b0436a" /></>,
+  family: <>{[[84, 46, 20, GREEN], [134, 58, 17, RED], [186, 48, 19, GOLD], [234, 78, 13, PINK]].map(([x, y, r, c]) => <g key={String(x)} fill={String(c)}><circle cx={Number(x)} cy={Number(y)} r={Number(r)} /><path d={`M${Number(x) - Number(r) * 1.4} 134q0-${Number(r) * 3} ${Number(r) * 1.4}-${Number(r) * 3}t${Number(r) * 1.4} ${Number(r) * 3}z`} /></g>)}</>,
+  mekong: <><path d="M0 98q40-12 80 0t80 0t80 0t80 0v46H0z" fill="#2c6a66" /><path d="M60 92h170l-28 28H88z" fill="#6b3a1a" /><path d="M196 92l20-78" {...line} /><path d="M208 26c-10 2-12 24 2 26s22-18 10-24z" fill="#e8a13a" /><path d="M214 26l-6-12M216 26l8-12" stroke={GREEN} strokeWidth={4} /><path d="M118 92q14-30 28 0z" fill="#e9d29a" /></>,
+};
+
 /** Small drawings for the story cards. The text next to them carries the meaning. */
 export function StoryArt({ id }: { id: string }) {
   return (
     <div aria-hidden="true" className="lacquer-panel relative h-36 overflow-hidden">
+      {SCENES[id] && <svg viewBox="0 0 320 144" className="size-full">{SCENES[id]}</svg>}
       {id === 'drum' && <Drum className="ambient spin absolute left-1/2 top-1/2 size-80 -translate-x-1/2 -translate-y-1/2 text-[#e3b65a]" />}
       {id === 'lanterns' && (
         <div className="flex justify-center gap-6 pt-2">

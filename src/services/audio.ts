@@ -95,6 +95,18 @@ export function preload(lines: readonly Pick<Line, 'id' | 'dialect' | 'speaker'>
   }
 }
 
+/** The raw bytes of our recording of a line, for comparing pitch. */
+export async function clipData(line: Pick<Line, 'id' | 'dialect' | 'speaker'>): Promise<ArrayBuffer | null> {
+  const key = clipKey(line);
+  if (!key) return null;
+  try {
+    const response = await fetch(`${import.meta.env.BASE_URL}audio/${key}.mp3`);
+    return response.ok ? await response.arrayBuffer() : null;
+  } catch {
+    return null;
+  }
+}
+
 let player: HTMLAudioElement | null = null;
 let endClip: ((result: 'played' | 'failed') => void) | null = null;
 

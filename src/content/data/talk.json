@@ -1,0 +1,2972 @@
+[
+ {
+  "id": "hello",
+  "level": "A0",
+  "theme": "People",
+  "title": "Meeting a neighbour",
+  "heading": "Chào hàng xóm",
+  "speaker": "f",
+  "setting": "Your new neighbour, a woman a little older than you, says hello. Call her chị and yourself em.",
+  "turns": [
+   {
+    "id": "t-hello-1",
+    "vi": "Chào em! Em mới chuyển đến à?",
+    "en": "Hi! Have you just moved in?",
+    "replies": [
+     {
+      "vi": "Dạ vâng, em mới đến hôm qua.",
+      "en": "Yes, I arrived yesterday.",
+      "id": "t-hello-1-r"
+     },
+     {
+      "vi": "Vâng, bạn mới đến.",
+      "en": "Yes, you just arrived.",
+      "why": "Say em for yourself. Bạn would mean she is the one who arrived."
+     },
+     {
+      "vi": "Không, cảm ơn.",
+      "en": "No, thanks.",
+      "why": "That declines an offer. She asked whether you’re new."
+     }
+    ]
+   },
+   {
+    "id": "t-hello-2",
+    "vi": "Em tên là gì?",
+    "en": "What’s your name?",
+    "replies": [
+     {
+      "vi": "Em tên là Mai. Còn chị ạ?",
+      "en": "I’m Mai. And you?",
+      "id": "t-hello-2-r"
+     },
+     {
+      "vi": "Tên chị là Mai.",
+      "en": "Your name is Mai.",
+      "why": "Chị means her. Use em for yourself."
+     },
+     {
+      "vi": "Em ăn cơm rồi.",
+      "en": "I’ve eaten.",
+      "why": "She asked for your name."
+     }
+    ]
+   },
+   {
+    "id": "t-hello-3",
+    "vi": "Chị là Hương. Em là người nước nào?",
+    "en": "I’m Hương. Which country are you from?",
+    "replies": [
+     {
+      "vi": "Em là người Úc ạ.",
+      "en": "I’m Australian.",
+      "id": "t-hello-3-r"
+     },
+     {
+      "vi": "Em ở nước Úc người.",
+      "en": "(jumbled)",
+      "why": "Say người + country: người Úc."
+     },
+     {
+      "vi": "Em là Úc nước.",
+      "en": "(jumbled)",
+      "why": "Nước comes first: nước Úc. For a person, người Úc."
+     }
+    ]
+   },
+   {
+    "id": "t-hello-4",
+    "vi": "Hay quá! Có gì cần thì gọi chị nhé.",
+    "en": "Great! If you need anything, call me.",
+    "replies": [
+     {
+      "vi": "Em cảm ơn chị nhiều ạ.",
+      "en": "Thank you very much.",
+      "id": "t-hello-4-r"
+     },
+     {
+      "vi": "Chị cảm ơn em.",
+      "en": "You thank me.",
+      "why": "You’re the one giving thanks: em cảm ơn chị."
+     },
+     {
+      "vi": "Không có gì.",
+      "en": "You’re welcome.",
+      "why": "She offered help, so thank her."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cafe",
+  "level": "A0",
+  "theme": "Food and drink",
+  "title": "Ordering a coffee",
+  "heading": "Gọi cà phê",
+  "speaker": "f",
+  "setting": "A café on the pavement.",
+  "turns": [
+   {
+    "id": "t-cafe-1",
+    "vi": "Em uống gì?",
+    "en": "What will you drink?",
+    "replies": [
+     {
+      "vi": "Cho em một cà phê sữa đá.",
+      "en": "An iced milk coffee, please.",
+      "id": "t-cafe-1-r"
+     },
+     {
+      "vi": "Em là cà phê.",
+      "en": "I am coffee.",
+      "why": "Là means “am”. To order, start with cho em."
+     },
+     {
+      "vi": "Cho em một phở.",
+      "en": "A phở, please.",
+      "why": "This is a café; ask for a drink."
+     }
+    ]
+   },
+   {
+    "id": "t-cafe-2",
+    "vi": "Uống ở đây hay mang đi?",
+    "en": "Here or to take away?",
+    "replies": [
+     {
+      "vi": "Em uống ở đây ạ.",
+      "en": "I’ll drink it here.",
+      "id": "t-cafe-2-r"
+     },
+     {
+      "vi": "Em đi uống.",
+      "en": "I go drink.",
+      "why": "Say uống ở đây (here) or mang đi (take away)."
+     },
+     {
+      "vi": "Ở đâu ạ?",
+      "en": "Where?",
+      "why": "She asked here or away."
+     }
+    ]
+   },
+   {
+    "id": "t-cafe-3",
+    "vi": "Ít đường hay nhiều đường?",
+    "en": "A little sugar or a lot?",
+    "replies": [
+     {
+      "vi": "Ít đường thôi ạ.",
+      "en": "Just a little.",
+      "id": "t-cafe-3-r"
+     },
+     {
+      "vi": "Ít đá thôi.",
+      "en": "Just a little ice.",
+      "why": "Đá is ice; đường is sugar."
+     },
+     {
+      "vi": "Đường ở đâu?",
+      "en": "Where is the road?",
+      "why": "Đường also means road, but she means sugar."
+     }
+    ]
+   },
+   {
+    "id": "t-cafe-4",
+    "vi": "Của em hai mươi lăm nghìn.",
+    "en": "That’s 25,000.",
+    "replies": [
+     {
+      "vi": "Em gửi tiền ạ.",
+      "en": "Here you are.",
+      "id": "t-cafe-4-r"
+     },
+     {
+      "vi": "Đắt quá!",
+      "en": "Too expensive!",
+      "why": "A polite customer just pays; this price is normal."
+     },
+     {
+      "vi": "Em gửi thư ạ.",
+      "en": "I send a letter.",
+      "why": "Gửi tiền is “here’s the money”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pho",
+  "level": "A1",
+  "theme": "Food and drink",
+  "title": "A bowl of phở",
+  "heading": "Ăn phở",
+  "speaker": "f",
+  "setting": "A busy breakfast stall.",
+  "turns": [
+   {
+    "id": "t-pho-1",
+    "vi": "Cháu ăn phở gì?",
+    "en": "Which phở would you like, dear?",
+    "replies": [
+     {
+      "vi": "Cho cháu một bát phở bò tái.",
+      "en": "A bowl of rare beef phở, please.",
+      "id": "t-pho-1-r"
+     },
+     {
+      "vi": "Cho cháu một bát phở bò tai.",
+      "en": "A bowl of beef phở, ear.",
+      "why": "Tái (rising) is rare. Tai is ear."
+     },
+     {
+      "vi": "Cháu không ăn.",
+      "en": "I don’t eat.",
+      "why": "Name the phở you want: phở bò or phở gà."
+     }
+    ]
+   },
+   {
+    "id": "t-pho-2",
+    "vi": "Có ăn hành không?",
+    "en": "Do you eat spring onion?",
+    "replies": [
+     {
+      "vi": "Cháu không ăn hành ạ.",
+      "en": "No spring onion, please.",
+      "id": "t-pho-2-r"
+     },
+     {
+      "vi": "Cháu không ăn anh ạ.",
+      "en": "I don’t eat you.",
+      "why": "Hành (falling) is onion; anh is “you, brother”."
+     },
+     {
+      "vi": "Cháu hành không.",
+      "en": "(jumbled)",
+      "why": "Put không before the verb: không ăn hành."
+     }
+    ]
+   },
+   {
+    "id": "t-pho-3",
+    "vi": "Có thêm quẩy không?",
+    "en": "Any fried dough sticks?",
+    "replies": [
+     {
+      "vi": "Dạ, cho cháu hai cái ạ.",
+      "en": "Yes, two please.",
+      "id": "t-pho-3-r"
+     },
+     {
+      "vi": "Dạ, cho cháu hai con ạ.",
+      "en": "Two animals, please.",
+      "why": "Cái counts objects; con counts animals."
+     },
+     {
+      "vi": "Quẩy là gì tiền?",
+      "en": "(jumbled)",
+      "why": "To ask the price: bao nhiêu tiền?"
+     }
+    ]
+   },
+   {
+    "id": "t-pho-4",
+    "vi": "Ăn ngon không cháu?",
+    "en": "Is it good?",
+    "replies": [
+     {
+      "vi": "Ngon lắm bác ạ!",
+      "en": "It’s delicious!",
+      "id": "t-pho-4-r"
+     },
+     {
+      "vi": "Ngon không bác ạ.",
+      "en": "Not tasty.",
+      "why": "Không after the word makes a question. “Very” is lắm."
+     },
+     {
+      "vi": "No quá ngon.",
+      "en": "(jumbled)",
+      "why": "Say ngon lắm, or no quá when you’re full."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "market",
+  "level": "A2",
+  "theme": "Shopping",
+  "title": "Bargaining for fruit",
+  "heading": "Mặc cả ở chợ",
+  "speaker": "f",
+  "setting": "A fruit stall in the market.",
+  "turns": [
+   {
+    "id": "t-market-1",
+    "vi": "Mua xoài đi em, ngọt lắm!",
+    "en": "Buy some mangoes, very sweet!",
+    "replies": [
+     {
+      "vi": "Xoài bao nhiêu tiền một cân ạ?",
+      "en": "How much is a kilo?",
+      "id": "t-market-1-r"
+     },
+     {
+      "vi": "Xoài bao nhiêu tuổi ạ?",
+      "en": "How old are the mangoes?",
+      "why": "Tuổi is age. Ask tiền (money)."
+     },
+     {
+      "vi": "Chị ngọt lắm.",
+      "en": "You’re very sweet.",
+      "why": "Talk about the fruit and ask the price."
+     }
+    ]
+   },
+   {
+    "id": "t-market-2",
+    "vi": "Bốn mươi nghìn một cân.",
+    "en": "Forty thousand a kilo.",
+    "replies": [
+     {
+      "vi": "Hơi đắt chị ạ. Ba mươi được không?",
+      "en": "A bit pricey. Thirty?",
+      "id": "t-market-2-r"
+     },
+     {
+      "vi": "Đắt! Không!",
+      "en": "Expensive! No!",
+      "why": "Too blunt. Soften it: hơi đắt chị ạ."
+     },
+     {
+      "vi": "Năm mươi được không?",
+      "en": "Fifty?",
+      "why": "That offers more than she asked."
+     }
+    ]
+   },
+   {
+    "id": "t-market-3",
+    "vi": "Thôi, ba mươi lăm, bán mở hàng.",
+    "en": "All right, 35, since you’re my first customer.",
+    "replies": [
+     {
+      "vi": "Vâng, chị cân cho em hai cân.",
+      "en": "OK, two kilos please.",
+      "id": "t-market-3-r"
+     },
+     {
+      "vi": "Vâng, chị cân em.",
+      "en": "OK, weigh me.",
+      "why": "Say cân cho em: weigh some for me."
+     },
+     {
+      "vi": "Em không có chân.",
+      "en": "I have no legs.",
+      "why": "Cân is kilo; chân is leg."
+     }
+    ]
+   },
+   {
+    "id": "t-market-4",
+    "vi": "Đây, bảy mươi nghìn.",
+    "en": "Here, seventy thousand.",
+    "replies": [
+     {
+      "vi": "Em gửi chị. Em cảm ơn!",
+      "en": "Here you are. Thank you!",
+      "id": "t-market-4-r"
+     },
+     {
+      "vi": "Chị gửi em tiền.",
+      "en": "You give me money.",
+      "why": "Em gửi chị: I give you."
+     },
+     {
+      "vi": "Mười bảy nghìn đây.",
+      "en": "Here’s seventeen thousand.",
+      "why": "Bảy mươi is 70; mười bảy is 17."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "taxi",
+  "level": "A1",
+  "theme": "Getting around",
+  "title": "In a taxi",
+  "heading": "Đi taxi",
+  "speaker": "m",
+  "setting": "You’ve just got into a taxi.",
+  "turns": [
+   {
+    "id": "t-taxi-1",
+    "vi": "Chào chị, chị đi đâu?",
+    "en": "Hello, where to?",
+    "replies": [
+     {
+      "vi": "Anh cho tôi đến chợ Bến Thành.",
+      "en": "To Bến Thành market, please.",
+      "id": "t-taxi-1-r"
+     },
+     {
+      "vi": "Anh đi đâu?",
+      "en": "Where are you going?",
+      "why": "That asks him. Say where you want to go."
+     },
+     {
+      "vi": "Tôi là chợ Bến Thành.",
+      "en": "I am Bến Thành market.",
+      "why": "Use cho tôi đến, “take me to”."
+     }
+    ]
+   },
+   {
+    "id": "t-taxi-2",
+    "vi": "Đi đường này được không?",
+    "en": "Is this road all right?",
+    "replies": [
+     {
+      "vi": "Được, anh đi đường nào nhanh nhất.",
+      "en": "Yes, take whichever is fastest.",
+      "id": "t-taxi-2-r"
+     },
+     {
+      "vi": "Được, anh đi đường nào chậm nhất.",
+      "en": "Take the slowest one.",
+      "why": "Nhanh is fast; chậm is slow."
+     },
+     {
+      "vi": "Không được gì.",
+      "en": "(unclear)",
+      "why": "Được or không được is enough."
+     }
+    ]
+   },
+   {
+    "id": "t-taxi-3",
+    "vi": "Đến ngã tư rẽ phải nhé?",
+    "en": "Turn right at the crossroads?",
+    "replies": [
+     {
+      "vi": "Không, rẽ trái anh ạ.",
+      "en": "No, turn left.",
+      "id": "t-taxi-3-r"
+     },
+     {
+      "vi": "Không, rẽ trái cây.",
+      "en": "No, turn fruit.",
+      "why": "Trái is left; trái cây means fruit."
+     },
+     {
+      "vi": "Không, đi thẳng phải.",
+      "en": "(jumbled)",
+      "why": "Choose one: rẽ trái, rẽ phải or đi thẳng."
+     }
+    ]
+   },
+   {
+    "id": "t-taxi-4",
+    "vi": "Đến nơi rồi. Tám mươi nghìn.",
+    "en": "We’re here. 80,000.",
+    "replies": [
+     {
+      "vi": "Gửi anh. Anh giữ tiền thừa nhé.",
+      "en": "Here. Keep the change.",
+      "id": "t-taxi-4-r"
+     },
+     {
+      "vi": "Gửi anh. Anh giữ tiền thiếu nhé.",
+      "en": "Keep the shortfall.",
+      "why": "Tiền thừa is change."
+     },
+     {
+      "vi": "Tám nghìn đây.",
+      "en": "Here’s 8,000.",
+      "why": "Tám mươi is 80."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lost",
+  "level": "A1",
+  "theme": "Getting around",
+  "title": "Asking the way",
+  "heading": "Hỏi đường",
+  "speaker": "m",
+  "setting": "You’re lost near a lake.",
+  "turns": [
+   {
+    "id": "t-lost-1",
+    "vi": "Em tìm gì đấy?",
+    "en": "What are you looking for?",
+    "replies": [
+     {
+      "vi": "Anh ơi, bưu điện ở đâu ạ?",
+      "en": "Excuse me, where’s the post office?",
+      "id": "t-lost-1-r"
+     },
+     {
+      "vi": "Anh ơi, bưu điện là ai?",
+      "en": "Who is the post office?",
+      "why": "Ở đâu asks where."
+     },
+     {
+      "vi": "Anh ở đâu?",
+      "en": "Where do you live?",
+      "why": "Name the place you want."
+     }
+    ]
+   },
+   {
+    "id": "t-lost-2",
+    "vi": "Em đi thẳng, rồi rẽ phải.",
+    "en": "Straight on, then right.",
+    "replies": [
+     {
+      "vi": "Đi thẳng rồi rẽ phải ạ?",
+      "en": "Straight, then right?",
+      "id": "t-lost-2-r"
+     },
+     {
+      "vi": "Đi trái rồi rẽ thẳng ạ?",
+      "en": "Left then turn straight?",
+      "why": "Repeat it: thẳng first, then phải."
+     },
+     {
+      "vi": "Em đi phải không?",
+      "en": "Am I going?",
+      "why": "Repeat the directions to check."
+     }
+    ]
+   },
+   {
+    "id": "t-lost-3",
+    "vi": "Đúng rồi. Gần thôi.",
+    "en": "That’s right. It’s close.",
+    "replies": [
+     {
+      "vi": "Đi bộ mất bao lâu ạ?",
+      "en": "How long on foot?",
+      "id": "t-lost-3-r"
+     },
+     {
+      "vi": "Đi bộ bao nhiêu tiền ạ?",
+      "en": "How much is walking?",
+      "why": "Bao lâu asks how long."
+     },
+     {
+      "vi": "Đi bộ mấy tuổi ạ?",
+      "en": "How old is walking?",
+      "why": "Use bao lâu for time taken."
+     }
+    ]
+   },
+   {
+    "id": "t-lost-4",
+    "vi": "Khoảng năm phút.",
+    "en": "About five minutes.",
+    "replies": [
+     {
+      "vi": "Dạ, em cảm ơn anh!",
+      "en": "Thank you!",
+      "id": "t-lost-4-r"
+     },
+     {
+      "vi": "Dạ, em xin lỗi anh!",
+      "en": "I’m sorry!",
+      "why": "You’re thanking him: cảm ơn."
+     },
+     {
+      "vi": "Năm giờ ạ?",
+      "en": "Five o’clock?",
+      "why": "Phút is minutes; giờ is hours."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "level": "A2",
+  "theme": "Travel",
+  "title": "Checking in",
+  "heading": "Nhận phòng",
+  "speaker": "f",
+  "setting": "A small hotel in Huế.",
+  "turns": [
+   {
+    "id": "t-hotel-1",
+    "vi": "Anh có đặt phòng trước không ạ?",
+    "en": "Do you have a booking?",
+    "replies": [
+     {
+      "vi": "Có, tôi đặt tên Nam.",
+      "en": "Yes, under the name Nam.",
+      "id": "t-hotel-1-r"
+     },
+     {
+      "vi": "Có, tôi tên là phòng.",
+      "en": "My name is room.",
+      "why": "Give the booking name."
+     },
+     {
+      "vi": "Tôi đặt món rồi.",
+      "en": "I’ve ordered food.",
+      "why": "Phòng is room; món is dish."
+     }
+    ]
+   },
+   {
+    "id": "t-hotel-2",
+    "vi": "Anh ở mấy đêm?",
+    "en": "How many nights?",
+    "replies": [
+     {
+      "vi": "Tôi ở hai đêm.",
+      "en": "Two nights.",
+      "id": "t-hotel-2-r"
+     },
+     {
+      "vi": "Tôi ở hai năm.",
+      "en": "Two years.",
+      "why": "Đêm is night; năm is year."
+     },
+     {
+      "vi": "Tôi ở phòng hai.",
+      "en": "I’m in room two.",
+      "why": "She asked how many nights."
+     }
+    ]
+   },
+   {
+    "id": "t-hotel-3",
+    "vi": "Anh cho em xin hộ chiếu ạ.",
+    "en": "May I have your passport?",
+    "replies": [
+     {
+      "vi": "Đây, chị giữ lâu không?",
+      "en": "Here. Will you keep it long?",
+      "id": "t-hotel-3-r"
+     },
+     {
+      "vi": "Đây, hộ chiếu bao nhiêu?",
+      "en": "How much is the passport?",
+      "why": "Hand it over and, if you like, ask how long."
+     },
+     {
+      "vi": "Tôi không hộ.",
+      "en": "(jumbled)",
+      "why": "Passport is hộ chiếu."
+     }
+    ]
+   },
+   {
+    "id": "t-hotel-4",
+    "vi": "Bữa sáng từ sáu giờ đến chín giờ.",
+    "en": "Breakfast is six to nine.",
+    "replies": [
+     {
+      "vi": "Bữa sáng ở tầng mấy ạ?",
+      "en": "Which floor is breakfast?",
+      "id": "t-hotel-4-r"
+     },
+     {
+      "vi": "Bữa sáng ở tầng mấy tuổi?",
+      "en": "(jumbled)",
+      "why": "Tầng mấy means which floor."
+     },
+     {
+      "vi": "Tôi ăn tối.",
+      "en": "I eat dinner.",
+      "why": "Bữa sáng is breakfast."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "level": "B1",
+  "theme": "Health",
+  "title": "A sore throat",
+  "heading": "Đau họng",
+  "speaker": "f",
+  "setting": "A pharmacy counter.",
+  "turns": [
+   {
+    "id": "t-pharmacy-1",
+    "vi": "Anh bị làm sao ạ?",
+    "en": "What’s wrong?",
+    "replies": [
+     {
+      "vi": "Tôi bị đau họng và ho.",
+      "en": "I have a sore throat and a cough.",
+      "id": "t-pharmacy-1-r"
+     },
+     {
+      "vi": "Tôi bị đau họ và hồng.",
+      "en": "(wrong tones)",
+      "why": "Họng has a heavy tone: đau họng."
+     },
+     {
+      "vi": "Tôi làm sao.",
+      "en": "I do how.",
+      "why": "Describe symptoms with tôi bị."
+     }
+    ]
+   },
+   {
+    "id": "t-pharmacy-2",
+    "vi": "Anh bị lâu chưa?",
+    "en": "How long has it been?",
+    "replies": [
+     {
+      "vi": "Được hai ngày rồi.",
+      "en": "Two days now.",
+      "id": "t-pharmacy-2-r"
+     },
+     {
+      "vi": "Được hai giờ chiều.",
+      "en": "2pm.",
+      "why": "Give a length of time: hai ngày."
+     },
+     {
+      "vi": "Chưa lâu chị là.",
+      "en": "(jumbled)",
+      "why": "Say được … rồi."
+     }
+    ]
+   },
+   {
+    "id": "t-pharmacy-3",
+    "vi": "Anh có sốt không?",
+    "en": "Any fever?",
+    "replies": [
+     {
+      "vi": "Hơi sốt, nhất là buổi tối.",
+      "en": "A little, mostly at night.",
+      "id": "t-pharmacy-3-r"
+     },
+     {
+      "vi": "Hơi sốt ruột.",
+      "en": "A bit impatient.",
+      "why": "Sốt ruột means impatient; just say hơi sốt."
+     },
+     {
+      "vi": "Sốt cà chua.",
+      "en": "Tomato sauce.",
+      "why": "She means fever."
+     }
+    ]
+   },
+   {
+    "id": "t-pharmacy-4",
+    "vi": "Thuốc này uống ngày ba lần, sau ăn.",
+    "en": "Three times a day after food.",
+    "replies": [
+     {
+      "vi": "Ngày ba lần, sau khi ăn, đúng không chị?",
+      "en": "Three times daily after meals, right?",
+      "id": "t-pharmacy-4-r"
+     },
+     {
+      "vi": "Ba ngày một lần, đúng không?",
+      "en": "Once every three days?",
+      "why": "Ngày ba lần is three times a day."
+     },
+     {
+      "vi": "Ăn thuốc ba lần cơm.",
+      "en": "(jumbled)",
+      "why": "Uống thuốc: medicine is “drunk”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "level": "A2",
+  "theme": "Daily life",
+  "title": "A phone call",
+  "heading": "Gọi điện",
+  "speaker": "m",
+  "setting": "You ring a friend’s house and their father answers.",
+  "turns": [
+   {
+    "id": "t-phone-1",
+    "vi": "A lô, ai đấy?",
+    "en": "Hello, who is it?",
+    "replies": [
+     {
+      "vi": "Cháu chào bác, cháu là Linh ạ.",
+      "en": "Hello, it’s Linh.",
+      "id": "t-phone-1-r"
+     },
+     {
+      "vi": "Tao là Linh.",
+      "en": "It’s me, Linh (very rude).",
+      "why": "With an elder, use cháu and bác."
+     },
+     {
+      "vi": "Ai đấy bác?",
+      "en": "Who is that?",
+      "why": "He asked who you are."
+     }
+    ]
+   },
+   {
+    "id": "t-phone-2",
+    "vi": "Cháu gọi có việc gì?",
+    "en": "What are you calling about?",
+    "replies": [
+     {
+      "vi": "Bác cho cháu gặp bạn Minh ạ.",
+      "en": "May I speak to Minh?",
+      "id": "t-phone-2-r"
+     },
+     {
+      "vi": "Đưa Minh đây.",
+      "en": "Hand Minh over.",
+      "why": "Ask politely: bác cho cháu gặp."
+     },
+     {
+      "vi": "Cháu gặp bác rồi.",
+      "en": "I’ve met you.",
+      "why": "Ask to speak to Minh."
+     }
+    ]
+   },
+   {
+    "id": "t-phone-3",
+    "vi": "Minh đang tắm.",
+    "en": "Minh is in the shower.",
+    "replies": [
+     {
+      "vi": "Thế lát nữa cháu gọi lại ạ.",
+      "en": "I’ll call back later, then.",
+      "id": "t-phone-3-r"
+     },
+     {
+      "vi": "Thế lát nữa Minh gọi cháu lại bác.",
+      "en": "(jumbled)",
+      "why": "Say cháu gọi lại: I’ll call back."
+     },
+     {
+      "vi": "Tắm ở đâu ạ?",
+      "en": "Where is the shower?",
+      "why": "Offer to call back."
+     }
+    ]
+   },
+   {
+    "id": "t-phone-4",
+    "vi": "Ừ, cháu gọi sau nhé.",
+    "en": "Yes, call later.",
+    "replies": [
+     {
+      "vi": "Vâng ạ, cháu chào bác.",
+      "en": "All right, goodbye.",
+      "id": "t-phone-4-r"
+     },
+     {
+      "vi": "Bai bác.",
+      "en": "Bye, uncle.",
+      "why": "Too casual for a friend’s parent."
+     },
+     {
+      "vi": "Ừ, chào.",
+      "en": "Yeah, bye.",
+      "why": "Ừ to an elder sounds rude. Say vâng ạ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "family",
+  "level": "A2",
+  "theme": "People",
+  "title": "Dinner with the family",
+  "heading": "Ăn cơm với gia đình",
+  "speaker": "f",
+  "setting": "Your friend’s grandmother has cooked.",
+  "turns": [
+   {
+    "id": "t-family-1",
+    "vi": "Cháu ngồi đây, ăn cơm với bà.",
+    "en": "Sit here and eat with me.",
+    "replies": [
+     {
+      "vi": "Cháu mời bà ăn cơm ạ.",
+      "en": "Please, Grandma, eat.",
+      "id": "t-family-1-r"
+     },
+     {
+      "vi": "Bà ăn đi nhanh.",
+      "en": "Grandma, eat quickly.",
+      "why": "Invite the eldest: cháu mời bà."
+     },
+     {
+      "vi": "Cháu ăn trước nhé.",
+      "en": "I’ll start first.",
+      "why": "Wait for the eldest."
+     }
+    ]
+   },
+   {
+    "id": "t-family-2",
+    "vi": "Cháu bao nhiêu tuổi rồi?",
+    "en": "How old are you?",
+    "replies": [
+     {
+      "vi": "Cháu hai mươi lăm tuổi ạ.",
+      "en": "I’m twenty-five.",
+      "id": "t-family-2-r"
+     },
+     {
+      "vi": "Bà hỏi gì thế?",
+      "en": "What are you asking?",
+      "why": "Answering is polite; it’s a normal question."
+     },
+     {
+      "vi": "Cháu hai mươi lăm nghìn.",
+      "en": "I’m 25,000.",
+      "why": "Tuổi is years of age."
+     }
+    ]
+   },
+   {
+    "id": "t-family-3",
+    "vi": "Ăn thêm đi, gầy quá!",
+    "en": "Have more, you’re so thin!",
+    "replies": [
+     {
+      "vi": "Dạ, cháu no rồi ạ. Ngon lắm bà ạ.",
+      "en": "I’m full. It was delicious.",
+      "id": "t-family-3-r"
+     },
+     {
+      "vi": "Không!",
+      "en": "No!",
+      "why": "Refuse gently and praise the food."
+     },
+     {
+      "vi": "Cháu gầy không ngon.",
+      "en": "(jumbled)",
+      "why": "Say cháu no rồi."
+     }
+    ]
+   },
+   {
+    "id": "t-family-4",
+    "vi": "Lần sau lại đến nhé.",
+    "en": "Come again.",
+    "replies": [
+     {
+      "vi": "Vâng ạ, cháu cảm ơn bà.",
+      "en": "Yes, thank you.",
+      "id": "t-family-4-r"
+     },
+     {
+      "vi": "Lần sau bà đến.",
+      "en": "Next time you come.",
+      "why": "Accept and thank her."
+     },
+     {
+      "vi": "Cháu không đến đâu.",
+      "en": "I won’t come.",
+      "why": "That sounds like a refusal."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tet",
+  "level": "B1",
+  "theme": "Festivals",
+  "title": "New Year visit",
+  "heading": "Chúc Tết",
+  "speaker": "m",
+  "setting": "The first day of Tết at a teacher’s home.",
+  "turns": [
+   {
+    "id": "t-tet-1",
+    "vi": "Năm mới, em đến chơi à!",
+    "en": "You’ve come to visit for New Year!",
+    "replies": [
+     {
+      "vi": "Năm mới em chúc thầy sức khỏe dồi dào.",
+      "en": "I wish you good health this year.",
+      "id": "t-tet-1-r"
+     },
+     {
+      "vi": "Chúc mừng sinh nhật thầy.",
+      "en": "Happy birthday.",
+      "why": "It’s New Year: chúc mừng năm mới."
+     },
+     {
+      "vi": "Năm mới thầy chúc em đi.",
+      "en": "Wish me well.",
+      "why": "Offer your wishes first."
+     }
+    ]
+   },
+   {
+    "id": "t-tet-2",
+    "vi": "Cảm ơn em. Thầy chúc em học giỏi.",
+    "en": "Thank you. I wish you success in study.",
+    "replies": [
+     {
+      "vi": "Em cảm ơn thầy ạ.",
+      "en": "Thank you.",
+      "id": "t-tet-2-r"
+     },
+     {
+      "vi": "Không dám, thầy học giỏi.",
+      "en": "(odd)",
+      "why": "Just thank him."
+     },
+     {
+      "vi": "Thầy chúc ai?",
+      "en": "Who do you wish?",
+      "why": "The wish is for you."
+     }
+    ]
+   },
+   {
+    "id": "t-tet-3",
+    "vi": "Em ăn mứt, uống trà đi.",
+    "en": "Have some candied fruit and tea.",
+    "replies": [
+     {
+      "vi": "Dạ, em xin ạ.",
+      "en": "Thank you, I will.",
+      "id": "t-tet-3-r"
+     },
+     {
+      "vi": "Dạ, em cho ạ.",
+      "en": "I give.",
+      "why": "Xin is how you accept."
+     },
+     {
+      "vi": "Mất trà đi.",
+      "en": "The tea is gone.",
+      "why": "Mứt is candied fruit."
+     }
+    ]
+   },
+   {
+    "id": "t-tet-4",
+    "vi": "Tết này em có về quê không?",
+    "en": "Are you going to your home town?",
+    "replies": [
+     {
+      "vi": "Mồng ba em mới về ạ.",
+      "en": "I’m going on the third day.",
+      "id": "t-tet-4-r"
+     },
+     {
+      "vi": "Mồng ba em về rồi hôm qua.",
+      "en": "(mixed time)",
+      "why": "Use mới for something still to come."
+     },
+     {
+      "vi": "Quê em là Tết.",
+      "en": "My home town is Tết.",
+      "why": "Say when you’re going."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "office",
+  "level": "B1",
+  "theme": "Work",
+  "title": "First day at work",
+  "heading": "Ngày đầu đi làm",
+  "speaker": "f",
+  "setting": "A colleague shows you round.",
+  "turns": [
+   {
+    "id": "t-office-1",
+    "vi": "Chào bạn, bạn là nhân viên mới phải không?",
+    "en": "Hi, you’re the new starter?",
+    "replies": [
+     {
+      "vi": "Đúng rồi, mình tên là An.",
+      "en": "That’s right, I’m An.",
+      "id": "t-office-1-r"
+     },
+     {
+      "vi": "Đúng rồi, bạn tên là An.",
+      "en": "Your name is An.",
+      "why": "Mình or tôi means me."
+     },
+     {
+      "vi": "Không phải mới, là cũ.",
+      "en": "Not new, old.",
+      "why": "Confirm and give your name."
+     }
+    ]
+   },
+   {
+    "id": "t-office-2",
+    "vi": "Bạn làm ở bộ phận nào?",
+    "en": "Which department?",
+    "replies": [
+     {
+      "vi": "Mình làm ở phòng kinh doanh.",
+      "en": "I’m in sales.",
+      "id": "t-office-2-r"
+     },
+     {
+      "vi": "Mình làm ở phòng vệ sinh.",
+      "en": "I work in the toilet.",
+      "why": "Phòng vệ sinh is the toilet; kinh doanh is business."
+     },
+     {
+      "vi": "Mình làm lúc tám giờ.",
+      "en": "I work at eight.",
+      "why": "She asked which department."
+     }
+    ]
+   },
+   {
+    "id": "t-office-3",
+    "vi": "Trưa nay đi ăn cùng cả nhóm nhé?",
+    "en": "Lunch with the team?",
+    "replies": [
+     {
+      "vi": "Hay quá, mấy giờ đi vậy?",
+      "en": "Great, what time?",
+      "id": "t-office-3-r"
+     },
+     {
+      "vi": "Hay quá, mấy tiền đi vậy?",
+      "en": "(jumbled)",
+      "why": "Mấy giờ asks the time."
+     },
+     {
+      "vi": "Mình không ăn nhóm.",
+      "en": "I don’t eat teams.",
+      "why": "Accept or decline politely."
+     }
+    ]
+   },
+   {
+    "id": "t-office-4",
+    "vi": "Mười hai giờ, gặp ở cửa.",
+    "en": "Twelve, at the door.",
+    "replies": [
+     {
+      "vi": "Ok, mình sẽ đúng giờ.",
+      "en": "I’ll be on time.",
+      "id": "t-office-4-r"
+     },
+     {
+      "vi": "Ok, mình đã đúng giờ.",
+      "en": "I was on time.",
+      "why": "Sẽ marks the future."
+     },
+     {
+      "vi": "Hai giờ nhé.",
+      "en": "At two, then.",
+      "why": "Mười hai is twelve."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "interview",
+  "level": "B2",
+  "theme": "Work",
+  "title": "A job interview",
+  "heading": "Phỏng vấn xin việc",
+  "speaker": "f",
+  "setting": "A travel company interview.",
+  "turns": [
+   {
+    "id": "t-interview-1",
+    "vi": "Em hãy giới thiệu về bản thân.",
+    "en": "Tell me about yourself.",
+    "replies": [
+     {
+      "vi": "Dạ, em tốt nghiệp ngành du lịch và đã làm hướng dẫn viên hai năm.",
+      "en": "I studied tourism and have guided for two years.",
+      "id": "t-interview-1-r"
+     },
+     {
+      "vi": "Em là bản thân.",
+      "en": "I am myself.",
+      "why": "Give your background."
+     },
+     {
+      "vi": "Tao làm du lịch.",
+      "en": "I do tourism (rude).",
+      "why": "In an interview, use em, never tao."
+     }
+    ]
+   },
+   {
+    "id": "t-interview-2",
+    "vi": "Vì sao em muốn làm ở đây?",
+    "en": "Why do you want to work here?",
+    "replies": [
+     {
+      "vi": "Vì em muốn phát triển lâu dài trong môi trường chuyên nghiệp.",
+      "en": "I want to grow in a professional setting.",
+      "id": "t-interview-2-r"
+     },
+     {
+      "vi": "Vì em muốn tiền nhanh.",
+      "en": "I want quick money.",
+      "why": "Honest, but show what you’d bring."
+     },
+     {
+      "vi": "Vì sao không?",
+      "en": "Why not?",
+      "why": "Give a real reason."
+     }
+    ]
+   },
+   {
+    "id": "t-interview-3",
+    "vi": "Điểm yếu của em là gì?",
+    "en": "What’s your weakness?",
+    "replies": [
+     {
+      "vi": "Em đôi khi quá cẩn thận, nên đang học cách quản lý thời gian.",
+      "en": "I can be over-careful, so I’m working on time management.",
+      "id": "t-interview-3-r"
+     },
+     {
+      "vi": "Em không có điểm nào.",
+      "en": "I have no points.",
+      "why": "Name one and say how you’re improving."
+     },
+     {
+      "vi": "Điểm yếu là em yếu.",
+      "en": "I’m weak.",
+      "why": "Be specific."
+     }
+    ]
+   },
+   {
+    "id": "t-interview-4",
+    "vi": "Em có câu hỏi nào không?",
+    "en": "Any questions?",
+    "replies": [
+     {
+      "vi": "Dạ, công việc này có được đào tạo thêm không ạ?",
+      "en": "Is there further training?",
+      "id": "t-interview-4-r"
+     },
+     {
+      "vi": "Bao giờ em được nghỉ luôn?",
+      "en": "When can I quit?",
+      "why": "Ask about the role."
+     },
+     {
+      "vi": "Chị bao nhiêu tuổi?",
+      "en": "How old are you?",
+      "why": "Not in an interview."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rent",
+  "level": "B1",
+  "theme": "Daily life",
+  "title": "Renting a room",
+  "heading": "Thuê phòng",
+  "speaker": "m",
+  "setting": "You’re viewing a room.",
+  "turns": [
+   {
+    "id": "t-rent-1",
+    "vi": "Phòng này rộng hai mươi mét vuông.",
+    "en": "This room is 20 square metres.",
+    "replies": [
+     {
+      "vi": "Giá thuê một tháng là bao nhiêu ạ?",
+      "en": "What’s the monthly rent?",
+      "id": "t-rent-1-r"
+     },
+     {
+      "vi": "Giá thuê một mét là ai?",
+      "en": "(jumbled)",
+      "why": "Ask giá thuê một tháng."
+     },
+     {
+      "vi": "Phòng này bao nhiêu tuổi?",
+      "en": "How old is the room?",
+      "why": "Ask the rent."
+     }
+    ]
+   },
+   {
+    "id": "t-rent-2",
+    "vi": "Ba triệu rưỡi, chưa kể điện nước.",
+    "en": "3.5 million, not including utilities.",
+    "replies": [
+     {
+      "vi": "Tiền điện tính thế nào hả anh?",
+      "en": "How is electricity charged?",
+      "id": "t-rent-2-r"
+     },
+     {
+      "vi": "Điện thoại tính thế nào?",
+      "en": "How is the phone charged?",
+      "why": "Điện is electricity; điện thoại is a phone."
+     },
+     {
+      "vi": "Ba triệu là rẻ quá trời mưa.",
+      "en": "(jumbled)",
+      "why": "Ask about the utilities."
+     }
+    ]
+   },
+   {
+    "id": "t-rent-3",
+    "vi": "Tính theo số, bốn nghìn một số.",
+    "en": "Per unit, 4,000 each.",
+    "replies": [
+     {
+      "vi": "Anh bớt cho em một chút được không?",
+      "en": "Could you lower it a little?",
+      "id": "t-rent-3-r"
+     },
+     {
+      "vi": "Anh bớt em đi.",
+      "en": "Reduce me.",
+      "why": "Add cho: bớt cho em."
+     },
+     {
+      "vi": "Anh cho em tiền.",
+      "en": "Give me money.",
+      "why": "Ask him to lower the price."
+     }
+    ]
+   },
+   {
+    "id": "t-rent-4",
+    "vi": "Ký hợp đồng một năm thì bớt hai trăm.",
+    "en": "Sign for a year, 200,000 off.",
+    "replies": [
+     {
+      "vi": "Để em suy nghĩ rồi trả lời anh sau.",
+      "en": "Let me think and get back to you.",
+      "id": "t-rent-4-r"
+     },
+     {
+      "vi": "Em ký tên đi ngủ.",
+      "en": "(jumbled)",
+      "why": "Say để em suy nghĩ."
+     },
+     {
+      "vi": "Em không nghĩ.",
+      "en": "I don’t think.",
+      "why": "Say you’ll think it over."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "barber",
+  "level": "A2",
+  "theme": "Daily life",
+  "title": "At the hairdresser",
+  "heading": "Cắt tóc",
+  "speaker": "m",
+  "setting": "A barber’s chair.",
+  "turns": [
+   {
+    "id": "t-barber-1",
+    "vi": "Em cắt kiểu gì?",
+    "en": "What style?",
+    "replies": [
+     {
+      "vi": "Anh cắt ngắn hai bên thôi ạ.",
+      "en": "Just short at the sides.",
+      "id": "t-barber-1-r"
+     },
+     {
+      "vi": "Anh cắt tóc ngắn nhất anh.",
+      "en": "(jumbled)",
+      "why": "Say which part: hai bên."
+     },
+     {
+      "vi": "Em cắt bánh.",
+      "en": "I cut cake.",
+      "why": "Tóc is hair."
+     }
+    ]
+   },
+   {
+    "id": "t-barber-2",
+    "vi": "Phía trên để dài nhé?",
+    "en": "Keep the top long?",
+    "replies": [
+     {
+      "vi": "Vâng, tỉa một chút thôi.",
+      "en": "Yes, just trim a little.",
+      "id": "t-barber-2-r"
+     },
+     {
+      "vi": "Vâng, cạo hết.",
+      "en": "Yes, shave it all.",
+      "why": "Tỉa is trim; cạo hết shaves it off."
+     },
+     {
+      "vi": "Trên trời dài.",
+      "en": "The sky is long.",
+      "why": "Answer about your hair."
+     }
+    ]
+   },
+   {
+    "id": "t-barber-3",
+    "vi": "Gội đầu không em?",
+    "en": "A hair wash?",
+    "replies": [
+     {
+      "vi": "Dạ có, nước ấm anh nhé.",
+      "en": "Yes, warm water please.",
+      "id": "t-barber-3-r"
+     },
+     {
+      "vi": "Dạ có, nước mắm anh nhé.",
+      "en": "Yes, fish sauce please.",
+      "why": "Ấm is warm; mắm is sauce."
+     },
+     {
+      "vi": "Gọi đầu tiên.",
+      "en": "Call first.",
+      "why": "Gội đầu is washing hair."
+     }
+    ]
+   },
+   {
+    "id": "t-barber-4",
+    "vi": "Xong rồi, em xem được chưa?",
+    "en": "Done. Is it all right?",
+    "replies": [
+     {
+      "vi": "Đẹp lắm, em cảm ơn anh.",
+      "en": "Looks great, thank you.",
+      "id": "t-barber-4-r"
+     },
+     {
+      "vi": "Đẹp không anh cảm.",
+      "en": "(jumbled)",
+      "why": "Say đẹp lắm."
+     },
+     {
+      "vi": "Chưa đẹp trai.",
+      "en": "Not handsome yet.",
+      "why": "Say what you’d like changed, politely."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "weather",
+  "level": "A1",
+  "theme": "Daily life",
+  "title": "Talking about rain",
+  "heading": "Trời mưa",
+  "speaker": "f",
+  "setting": "Sheltering under an awning.",
+  "turns": [
+   {
+    "id": "t-weather-1",
+    "vi": "Mưa to quá nhỉ!",
+    "en": "Such heavy rain!",
+    "replies": [
+     {
+      "vi": "Vâng, mưa từ sáng đến giờ.",
+      "en": "Yes, since this morning.",
+      "id": "t-weather-1-r"
+     },
+     {
+      "vi": "Vâng, mua to quá.",
+      "en": "Yes, buying a lot.",
+      "why": "Mưa has no mark; mua is to buy."
+     },
+     {
+      "vi": "Không, trời nắng.",
+      "en": "No, it’s sunny.",
+      "why": "Look up: it’s raining."
+     }
+    ]
+   },
+   {
+    "id": "t-weather-2",
+    "vi": "Em có mang áo mưa không?",
+    "en": "Did you bring a raincoat?",
+    "replies": [
+     {
+      "vi": "Em quên mất rồi.",
+      "en": "I forgot it.",
+      "id": "t-weather-2-r"
+     },
+     {
+      "vi": "Em quên mất áo mua.",
+      "en": "(wrong tone)",
+      "why": "Áo mưa, with ư."
+     },
+     {
+      "vi": "Em mang cơm.",
+      "en": "I brought rice.",
+      "why": "She asked about a raincoat."
+     }
+    ]
+   },
+   {
+    "id": "t-weather-3",
+    "vi": "Chị cho em mượn ô nhé.",
+    "en": "I’ll lend you an umbrella.",
+    "replies": [
+     {
+      "vi": "Ôi, em cảm ơn chị nhiều.",
+      "en": "Thank you so much.",
+      "id": "t-weather-3-r"
+     },
+     {
+      "vi": "Chị bán cho em.",
+      "en": "Sell it to me.",
+      "why": "She’s lending it."
+     },
+     {
+      "vi": "Ô là gì tiền?",
+      "en": "(jumbled)",
+      "why": "Just thank her."
+     }
+    ]
+   },
+   {
+    "id": "t-weather-4",
+    "vi": "Mai trả chị cũng được.",
+    "en": "Give it back tomorrow.",
+    "replies": [
+     {
+      "vi": "Vâng, mai em mang trả chị.",
+      "en": "I’ll bring it tomorrow.",
+      "id": "t-weather-4-r"
+     },
+     {
+      "vi": "Vâng, hôm qua em trả.",
+      "en": "I returned it yesterday.",
+      "why": "Mai is tomorrow."
+     },
+     {
+      "vi": "Em không trả.",
+      "en": "I won’t return it.",
+      "why": "Promise to bring it back."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vegetarian",
+  "level": "A2",
+  "theme": "Food and drink",
+  "title": "A vegetarian meal",
+  "heading": "Ăn chay",
+  "speaker": "f",
+  "setting": "A small restaurant.",
+  "turns": [
+   {
+    "id": "t-vegetarian-1",
+    "vi": "Quán chị hôm nay có nhiều món ngon.",
+    "en": "We have lots of good dishes today.",
+    "replies": [
+     {
+      "vi": "Em ăn chay, quán có món chay không ạ?",
+      "en": "I’m vegetarian; any vegetarian food?",
+      "id": "t-vegetarian-1-r"
+     },
+     {
+      "vi": "Em ăn cháy.",
+      "en": "I eat burnt food.",
+      "why": "Chay (flat) is vegetarian; cháy is burnt."
+     },
+     {
+      "vi": "Em ăn chạy.",
+      "en": "I eat running.",
+      "why": "Chay has no tone mark."
+     }
+    ]
+   },
+   {
+    "id": "t-vegetarian-2",
+    "vi": "Có đậu phụ sốt cà chua và rau xào.",
+    "en": "Tofu in tomato sauce and stir-fried greens.",
+    "replies": [
+     {
+      "vi": "Rau xào có nước mắm không chị?",
+      "en": "Is there fish sauce in the greens?",
+      "id": "t-vegetarian-2-r"
+     },
+     {
+      "vi": "Rau xào có đẹp không?",
+      "en": "Are the greens pretty?",
+      "why": "Check for fish sauce."
+     },
+     {
+      "vi": "Cho em thịt bò.",
+      "en": "Beef, please.",
+      "why": "You’re vegetarian."
+     }
+    ]
+   },
+   {
+    "id": "t-vegetarian-3",
+    "vi": "Chị xào bằng nước tương cho em nhé.",
+    "en": "I’ll use soy sauce for you.",
+    "replies": [
+     {
+      "vi": "Vâng, thế thì tốt quá.",
+      "en": "That’s perfect.",
+      "id": "t-vegetarian-3-r"
+     },
+     {
+      "vi": "Vâng, thế thì tối quá.",
+      "en": "It’s too dark.",
+      "why": "Tốt is good; tối is dark."
+     },
+     {
+      "vi": "Tương lai tốt.",
+      "en": "A good future.",
+      "why": "Simply accept."
+     }
+    ]
+   },
+   {
+    "id": "t-vegetarian-4",
+    "vi": "Em có ăn cay được không?",
+    "en": "Can you eat spicy food?",
+    "replies": [
+     {
+      "vi": "Em ăn cay được một chút.",
+      "en": "A little.",
+      "id": "t-vegetarian-4-r"
+     },
+     {
+      "vi": "Em ăn cây được.",
+      "en": "I can eat trees.",
+      "why": "Cay is spicy; cây is tree."
+     },
+     {
+      "vi": "Em cay chị.",
+      "en": "I’m bitter at you.",
+      "why": "Say ăn cay được or không."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "level": "B1",
+  "theme": "Services",
+  "title": "At the bank",
+  "heading": "Ở ngân hàng",
+  "speaker": "f",
+  "setting": "A bank counter.",
+  "turns": [
+   {
+    "id": "t-bank-1",
+    "vi": "Anh cần giao dịch gì ạ?",
+    "en": "How can I help?",
+    "replies": [
+     {
+      "vi": "Tôi muốn mở tài khoản.",
+      "en": "I’d like to open an account.",
+      "id": "t-bank-1-r"
+     },
+     {
+      "vi": "Tôi muốn mở cửa sổ.",
+      "en": "I want to open a window.",
+      "why": "Tài khoản is an account."
+     },
+     {
+      "vi": "Tôi muốn mua tài khoản.",
+      "en": "I want to buy an account.",
+      "why": "Open is mở."
+     }
+    ]
+   },
+   {
+    "id": "t-bank-2",
+    "vi": "Anh cho em xin giấy tờ tùy thân.",
+    "en": "Your ID, please.",
+    "replies": [
+     {
+      "vi": "Đây là hộ chiếu của tôi.",
+      "en": "Here’s my passport.",
+      "id": "t-bank-2-r"
+     },
+     {
+      "vi": "Đây là giấy vệ sinh.",
+      "en": "Here’s toilet paper.",
+      "why": "Offer your passport."
+     },
+     {
+      "vi": "Tôi không có thân.",
+      "en": "I have no body.",
+      "why": "Giấy tờ tùy thân means ID."
+     }
+    ]
+   },
+   {
+    "id": "t-bank-3",
+    "vi": "Anh có muốn đăng ký ngân hàng trên điện thoại không?",
+    "en": "Phone banking?",
+    "replies": [
+     {
+      "vi": "Có, phí hàng tháng là bao nhiêu?",
+      "en": "Yes. What’s the monthly fee?",
+      "id": "t-bank-3-r"
+     },
+     {
+      "vi": "Có, điện thoại bao nhiêu?",
+      "en": "How much is the phone?",
+      "why": "Ask about phí."
+     },
+     {
+      "vi": "Ngân hàng trên trời.",
+      "en": "A bank in the sky.",
+      "why": "Say có or không."
+     }
+    ]
+   },
+   {
+    "id": "t-bank-4",
+    "vi": "Miễn phí anh ạ.",
+    "en": "It’s free.",
+    "replies": [
+     {
+      "vi": "Vậy thì đăng ký giúp tôi.",
+      "en": "Then please sign me up.",
+      "id": "t-bank-4-r"
+     },
+     {
+      "vi": "Vậy thì miễn tôi.",
+      "en": "Then excuse me.",
+      "why": "Đăng ký giúp tôi."
+     },
+     {
+      "vi": "Phí là bao nhiêu?",
+      "en": "What’s the fee?",
+      "why": "She just said it’s free."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "post",
+  "level": "A2",
+  "theme": "Services",
+  "title": "Posting a parcel",
+  "heading": "Gửi bưu phẩm",
+  "speaker": "m",
+  "setting": "The post office.",
+  "turns": [
+   {
+    "id": "t-post-1",
+    "vi": "Chị gửi gì ạ?",
+    "en": "What are you sending?",
+    "replies": [
+     {
+      "vi": "Tôi muốn gửi hộp này đi Úc.",
+      "en": "This box to Australia.",
+      "id": "t-post-1-r"
+     },
+     {
+      "vi": "Tôi muốn gửi tôi đi Úc.",
+      "en": "Send me to Australia.",
+      "why": "Say hộp này."
+     },
+     {
+      "vi": "Tôi muốn mua hộp.",
+      "en": "I want to buy a box.",
+      "why": "Gửi is to send."
+     }
+    ]
+   },
+   {
+    "id": "t-post-2",
+    "vi": "Bên trong có gì?",
+    "en": "What’s inside?",
+    "replies": [
+     {
+      "vi": "Có quần áo và một ít trà.",
+      "en": "Clothes and some tea.",
+      "id": "t-post-2-r"
+     },
+     {
+      "vi": "Có bên ngoài.",
+      "en": "There’s outside.",
+      "why": "List the contents."
+     },
+     {
+      "vi": "Có con mèo sống.",
+      "en": "A live cat.",
+      "why": "You can’t post that!"
+     }
+    ]
+   },
+   {
+    "id": "t-post-3",
+    "vi": "Gửi nhanh hay gửi thường?",
+    "en": "Express or standard?",
+    "replies": [
+     {
+      "vi": "Gửi thường mất bao lâu?",
+      "en": "How long is standard?",
+      "id": "t-post-3-r"
+     },
+     {
+      "vi": "Gửi thường bao nhiêu tuổi?",
+      "en": "(jumbled)",
+      "why": "Ask bao lâu."
+     },
+     {
+      "vi": "Gửi thương.",
+      "en": "Send love.",
+      "why": "Thường has a falling tone."
+     }
+    ]
+   },
+   {
+    "id": "t-post-4",
+    "vi": "Khoảng ba tuần.",
+    "en": "About three weeks.",
+    "replies": [
+     {
+      "vi": "Thế tôi gửi nhanh vậy.",
+      "en": "Then I’ll send express.",
+      "id": "t-post-4-r"
+     },
+     {
+      "vi": "Thế tôi gửi ba tuổi.",
+      "en": "(jumbled)",
+      "why": "Choose nhanh or thường."
+     },
+     {
+      "vi": "Lâu quá, cảm ơn.",
+      "en": "Too long, thanks.",
+      "why": "Choose the other service."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gym",
+  "level": "B1",
+  "theme": "Hobbies",
+  "title": "Joining a gym",
+  "heading": "Đăng ký phòng tập",
+  "speaker": "f",
+  "setting": "A gym front desk.",
+  "turns": [
+   {
+    "id": "t-gym-1",
+    "vi": "Chào anh, anh muốn tập bộ môn gì?",
+    "en": "What would you like to train?",
+    "replies": [
+     {
+      "vi": "Tôi muốn tập gym và bơi.",
+      "en": "Weights and swimming.",
+      "id": "t-gym-1-r"
+     },
+     {
+      "vi": "Tôi muốn tập bơi lội phở.",
+      "en": "(jumbled)",
+      "why": "Name the activity simply."
+     },
+     {
+      "vi": "Tôi muốn tập ngủ.",
+      "en": "I want to practise sleeping.",
+      "why": "Choose a sport."
+     }
+    ]
+   },
+   {
+    "id": "t-gym-2",
+    "vi": "Anh tập buổi nào?",
+    "en": "Which time of day?",
+    "replies": [
+     {
+      "vi": "Buổi tối, sau khi đi làm.",
+      "en": "Evenings, after work.",
+      "id": "t-gym-2-r"
+     },
+     {
+      "vi": "Buổi tối qua.",
+      "en": "Last night.",
+      "why": "Say which part of the day you train."
+     },
+     {
+      "vi": "Sau khi buổi.",
+      "en": "(jumbled)",
+      "why": "Buổi tối is evenings."
+     }
+    ]
+   },
+   {
+    "id": "t-gym-3",
+    "vi": "Gói ba tháng được giảm mười phần trăm.",
+    "en": "Three months gets 10% off.",
+    "replies": [
+     {
+      "vi": "Tôi có thể tập thử một buổi không?",
+      "en": "Can I try one session?",
+      "id": "t-gym-3-r"
+     },
+     {
+      "vi": "Tôi có thể thử một tiền không?",
+      "en": "(jumbled)",
+      "why": "Tập thử means try out."
+     },
+     {
+      "vi": "Giảm tôi mười cân.",
+      "en": "Take 10 kilos off me.",
+      "why": "The discount is on the price."
+     }
+    ]
+   },
+   {
+    "id": "t-gym-4",
+    "vi": "Được chứ, hôm nay anh thử luôn.",
+    "en": "Of course, try today.",
+    "replies": [
+     {
+      "vi": "Hay quá, cho tôi mượn khăn nhé.",
+      "en": "Great, may I borrow a towel?",
+      "id": "t-gym-4-r"
+     },
+     {
+      "vi": "Hay quá, cho tôi mượn khăng.",
+      "en": "(misspelt)",
+      "why": "Towel is khăn, without g."
+     },
+     {
+      "vi": "Không chứ.",
+      "en": "Surely not.",
+      "why": "Accept the offer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cinema",
+  "level": "A2",
+  "theme": "Hobbies",
+  "title": "Buying film tickets",
+  "heading": "Mua vé xem phim",
+  "speaker": "f",
+  "setting": "A cinema box office.",
+  "turns": [
+   {
+    "id": "t-cinema-1",
+    "vi": "Bạn xem phim gì?",
+    "en": "Which film?",
+    "replies": [
+     {
+      "vi": "Cho mình hai vé phim Việt lúc bảy giờ.",
+      "en": "Two tickets for the Vietnamese film at seven.",
+      "id": "t-cinema-1-r"
+     },
+     {
+      "vi": "Cho mình hai về.",
+      "en": "(wrong tone)",
+      "why": "Vé is ticket; về is go home."
+     },
+     {
+      "vi": "Mình xem bảy phim.",
+      "en": "I’ll watch seven films.",
+      "why": "Bảy giờ is the time."
+     }
+    ]
+   },
+   {
+    "id": "t-cinema-2",
+    "vi": "Bạn ngồi ghế giữa hay ghế cuối?",
+    "en": "Middle or back row?",
+    "replies": [
+     {
+      "vi": "Ghế giữa nhé.",
+      "en": "Middle, please.",
+      "id": "t-cinema-2-r"
+     },
+     {
+      "vi": "Ghế giường nhé.",
+      "en": "A bed, please.",
+      "why": "Giữa is middle."
+     },
+     {
+      "vi": "Cuối cùng.",
+      "en": "Finally.",
+      "why": "Say ghế giữa or ghế cuối."
+     }
+    ]
+   },
+   {
+    "id": "t-cinema-3",
+    "vi": "Bạn có mua bắp rang không?",
+    "en": "Popcorn?",
+    "replies": [
+     {
+      "vi": "Một phần nhỏ thôi.",
+      "en": "Just a small one.",
+      "id": "t-cinema-3-r"
+     },
+     {
+      "vi": "Một phần nhớ thôi.",
+      "en": "Just a memory.",
+      "why": "Nhỏ is small."
+     },
+     {
+      "vi": "Bắp chân.",
+      "en": "A calf.",
+      "why": "Bắp rang is popcorn."
+     }
+    ]
+   },
+   {
+    "id": "t-cinema-4",
+    "vi": "Tổng cộng hai trăm nghìn.",
+    "en": "200,000 altogether.",
+    "replies": [
+     {
+      "vi": "Mình quét mã được không?",
+      "en": "Can I pay by QR code?",
+      "id": "t-cinema-4-r"
+     },
+     {
+      "vi": "Mình quét nhà được không?",
+      "en": "Can I sweep the house?",
+      "why": "Mã is the code."
+     },
+     {
+      "vi": "Mình quét má.",
+      "en": "I sweep mum.",
+      "why": "Mã, with a broken tone."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "friend",
+  "level": "A2",
+  "theme": "People",
+  "title": "Making weekend plans",
+  "heading": "Rủ bạn đi chơi",
+  "speaker": "m",
+  "setting": "A friend messages, then rings.",
+  "turns": [
+   {
+    "id": "t-friend-1",
+    "vi": "Cuối tuần rảnh không?",
+    "en": "Free this weekend?",
+    "replies": [
+     {
+      "vi": "Rảnh, có kế hoạch gì thế?",
+      "en": "Yes, what’s the plan?",
+      "id": "t-friend-1-r"
+     },
+     {
+      "vi": "Rảnh, kế hoạch bao nhiêu?",
+      "en": "(jumbled)",
+      "why": "Ask gì thế."
+     },
+     {
+      "vi": "Cuối tuần là thứ hai.",
+      "en": "The weekend is Monday.",
+      "why": "Say rảnh or bận."
+     }
+    ]
+   },
+   {
+    "id": "t-friend-2",
+    "vi": "Đi xe máy lên núi chơi đi!",
+    "en": "Let’s ride up to the mountains!",
+    "replies": [
+     {
+      "vi": "Nghe hấp dẫn đấy, mấy giờ xuất phát?",
+      "en": "Tempting. What time?",
+      "id": "t-friend-2-r"
+     },
+     {
+      "vi": "Nghe hấp cơm đấy.",
+      "en": "Sounds like steamed rice.",
+      "why": "Hấp dẫn is tempting."
+     },
+     {
+      "vi": "Xe máy lên trời.",
+      "en": "The bike flies.",
+      "why": "Ask when you’d leave."
+     }
+    ]
+   },
+   {
+    "id": "t-friend-3",
+    "vi": "Sáu giờ sáng nhé.",
+    "en": "Six in the morning.",
+    "replies": [
+     {
+      "vi": "Sớm thế! Bảy giờ được không?",
+      "en": "So early! Seven?",
+      "id": "t-friend-3-r"
+     },
+     {
+      "vi": "Muộn thế! Năm giờ được không?",
+      "en": "So late! Five?",
+      "why": "Six is early, so sớm; ask for later."
+     },
+     {
+      "vi": "Sáu tuổi à?",
+      "en": "Six years old?",
+      "why": "Giờ is o’clock."
+     }
+    ]
+   },
+   {
+    "id": "t-friend-4",
+    "vi": "Được, bảy giờ tao qua đón.",
+    "en": "OK, I’ll pick you up at seven.",
+    "replies": [
+     {
+      "vi": "Ok, hẹn gặp thứ bảy nhé!",
+      "en": "See you Saturday!",
+      "id": "t-friend-4-r"
+     },
+     {
+      "vi": "Ok, hẹn gặp hôm qua.",
+      "en": "See you yesterday.",
+      "why": "Name a future day."
+     },
+     {
+      "vi": "Đón ai?",
+      "en": "Pick up whom?",
+      "why": "He means you; confirm."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sorry",
+  "level": "A2",
+  "theme": "Mishaps",
+  "title": "A spilled drink",
+  "heading": "Làm đổ nước",
+  "speaker": "f",
+  "setting": "You knock over someone’s tea.",
+  "turns": [
+   {
+    "id": "t-sorry-1",
+    "vi": "Ối, ướt hết rồi!",
+    "en": "Oh no, everything’s wet!",
+    "replies": [
+     {
+      "vi": "Ôi, em xin lỗi chị!",
+      "en": "I’m so sorry!",
+      "id": "t-sorry-1-r"
+     },
+     {
+      "vi": "Ôi, em cảm ơn chị!",
+      "en": "Thank you!",
+      "why": "Apologise: xin lỗi."
+     },
+     {
+      "vi": "Ướt đẹp lắm.",
+      "en": "Beautifully wet.",
+      "why": "Apologise first."
+     }
+    ]
+   },
+   {
+    "id": "t-sorry-2",
+    "vi": "Điện thoại của chị ướt rồi.",
+    "en": "My phone got wet.",
+    "replies": [
+     {
+      "vi": "Để em lau ngay cho chị.",
+      "en": "Let me wipe it at once.",
+      "id": "t-sorry-2-r"
+     },
+     {
+      "vi": "Để em lâu cho chị.",
+      "en": "Let me be slow.",
+      "why": "Lau is wipe; lâu is slow."
+     },
+     {
+      "vi": "Điện thoại mới đi.",
+      "en": "Get a new one.",
+      "why": "Offer to help."
+     }
+    ]
+   },
+   {
+    "id": "t-sorry-3",
+    "vi": "May quá, vẫn dùng được.",
+    "en": "Luckily it still works.",
+    "replies": [
+     {
+      "vi": "May quá! Em mời chị cốc khác nhé.",
+      "en": "What luck! Let me buy you another.",
+      "id": "t-sorry-3-r"
+     },
+     {
+      "vi": "Xui quá!",
+      "en": "Bad luck!",
+      "why": "It’s good news: may quá."
+     },
+     {
+      "vi": "Chị mời em nhé.",
+      "en": "You buy me one.",
+      "why": "You should offer."
+     }
+    ]
+   },
+   {
+    "id": "t-sorry-4",
+    "vi": "Thôi, không sao đâu em.",
+    "en": "It’s really all right.",
+    "replies": [
+     {
+      "vi": "Dạ, em cảm ơn chị.",
+      "en": "Thank you.",
+      "id": "t-sorry-4-r"
+     },
+     {
+      "vi": "Sao trên trời.",
+      "en": "Stars in the sky.",
+      "why": "Không sao means it’s fine."
+     },
+     {
+      "vi": "Có sao đấy.",
+      "en": "It’s not fine.",
+      "why": "Accept graciously."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "police",
+  "level": "B1",
+  "theme": "Mishaps",
+  "title": "A lost wallet",
+  "heading": "Mất ví",
+  "speaker": "m",
+  "setting": "A ward police station.",
+  "turns": [
+   {
+    "id": "t-police-1",
+    "vi": "Chị cần trình báo việc gì?",
+    "en": "What are you reporting?",
+    "replies": [
+     {
+      "vi": "Tôi bị mất ví ở chợ.",
+      "en": "I lost my wallet at the market.",
+      "id": "t-police-1-r"
+     },
+     {
+      "vi": "Tôi bị mất vị ở chợ.",
+      "en": "I lost my sense of taste.",
+      "why": "Ví is wallet; vị is flavour."
+     },
+     {
+      "vi": "Tôi được mất ví.",
+      "en": "I luckily lost it.",
+      "why": "Use bị for misfortunes."
+     }
+    ]
+   },
+   {
+    "id": "t-police-2",
+    "vi": "Mất lúc nào?",
+    "en": "When?",
+    "replies": [
+     {
+      "vi": "Khoảng mười giờ sáng nay.",
+      "en": "About ten this morning.",
+      "id": "t-police-2-r"
+     },
+     {
+      "vi": "Khoảng mười đồng.",
+      "en": "About ten dong.",
+      "why": "He asked the time."
+     },
+     {
+      "vi": "Lúc nào cũng được.",
+      "en": "Any time.",
+      "why": "Give a time."
+     }
+    ]
+   },
+   {
+    "id": "t-police-3",
+    "vi": "Trong ví có gì?",
+    "en": "What was in it?",
+    "replies": [
+     {
+      "vi": "Có thẻ ngân hàng, giấy tờ và một ít tiền.",
+      "en": "Bank card, ID and some cash.",
+      "id": "t-police-3-r"
+     },
+     {
+      "vi": "Có con ví.",
+      "en": "There’s a wallet animal.",
+      "why": "List the contents."
+     },
+     {
+      "vi": "Không gì ví.",
+      "en": "(jumbled)",
+      "why": "Say có … và …."
+     }
+    ]
+   },
+   {
+    "id": "t-police-4",
+    "vi": "Chị để lại số điện thoại, có tin tôi sẽ báo.",
+    "en": "Leave your number; I’ll let you know.",
+    "replies": [
+     {
+      "vi": "Vâng, số của tôi đây. Anh giúp tôi nhé.",
+      "en": "Here’s my number. Please help.",
+      "id": "t-police-4-r"
+     },
+     {
+      "vi": "Vâng, số của anh đây.",
+      "en": "Here’s your number.",
+      "why": "Của tôi is mine."
+     },
+     {
+      "vi": "Tôi không có số.",
+      "en": "I have no luck.",
+      "why": "Give your number."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "temple",
+  "level": "B1",
+  "theme": "Culture",
+  "title": "Visiting a pagoda",
+  "heading": "Đi chùa",
+  "speaker": "f",
+  "setting": "A guide at the pagoda gate.",
+  "turns": [
+   {
+    "id": "t-temple-1",
+    "vi": "Vào chùa mình nên ăn mặc kín đáo nhé.",
+    "en": "We should dress modestly inside.",
+    "replies": [
+     {
+      "vi": "Vâng, tôi có mang áo khoác đây.",
+      "en": "I’ve brought a jacket.",
+      "id": "t-temple-1-r"
+     },
+     {
+      "vi": "Vâng, tôi mặc áo tắm.",
+      "en": "I’ll wear a swimsuit.",
+      "why": "Cover up."
+     },
+     {
+      "vi": "Kín đáo là món gì?",
+      "en": "What dish is that?",
+      "why": "Kín đáo means modest."
+     }
+    ]
+   },
+   {
+    "id": "t-temple-2",
+    "vi": "Đi qua cửa này, đừng bước lên bậc cửa.",
+    "en": "Don’t step on the threshold.",
+    "replies": [
+     {
+      "vi": "Tôi hiểu rồi, phải bước qua.",
+      "en": "I see, step over it.",
+      "id": "t-temple-2-r"
+     },
+     {
+      "vi": "Tôi hiểu rồi, phải đứng lên.",
+      "en": "Stand on it.",
+      "why": "Đừng means don’t."
+     },
+     {
+      "vi": "Bậc cửa bao nhiêu?",
+      "en": "How much is the step?",
+      "why": "Show you understood."
+     }
+    ]
+   },
+   {
+    "id": "t-temple-3",
+    "vi": "Chị có muốn thắp hương không?",
+    "en": "Would you like to light incense?",
+    "replies": [
+     {
+      "vi": "Tôi muốn, nhờ chị chỉ cho tôi cách làm.",
+      "en": "Yes, please show me how.",
+      "id": "t-temple-3-r"
+     },
+     {
+      "vi": "Tôi muốn thắp hướng.",
+      "en": "(wrong tone)",
+      "why": "Hương is incense; hướng is direction."
+     },
+     {
+      "vi": "Tôi muốn hút.",
+      "en": "I want to smoke.",
+      "why": "Incense is thắp, lit."
+     }
+    ]
+   },
+   {
+    "id": "t-temple-4",
+    "vi": "Thắp một nén, vái ba lần.",
+    "en": "One stick, bow three times.",
+    "replies": [
+     {
+      "vi": "Cảm ơn chị đã hướng dẫn.",
+      "en": "Thank you for guiding me.",
+      "id": "t-temple-4-r"
+     },
+     {
+      "vi": "Ba nén, vái một lần nhé.",
+      "en": "Three sticks, one bow.",
+      "why": "She said the reverse."
+     },
+     {
+      "vi": "Cảm ơn chị đã ăn.",
+      "en": "Thanks for eating.",
+      "why": "Thank her for the help."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wedding",
+  "level": "B2",
+  "theme": "Festivals",
+  "title": "At a wedding",
+  "heading": "Đám cưới",
+  "speaker": "m",
+  "setting": "A colleague’s wedding banquet.",
+  "turns": [
+   {
+    "id": "t-wedding-1",
+    "vi": "Ồ, em cũng đến à? Ngồi đây với anh.",
+    "en": "You came too! Sit with me.",
+    "replies": [
+     {
+      "vi": "Vâng, em đến chung vui với cô dâu chú rể.",
+      "en": "I’m here to celebrate with the couple.",
+      "id": "t-wedding-1-r"
+     },
+     {
+      "vi": "Vâng, em đến chia buồn.",
+      "en": "I’ve come to mourn.",
+      "why": "Chung vui is for happy events."
+     },
+     {
+      "vi": "Em đến ăn thôi.",
+      "en": "Just here to eat.",
+      "why": "Too blunt, even if true."
+     }
+    ]
+   },
+   {
+    "id": "t-wedding-2",
+    "vi": "Phong bì để ở cổng đấy.",
+    "en": "The envelopes go at the entrance.",
+    "replies": [
+     {
+      "vi": "Em gửi rồi anh ạ.",
+      "en": "I’ve handed mine in.",
+      "id": "t-wedding-2-r"
+     },
+     {
+      "vi": "Em lấy rồi anh ạ.",
+      "en": "I’ve taken one.",
+      "why": "Gửi is give; lấy is take!"
+     },
+     {
+      "vi": "Phong bì ăn được không?",
+      "en": "Can you eat envelopes?",
+      "why": "Say you’ve given it."
+     }
+    ]
+   },
+   {
+    "id": "t-wedding-3",
+    "vi": "Nào, nâng ly chúc mừng!",
+    "en": "Raise your glasses!",
+    "replies": [
+     {
+      "vi": "Chúc hai bạn trăm năm hạnh phúc!",
+      "en": "A hundred years of happiness!",
+      "id": "t-wedding-3-r"
+     },
+     {
+      "vi": "Chúc hai bạn mau ăn chóng lớn.",
+      "en": "Grow up fast.",
+      "why": "That wish is for children."
+     },
+     {
+      "vi": "Chúc ngủ ngon.",
+      "en": "Good night.",
+      "why": "Wish them a long happy life."
+     }
+    ]
+   },
+   {
+    "id": "t-wedding-4",
+    "vi": "Bao giờ đến lượt em đây?",
+    "en": "When’s your turn?",
+    "replies": [
+     {
+      "vi": "Dạ, chuyện đó còn để duyên số ạ.",
+      "en": "That’s up to fate.",
+      "id": "t-wedding-4-r"
+     },
+     {
+      "vi": "Không phải việc của anh.",
+      "en": "None of your business.",
+      "why": "Too sharp; laugh it off."
+     },
+     {
+      "vi": "Lượt em hôm qua.",
+      "en": "It was yesterday.",
+      "why": "Deflect with humour."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "street",
+  "level": "B2",
+  "theme": "Culture",
+  "title": "Talking about the city",
+  "heading": "Chuyện phố xá",
+  "speaker": "m",
+  "setting": "An older man at a tea stall.",
+  "turns": [
+   {
+    "id": "t-street-1",
+    "vi": "Hồi xưa phố này yên tĩnh lắm, không đông như bây giờ.",
+    "en": "This street used to be very quiet.",
+    "replies": [
+     {
+      "vi": "Thế hồi đó người ta đi lại bằng gì hả bác?",
+      "en": "How did people get about then?",
+      "id": "t-street-1-r"
+     },
+     {
+      "vi": "Thế bây giờ bác xưa à?",
+      "en": "Are you ancient now?",
+      "why": "Ask about the past politely."
+     },
+     {
+      "vi": "Phố đông là đẹp.",
+      "en": "Crowds are pretty.",
+      "why": "Show interest with a question."
+     }
+    ]
+   },
+   {
+    "id": "t-street-2",
+    "vi": "Chủ yếu là đi bộ với xe đạp thôi.",
+    "en": "Mostly on foot and by bicycle.",
+    "replies": [
+     {
+      "vi": "Chắc không khí trong lành hơn nhiều bác nhỉ.",
+      "en": "The air must have been much cleaner.",
+      "id": "t-street-2-r"
+     },
+     {
+      "vi": "Chắc xe đạp ăn xăng.",
+      "en": "Bikes must use petrol.",
+      "why": "React to what he said."
+     },
+     {
+      "vi": "Không khí bao nhiêu?",
+      "en": "How much is air?",
+      "why": "Comment with chắc … nhỉ."
+     }
+    ]
+   },
+   {
+    "id": "t-street-3",
+    "vi": "Đúng vậy. Nhưng đời sống cũng vất vả.",
+    "en": "True. But life was hard.",
+    "replies": [
+     {
+      "vi": "Cháu nghe nói thời bao cấp thiếu thốn đủ thứ.",
+      "en": "I’ve heard the subsidy years were short of everything.",
+      "id": "t-street-3-r"
+     },
+     {
+      "vi": "Cháu nghe nói thời đó giàu lắm.",
+      "en": "I hear people were rich.",
+      "why": "He says life was hard."
+     },
+     {
+      "vi": "Vất vả là vui.",
+      "en": "Hardship is fun.",
+      "why": "Show sympathy."
+     }
+    ]
+   },
+   {
+    "id": "t-street-4",
+    "vi": "Ừ, xếp hàng từ sáng sớm để mua gạo.",
+    "en": "Yes, queuing from dawn for rice.",
+    "replies": [
+     {
+      "vi": "Nghe bác kể cháu mới hiểu hơn.",
+      "en": "Your story helps me understand.",
+      "id": "t-street-4-r"
+     },
+     {
+      "vi": "Sao bác không đi siêu thị?",
+      "en": "Why not the supermarket?",
+      "why": "There were none then."
+     },
+     {
+      "vi": "Gạo ngon không bác?",
+      "en": "Was the rice tasty?",
+      "why": "Acknowledge what he shared."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "debate",
+  "level": "C1",
+  "theme": "Ideas",
+  "title": "Tradition or convenience",
+  "heading": "Truyền thống hay tiện lợi",
+  "speaker": "f",
+  "setting": "A discussion with a friend over tea.",
+  "turns": [
+   {
+    "id": "t-debate-1",
+    "vi": "Theo mình, chợ truyền thống rồi sẽ biến mất thôi.",
+    "en": "I think traditional markets will vanish.",
+    "replies": [
+     {
+      "vi": "Mình e là chưa hẳn, vì chợ còn là nơi giữ quan hệ xóm giềng.",
+      "en": "Not necessarily; markets keep neighbourhoods together.",
+      "id": "t-debate-1-r"
+     },
+     {
+      "vi": "Bạn sai bét.",
+      "en": "You’re dead wrong.",
+      "why": "Disagree more gently: mình e là."
+     },
+     {
+      "vi": "Ừ, chợ bán cá.",
+      "en": "Yes, markets sell fish.",
+      "why": "Engage with the claim."
+     }
+    ]
+   },
+   {
+    "id": "t-debate-2",
+    "vi": "Nhưng siêu thị tiện hơn và vệ sinh hơn chứ.",
+    "en": "But supermarkets are cleaner and handier.",
+    "replies": [
+     {
+      "vi": "Đúng là vậy, có điều tiện lợi không phải là tất cả.",
+      "en": "True, but convenience isn’t everything.",
+      "id": "t-debate-2-r"
+     },
+     {
+      "vi": "Đúng vậy, nên bạn đúng và mình cũng đúng sai.",
+      "en": "(muddled)",
+      "why": "Concede, then add: có điều."
+     },
+     {
+      "vi": "Vệ sinh ở tầng hai.",
+      "en": "The toilet is upstairs.",
+      "why": "Here vệ sinh means hygienic."
+     }
+    ]
+   },
+   {
+    "id": "t-debate-3",
+    "vi": "Thế theo bạn nên làm gì?",
+    "en": "So what should be done?",
+    "replies": [
+     {
+      "vi": "Nên cải tạo chợ cho sạch hơn mà vẫn giữ nếp cũ.",
+      "en": "Upgrade them but keep the old ways.",
+      "id": "t-debate-3-r"
+     },
+     {
+      "vi": "Nên đóng hết siêu thị.",
+      "en": "Close all supermarkets.",
+      "why": "Offer a balanced idea."
+     },
+     {
+      "vi": "Nên làm gì thì làm.",
+      "en": "Whatever.",
+      "why": "Give a proposal."
+     }
+    ]
+   },
+   {
+    "id": "t-debate-4",
+    "vi": "Cũng có lý, để mình nghĩ lại.",
+    "en": "Fair point. I’ll reconsider.",
+    "replies": [
+     {
+      "vi": "Mình cũng học được nhiều từ góc nhìn của bạn.",
+      "en": "I learned from your view too.",
+      "id": "t-debate-4-r"
+     },
+     {
+      "vi": "Thấy chưa, mình thắng.",
+      "en": "See, I win.",
+      "why": "Close graciously."
+     },
+     {
+      "vi": "Bạn nghĩ lại đi ngủ.",
+      "en": "(jumbled)",
+      "why": "Acknowledge their view."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "negotiate",
+  "level": "C1",
+  "theme": "Work",
+  "title": "Negotiating a deadline",
+  "heading": "Thương lượng thời hạn",
+  "speaker": "m",
+  "setting": "A client on a video call.",
+  "turns": [
+   {
+    "id": "t-negotiate-1",
+    "vi": "Bên anh cần bản thiết kế trước thứ Sáu.",
+    "en": "We need the design before Friday.",
+    "replies": [
+     {
+      "vi": "Em hiểu anh đang gấp, nhưng để đảm bảo chất lượng, bên em xin đến thứ Hai.",
+      "en": "I understand the rush, but for quality may we have until Monday?",
+      "id": "t-negotiate-1-r"
+     },
+     {
+      "vi": "Không được, anh chờ đi.",
+      "en": "No, wait.",
+      "why": "Acknowledge, then propose."
+     },
+     {
+      "vi": "Thứ Sáu là ngày đẹp.",
+      "en": "Friday is a nice day.",
+      "why": "Respond to the deadline."
+     }
+    ]
+   },
+   {
+    "id": "t-negotiate-2",
+    "vi": "Thứ Hai thì muộn quá, sếp anh sẽ không vui.",
+    "en": "Monday is too late; my boss won’t like it.",
+    "replies": [
+     {
+      "vi": "Vậy em xin gửi trước bản phác thảo vào thứ Sáu, anh thấy sao ạ?",
+      "en": "I’ll send a draft Friday; how’s that?",
+      "id": "t-negotiate-2-r"
+     },
+     {
+      "vi": "Sếp anh không vui là việc của anh.",
+      "en": "That’s your problem.",
+      "why": "Offer a compromise."
+     },
+     {
+      "vi": "Thế sếp anh vui lúc nào?",
+      "en": "When is your boss happy?",
+      "why": "Stay professional."
+     }
+    ]
+   },
+   {
+    "id": "t-negotiate-3",
+    "vi": "Được, nhưng bản chính phải xong sáng thứ Hai.",
+    "en": "Fine, but the final by Monday morning.",
+    "replies": [
+     {
+      "vi": "Dạ, em cam kết gửi trước chín giờ sáng thứ Hai.",
+      "en": "I commit to 9am Monday.",
+      "id": "t-negotiate-3-r"
+     },
+     {
+      "vi": "Dạ, chắc là cũng có thể.",
+      "en": "Maybe, possibly.",
+      "why": "Commit clearly."
+     },
+     {
+      "vi": "Dạ, chín giờ tối.",
+      "en": "9pm.",
+      "why": "He said morning."
+     }
+    ]
+   },
+   {
+    "id": "t-negotiate-4",
+    "vi": "Tốt. Anh sẽ xác nhận qua email.",
+    "en": "Good. I’ll confirm by email.",
+    "replies": [
+     {
+      "vi": "Em cảm ơn anh đã linh hoạt.",
+      "en": "Thank you for being flexible.",
+      "id": "t-negotiate-4-r"
+     },
+     {
+      "vi": "Em cảm ơn anh đã linh tinh.",
+      "en": "Thanks for the nonsense.",
+      "why": "Linh hoạt is flexible; linh tinh is nonsense."
+     },
+     {
+      "vi": "Email là gì ạ?",
+      "en": "What’s email?",
+      "why": "Thank him."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history",
+  "level": "C2",
+  "theme": "Ideas",
+  "title": "A word about the past",
+  "heading": "Bàn về lịch sử",
+  "speaker": "f",
+  "setting": "A thoughtful conversation with an older acquaintance.",
+  "turns": [
+   {
+    "id": "t-history-1",
+    "vi": "Cháu gọi ngày ba mươi tháng Tư là gì?",
+    "en": "What do you call the 30th of April?",
+    "replies": [
+     {
+      "vi": "Dạ, cháu biết mỗi người có một cách gọi, tùy theo trải nghiệm của gia đình.",
+      "en": "People name it differently, depending on their family’s experience.",
+      "id": "t-history-1-r"
+     },
+     {
+      "vi": "Cháu gọi là ngày nghỉ, thế thôi.",
+      "en": "Just a day off.",
+      "why": "It carries deep feeling; answer with care."
+     },
+     {
+      "vi": "Cách của cháu mới đúng.",
+      "en": "My name for it is right.",
+      "why": "Avoid declaring one memory correct."
+     }
+    ]
+   },
+   {
+    "id": "t-history-2",
+    "vi": "Gia đình bác thì mỗi người một nỗi niềm.",
+    "en": "In my family, each carries their own feelings.",
+    "replies": [
+     {
+      "vi": "Nếu bác không ngại, cháu rất muốn được nghe.",
+      "en": "If you don’t mind, I’d love to hear.",
+      "id": "t-history-2-r"
+     },
+     {
+      "vi": "Bác kể nhanh đi.",
+      "en": "Tell it quickly.",
+      "why": "Invite, don’t demand."
+     },
+     {
+      "vi": "Thôi, chuyện cũ rồi.",
+      "en": "It’s old news.",
+      "why": "That dismisses their experience."
+     }
+    ]
+   },
+   {
+    "id": "t-history-3",
+    "vi": "Có người ở lại, có người ra đi bằng thuyền.",
+    "en": "Some stayed; some left by boat.",
+    "replies": [
+     {
+      "vi": "Chắc là gia đình đã phải trải qua nhiều mất mát.",
+      "en": "The family must have suffered many losses.",
+      "id": "t-history-3-r"
+     },
+     {
+      "vi": "Đi thuyền chắc vui lắm.",
+      "en": "The boat trip sounds fun.",
+      "why": "Those journeys were deadly."
+     },
+     {
+      "vi": "Bên nào đúng hả bác?",
+      "en": "Which side was right?",
+      "why": "Listen rather than judge."
+     }
+    ]
+   },
+   {
+    "id": "t-history-4",
+    "vi": "Giờ bác chỉ mong con cháu hiểu và thương nhau.",
+    "en": "Now I just hope the young understand and care for each other.",
+    "replies": [
+     {
+      "vi": "Cháu cảm ơn bác đã chia sẻ. Cháu sẽ nhớ điều này.",
+      "en": "Thank you for sharing. I’ll remember it.",
+      "id": "t-history-4-r"
+     },
+     {
+      "vi": "Cháu hiểu hết rồi.",
+      "en": "I understand it all.",
+      "why": "Humility fits better."
+     },
+     {
+      "vi": "Vâng, mong trời không mưa.",
+      "en": "Yes, I hope it doesn’t rain.",
+      "why": "Respond to what was shared."
+     }
+    ]
+   }
+  ]
+ }
+]

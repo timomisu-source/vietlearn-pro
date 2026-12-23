@@ -16,7 +16,7 @@ for (const theme of ['light', 'dark'] as const) {
     const errors = watchErrors(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded(theme));
-    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/settings', '/nowhere']) {
+    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/explore/war', '/explore?view=timeline', '/practice', '/practice/review', '/practice/quiz', '/practice/mistakes', '/practice/speak', '/talk/cafe', '/read', '/read/pho', '/listen/coffee', '/badges', '/play/memory', '/play/o-an-quan', '/play/co-tuong', '/play/co-caro', '/settings', '/nowhere']) {
       await page.goto(path);
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
@@ -120,4 +120,20 @@ test('opens offline after the first visit', async ({ page, context }) => {
   expect(await page.evaluate(async () => (await fetch('/audio/south/f/ma-sac.mp3')).ok)).toBe(true);
   await page.goto('/learn/tones');
   await expect(page.getByRole('heading', { name: 'One syllable, six words' })).toBeVisible();
+});
+
+test('every game opens without errors and fits the screen', async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.addInitScript((v) => localStorage.setItem('vlp-settings', v), onboarded('light'));
+  await page.goto('/play');
+  await expect(page.locator('main h1')).toBeVisible();
+  const links = await page.locator('main a[href^="/play/"]').evaluateAll((a) => a.map((x) => x.getAttribute('href') ?? ''));
+  expect(links.length).toBeGreaterThanOrEqual(25);
+  for (const href of links) {
+    await page.goto(href);
+    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.getByText('Setting up…')).toHaveCount(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${href} scrolls sideways`).toBeLessThanOrEqual(0);
+  }
+  expect(errors).toEqual([]);
 });

@@ -41,7 +41,7 @@ it('offers every way to learn from the homepage', async () => {
   useSettings.setState({ onboarded: true });
   show('/');
   const menu = await screen.findByRole('navigation', { name: 'Ways to learn' });
-  expect(within(menu).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/learn/tones', '/learn/phrases', '/play', '/explore', '/learn', '/talk']);
+  expect(within(menu).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/learn', '/practice', '/talk', '/read', '/play', '/explore']);
 });
 
 it('stops the background movement and remembers it', async () => {

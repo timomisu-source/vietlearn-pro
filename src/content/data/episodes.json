@@ -1,0 +1,504 @@
+[
+ {
+  "id": "hello",
+  "level": "A0",
+  "title": "First hello",
+  "heading": "Chào chị!",
+  "summary": "Nam meets Hoa, who is a little older.",
+  "lines": [
+   {
+    "id": "e-hello-1",
+    "speaker": "m",
+    "vi": "Chào chị!",
+    "en": "Hello!"
+   },
+   {
+    "id": "e-hello-2",
+    "speaker": "f",
+    "vi": "Chào em! Em tên là gì?",
+    "en": "Hi! What’s your name?"
+   },
+   {
+    "id": "e-hello-3",
+    "speaker": "m",
+    "vi": "Em tên là Nam.",
+    "en": "My name is Nam."
+   },
+   {
+    "id": "e-hello-4",
+    "speaker": "f",
+    "vi": "Chị là Hoa. Rất vui được gặp em.",
+    "en": "I’m Hoa. Nice to meet you."
+   },
+   {
+    "id": "e-hello-5",
+    "speaker": "m",
+    "vi": "Em cũng rất vui.",
+    "en": "Me too."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does Nam call Hoa?",
+    "options": [
+     "chị",
+     "em",
+     "bà"
+    ],
+    "why": "Chị: an older sister, or a woman a bit older than you."
+   }
+  ]
+ },
+ {
+  "id": "coffee",
+  "level": "A1",
+  "title": "One iced coffee",
+  "heading": "Một cà phê đá",
+  "summary": "Ordering at a pavement café.",
+  "lines": [
+   {
+    "id": "e-coffee-1",
+    "speaker": "f",
+    "vi": "Anh uống gì ạ?",
+    "en": "What would you like to drink?"
+   },
+   {
+    "id": "e-coffee-2",
+    "speaker": "m",
+    "vi": "Cho tôi một cà phê sữa đá.",
+    "en": "An iced milk coffee, please."
+   },
+   {
+    "id": "e-coffee-3",
+    "speaker": "f",
+    "vi": "Anh có muốn ít đường không?",
+    "en": "Would you like less sugar?"
+   },
+   {
+    "id": "e-coffee-4",
+    "speaker": "m",
+    "vi": "Có, ít đường thôi.",
+    "en": "Yes, just a little."
+   },
+   {
+    "id": "e-coffee-5",
+    "speaker": "f",
+    "vi": "Vâng, anh đợi một chút.",
+    "en": "Sure, one moment."
+   },
+   {
+    "id": "e-coffee-6",
+    "speaker": "m",
+    "vi": "Cảm ơn chị.",
+    "en": "Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does he order?",
+    "options": [
+     "Iced milk coffee",
+     "Hot black coffee",
+     "Iced tea"
+    ],
+    "why": "Cà phê sữa đá: coffee, milk, ice."
+   },
+   {
+    "question": "What does he ask for?",
+    "options": [
+     "Less sugar",
+     "No ice",
+     "A bigger glass"
+    ],
+    "why": "Ít đường means little sugar."
+   }
+  ]
+ },
+ {
+  "id": "price",
+  "level": "A1",
+  "title": "Too expensive!",
+  "heading": "Đắt quá!",
+  "summary": "Bargaining for a shirt.",
+  "lines": [
+   {
+    "id": "e-price-1",
+    "speaker": "m",
+    "vi": "Cái áo này bao nhiêu tiền?",
+    "en": "How much is this shirt?"
+   },
+   {
+    "id": "e-price-2",
+    "speaker": "f",
+    "vi": "Hai trăm nghìn em ạ.",
+    "en": "Two hundred thousand."
+   },
+   {
+    "id": "e-price-3",
+    "speaker": "m",
+    "vi": "Đắt quá chị ơi. Bớt một chút được không?",
+    "en": "That’s too much. Can you lower it a bit?"
+   },
+   {
+    "id": "e-price-4",
+    "speaker": "f",
+    "vi": "Thôi, một trăm tám mươi nhé.",
+    "en": "All right, one hundred and eighty."
+   },
+   {
+    "id": "e-price-5",
+    "speaker": "m",
+    "vi": "Vâng, em lấy cái này.",
+    "en": "Okay, I’ll take it."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the final price?",
+    "options": [
+     "180,000",
+     "200,000",
+     "108,000"
+    ],
+    "why": "Một trăm tám mươi (nghìn)."
+   }
+  ]
+ },
+ {
+  "id": "taxi",
+  "level": "A2",
+  "title": "To the train station",
+  "heading": "Ra ga",
+  "summary": "Giving a driver directions.",
+  "lines": [
+   {
+    "id": "e-taxi-1",
+    "speaker": "m",
+    "vi": "Chị đi đâu?",
+    "en": "Where are you going?"
+   },
+   {
+    "id": "e-taxi-2",
+    "speaker": "f",
+    "vi": "Anh cho tôi ra ga Hà Nội.",
+    "en": "Please take me to Hà Nội station."
+   },
+   {
+    "id": "e-taxi-3",
+    "speaker": "m",
+    "vi": "Vâng. Đường này hơi đông.",
+    "en": "Sure. This road is a bit busy."
+   },
+   {
+    "id": "e-taxi-4",
+    "speaker": "f",
+    "vi": "Khoảng bao lâu thì đến?",
+    "en": "About how long will it take?"
+   },
+   {
+    "id": "e-taxi-5",
+    "speaker": "m",
+    "vi": "Khoảng hai mươi phút.",
+    "en": "About twenty minutes."
+   },
+   {
+    "id": "e-taxi-6",
+    "speaker": "f",
+    "vi": "Anh rẽ trái ở đây được không?",
+    "en": "Can you turn left here?"
+   },
+   {
+    "id": "e-taxi-7",
+    "speaker": "m",
+    "vi": "Được chứ.",
+    "en": "Of course."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is she going?",
+    "options": [
+     "The train station",
+     "The airport",
+     "The market"
+    ],
+    "why": "Ga is a station."
+   },
+   {
+    "question": "How long will it take?",
+    "options": [
+     "About twenty minutes",
+     "About two hours",
+     "About ten minutes"
+    ],
+    "why": "Hai mươi phút."
+   }
+  ]
+ },
+ {
+  "id": "weather",
+  "level": "A2",
+  "title": "Is it going to rain?",
+  "heading": "Trời sắp mưa",
+  "summary": "Changing weekend plans.",
+  "lines": [
+   {
+    "id": "e-weather-1",
+    "speaker": "f",
+    "vi": "Cuối tuần này anh làm gì?",
+    "en": "What are you doing this weekend?"
+   },
+   {
+    "id": "e-weather-2",
+    "speaker": "m",
+    "vi": "Anh định đi biển.",
+    "en": "I’m planning to go to the sea."
+   },
+   {
+    "id": "e-weather-3",
+    "speaker": "f",
+    "vi": "Nhưng nghe nói trời sẽ mưa to.",
+    "en": "But I heard it will rain heavily."
+   },
+   {
+    "id": "e-weather-4",
+    "speaker": "m",
+    "vi": "Thế à? Vậy anh ở nhà xem phim.",
+    "en": "Really? Then I’ll stay home and watch a film."
+   },
+   {
+    "id": "e-weather-5",
+    "speaker": "f",
+    "vi": "Em qua xem cùng được không?",
+    "en": "Can I come over and watch too?"
+   },
+   {
+    "id": "e-weather-6",
+    "speaker": "m",
+    "vi": "Được, nhớ mang đồ ăn nhé!",
+    "en": "Sure, remember to bring snacks!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why does his plan change?",
+    "options": [
+     "Heavy rain is forecast",
+     "He has to work",
+     "The sea is too far"
+    ],
+    "why": "Trời sẽ mưa to."
+   },
+   {
+    "question": "What should she bring?",
+    "options": [
+     "Food",
+     "A film",
+     "An umbrella"
+    ],
+    "why": "Mang đồ ăn: bring something to eat."
+   }
+  ]
+ },
+ {
+  "id": "doctor",
+  "level": "B1",
+  "title": "At the pharmacy",
+  "heading": "Ở hiệu thuốc",
+  "summary": "Describing how you feel.",
+  "lines": [
+   {
+    "id": "e-doctor-1",
+    "speaker": "f",
+    "vi": "Chào anh, anh bị làm sao?",
+    "en": "Hello, what’s the matter?"
+   },
+   {
+    "id": "e-doctor-2",
+    "speaker": "m",
+    "vi": "Tôi bị đau họng và hơi sốt.",
+    "en": "I have a sore throat and a slight fever."
+   },
+   {
+    "id": "e-doctor-3",
+    "speaker": "f",
+    "vi": "Anh bị từ bao giờ?",
+    "en": "Since when?"
+   },
+   {
+    "id": "e-doctor-4",
+    "speaker": "m",
+    "vi": "Từ tối hôm qua.",
+    "en": "Since last night."
+   },
+   {
+    "id": "e-doctor-5",
+    "speaker": "f",
+    "vi": "Anh có bị dị ứng thuốc nào không?",
+    "en": "Are you allergic to any medicine?"
+   },
+   {
+    "id": "e-doctor-6",
+    "speaker": "m",
+    "vi": "Không, tôi không bị.",
+    "en": "No, I’m not."
+   },
+   {
+    "id": "e-doctor-7",
+    "speaker": "f",
+    "vi": "Anh uống nhiều nước ấm. Nếu không đỡ thì nên đi khám.",
+    "en": "Drink plenty of warm water. If it doesn’t improve, see a doctor."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is wrong with him?",
+    "options": [
+     "Sore throat and slight fever",
+     "A headache",
+     "A broken arm"
+    ],
+    "why": "Đau họng, hơi sốt."
+   },
+   {
+    "question": "What should he do if it doesn’t improve?",
+    "options": [
+     "See a doctor",
+     "Take twice as much",
+     "Drink iced water"
+    ],
+    "why": "Nên đi khám."
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "level": "B1",
+  "title": "A new job",
+  "heading": "Công việc mới",
+  "summary": "Two friends catch up.",
+  "lines": [
+   {
+    "id": "e-job-1",
+    "speaker": "m",
+    "vi": "Nghe nói em mới đổi việc à?",
+    "en": "I hear you’ve changed jobs?"
+   },
+   {
+    "id": "e-job-2",
+    "speaker": "f",
+    "vi": "Vâng, em làm ở một công ty du lịch được hai tháng rồi.",
+    "en": "Yes, I’ve been at a travel company for two months."
+   },
+   {
+    "id": "e-job-3",
+    "speaker": "m",
+    "vi": "Công việc thế nào?",
+    "en": "How’s the work?"
+   },
+   {
+    "id": "e-job-4",
+    "speaker": "f",
+    "vi": "Bận nhưng thú vị. Em được gặp nhiều người.",
+    "en": "Busy but interesting. I get to meet lots of people."
+   },
+   {
+    "id": "e-job-5",
+    "speaker": "m",
+    "vi": "Đồng nghiệp có dễ chịu không?",
+    "en": "Are your colleagues nice?"
+   },
+   {
+    "id": "e-job-6",
+    "speaker": "f",
+    "vi": "Rất dễ chịu. Ai cũng giúp em.",
+    "en": "Very. Everyone helps me."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where does she work?",
+    "options": [
+     "A travel company",
+     "A school",
+     "A hospital"
+    ],
+    "why": "Công ty du lịch."
+   },
+   {
+    "question": "How does she find the job?",
+    "options": [
+     "Busy but interesting",
+     "Easy but dull",
+     "Far too hard"
+    ],
+    "why": "Bận nhưng thú vị."
+   }
+  ]
+ },
+ {
+  "id": "home",
+  "level": "B2",
+  "title": "City or home town?",
+  "heading": "Ở phố hay về quê?",
+  "summary": "Where is life better?",
+  "lines": [
+   {
+    "id": "e-home-1",
+    "speaker": "f",
+    "vi": "Anh định ở thành phố lâu dài à?",
+    "en": "Are you planning to stay in the city for good?"
+   },
+   {
+    "id": "e-home-2",
+    "speaker": "m",
+    "vi": "Anh cũng chưa chắc. Ở đây nhiều cơ hội, nhưng chi phí cao quá.",
+    "en": "I’m not sure. There are many opportunities, but it costs so much."
+   },
+   {
+    "id": "e-home-3",
+    "speaker": "f",
+    "vi": "Theo em, quê mình bây giờ cũng phát triển rồi.",
+    "en": "I think our home town has developed now too."
+   },
+   {
+    "id": "e-home-4",
+    "speaker": "m",
+    "vi": "Đúng là thế, có điều khó tìm việc đúng chuyên môn.",
+    "en": "True, it’s just hard to find work in my field."
+   },
+   {
+    "id": "e-home-5",
+    "speaker": "f",
+    "vi": "Hay là anh làm việc từ xa?",
+    "en": "What about working remotely?"
+   },
+   {
+    "id": "e-home-6",
+    "speaker": "m",
+    "vi": "Ý kiến hay đấy. Để anh suy nghĩ thêm.",
+    "en": "Good idea. Let me think about it."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What worries him about the city?",
+    "options": [
+     "The high cost",
+     "The weather",
+     "The noise"
+    ],
+    "why": "Chi phí cao quá."
+   },
+   {
+    "question": "What does she suggest?",
+    "options": [
+     "Working remotely",
+     "Changing careers",
+     "Buying a house"
+    ],
+    "why": "Làm việc từ xa."
+   }
+  ]
+ }
+]

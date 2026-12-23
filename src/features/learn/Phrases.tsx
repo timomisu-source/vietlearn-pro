@@ -28,6 +28,7 @@ function makeRounds(phrases: readonly Phrase[], dialect: Dialect, audible: boole
       ),
       options: choicesFor(phrase, PHRASES).map((p) => ({ id: p.id, label: p.en })),
       answer: phrase.id,
+      itemId: phrase.id,
       explain: () => (
         <p>
           <Vi className="font-display text-xl font-bold">{phrase[dialect]}</Vi>

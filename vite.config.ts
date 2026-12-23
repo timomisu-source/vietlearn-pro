@@ -55,6 +55,9 @@ export default defineConfig(({ mode }) => ({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3}'],
+        // Tone words and first phrases work offline from the start. The rest is kept once heard.
+        globIgnores: ['audio/*/*/{v,s,r,e,t,story}-*.mp3'],
+        runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.startsWith('/audio/'), handler: 'CacheFirst', options: { cacheName: 'clips-v1', expiration: { maxEntries: 4000, maxAgeSeconds: 60 * 60 * 24 * 30 } } }],
         navigateFallbackDenylist: [/^\/api\//],
       },
     }),

@@ -1,4 +1,4 @@
-import { Compass, GraduationCap, House, MessagesSquare, Puzzle, Settings } from 'lucide-react';
+import { BookOpen, Compass, Dumbbell, GraduationCap, House, MessagesSquare, Puzzle, Settings } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
 import { Logo } from '@/design/Logo';
@@ -8,7 +8,9 @@ import { useProgress } from './progress';
 const DESTINATIONS = [
   { to: '/', label: 'Home', icon: House },
   { to: '/learn', label: 'Learn', icon: GraduationCap },
+  { to: '/practice', label: 'Practice', icon: Dumbbell },
   { to: '/talk', label: 'Talk', icon: MessagesSquare },
+  { to: '/read', label: 'Read', icon: BookOpen },
   { to: '/play', label: 'Play', icon: Puzzle },
   { to: '/explore', label: 'Explore', icon: Compass },
 ] as const;
@@ -43,7 +45,7 @@ export function Shell() {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:sticky md:top-0 md:flex md:h-dvh md:flex-col md:border-r md:border-t-0 md:px-4 md:py-7"
       >
         <Link to="/" aria-label="VietLearn Pro, home" className="mb-9 hidden px-2 md:block"><Logo /></Link>
-        <ul className="grid grid-cols-5 md:grid-cols-1 md:gap-1">
+        <ul className="grid grid-cols-7 md:grid-cols-1 md:gap-1">
           {DESTINATIONS.map(({ to, label, icon: Icon }) => (
             <li key={to}>
               <NavLink
@@ -51,7 +53,7 @@ export function Shell() {
                 viewTransition
                 end={to === '/'}
                 className={({ isActive }) =>
-                  `flex min-h-16 flex-col items-center justify-center gap-1 text-xs font-semibold md:min-h-12 md:flex-row md:justify-start md:gap-3 md:rounded-xl md:px-3 md:text-base ${
+                  `flex min-h-16 flex-col items-center justify-center gap-1 text-[0.68rem] font-semibold sm:text-xs md:min-h-12 md:flex-row md:justify-start md:gap-3 md:rounded-xl md:px-3 md:text-base ${
                     isActive ? 'text-lacquer md:bg-paper' : 'text-muted hover:text-ink'
                   }`
                 }

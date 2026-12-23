@@ -1,0 +1,1590 @@
+[
+ {
+  "id": "lan",
+  "level": "A0",
+  "title": "Meet Lan",
+  "heading": "Đây là Lan",
+  "sentences": [
+   {
+    "id": "r-lan-1",
+    "parts": [
+     {
+      "vi": "Xin chào",
+      "en": "hello"
+     }
+    ],
+    "en": "Hello."
+   },
+   {
+    "id": "r-lan-2",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "là",
+      "en": "am"
+     },
+     {
+      "vi": "Lan",
+      "en": "Lan"
+     }
+    ],
+    "en": "I am Lan."
+   },
+   {
+    "id": "r-lan-3",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "là",
+      "en": "am"
+     },
+     {
+      "vi": "sinh viên",
+      "en": "a student"
+     }
+    ],
+    "en": "I am a student."
+   },
+   {
+    "id": "r-lan-4",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "ở",
+      "en": "live in"
+     },
+     {
+      "vi": "Hà Nội",
+      "en": "Hà Nội"
+     }
+    ],
+    "en": "I live in Hà Nội."
+   },
+   {
+    "id": "r-lan-5",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "thích",
+      "en": "like"
+     },
+     {
+      "vi": "trà",
+      "en": "tea"
+     }
+    ],
+    "en": "I like tea."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where does Lan live?",
+    "options": [
+     "Hà Nội",
+     "Huế",
+     "Sài Gòn"
+    ],
+    "why": "“Tôi ở Hà Nội” means I live in Hà Nội."
+   },
+   {
+    "question": "What does Lan like?",
+    "options": [
+     "Tea",
+     "Coffee",
+     "Milk"
+    ],
+    "why": "Trà is tea."
+   }
+  ]
+ },
+ {
+  "id": "family",
+  "level": "A0",
+  "title": "A small family",
+  "heading": "Gia đình tôi",
+  "sentences": [
+   {
+    "id": "r-family-1",
+    "parts": [
+     {
+      "vi": "Gia đình",
+      "en": "family"
+     },
+     {
+      "vi": "tôi",
+      "en": "my"
+     },
+     {
+      "vi": "có",
+      "en": "has"
+     },
+     {
+      "vi": "bốn",
+      "en": "four"
+     },
+     {
+      "vi": "người",
+      "en": "people"
+     }
+    ],
+    "en": "My family has four people."
+   },
+   {
+    "id": "r-family-2",
+    "parts": [
+     {
+      "vi": "Bố",
+      "en": "father"
+     },
+     {
+      "vi": "tôi",
+      "en": "my"
+     },
+     {
+      "vi": "là",
+      "en": "is"
+     },
+     {
+      "vi": "bác sĩ",
+      "en": "a doctor"
+     }
+    ],
+    "en": "My father is a doctor."
+   },
+   {
+    "id": "r-family-3",
+    "parts": [
+     {
+      "vi": "Mẹ",
+      "en": "mother"
+     },
+     {
+      "vi": "tôi",
+      "en": "my"
+     },
+     {
+      "vi": "là",
+      "en": "is"
+     },
+     {
+      "vi": "cô giáo",
+      "en": "a teacher"
+     }
+    ],
+    "en": "My mother is a teacher."
+   },
+   {
+    "id": "r-family-4",
+    "parts": [
+     {
+      "vi": "Em gái",
+      "en": "younger sister"
+     },
+     {
+      "vi": "tôi",
+      "en": "my"
+     },
+     {
+      "vi": "năm",
+      "en": "five"
+     },
+     {
+      "vi": "tuổi",
+      "en": "years old"
+     }
+    ],
+    "en": "My younger sister is five."
+   },
+   {
+    "id": "r-family-5",
+    "parts": [
+     {
+      "vi": "Nhà",
+      "en": "house"
+     },
+     {
+      "vi": "tôi",
+      "en": "my"
+     },
+     {
+      "vi": "có",
+      "en": "has"
+     },
+     {
+      "vi": "một",
+      "en": "one"
+     },
+     {
+      "vi": "con mèo",
+      "en": "cat"
+     }
+    ],
+    "en": "We have a cat at home."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does the mother do?",
+    "options": [
+     "She teaches",
+     "She is a doctor",
+     "She sells food"
+    ],
+    "why": "Cô giáo is a woman teacher."
+   },
+   {
+    "question": "Which pet do they have?",
+    "options": [
+     "A cat",
+     "A dog",
+     "A bird"
+    ],
+    "why": "Con mèo is a cat."
+   }
+  ]
+ },
+ {
+  "id": "pho",
+  "level": "A1",
+  "title": "Breakfast on the pavement",
+  "heading": "Bữa sáng",
+  "sentences": [
+   {
+    "id": "r-pho-1",
+    "parts": [
+     {
+      "vi": "Buổi sáng",
+      "en": "in the morning"
+     },
+     {
+      "vi": "tôi",
+      "en": "I"
+     },
+     {
+      "vi": "thường",
+      "en": "usually"
+     },
+     {
+      "vi": "ăn",
+      "en": "eat"
+     },
+     {
+      "vi": "phở",
+      "en": "phở"
+     }
+    ],
+    "en": "In the morning I usually eat phở."
+   },
+   {
+    "id": "r-pho-2",
+    "parts": [
+     {
+      "vi": "Quán",
+      "en": "the stall"
+     },
+     {
+      "vi": "ở",
+      "en": "is at"
+     },
+     {
+      "vi": "gần",
+      "en": "near"
+     },
+     {
+      "vi": "nhà tôi",
+      "en": "my house"
+     }
+    ],
+    "en": "The stall is near my house."
+   },
+   {
+    "id": "r-pho-3",
+    "parts": [
+     {
+      "vi": "Một",
+      "en": "one"
+     },
+     {
+      "vi": "bát",
+      "en": "bowl"
+     },
+     {
+      "vi": "phở",
+      "en": "phở"
+     },
+     {
+      "vi": "giá",
+      "en": "costs"
+     },
+     {
+      "vi": "bốn mươi nghìn",
+      "en": "forty thousand"
+     },
+     {
+      "vi": "đồng",
+      "en": "dong"
+     }
+    ],
+    "en": "A bowl costs 40,000 dong."
+   },
+   {
+    "id": "r-pho-4",
+    "parts": [
+     {
+      "vi": "Cô chủ",
+      "en": "the woman who runs it"
+     },
+     {
+      "vi": "rất",
+      "en": "very"
+     },
+     {
+      "vi": "vui",
+      "en": "cheerful"
+     }
+    ],
+    "en": "The owner is very cheerful."
+   },
+   {
+    "id": "r-pho-5",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "uống",
+      "en": "drink"
+     },
+     {
+      "vi": "thêm",
+      "en": "also"
+     },
+     {
+      "vi": "một",
+      "en": "one"
+     },
+     {
+      "vi": "cốc",
+      "en": "glass"
+     },
+     {
+      "vi": "trà đá",
+      "en": "iced tea"
+     }
+    ],
+    "en": "I also drink a glass of iced tea."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How much is a bowl?",
+    "options": [
+     "40,000 dong",
+     "14,000 dong",
+     "400,000 dong"
+    ],
+    "why": "Bốn mươi nghìn is forty thousand."
+   },
+   {
+    "question": "Where is the stall?",
+    "options": [
+     "Near the writer’s home",
+     "By the school",
+     "At the airport"
+    ],
+    "why": "Gần nhà tôi means near my house."
+   }
+  ]
+ },
+ {
+  "id": "market",
+  "level": "A1",
+  "title": "At the market",
+  "heading": "Đi chợ",
+  "sentences": [
+   {
+    "id": "r-market-1",
+    "parts": [
+     {
+      "vi": "Chị Hoa",
+      "en": "Hoa (older sister)"
+     },
+     {
+      "vi": "đi",
+      "en": "goes to"
+     },
+     {
+      "vi": "chợ",
+      "en": "the market"
+     }
+    ],
+    "en": "Hoa goes to the market."
+   },
+   {
+    "id": "r-market-2",
+    "parts": [
+     {
+      "vi": "Chị",
+      "en": "she"
+     },
+     {
+      "vi": "muốn",
+      "en": "wants"
+     },
+     {
+      "vi": "mua",
+      "en": "to buy"
+     },
+     {
+      "vi": "xoài",
+      "en": "mangoes"
+     }
+    ],
+    "en": "She wants to buy mangoes."
+   },
+   {
+    "id": "r-market-3",
+    "parts": [
+     {
+      "vi": "Người bán",
+      "en": "the seller"
+     },
+     {
+      "vi": "nói",
+      "en": "says"
+     },
+     {
+      "vi": "ba mươi nghìn",
+      "en": "thirty thousand"
+     },
+     {
+      "vi": "một",
+      "en": "one"
+     },
+     {
+      "vi": "cân",
+      "en": "kilo"
+     }
+    ],
+    "en": "The seller says 30,000 a kilo."
+   },
+   {
+    "id": "r-market-4",
+    "parts": [
+     {
+      "vi": "Chị Hoa",
+      "en": "Hoa"
+     },
+     {
+      "vi": "nói",
+      "en": "says"
+     },
+     {
+      "vi": "đắt",
+      "en": "expensive"
+     },
+     {
+      "vi": "quá",
+      "en": "too"
+     }
+    ],
+    "en": "Hoa says that’s too expensive."
+   },
+   {
+    "id": "r-market-5",
+    "parts": [
+     {
+      "vi": "Cuối cùng",
+      "en": "in the end"
+     },
+     {
+      "vi": "chị",
+      "en": "she"
+     },
+     {
+      "vi": "trả",
+      "en": "pays"
+     },
+     {
+      "vi": "hai mươi lăm nghìn",
+      "en": "twenty-five thousand"
+     }
+    ],
+    "en": "In the end she pays 25,000."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does Hoa buy?",
+    "options": [
+     "Mangoes",
+     "Bananas",
+     "Fish"
+    ],
+    "why": "Xoài is mango."
+   },
+   {
+    "question": "What does she pay?",
+    "options": [
+     "25,000",
+     "30,000",
+     "20,000"
+    ],
+    "why": "She bargains down to hai mươi lăm nghìn."
+   }
+  ]
+ },
+ {
+  "id": "weekend",
+  "level": "A2",
+  "title": "A rainy Sunday",
+  "heading": "Chủ nhật trời mưa",
+  "sentences": [
+   {
+    "id": "r-weekend-1",
+    "parts": [
+     {
+      "vi": "Hôm qua",
+      "en": "yesterday"
+     },
+     {
+      "vi": "là",
+      "en": "was"
+     },
+     {
+      "vi": "chủ nhật",
+      "en": "Sunday"
+     }
+    ],
+    "en": "Yesterday was Sunday."
+   },
+   {
+    "id": "r-weekend-2",
+    "parts": [
+     {
+      "vi": "Tôi",
+      "en": "I"
+     },
+     {
+      "vi": "định",
+      "en": "planned"
+     },
+     {
+      "vi": "đi",
+      "en": "to go to"
+     },
+     {
+      "vi": "công viên",
+      "en": "the park"
+     }
+    ],
+    "en": "I planned to go to the park."
+   },
+   {
+    "id": "r-weekend-3",
+    "parts": [
+     {
+      "vi": "Nhưng",
+      "en": "but"
+     },
+     {
+      "vi": "trời",
+      "en": "the sky"
+     },
+     {
+      "vi": "mưa",
+      "en": "rained"
+     },
+     {
+      "vi": "to",
+      "en": "heavily"
+     },
+     {
+      "vi": "cả ngày",
+      "en": "all day"
+     }
+    ],
+    "en": "But it rained hard all day."
+   },
+   {
+    "id": "r-weekend-4",
+    "parts": [
+     {
+      "vi": "Vì vậy",
+      "en": "so"
+     },
+     {
+      "vi": "tôi",
+      "en": "I"
+     },
+     {
+      "vi": "ở nhà",
+      "en": "stayed home"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "nấu",
+      "en": "cooked"
+     },
+     {
+      "vi": "canh chua",
+      "en": "sour soup"
+     }
+    ],
+    "en": "So I stayed home and made sour soup."
+   },
+   {
+    "id": "r-weekend-5",
+    "parts": [
+     {
+      "vi": "Buổi tối",
+      "en": "in the evening"
+     },
+     {
+      "vi": "bạn tôi",
+      "en": "my friends"
+     },
+     {
+      "vi": "đến",
+      "en": "came"
+     },
+     {
+      "vi": "ăn cùng",
+      "en": "to eat with me"
+     }
+    ],
+    "en": "In the evening friends came to eat with me."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why didn’t the writer go to the park?",
+    "options": [
+     "It rained",
+     "They were tired",
+     "It was too hot"
+    ],
+    "why": "Trời mưa to: it rained heavily."
+   },
+   {
+    "question": "What did they cook?",
+    "options": [
+     "Sour soup",
+     "Phở",
+     "Spring rolls"
+    ],
+    "why": "Canh chua is sour soup."
+   }
+  ]
+ },
+ {
+  "id": "grab",
+  "level": "A2",
+  "title": "Crossing the street",
+  "heading": "Sang đường",
+  "sentences": [
+   {
+    "id": "r-grab-1",
+    "parts": [
+     {
+      "vi": "Ở",
+      "en": "in"
+     },
+     {
+      "vi": "Sài Gòn",
+      "en": "Sài Gòn"
+     },
+     {
+      "vi": "có",
+      "en": "there are"
+     },
+     {
+      "vi": "rất nhiều",
+      "en": "very many"
+     },
+     {
+      "vi": "xe máy",
+      "en": "motorbikes"
+     }
+    ],
+    "en": "Sài Gòn has huge numbers of motorbikes."
+   },
+   {
+    "id": "r-grab-2",
+    "parts": [
+     {
+      "vi": "Lần đầu",
+      "en": "the first time"
+     },
+     {
+      "vi": "tôi",
+      "en": "I"
+     },
+     {
+      "vi": "rất",
+      "en": "very"
+     },
+     {
+      "vi": "sợ",
+      "en": "afraid"
+     },
+     {
+      "vi": "sang đường",
+      "en": "to cross the road"
+     }
+    ],
+    "en": "The first time, I was scared to cross."
+   },
+   {
+    "id": "r-grab-3",
+    "parts": [
+     {
+      "vi": "Một",
+      "en": "an"
+     },
+     {
+      "vi": "bà cụ",
+      "en": "old lady"
+     },
+     {
+      "vi": "cười",
+      "en": "smiled"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "nắm",
+      "en": "took"
+     },
+     {
+      "vi": "tay tôi",
+      "en": "my hand"
+     }
+    ],
+    "en": "An old lady smiled and took my hand."
+   },
+   {
+    "id": "r-grab-4",
+    "parts": [
+     {
+      "vi": "Bà",
+      "en": "she"
+     },
+     {
+      "vi": "bảo",
+      "en": "told me"
+     },
+     {
+      "vi": "cứ",
+      "en": "just keep"
+     },
+     {
+      "vi": "đi",
+      "en": "walking"
+     },
+     {
+      "vi": "chậm",
+      "en": "slowly"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "đều",
+      "en": "steadily"
+     }
+    ],
+    "en": "She told me to walk slowly and steadily."
+   },
+   {
+    "id": "r-grab-5",
+    "parts": [
+     {
+      "vi": "Đừng",
+      "en": "don’t"
+     },
+     {
+      "vi": "chạy",
+      "en": "run"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "đừng",
+      "en": "don’t"
+     },
+     {
+      "vi": "dừng",
+      "en": "stop"
+     },
+     {
+      "vi": "đột ngột",
+      "en": "suddenly"
+     }
+    ],
+    "en": "Don’t run and don’t stop suddenly."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What was the advice?",
+    "options": [
+     "Walk slowly and steadily",
+     "Run across",
+     "Wait for all the bikes to go"
+    ],
+    "why": "Đi chậm và đều: slow and even, so riders can steer round you."
+   },
+   {
+    "question": "Who helped?",
+    "options": [
+     "An old woman",
+     "A police officer",
+     "A driver"
+    ],
+    "why": "Bà cụ is an elderly woman."
+   }
+  ]
+ },
+ {
+  "id": "tet",
+  "level": "B1",
+  "title": "Going home for Tết",
+  "heading": "Về quê ăn Tết",
+  "sentences": [
+   {
+    "id": "r-tet-1",
+    "parts": [
+     {
+      "vi": "Gần",
+      "en": "close to"
+     },
+     {
+      "vi": "Tết",
+      "en": "Tết"
+     },
+     {
+      "vi": "mọi người",
+      "en": "everyone"
+     },
+     {
+      "vi": "đều",
+      "en": "all"
+     },
+     {
+      "vi": "muốn",
+      "en": "wants"
+     },
+     {
+      "vi": "về quê",
+      "en": "to go home"
+     }
+    ],
+    "en": "As Tết nears, everyone wants to go home."
+   },
+   {
+    "id": "r-tet-2",
+    "parts": [
+     {
+      "vi": "Vé",
+      "en": "tickets"
+     },
+     {
+      "vi": "tàu",
+      "en": "train"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "vé",
+      "en": "tickets"
+     },
+     {
+      "vi": "máy bay",
+      "en": "plane"
+     },
+     {
+      "vi": "hết",
+      "en": "sell out"
+     },
+     {
+      "vi": "rất",
+      "en": "very"
+     },
+     {
+      "vi": "nhanh",
+      "en": "fast"
+     }
+    ],
+    "en": "Train and plane tickets sell out quickly."
+   },
+   {
+    "id": "r-tet-3",
+    "parts": [
+     {
+      "vi": "Năm nay",
+      "en": "this year"
+     },
+     {
+      "vi": "anh Minh",
+      "en": "Minh"
+     },
+     {
+      "vi": "mua được",
+      "en": "managed to buy"
+     },
+     {
+      "vi": "vé",
+      "en": "a ticket"
+     },
+     {
+      "vi": "xe khách",
+      "en": "coach"
+     }
+    ],
+    "en": "This year Minh managed to get a coach ticket."
+   },
+   {
+    "id": "r-tet-4",
+    "parts": [
+     {
+      "vi": "Chuyến đi",
+      "en": "the journey"
+     },
+     {
+      "vi": "dài",
+      "en": "long"
+     },
+     {
+      "vi": "hơn",
+      "en": "more than"
+     },
+     {
+      "vi": "mười hai",
+      "en": "twelve"
+     },
+     {
+      "vi": "tiếng",
+      "en": "hours"
+     }
+    ],
+    "en": "The journey takes over twelve hours."
+   },
+   {
+    "id": "r-tet-5",
+    "parts": [
+     {
+      "vi": "Nhưng",
+      "en": "but"
+     },
+     {
+      "vi": "khi",
+      "en": "when"
+     },
+     {
+      "vi": "thấy",
+      "en": "he saw"
+     },
+     {
+      "vi": "mẹ",
+      "en": "his mother"
+     },
+     {
+      "vi": "đứng",
+      "en": "standing"
+     },
+     {
+      "vi": "chờ",
+      "en": "waiting"
+     },
+     {
+      "vi": "ở",
+      "en": "at"
+     },
+     {
+      "vi": "cửa",
+      "en": "the door"
+     },
+     {
+      "vi": "anh",
+      "en": "he"
+     },
+     {
+      "vi": "quên",
+      "en": "forgot"
+     },
+     {
+      "vi": "hết",
+      "en": "all"
+     },
+     {
+      "vi": "mệt mỏi",
+      "en": "tiredness"
+     }
+    ],
+    "en": "But when he saw his mother waiting at the door, he forgot how tired he was."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How did Minh travel?",
+    "options": [
+     "By coach",
+     "By train",
+     "By plane"
+    ],
+    "why": "Xe khách is a long-distance coach."
+   },
+   {
+    "question": "What made him forget he was tired?",
+    "options": [
+     "His mother waiting at the door",
+     "A good meal",
+     "Sleeping on the way"
+    ],
+    "why": "Mẹ đứng chờ ở cửa: mother standing at the door."
+   }
+  ]
+ },
+ {
+  "id": "coffee",
+  "level": "B1",
+  "title": "The café that opens early",
+  "heading": "Quán cà phê đầu ngõ",
+  "sentences": [
+   {
+    "id": "r-coffee-1",
+    "parts": [
+     {
+      "vi": "Đầu",
+      "en": "at the mouth of"
+     },
+     {
+      "vi": "ngõ",
+      "en": "the lane"
+     },
+     {
+      "vi": "nhà tôi",
+      "en": "my home"
+     },
+     {
+      "vi": "có",
+      "en": "there is"
+     },
+     {
+      "vi": "một",
+      "en": "a"
+     },
+     {
+      "vi": "quán",
+      "en": "café"
+     },
+     {
+      "vi": "cà phê",
+      "en": "coffee"
+     },
+     {
+      "vi": "nhỏ",
+      "en": "small"
+     }
+    ],
+    "en": "There is a little café at the end of my lane."
+   },
+   {
+    "id": "r-coffee-2",
+    "parts": [
+     {
+      "vi": "Ông chủ",
+      "en": "the owner"
+     },
+     {
+      "vi": "dậy",
+      "en": "gets up"
+     },
+     {
+      "vi": "từ",
+      "en": "from"
+     },
+     {
+      "vi": "năm",
+      "en": "five"
+     },
+     {
+      "vi": "giờ",
+      "en": "o’clock"
+     },
+     {
+      "vi": "sáng",
+      "en": "in the morning"
+     }
+    ],
+    "en": "The owner is up at five."
+   },
+   {
+    "id": "r-coffee-3",
+    "parts": [
+     {
+      "vi": "Khách",
+      "en": "customers"
+     },
+     {
+      "vi": "ngồi",
+      "en": "sit on"
+     },
+     {
+      "vi": "ghế",
+      "en": "stools"
+     },
+     {
+      "vi": "thấp",
+      "en": "low"
+     },
+     {
+      "vi": "bên",
+      "en": "beside"
+     },
+     {
+      "vi": "vỉa hè",
+      "en": "the pavement"
+     }
+    ],
+    "en": "Customers sit on low stools on the pavement."
+   },
+   {
+    "id": "r-coffee-4",
+    "parts": [
+     {
+      "vi": "Họ",
+      "en": "they"
+     },
+     {
+      "vi": "uống",
+      "en": "drink"
+     },
+     {
+      "vi": "chậm",
+      "en": "slowly"
+     },
+     {
+      "vi": "và",
+      "en": "and"
+     },
+     {
+      "vi": "nói chuyện",
+      "en": "chat"
+     },
+     {
+      "vi": "rất",
+      "en": "a very"
+     },
+     {
+      "vi": "lâu",
+      "en": "long time"
+     }
+    ],
+    "en": "They drink slowly and talk for ages."
+   },
+   {
+    "id": "r-coffee-5",
+    "parts": [
+     {
+      "vi": "Ở đây",
+      "en": "here"
+     },
+     {
+      "vi": "không ai",
+      "en": "nobody"
+     },
+     {
+      "vi": "vội",
+      "en": "is in a hurry"
+     }
+    ],
+    "en": "Nobody here is in a hurry."
+   }
+  ],
+  "questions": [
+   {
+    "question": "When does the owner get up?",
+    "options": [
+     "At five",
+     "At seven",
+     "At ten"
+    ],
+    "why": "Năm giờ sáng is five in the morning."
+   },
+   {
+    "question": "How do customers drink?",
+    "options": [
+     "Slowly, while chatting",
+     "Quickly, standing up",
+     "In the car"
+    ],
+    "why": "Uống chậm và nói chuyện rất lâu."
+   }
+  ]
+ },
+ {
+  "id": "village",
+  "level": "B2",
+  "title": "The banyan at the village gate",
+  "heading": "Cây đa đầu làng",
+  "sentences": [
+   {
+    "id": "r-village-1",
+    "parts": [
+     {
+      "vi": "Trong",
+      "en": "in"
+     },
+     {
+      "vi": "ký ức",
+      "en": "the memory"
+     },
+     {
+      "vi": "của",
+      "en": "of"
+     },
+     {
+      "vi": "nhiều",
+      "en": "many"
+     },
+     {
+      "vi": "người Việt",
+      "en": "Vietnamese"
+     },
+     {
+      "vi": "làng quê",
+      "en": "the home village"
+     },
+     {
+      "vi": "gắn liền với",
+      "en": "is bound up with"
+     },
+     {
+      "vi": "cây đa",
+      "en": "the banyan"
+     },
+     {
+      "vi": "giếng nước",
+      "en": "the well"
+     },
+     {
+      "vi": "sân đình",
+      "en": "the communal house yard"
+     }
+    ],
+    "en": "For many Vietnamese, the village means the banyan, the well and the communal house yard."
+   },
+   {
+    "id": "r-village-2",
+    "parts": [
+     {
+      "vi": "Dưới",
+      "en": "under"
+     },
+     {
+      "vi": "gốc đa",
+      "en": "the banyan"
+     },
+     {
+      "vi": "người nông dân",
+      "en": "farmers"
+     },
+     {
+      "vi": "nghỉ chân",
+      "en": "rest their feet"
+     },
+     {
+      "vi": "sau",
+      "en": "after"
+     },
+     {
+      "vi": "buổi làm đồng",
+      "en": "work in the fields"
+     }
+    ],
+    "en": "Farmers rest under the tree after working the fields."
+   },
+   {
+    "id": "r-village-3",
+    "parts": [
+     {
+      "vi": "Ngày nay",
+      "en": "nowadays"
+     },
+     {
+      "vi": "nhiều",
+      "en": "many"
+     },
+     {
+      "vi": "người trẻ",
+      "en": "young people"
+     },
+     {
+      "vi": "rời làng",
+      "en": "leave the village"
+     },
+     {
+      "vi": "lên",
+      "en": "for"
+     },
+     {
+      "vi": "thành phố",
+      "en": "the city"
+     },
+     {
+      "vi": "kiếm sống",
+      "en": "to make a living"
+     }
+    ],
+    "en": "Today many young people leave for the city to earn a living."
+   },
+   {
+    "id": "r-village-4",
+    "parts": [
+     {
+      "vi": "Tuy nhiên",
+      "en": "however"
+     },
+     {
+      "vi": "mỗi khi",
+      "en": "whenever"
+     },
+     {
+      "vi": "nhắc đến",
+      "en": "they speak of"
+     },
+     {
+      "vi": "quê hương",
+      "en": "home"
+     },
+     {
+      "vi": "họ",
+      "en": "they"
+     },
+     {
+      "vi": "vẫn",
+      "en": "still"
+     },
+     {
+      "vi": "nhớ",
+      "en": "remember"
+     },
+     {
+      "vi": "bóng cây",
+      "en": "the shade of the tree"
+     },
+     {
+      "vi": "ấy",
+      "en": "that"
+     }
+    ],
+    "en": "Yet when they speak of home, they still remember that tree’s shade."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "What “home village” calls to mind",
+     "How to plant a banyan",
+     "City transport"
+    ],
+    "why": "It links the banyan, well and communal house to memories of home."
+   },
+   {
+    "question": "Why do many young people leave?",
+    "options": [
+     "To make a living",
+     "To study trees",
+     "To escape floods"
+    ],
+    "why": "Kiếm sống means to earn a living."
+   }
+  ]
+ },
+ {
+  "id": "screen",
+  "level": "B2",
+  "title": "A meal without phones",
+  "heading": "Bữa cơm không điện thoại",
+  "sentences": [
+   {
+    "id": "r-screen-1",
+    "parts": [
+     {
+      "vi": "Nhiều",
+      "en": "many"
+     },
+     {
+      "vi": "gia đình",
+      "en": "families"
+     },
+     {
+      "vi": "nhận ra",
+      "en": "have noticed"
+     },
+     {
+      "vi": "rằng",
+      "en": "that"
+     },
+     {
+      "vi": "điện thoại",
+      "en": "phones"
+     },
+     {
+      "vi": "đang",
+      "en": "are"
+     },
+     {
+      "vi": "chiếm",
+      "en": "taking over"
+     },
+     {
+      "vi": "bữa cơm tối",
+      "en": "dinner"
+     }
+    ],
+    "en": "Many families have noticed phones taking over dinner."
+   },
+   {
+    "id": "r-screen-2",
+    "parts": [
+     {
+      "vi": "Chị Thảo",
+      "en": "Thảo"
+     },
+     {
+      "vi": "đề nghị",
+      "en": "suggested"
+     },
+     {
+      "vi": "cả nhà",
+      "en": "the whole family"
+     },
+     {
+      "vi": "cất",
+      "en": "put away"
+     },
+     {
+      "vi": "điện thoại",
+      "en": "phones"
+     },
+     {
+      "vi": "khi",
+      "en": "when"
+     },
+     {
+      "vi": "ăn",
+      "en": "eating"
+     }
+    ],
+    "en": "Thảo suggested everyone put phones away at meals."
+   },
+   {
+    "id": "r-screen-3",
+    "parts": [
+     {
+      "vi": "Lúc đầu",
+      "en": "at first"
+     },
+     {
+      "vi": "các con",
+      "en": "the children"
+     },
+     {
+      "vi": "phản đối",
+      "en": "objected"
+     }
+    ],
+    "en": "At first the children objected."
+   },
+   {
+    "id": "r-screen-4",
+    "parts": [
+     {
+      "vi": "Sau",
+      "en": "after"
+     },
+     {
+      "vi": "vài",
+      "en": "a few"
+     },
+     {
+      "vi": "tuần",
+      "en": "weeks"
+     },
+     {
+      "vi": "chúng",
+      "en": "they"
+     },
+     {
+      "vi": "lại",
+      "en": "actually"
+     },
+     {
+      "vi": "là",
+      "en": "were"
+     },
+     {
+      "vi": "người",
+      "en": "the ones"
+     },
+     {
+      "vi": "nhắc",
+      "en": "reminding"
+     },
+     {
+      "vi": "bố mẹ",
+      "en": "their parents"
+     }
+    ],
+    "en": "A few weeks later, they were the ones reminding their parents."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What did Thảo suggest?",
+    "options": [
+     "No phones at meals",
+     "No television at night",
+     "Eating out more"
+    ],
+    "why": "Cất điện thoại khi ăn: put phones away while eating."
+   },
+   {
+    "question": "What happened after a few weeks?",
+    "options": [
+     "The children reminded the parents",
+     "The family gave up",
+     "The children bought new phones"
+    ],
+    "why": "Chúng lại là người nhắc bố mẹ."
+   }
+  ]
+ }
+]

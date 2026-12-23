@@ -32,6 +32,7 @@ function makeRounds(stage: number, dialect: Dialect): Round[] {
       });
     };
     return {
+      itemId: word.id,
       play: listen,
       prompt: (
         <button type="button" onClick={listen} className="lacquer-panel grid w-full place-items-center gap-2 rounded-2xl py-9 transition active:scale-[0.98]">

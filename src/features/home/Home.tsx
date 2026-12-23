@@ -3,9 +3,12 @@ import { Link } from 'react-router';
 import { useProgress } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import { PROVERBS, STORIES, TET_DAYS } from '@/content/library';
+import { LacSays } from '@/design/Mascot';
 import { Speak } from '@/design/Speak';
 import { Vi } from '@/design/ui';
 import { dailyPick, daysBetween, questsFor } from '@/engine/practice';
+import { monthProgress } from '@/engine/rewards';
+import { dueCards } from '@/engine/srs';
 import { activeDays, localDay, previousDay, rankFor, streakLength } from '@/engine/progress';
 import { JourneyMap } from './JourneyMap';
 import { LanternMenu } from './LanternMenu';
@@ -17,6 +20,7 @@ export function Home() {
   const activities = useProgress((s) => s.activities);
   const status = useProgress((s) => s.status);
   const { dialect, startLevel } = useSettings();
+  const cards = useProgress((s) => s.cards);
   const now = new Date();
   const today = localDay(now);
   const xp = activities.reduce((sum, a) => sum + a.xp, 0);
@@ -37,11 +41,28 @@ export function Home() {
   ];
   const finished = steps.every((step) => step.done);
   const nextStep = steps.find((step) => !step.done);
+  const due = dueCards(cards, now.getTime()).length;
+  const month = monthProgress(activities, today);
+  const lac = finished
+    ? { mood: 'proud' as const, vi: 'Giỏi quá!', en: 'Today’s done. I’m proud of you.' }
+    : days.has(today)
+      ? { mood: 'cheer' as const, vi: 'Cố lên!', en: 'Good start. One more?' }
+      : streak
+        ? { mood: 'sleepy' as const, vi: 'Học đi nào!', en: `Your ${streak}-day streak is waiting for today.` }
+        : { mood: 'hello' as const, vi: 'Chào bạn!', en: 'I’m Lạc. Five minutes together?' };
 
   return (
     <>
       <title>VietLearn Pro</title>
       <LanternMenu greeting={greetingAt(now.getHours())} />
+
+      <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
+        <LacSays mood={lac.mood} vi={lac.vi}>{lac.en}</LacSays>
+        <p className="flex flex-wrap gap-3">
+          {due > 0 && <Link to="/practice/review" viewTransition className="rounded-full border border-lacquer px-4 py-2.5 font-semibold text-lacquer">{due} flashcards due</Link>}
+          <Link to="/badges" viewTransition className="rounded-full border border-control px-4 py-2.5 font-semibold">Badges · {month.days}/{month.goal} days this month</Link>
+        </p>
+      </div>
 
       <div className="mt-10 grid gap-x-12 gap-y-12 md:grid-cols-2">
         <section aria-labelledby="today-heading">

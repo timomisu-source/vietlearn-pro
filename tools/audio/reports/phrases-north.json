@@ -161,16 +161,17 @@
   "ms": 3993
  },
  "north/f/proverb-slow": {
-  "score": 0.72,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "Chậm mà chắc.",
-  "heard": "Chợp mặt chắc."
+  "heard": "chấm mặt chắc",
+  "ms": 779
  },
  "north/f/story-hoa-dao": {
   "score": 0.67,
   "kept": false,
   "text": "hoa đào",
-  "heard": "Hoàn đảo."
+  "heard": "Hoàn đảo!"
  },
  "north/f/story-hoa-mai": {
   "score": 1.0,
@@ -217,7 +218,7 @@
   "score": 0.62,
   "kept": false,
   "text": "mặt trời",
-  "heard": "Mặt chơi!"
+  "heard": "Mặt chơi."
  },
  "north/f/story-con-chim": {
   "score": 0.88,
@@ -234,10 +235,11 @@
   "ms": 894
  },
  "north/f/story-tu-dien": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "từ điển",
-  "heard": "Tự điện."
+  "heard": "tư điển.",
+  "ms": 601
  },
  "north/f/story-tieng-viet": {
   "score": 1.0,
@@ -245,5 +247,511 @@
   "text": "tiếng Việt",
   "heard": "Tiếng việt.",
   "ms": 597
+ },
+ "north/f/story-anh-trai": {
+  "score": 0.75,
+  "kept": false,
+  "text": "anh trai",
+  "heard": "anh chai"
+ },
+ "north/f/story-em-gai": {
+  "score": 1.0,
+  "kept": true,
+  "text": "em gái",
+  "heard": "Em gái?",
+  "ms": 664
+ },
+ "north/f/story-ong-ba": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ông bà",
+  "heard": "Ông bà!",
+  "ms": 578
+ },
+ "north/f/story-pho-bo": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phở bò",
+  "heard": "Phở Bò",
+  "ms": 575
+ },
+ "north/f/story-nuoc-dung": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nước dùng",
+  "heard": "Nước dùng",
+  "ms": 683
+ },
+ "north/f/story-rau-thom": {
+  "score": 0.88,
+  "kept": true,
+  "text": "rau thơm",
+  "heard": "sau thơm.",
+  "ms": 736
+ },
+ "north/f/story-ca-phe-trung": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cà phê trứng",
+  "heard": "Cà phê trứng",
+  "ms": 793
+ },
+ "north/f/story-sua-dac": {
+  "score": 0.86,
+  "kept": true,
+  "text": "sữa đặc",
+  "heard": "Sứa đặc",
+  "ms": 659
+ },
+ "north/f/story-cai-phin": {
+  "score": 0.94,
+  "kept": true,
+  "text": "cái phin",
+  "heard": "Cái phiên!",
+  "ms": 647
+ },
+ "north/f/story-thit-nuong": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thịt nướng",
+  "heard": "Thịt nướng",
+  "ms": 636
+ },
+ "north/f/story-nuoc-cham": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nước chấm",
+  "heard": "Nước chấm.",
+  "ms": 685
+ },
+ "north/f/story-buoi-trua": {
+  "score": 0.67,
+  "kept": false,
+  "text": "buổi trưa",
+  "heard": "Buổi tiếc!"
+ },
+ "north/f/story-hoang-de": {
+  "score": 0.88,
+  "kept": true,
+  "text": "hoàng đế",
+  "heard": "Hoàng Bế",
+  "ms": 639
+ },
+ "north/f/story-kinh-thanh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "kinh thành",
+  "heard": "Kinh Thành",
+  "ms": 630
+ },
+ "north/f/story-co-do": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cố đô",
+  "heard": "Cố Đô",
+  "ms": 573
+ },
+ "north/f/story-moi-ca-nha": {
+  "score": 0.86,
+  "kept": true,
+  "text": "mời cả nhà",
+  "heard": "Mời cản nha!",
+  "ms": 909
+ },
+ "north/f/story-doi-dua": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đôi đũa",
+  "heard": "Đôi đũa!",
+  "ms": 678
+ },
+ "north/f/story-an-com": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ăn cơm",
+  "heard": "ăn cơm.",
+  "ms": 603
+ },
+ "north/f/story-banh-mi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh mì",
+  "heard": "Bánh mì.",
+  "ms": 655
+ },
+ "north/f/story-bot-gao": {
+  "score": 0.57,
+  "kept": false,
+  "text": "bột gạo",
+  "heard": "Bụt cao!"
+ },
+ "north/f/story-tiem-banh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tiệm bánh",
+  "heard": "Tiệm bánh.",
+  "ms": 615
+ },
+ "north/f/story-ao-dai": {
+  "score": 0.5,
+  "kept": false,
+  "text": "áo dài",
+  "heard": "Ảu xài"
+ },
+ "north/f/story-dam-cuoi": {
+  "score": 0.88,
+  "kept": true,
+  "text": "đám cưới",
+  "heard": "Đãm cưới!",
+  "ms": 753
+ },
+ "north/f/story-hoc-sinh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "học sinh",
+  "heard": "Học sinh.",
+  "ms": 703
+ },
+ "north/f/story-mien-bac": {
+  "score": 0.88,
+  "kept": true,
+  "text": "miền Bắc",
+  "heard": "miền bắt",
+  "ms": 575
+ },
+ "north/f/story-mien-trung": {
+  "score": 1.0,
+  "kept": true,
+  "text": "miền Trung",
+  "heard": "miền trung.",
+  "ms": 805
+ },
+ "north/f/story-mien-nam": {
+  "score": 0.62,
+  "kept": false,
+  "text": "miền Nam",
+  "heard": "Mình nằm!"
+ },
+ "north/f/story-trieu-dai": {
+  "score": 0.82,
+  "kept": true,
+  "text": "triều đại",
+  "heard": "Tiêu đại.",
+  "ms": 585
+ },
+ "north/f/story-van-mieu": {
+  "score": 0.88,
+  "kept": true,
+  "text": "Văn Miếu",
+  "heard": "Văn biếu",
+  "ms": 698
+ },
+ "north/f/story-thuy-trieu": {
+  "score": 0.33,
+  "kept": false,
+  "text": "thủy triều",
+  "heard": "Tạm biệt."
+ },
+ "north/f/story-banh-trung-thu": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh trung thu",
+  "heard": "Bánh trung thu",
+  "ms": 974
+ },
+ "north/f/story-mua-lan": {
+  "score": 0.57,
+  "kept": false,
+  "text": "múa lân",
+  "heard": "Mỗi lần"
+ },
+ "north/f/story-den-ong-sao": {
+  "score": 0.91,
+  "kept": true,
+  "text": "đèn ông sao",
+  "heard": "Đền ông Sao",
+  "ms": 958
+ },
+ "north/f/story-cho-noi": {
+  "score": 0.86,
+  "kept": true,
+  "text": "chợ nổi",
+  "heard": "Chợ nối.",
+  "ms": 792
+ },
+ "north/f/story-dong-bang": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đồng bằng",
+  "heard": "đồng bằng.",
+  "ms": 613
+ },
+ "north/f/story-mien-tay": {
+  "score": 0.93,
+  "kept": true,
+  "text": "miền Tây",
+  "heard": "Mền tây!",
+  "ms": 664
+ },
+ "north/f/story-nha-nhac": {
+  "score": 0.88,
+  "kept": true,
+  "text": "nhã nhạc",
+  "heard": "Nha nhạc!",
+  "ms": 629
+ },
+ "north/f/story-an-chay": {
+  "score": 0.86,
+  "kept": true,
+  "text": "ăn chay",
+  "heard": "Ăn chai!",
+  "ms": 604
+ },
+ "north/f/story-banh-beo": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh bèo",
+  "heard": "Bánh Bèo",
+  "ms": 752
+ },
+ "north/f/story-doc-lap": {
+  "score": 0.86,
+  "kept": true,
+  "text": "độc lập",
+  "heard": "Độp lập!",
+  "ms": 675
+ },
+ "north/f/story-thuoc-dia": {
+  "score": 0.74,
+  "kept": false,
+  "text": "thuộc địa",
+  "heard": "thuộc điện."
+ },
+ "north/f/story-quang-truong": {
+  "score": 1.0,
+  "kept": true,
+  "text": "quảng trường",
+  "heard": "quảng trường.",
+  "ms": 669
+ },
+ "north/f/story-chien-tranh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chiến tranh",
+  "heard": "Chiến tranh!",
+  "ms": 725
+ },
+ "north/f/story-hoa-binh": {
+  "score": 0.88,
+  "kept": true,
+  "text": "hòa bình",
+  "heard": "Hoa bình.",
+  "ms": 702
+ },
+ "north/f/story-thong-nhat": {
+  "score": 0.9,
+  "kept": true,
+  "text": "thống nhất",
+  "heard": "Thổng nhất",
+  "ms": 539
+ },
+ "north/f/story-tem-phieu": {
+  "score": 0.71,
+  "kept": false,
+  "text": "tem phiếu",
+  "heard": "Têm viếu."
+ },
+ "north/f/story-que-huong": {
+  "score": 0.84,
+  "kept": true,
+  "text": "quê hương",
+  "heard": "quay hương.",
+  "ms": 710
+ },
+ "north/f/story-chiec-thuyen": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chiếc thuyền",
+  "heard": "Chiếc thuyền!",
+  "ms": 729
+ },
+ "north/f/story-doi-moi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đổi mới",
+  "heard": "đổi mới.",
+  "ms": 823
+ },
+ "north/f/story-nong-dan": {
+  "score": 0.88,
+  "kept": true,
+  "text": "nông dân",
+  "heard": "Nóng dân.",
+  "ms": 688
+ },
+ "north/f/story-xuat-khau": {
+  "score": 0.59,
+  "kept": false,
+  "text": "xuất khẩu",
+  "heard": "Sức khẩu."
+ },
+ "north/f/v-me": {
+  "score": 0.5,
+  "kept": false,
+  "text": "mẹ",
+  "heard": "mê."
+ },
+ "north/f/v-bo": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bố",
+  "heard": "Bố?",
+  "ms": 426
+ },
+ "north/f/v-con": {
+  "score": 1.0,
+  "kept": true,
+  "text": "con",
+  "heard": "Con",
+  "ms": 394
+ },
+ "north/f/v-anh": {
+  "score": 1.0,
+  "kept": true,
+  "text": "anh",
+  "heard": "Anh",
+  "ms": 425
+ },
+ "north/f/v-chi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chị",
+  "heard": "Chị.",
+  "ms": 707
+ },
+ "north/f/v-em": {
+  "score": 0.67,
+  "kept": false,
+  "text": "em",
+  "heard": "M."
+ },
+ "north/f/v-ong": {
+  "score": 1.0,
+  "kept": true,
+  "text": "ông",
+  "heard": "Ông!",
+  "ms": 473
+ },
+ "north/f/v-ba": {
+  "score": 0.5,
+  "kept": false,
+  "text": "bà",
+  "heard": "Mà"
+ },
+ "north/f/v-ban": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bạn",
+  "heard": "Bạn.",
+  "ms": 429
+ },
+ "north/f/v-thay-giao": {
+  "score": 0.38,
+  "kept": false,
+  "text": "thầy giáo",
+  "heard": "Cây dão!"
+ },
+ "north/f/v-co-giao": {
+  "score": 0.77,
+  "kept": false,
+  "text": "cô giáo",
+  "heard": "Cô sáo."
+ },
+ "north/f/v-bac-si": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bác sĩ",
+  "heard": "Bác sĩ!",
+  "ms": 723
+ },
+ "north/f/v-gia-dinh": {
+  "score": 0.8,
+  "kept": true,
+  "text": "gia đình",
+  "heard": "xa đình",
+  "ms": 696
+ },
+ "north/f/v-vo": {
+  "score": 0.67,
+  "kept": false,
+  "text": "vợ",
+  "heard": "V."
+ },
+ "north/f/v-chong": {
+  "score": 0.8,
+  "kept": true,
+  "text": "chồng",
+  "heard": "Chung!",
+  "ms": 388
+ },
+ "north/f/v-com": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cơm",
+  "heard": "Cơm!",
+  "ms": 389
+ },
+ "north/f/v-pho": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phở",
+  "heard": "Phở.",
+  "ms": 415
+ },
+ "north/f/v-banh-mi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bánh mì",
+  "heard": "bánh mì.",
+  "ms": 684
+ },
+ "north/f/v-thit-bo": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thịt bò",
+  "heard": "thịt bò.",
+  "ms": 655
+ },
+ "north/f/v-thit-ga": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thịt gà",
+  "heard": "Thịt gà.",
+  "ms": 632
+ },
+ "north/f/v-thit-lon": {
+  "score": 0.8,
+  "kept": true,
+  "text": "thịt lợn",
+  "heard": "Tịt lần.",
+  "ms": 638
+ },
+ "north/f/v-ca": {
+  "score": 0.5,
+  "kept": false,
+  "text": "cá",
+  "heard": "Cả?"
+ },
+ "north/f/v-trung": {
+  "score": 0.6,
+  "kept": false,
+  "text": "trứng",
+  "heard": "chứng."
+ },
+ "north/f/v-rau": {
+  "score": 0.33,
+  "kept": false,
+  "text": "rau",
+  "heard": "Sao?"
  }
 }

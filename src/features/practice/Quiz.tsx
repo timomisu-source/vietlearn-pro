@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { answered } from '@/app/progress';
+import { Lac } from '@/design/Mascot';
 import { Petals } from '@/design/Petals';
 import { Button } from '@/design/ui';
 
@@ -9,6 +11,8 @@ export interface Round {
   play?: () => void;
   options: readonly { id: string; label: ReactNode }[];
   answer: string;
+  /** The flashcard this question is about, if any. */
+  itemId?: string;
   /** Shown after answering. Gets the chosen option, so feedback can be about that mistake. */
   explain: (chosen: string) => ReactNode;
 }
@@ -53,6 +57,7 @@ export function Quiz({ rounds, question, onFinish, after, ending }: Props) {
   const choose = (id: string) => {
     if (chosen || !round) return;
     setChosen(id);
+    if (round.itemId) void answered(round.itemId, id === round.answer);
     if (id !== round.answer) setMisses([...misses, { answer: round.answer, chosen: id }]);
   };
   const advance = () => {
@@ -76,8 +81,9 @@ export function Quiz({ rounds, question, onFinish, after, ending }: Props) {
     return (
       <section className="settle max-w-xl">
         {good && <Petals />}
+        {!ending && <Lac mood={good ? 'cheer' : 'think'} className="mb-3 w-24" />}
         <h2 ref={heading} tabIndex={-1} className="text-3xl outline-none">{ending ?? `${correct} out of ${rounds.length}`}</h2>
-        {!ending && <p className="mt-2 text-lg">{good ? 'You’ve got a good ear for this.' : 'Your ear is learning. Each round makes the differences clearer.'}</p>}
+        {!ending && <p className="mt-2 text-lg">{good ? 'Lạc is impressed. You’ve really got this.' : 'Every round teaches you something. Lạc says: go again.'}</p>}
         {after(misses)}
       </section>
     );

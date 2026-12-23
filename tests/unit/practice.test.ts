@@ -1,6 +1,6 @@
 import { readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { CLIPS, PHRASE_GROUPS, PHRASES, PROVERBS, STORIES, WORDS } from '@/content/library';
+import { CLIPS, EPISODES, PHRASE_GROUPS, PHRASES, PROVERBS, READINGS, SCENARIOS, SENTENCES, sentenceText, STORIES, VOCAB, WORDS } from '@/content/library';
 import { DIALECTS } from '@/content/types';
 import { choicesFor, dailyPick, daysBetween, questsFor, shuffle, sniperWords, soundOf, stageTones, suggestedStage } from '@/engine/practice';
 import { lintVietnamese, stripTone, toneOf } from '@/engine/vietnamese';
@@ -13,6 +13,7 @@ it('has only possible Vietnamese in every phrase, proverb and word', () => {
     ...PHRASES.flatMap((p) => [p.north, p.south]),
     ...PROVERBS.map((p) => p.text),
     ...STORIES.flatMap((s) => s.words.map((w) => w.text)),
+    ...VOCAB.flatMap((w) => [w.text, w.south ?? w.text]),
   ];
   for (const line of lines) {
     expect(lintVietnamese(line), line).toEqual([]);
@@ -20,9 +21,29 @@ it('has only possible Vietnamese in every phrase, proverb and word', () => {
   }
 });
 
+const allIds = [
+  ...[...WORDS, ...PHRASES, ...STORIES.flatMap((s) => s.words), ...VOCAB, ...SENTENCES].map((x) => x.id),
+  ...PROVERBS.map((p) => `proverb-${p.id}`),
+  ...READINGS.flatMap((r) => r.sentences.map((x) => x.id)),
+  ...EPISODES.flatMap((e) => e.lines.map((x) => x.id)),
+  ...SCENARIOS.flatMap((s) => s.turns.flatMap((t) => [t.id, `${t.id}-r`])),
+];
+
 it('gives every item its own id, so recordings never clash', () => {
-  const ids = [...WORDS, ...PHRASES, ...STORIES.flatMap((s) => s.words)].map((x) => x.id).concat(PROVERBS.map((p) => `proverb-${p.id}`));
-  expect(new Set(ids).size).toBe(ids.length);
+  expect(new Set(allIds).size).toBe(allIds.length);
+});
+
+it('has the content the app promises', () => {
+  expect(STORIES.length).toBeGreaterThanOrEqual(20);
+  expect(SCENARIOS.length).toBeGreaterThanOrEqual(30);
+  for (const s of SCENARIOS) {
+    for (const t of s.turns) {
+      expect(t.replies.filter((r) => r.id), t.id).toHaveLength(1);
+      expect(t.replies.filter((r) => r.why), t.id).toHaveLength(2);
+    }
+  }
+  for (const set of [...READINGS, ...EPISODES]) for (const q of set.questions) expect(new Set(q.options).size).toBe(3);
+  for (const s of SENTENCES) expect(sentenceText(s.parts).length).toBeGreaterThan(3);
 });
 
 it('has enough words for every tone, and phrases for every situation', () => {
@@ -38,7 +59,7 @@ it('gives every story two sources and a question', () => {
 });
 
 it('lists clips only for content that exists, and covers every tone in both accents', () => {
-  const ids = new Set([...WORDS, ...PHRASES, ...STORIES.flatMap((s) => s.words)].map((x) => x.id).concat(PROVERBS.map((p) => `proverb-${p.id}`)));
+  const ids = new Set(allIds);
   for (const key of Object.keys(CLIPS)) expect(ids, key).toContain(key.split('/')[2]);
   for (const dialect of DIALECTS) {
     for (const tone of stageTones(3, dialect)) {

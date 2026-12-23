@@ -21,6 +21,7 @@ const cardSchema = z.strictObject({
   reps: z.int().nonnegative(),
   lapses: z.int().nonnegative(),
   dueAt: z.int().nonnegative(),
+  missed: z.boolean().optional(),
 });
 
 const backupSchema = z.strictObject({

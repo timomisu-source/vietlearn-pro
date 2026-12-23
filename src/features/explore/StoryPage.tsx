@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { useParams } from 'react-router';
-import { award } from '@/app/progress';
+import { award, learn } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import { NotFound } from '@/app/errors';
 import { STORIES, type Story } from '@/content/library';
@@ -34,6 +34,17 @@ function StoryView({ story }: { story: Story }) {
       <title>{`${story.title} · VietLearn Pro`}</title>
       <PageHeader title={story.title}>{story.place} · {story.minutes} minute read</PageHeader>
       {story.body.map((paragraph) => <p key={paragraph} className="mb-5 text-lg leading-relaxed">{paragraph}</p>)}
+      {story.perspectives && (
+        <section aria-labelledby="views" className="mt-8">
+          <h2 id="views" className="text-2xl">How it’s remembered</h2>
+          {story.perspectives.map((p) => (
+            <div key={p.who} className="mt-4 border-l-4 border-control pl-4">
+              <h3 className="text-lg">{p.who}</h3>
+              <p className="mt-1">{p.body}</p>
+            </div>
+          ))}
+        </section>
+      )}
       <h2 className="mt-9 text-2xl">Words from this story</h2>
       <ul className="mt-3 divide-y divide-line border-y border-line">
         {story.words.map((word) => (
@@ -48,7 +59,10 @@ function StoryView({ story }: { story: Story }) {
         rounds={rounds}
         question="Choose one"
         ending="Story finished"
-        onFinish={(correct) => void award('culture', `story:${story.id}`, correct ? 15 : 10)}
+        onFinish={(correct) => {
+          void award('culture', `story:${story.id}`, correct ? 15 : 10);
+          void learn(story.words.map((w) => w.id));
+        }}
         after={() => <ButtonLink to={`/explore/${following.id}`} className="mt-6">Next: {following.title}</ButtonLink>}
       />
       <h2 className="mt-10 text-xl">Sources</h2>

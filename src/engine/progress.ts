@@ -17,6 +17,8 @@ export interface SrsCard {
   reps: number;
   lapses: number;
   dueAt: number;
+  /** Answered wrong since the last time it was answered right. */
+  missed?: boolean;
 }
 
 /** Local calendar day. toISOString() would use UTC and break streaks near midnight. */

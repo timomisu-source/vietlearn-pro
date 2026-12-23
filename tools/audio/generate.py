@@ -132,32 +132,60 @@ def record_words(tts, voices, shard):
     write_report(f"words-{shard}", report)
 
 
-def record_phrases(tts, voices, shard):
+def spoken_lines(dialect):
+    """Every line that is spoken whole, as (speaker, clip id, text)."""
+    for p in load("phrases"):
+        yield "f", p["id"], p[dialect]
+    for p in load("proverbs"):
+        yield "f", f"proverb-{p['id']}", p["text"]
+    for story in load("stories"):
+        for w in story["words"]:
+            yield "f", w["id"], w["text"]
+    for w in load("vocab")["words"]:
+        yield "f", w["id"], w["south"] if dialect == "south" and "south" in w else w["text"]
+    for group in ("sentences", "readings"):
+        items = load(group) if group == "sentences" else [s for r in load(group) for s in r["sentences"]]
+        for item in items:
+            yield "f", item["id"], " ".join(p["vi"] for p in item["parts"])
+    for episode in load("episodes"):
+        for line in episode["lines"]:
+            yield line["speaker"], line["id"], line["vi"]
+    for scene in load("talk"):
+        answer = "m" if scene["speaker"] == "f" else "f"
+        for turn in scene["turns"]:
+            yield scene["speaker"], turn["id"], turn["vi"]
+            yield answer, turn["replies"][0]["id"], turn["replies"][0]["vi"]
+
+
+def record_phrases(tts, voices, shard, only_missing):
     from faster_whisper import WhisperModel
 
     listener = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+    have = set(json.loads((DATA / "clips.json").read_text("utf8")))
+    names = {speaker: name for _, speaker, name in voices}
+    dialect = shard
     report = {}
-    for dialect, speaker, name in voices:
-        if speaker != "f":
+    for speaker, clip, text in spoken_lines(dialect):
+        key = f"{dialect}/{speaker}/{clip}"
+        if speaker not in names or (only_missing and key in have):
             continue
-        lines = [(p["id"], p[dialect]) for p in load("phrases")] + [(f"proverb-{p['id']}", p["text"]) for p in load("proverbs")]
-        lines += [(w["id"], w["text"]) for story in load("stories") for w in story["words"]]
-        for clip, text in lines:
-            best = (-1.0, None, "")
-            for _ in range(PHRASE_TAKES):
-                wave = np.asarray(tts.infer(text, voice=name, temperature=0.6)).squeeze()
-                heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
-                heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0]).strip()
-                match = difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio()
-                if match > best[0]:
-                    best = (match, wave, heard)
-                if match == 1:
-                    break
-            match, wave, heard = best
-            key = f"{dialect}/{speaker}/{clip}"
-            report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
-            if match >= PHRASE_MATCH:
-                report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
+        print(key, flush=True)
+        best = (-1.0, None, "")
+        for _ in range(PHRASE_TAKES):
+            wave = np.asarray(tts.infer(text, voice=names[speaker], temperature=0.6)).squeeze()
+            heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
+            heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0]).strip()
+            match = difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio()
+            if match > best[0]:
+                best = (match, wave, heard)
+            if match == 1:
+                break
+        match, wave, heard = best
+        report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
+        if match >= PHRASE_MATCH:
+            report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
+        if len(report) % 20 == 0:
+            write_report(f"phrases-{shard}", report)
     write_report(f"phrases-{shard}", report)
 
 
@@ -188,6 +216,7 @@ if __name__ == "__main__":
     parser.add_argument("--only", choices=["words", "phrases"])
     parser.add_argument("--dialect", choices=["north", "south"], default="south")
     parser.add_argument("--speaker", choices=["f", "m"], help="only this speaker")
+    parser.add_argument("--missing", action="store_true", help="skip lines that already have a clip")
     parser.add_argument("--manifest", action="store_true", help="only rebuild the list of clips")
     args = parser.parse_args()
     if args.manifest:
@@ -198,5 +227,5 @@ if __name__ == "__main__":
     if args.only != "phrases":
         record_words(engine, chosen, args.dialect)
     if args.only != "words":
-        record_phrases(engine, chosen, args.dialect)
+        record_phrases(engine, chosen, args.dialect, args.missing)
     write_manifest(args.dialect)

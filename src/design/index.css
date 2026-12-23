@@ -274,3 +274,32 @@
     animation: none !important;
   }
 }
+
+/* Lạc the mascot */
+.lac-head { transform-origin: 72px 68px; }
+.lac-wing { transform-origin: 56px 74px; }
+.lac-hello .lac-head { animation: lac-nod 3.6s ease-in-out infinite; }
+.lac-think .lac-head { animation: lac-tilt 3s ease-in-out infinite; }
+.lac-cheer { animation: lac-hop 0.7s ease-in-out 3; }
+.lac-cheer .lac-wing, .lac-proud .lac-wing { animation: lac-flap 0.35s ease-in-out 8 alternate; }
+.lac-sleepy .lac-head { transform: rotate(9deg); }
+@keyframes lac-nod { 0%, 70%, 100% { transform: rotate(0); } 80% { transform: rotate(8deg); } 90% { transform: rotate(-3deg); } }
+@keyframes lac-tilt { 50% { transform: rotate(-7deg); } }
+@keyframes lac-hop { 40% { transform: translateY(-10%); } }
+@keyframes lac-flap { to { transform: rotate(-24deg); } }
+:root[data-motion='calm'] :is(.lac, .lac *) { animation: none; }
+@media (prefers-reduced-motion: reduce) { :is(.lac, .lac *) { animation: none; } }
+
+.flip-in { animation: flip-in 0.35s ease-out; }
+@keyframes flip-in { from { transform: rotateY(-80deg); opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .flip-in { animation: none; } }
+:root[data-motion='calm'] .flip-in { animation: none; }
+
+.ambient.drip { animation: drip 1.8s ease-in infinite; }
+@keyframes drip { to { transform: translateY(32px); opacity: 0; } }
+.ambient.flag { transform-origin: 162px 44px; animation: flag 3s ease-in-out infinite; }
+@keyframes flag { 50% { transform: skewY(2deg) scaleX(0.94); } }
+
+.falling { animation: fall linear forwards; }
+@keyframes fall { from { top: 0; } to { top: 78%; } }
+@media (prefers-reduced-motion: reduce) { .falling { animation: none; top: 30%; } }

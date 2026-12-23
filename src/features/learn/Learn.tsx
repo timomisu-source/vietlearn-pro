@@ -11,6 +11,11 @@ export function Learn() {
       <PageHeader title="Your path, north to south">
         Seven levels, each named for a stop on the way from Hà Nội to Cà Mau. Lessons are being written now, starting with A0.
       </PageHeader>
+      <p className="mb-8 flex flex-wrap gap-3">
+        <ButtonLink to="/practice">Practice and review</ButtonLink>
+        <ButtonLink to="/talk" variant="quiet">Conversations</ButtonLink>
+        <ButtonLink to="/read" variant="quiet">Read and listen</ButtonLink>
+      </p>
       <ol className="border-l-2 border-line">
         {LEVEL_PLANS.map((plan) => (
           <li key={plan.level} className="relative pb-10 pl-7">
