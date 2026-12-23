@@ -624,6 +624,22 @@ On the owner's instruction, each agent scanned the finished foundation, picked t
 - [x] R85 More Vietnamese look and more animation
 - [x] R86 Engaging homepage menu to choose between ways to learn
 
+### 8.9b Added by the owner during the build
+- [x] R87 At least 15 topics in Explore Vietnam (21)
+- [x] R88 At least 15 to 20 games, including mind, classic Vietnamese, board and arcade sports games (30)
+- [x] R89 Spaced repetition, and a quiz with chosen length and difficulty
+- [x] R90 Reading tab with passages
+- [x] R91 An original Vietnamese mascot bird (Lạc)
+- [x] R92 Works on a phone
+- [x] R93 Mistakes review, listening and speaking tests, badges, short audio episodes
+- [x] R94 A dedicated security check before publishing (nothing critical or high found)
+- [x] R95 At least 30 conversations across varied themes (30)
+- [ ] R96 At least 30 lesson parts in every level A0 to C2. **A0 done (30), A1 to C2 to write** (replaces the 70-lesson plan)
+- [x] R97 15 simulated learners tried the app (one agent, not real people); urgent findings fixed
+- [x] R98 Use Sonnet 5.6 for all work unless the owner asks for another model
+
+Still open from the simulated learners: a travel phrase pack, and word games and suggestions that follow the chosen level.
+
 ### 8.10 Phases
 - [x] Phase 1: Audit & Blueprint
 - [x] Phase 2: Foundation & Design System (R55–R61, R70–R80 foundations)
@@ -660,7 +676,7 @@ On the owner's instruction, each agent scanned the finished foundation, picked t
 
 **Preview inside Claude:** `npm run build:artifact` writes a copy to `dist-artifact` that runs in Claude's sandboxed frame. Saving a progress file and offline use don't work there.
 
-**Next step (Phase 3):** the A0 lessons first, then conversations (café owner, then the market), then the food and Nguyễn dynasty modules. Add new words and phrases to `src/content/data`, then run `tools/audio/generate.py`. The old app stays in Git history at `f8ef413`.
+**Next step:** finish recording (`tools/audio/generate.py --dialect south|north --only phrases --missing`, safe to restart), then write A1's 30 parts in `src/content/data/lessons-a1.json` in the shape of `lessons-a0.json`, and add the file to `content/lessons.ts` and `spoken_lines`. Two old commits carry a work email as author; tell the owner before the repository is made public. The old app stays in Git history at `f8ef413`.
 
 | Date | Milestone | By |
 |---|---|---|
@@ -668,3 +684,6 @@ On the owner's instruction, each agent scanned the finished foundation, picked t
 | 2026-12-23 | Owner approved the blueprint, with progress on the device | Owner |
 | 2026-12-23 | Phase 2 foundation: Vite, TypeScript, storage, design system, tests | Architect, Brand, QA |
 | 2026-12-23 | Recorded audio, lantern homepage, Tone Sniper, phrases, 4 stories, 9 top 10s | All 9 agent passes |
+| 2026-12-23 | 21 stories, 30 games, 30 conversations, flashcards, quizzes, reading, episodes, badges, mascot | Content and game passes |
+| 2026-12-23 | Security check and simulated-learner pass, with fixes | Security agent, learner agent |
+| 2026-12-23 | A0: 30 lesson parts and the lesson player | Educator, Linguist, Architect |
