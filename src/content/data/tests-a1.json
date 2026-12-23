@@ -1,0 +1,302 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t1-1",
+        "vi": "Bạn làm nghề gì?",
+        "en": "What is your job?",
+        "options": [
+          "Tôi là giáo viên.",
+          "Tôi làm gì.",
+          "Tôi hai mươi tuổi."
+        ],
+        "why": "Nghề asks for a job."
+      },
+      {
+        "id": "l-a1-t1-2",
+        "vi": "Bạn có mấy anh chị em?",
+        "en": "How many siblings?",
+        "options": [
+          "Tôi có một em gái.",
+          "Tôi có một giờ.",
+          "Em gái có tôi mấy."
+        ],
+        "why": "Number, then who."
+      },
+      {
+        "id": "l-a1-t1-3",
+        "vi": "Cái ví này của ai?",
+        "en": "Whose wallet is this?",
+        "options": [
+          "Của tôi ạ.",
+          "Ví là ai.",
+          "Tôi của ví."
+        ],
+        "why": "Của + owner."
+      },
+      {
+        "id": "l-a1-t1-4",
+        "vi": "Mấy giờ rồi?",
+        "en": "What time is it?",
+        "options": [
+          "Tám giờ rưỡi.",
+          "Tám tuổi rưỡi.",
+          "Thứ Tám."
+        ],
+        "why": "Giờ is the hour."
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t2-1",
+        "vi": "Hôm nay là thứ mấy?",
+        "en": "What day is it?",
+        "options": [
+          "Hôm nay là thứ Sáu.",
+          "Hôm nay là sáu giờ.",
+          "Hôm nay là tháng sáu."
+        ],
+        "why": "Thứ names a weekday."
+      },
+      {
+        "id": "l-a1-t2-2",
+        "vi": "Sinh nhật bạn ngày nào?",
+        "en": "When is your birthday?",
+        "options": [
+          "Ngày mười tháng năm.",
+          "Tháng ngày năm mười.",
+          "Mười tuổi."
+        ],
+        "why": "Day before month."
+      },
+      {
+        "id": "l-a1-t2-3",
+        "vi": "Buổi sáng bạn làm gì?",
+        "en": "What do you do in the morning?",
+        "options": [
+          "Tôi thức dậy rồi ăn sáng.",
+          "Tôi đi ngủ trước rồi sau đó ăn tối.",
+          "Buổi sáng tôi gì."
+        ],
+        "why": "Morning things."
+      },
+      {
+        "id": "l-a1-t2-4",
+        "vi": "Ăn cơm chưa?",
+        "en": "Have you eaten?",
+        "options": [
+          "Chưa, mình chưa ăn.",
+          "Đang, mình rồi chưa.",
+          "Cơm ăn chưa gì."
+        ],
+        "why": "Chưa means not yet."
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t3-1",
+        "vi": "Mua xoài đi em!",
+        "en": "Buy some mangoes!",
+        "options": [
+          "Bao nhiêu một cân ạ?",
+          "Năm nay chị bao nhiêu tuổi rồi ạ?",
+          "Xoài ở đâu tuổi?"
+        ],
+        "why": "Ask the price per kilo."
+      },
+      {
+        "id": "l-a1-t3-2",
+        "vi": "Năm mươi nghìn một cân.",
+        "en": "Fifty thousand a kilo.",
+        "options": [
+          "Bớt một chút được không chị?",
+          "Đắt quá, tôi không mua đâu, thôi nhé!",
+          "Cho tôi năm mươi."
+        ],
+        "why": "Bargain gently."
+      },
+      {
+        "id": "l-a1-t3-3",
+        "vi": "Em mặc cỡ nào?",
+        "en": "What size do you wear?",
+        "options": [
+          "Cỡ nhỏ ạ.",
+          "Màu nhỏ ạ.",
+          "Áo đỏ tuổi."
+        ],
+        "why": "Cỡ is size."
+      },
+      {
+        "id": "l-a1-t3-4",
+        "vi": "Chị cần gì?",
+        "en": "What do you need?",
+        "options": [
+          "Tôi muốn đổi tiền.",
+          "Tôi tiền muốn là.",
+          "Tôi đổi muốn không."
+        ],
+        "why": "Muốn + verb."
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t4-1",
+        "vi": "Bạn biết nấu ăn không?",
+        "en": "Can you cook?",
+        "options": [
+          "Biết một chút.",
+          "Được một giờ.",
+          "Ăn biết nấu."
+        ],
+        "why": "Biết is know how."
+      },
+      {
+        "id": "l-a1-t4-2",
+        "vi": "Hôm nay trời thế nào?",
+        "en": "How is the weather?",
+        "options": [
+          "Trời nóng quá.",
+          "Trời là ai.",
+          "Nóng ở đâu."
+        ],
+        "why": "Trời + quality."
+      },
+      {
+        "id": "l-a1-t4-3",
+        "vi": "Em bị sao?",
+        "en": "What's wrong?",
+        "options": [
+          "Em bị đau đầu.",
+          "Em bị đầu bếp.",
+          "Em đau sao bị."
+        ],
+        "why": "Bị + complaint."
+      },
+      {
+        "id": "l-a1-t4-4",
+        "vi": "Anh bị dị ứng thuốc gì không?",
+        "en": "Any medicine allergy?",
+        "options": [
+          "Dạ không ạ.",
+          "Dạ, ngày ba lần.",
+          "Thuốc ho quá."
+        ],
+        "why": "Answer the yes or no question."
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t5-1",
+        "vi": "Anh đi đâu ạ?",
+        "en": "Where to?",
+        "options": [
+          "Cho tôi đến địa chỉ này.",
+          "Tôi là địa chỉ này.",
+          "Đâu đi anh."
+        ],
+        "why": "Cho tôi đến + place."
+      },
+      {
+        "id": "l-a1-t5-2",
+        "vi": "Chị đã đặt phòng chưa?",
+        "en": "Have you booked?",
+        "options": [
+          "Rồi, tôi đã đặt phòng.",
+          "Rồi, tôi trả phòng.",
+          "Phòng đặt tôi ai."
+        ],
+        "why": "Đặt is book."
+      },
+      {
+        "id": "l-a1-t5-3",
+        "vi": "Anh chị dùng gì ạ?",
+        "en": "What would you like?",
+        "options": [
+          "Cho chúng tôi xem thực đơn.",
+          "Chúng tôi là thực đơn.",
+          "Dùng tôi cơm."
+        ],
+        "why": "Ask for the menu."
+      },
+      {
+        "id": "l-a1-t5-4",
+        "vi": "Chị trả tiền mặt hay thẻ?",
+        "en": "Cash or card?",
+        "options": [
+          "Tôi trả tiền mặt.",
+          "Tôi mặt trả tiền thừa.",
+          "Thẻ ở đâu gì."
+        ],
+        "why": "Hay offers a choice."
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "level": "A1",
+    "turns": [
+      {
+        "id": "l-a1-t6-1",
+        "vi": "Bưu điện ở đâu em?",
+        "en": "Where is the post office?",
+        "options": [
+          "Ở bên cạnh ngân hàng ạ.",
+          "Là bưu điện ngân hàng.",
+          "Bên cạnh bao nhiêu."
+        ],
+        "why": "Place words follow ở."
+      },
+      {
+        "id": "l-a1-t6-2",
+        "vi": "Bạn thích làm gì lúc rảnh?",
+        "en": "What do you do for fun?",
+        "options": [
+          "Mình thích đọc sách.",
+          "Mình rảnh không bao giờ gì.",
+          "Mình làm nghề sách."
+        ],
+        "why": "Thích + activity."
+      },
+      {
+        "id": "l-a1-t6-3",
+        "vi": "Tối nay bạn rảnh không?",
+        "en": "Free tonight?",
+        "options": [
+          "Tiếc quá, mình bận rồi.",
+          "Tiếc quá, mình rảnh rồi bận.",
+          "Tối nay là thứ mấy tuổi."
+        ],
+        "why": "A gentle no."
+      },
+      {
+        "id": "l-a1-t6-4",
+        "vi": "Cháu chúc bà gì nào?",
+        "en": "What do you wish grandma?",
+        "options": [
+          "Cháu chúc bà nhiều sức khỏe.",
+          "Cháu chúc bà đi ngủ.",
+          "Bà chúc cháu tiền."
+        ],
+        "why": "Health comes first."
+      }
+    ]
+  }
+]

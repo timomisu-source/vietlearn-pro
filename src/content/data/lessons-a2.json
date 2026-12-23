@@ -1,0 +1,3055 @@
+[
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "title": "Asking the way",
+    "canDo": "Ask for directions and follow two or three steps.",
+    "words": [
+      {
+        "id": "l-a2-01-1",
+        "text": "ngã tư",
+        "en": "crossroads"
+      },
+      {
+        "id": "l-a2-01-2",
+        "text": "ngã ba",
+        "en": "three-way junction"
+      },
+      {
+        "id": "l-a2-01-3",
+        "text": "đèn đỏ",
+        "en": "traffic light"
+      },
+      {
+        "id": "l-a2-01-4",
+        "text": "đi qua",
+        "en": "to go past"
+      },
+      {
+        "id": "l-a2-01-5",
+        "text": "đối diện",
+        "en": "opposite"
+      },
+      {
+        "id": "l-a2-01-6",
+        "text": "cách đây",
+        "en": "from here (distance)"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Landmarks",
+        "body": "People say “near the market” or “opposite the bank” more often than street numbers."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đối diện” means…",
+        "options": [
+          "opposite",
+          "behind",
+          "far from"
+        ],
+        "why": "Đối diện: facing."
+      },
+      {
+        "prompt": "“Cách đây bao xa?” asks…",
+        "options": [
+          "how far it is",
+          "how much it costs",
+          "what time it is"
+        ],
+        "why": "Bao xa: how far."
+      },
+      {
+        "prompt": "“ngã tư” is…",
+        "options": [
+          "a crossroads",
+          "a roundabout",
+          "a bridge"
+        ],
+        "why": "Tư is four."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-01-b1",
+        "en": "Turn right at the crossroads",
+        "parts": [
+          "đến",
+          "ngã tư",
+          "thì",
+          "rẽ phải"
+        ],
+        "why": "Thì links the point to the action."
+      },
+      {
+        "id": "l-a2-01-b2",
+        "en": "The pharmacy is opposite the school",
+        "parts": [
+          "hiệu thuốc",
+          "ở",
+          "đối diện",
+          "trường học"
+        ],
+        "why": "Ở then the place word."
+      }
+    ],
+    "hook": {
+      "title": "Lost in the old quarter",
+      "body": "Directions come as short commands with landmarks."
+    },
+    "recap": "Ngã tư, đèn đỏ, đối diện."
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "title": "Buses and trains",
+    "canDo": "Buy a ticket and check departure times.",
+    "words": [
+      {
+        "id": "l-a2-02-1",
+        "text": "vé",
+        "en": "ticket"
+      },
+      {
+        "id": "l-a2-02-2",
+        "text": "một chiều",
+        "en": "one way"
+      },
+      {
+        "id": "l-a2-02-3",
+        "text": "khứ hồi",
+        "en": "return"
+      },
+      {
+        "id": "l-a2-02-4",
+        "text": "khởi hành",
+        "en": "to depart"
+      },
+      {
+        "id": "l-a2-02-5",
+        "text": "đến nơi",
+        "en": "to arrive"
+      },
+      {
+        "id": "l-a2-02-6",
+        "text": "tàu hỏa",
+        "en": "train",
+        "south": "xe lửa"
+      },
+      {
+        "id": "l-a2-02-7",
+        "text": "giường nằm",
+        "en": "sleeper berth"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Buying",
+        "body": "“Cho tôi một vé đi Huế” means one ticket to Huế."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“khứ hồi” is…",
+        "options": [
+          "return",
+          "one way",
+          "cancelled"
+        ],
+        "why": "Go and come back."
+      },
+      {
+        "prompt": "“Mấy giờ tàu khởi hành?” asks…",
+        "options": [
+          "when the train leaves",
+          "how long the train is",
+          "where the station is"
+        ],
+        "why": "Khởi hành: depart."
+      },
+      {
+        "prompt": "A sleeper bus is…",
+        "options": [
+          "xe giường nằm",
+          "xe ôm",
+          "xe đạp đôi cho hai người"
+        ],
+        "why": "Giường nằm: lying bed."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-02-b1",
+        "en": "One return ticket to Da Nang",
+        "parts": [
+          "một vé",
+          "khứ hồi",
+          "đi",
+          "Đà Nẵng"
+        ],
+        "why": "Đi means to."
+      },
+      {
+        "id": "l-a2-02-b2",
+        "en": "The bus arrives at six",
+        "parts": [
+          "xe",
+          "đến nơi",
+          "lúc",
+          "sáu giờ"
+        ],
+        "why": "Lúc for times."
+      }
+    ],
+    "hook": {
+      "title": "Long distances",
+      "body": "Sleeper buses and the north–south railway connect the country."
+    },
+    "recap": "Vé, khởi hành, đến nơi."
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "title": "Planning a trip",
+    "canDo": "Say where you plan to go and for how long.",
+    "words": [
+      {
+        "id": "l-a2-03-1",
+        "text": "dự định",
+        "en": "to plan to"
+      },
+      {
+        "id": "l-a2-03-2",
+        "text": "chuyến đi",
+        "en": "a trip"
+      },
+      {
+        "id": "l-a2-03-3",
+        "text": "ở lại",
+        "en": "to stay"
+      },
+      {
+        "id": "l-a2-03-4",
+        "text": "đêm",
+        "en": "night"
+      },
+      {
+        "id": "l-a2-03-5",
+        "text": "biển",
+        "en": "sea, beach"
+      },
+      {
+        "id": "l-a2-03-6",
+        "text": "núi",
+        "en": "mountain"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Duration",
+        "body": "“Ba ngày hai đêm” is three days and two nights, the usual package."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“dự định” means…",
+        "options": [
+          "plan to",
+          "forget to",
+          "refuse to"
+        ],
+        "why": "An intention."
+      },
+      {
+        "prompt": "“Ở lại hai đêm” is…",
+        "options": [
+          "stay two nights",
+          "leave in two nights",
+          "two nights ago"
+        ],
+        "why": "Ở lại: stay."
+      },
+      {
+        "prompt": "“chuyến đi” is…",
+        "options": [
+          "a trip",
+          "a ticket office",
+          "a hotel"
+        ],
+        "why": "Chuyến counts journeys."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-03-b1",
+        "en": "I plan to go to the sea",
+        "parts": [
+          "tôi",
+          "dự định",
+          "đi",
+          "biển"
+        ],
+        "why": "Plan + verb."
+      },
+      {
+        "id": "l-a2-03-b2",
+        "en": "How long will you stay?",
+        "parts": [
+          "bạn",
+          "sẽ",
+          "ở lại",
+          "bao lâu"
+        ],
+        "why": "Duration goes last."
+      }
+    ],
+    "hook": {
+      "title": "The plan",
+      "body": "Dự định states an intention."
+    },
+    "recap": "Dự định, chuyến đi, ở lại."
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "title": "Booking and changing",
+    "canDo": "Change or cancel a booking politely.",
+    "words": [
+      {
+        "id": "l-a2-04-1",
+        "text": "đổi",
+        "en": "to change"
+      },
+      {
+        "id": "l-a2-04-2",
+        "text": "hủy",
+        "en": "to cancel"
+      },
+      {
+        "id": "l-a2-04-3",
+        "text": "xác nhận",
+        "en": "to confirm"
+      },
+      {
+        "id": "l-a2-04-4",
+        "text": "hoàn tiền",
+        "en": "to refund"
+      },
+      {
+        "id": "l-a2-04-5",
+        "text": "còn chỗ",
+        "en": "to have space left"
+      },
+      {
+        "id": "l-a2-04-6",
+        "text": "hết chỗ",
+        "en": "fully booked"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Softener",
+        "body": "“Cho tôi đổi sang ngày mai được không ạ?” is polite and clear."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hủy” means…",
+        "options": [
+          "cancel",
+          "confirm",
+          "pay"
+        ],
+        "why": "Cancel."
+      },
+      {
+        "prompt": "“hết chỗ” means…",
+        "options": [
+          "fully booked",
+          "free entry",
+          "seat available"
+        ],
+        "why": "Hết: none left."
+      },
+      {
+        "prompt": "“Xác nhận giúp tôi” asks for…",
+        "options": [
+          "a confirmation",
+          "a discount",
+          "a map"
+        ],
+        "why": "Xác nhận."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-04-b1",
+        "en": "I want to change the date",
+        "parts": [
+          "tôi",
+          "muốn",
+          "đổi",
+          "ngày"
+        ],
+        "why": "Verb chain."
+      },
+      {
+        "id": "l-a2-04-b2",
+        "en": "Can I get a refund?",
+        "parts": [
+          "tôi",
+          "được",
+          "hoàn tiền",
+          "không"
+        ],
+        "why": "Được … không."
+      }
+    ],
+    "hook": {
+      "title": "Plans change",
+      "body": "Start with xin lỗi and give the new time."
+    },
+    "recap": "Đổi, hủy, xác nhận."
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "title": "Describing people",
+    "canDo": "Say what someone looks like.",
+    "words": [
+      {
+        "id": "l-a2-05-1",
+        "text": "tóc dài",
+        "en": "long hair"
+      },
+      {
+        "id": "l-a2-05-2",
+        "text": "tóc ngắn",
+        "en": "short hair"
+      },
+      {
+        "id": "l-a2-05-3",
+        "text": "đeo kính",
+        "en": "to wear glasses"
+      },
+      {
+        "id": "l-a2-05-4",
+        "text": "trẻ",
+        "en": "young"
+      },
+      {
+        "id": "l-a2-05-5",
+        "text": "già",
+        "en": "old (of people)"
+      },
+      {
+        "id": "l-a2-05-6",
+        "text": "dễ thương",
+        "en": "cute, lovely"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Kindness",
+        "body": "Say someone is lớn tuổi (older) rather than già when speaking of elders."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đeo kính” means…",
+        "options": [
+          "wear glasses",
+          "wear a hat",
+          "carry a bag"
+        ],
+        "why": "Kính: glasses."
+      },
+      {
+        "prompt": "The politer way to call someone elderly…",
+        "options": [
+          "lớn tuổi",
+          "già quá",
+          "cũ"
+        ],
+        "why": "Cũ is for things."
+      },
+      {
+        "prompt": "“tóc ngắn” is…",
+        "options": [
+          "short hair",
+          "long hair",
+          "black hair"
+        ],
+        "why": "Ngắn: short."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-05-b1",
+        "en": "She has long hair",
+        "parts": [
+          "chị ấy",
+          "có",
+          "tóc dài"
+        ],
+        "why": "Ấy marks he or she."
+      },
+      {
+        "id": "l-a2-05-b2",
+        "en": "The man wearing glasses is my teacher",
+        "parts": [
+          "người",
+          "đeo kính",
+          "là",
+          "thầy tôi"
+        ],
+        "why": "Description follows người."
+      }
+    ],
+    "hook": {
+      "title": "Who do you mean?",
+      "body": "Height, hair and glasses help identify someone."
+    },
+    "recap": "Tóc dài, đeo kính, dễ thương."
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "title": "Personality",
+    "canDo": "Describe what someone is like.",
+    "words": [
+      {
+        "id": "l-a2-06-1",
+        "text": "vui tính",
+        "en": "cheerful, funny"
+      },
+      {
+        "id": "l-a2-06-2",
+        "text": "hiền",
+        "en": "gentle"
+      },
+      {
+        "id": "l-a2-06-3",
+        "text": "chăm chỉ",
+        "en": "hard-working"
+      },
+      {
+        "id": "l-a2-06-4",
+        "text": "lười",
+        "en": "lazy"
+      },
+      {
+        "id": "l-a2-06-5",
+        "text": "tốt bụng",
+        "en": "kind-hearted"
+      },
+      {
+        "id": "l-a2-06-6",
+        "text": "nhút nhát",
+        "en": "shy"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Modesty",
+        "body": "If praised, “Đâu có!” (not really) is a common reply."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“chăm chỉ” means…",
+        "options": [
+          "hard-working",
+          "rather lazy at work",
+          "shy"
+        ],
+        "why": "Diligent."
+      },
+      {
+        "prompt": "“tốt bụng” is…",
+        "options": [
+          "kind-hearted",
+          "hungry",
+          "strong and in good health"
+        ],
+        "why": "Good + belly, a kind heart."
+      },
+      {
+        "prompt": "A modest reply to praise…",
+        "options": [
+          "Đâu có ạ",
+          "Đúng rồi ạ",
+          "Tôi biết"
+        ],
+        "why": "Play it down."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-06-b1",
+        "en": "My friend is very funny",
+        "parts": [
+          "bạn tôi",
+          "rất",
+          "vui tính"
+        ],
+        "why": "Rất before the quality."
+      },
+      {
+        "id": "l-a2-06-b2",
+        "en": "He is a bit shy",
+        "parts": [
+          "anh ấy",
+          "hơi",
+          "nhút nhát"
+        ],
+        "why": "Hơi: slightly."
+      }
+    ],
+    "hook": {
+      "title": "Character words",
+      "body": "Praise is common, but people often answer modestly."
+    },
+    "recap": "Vui tính, hiền, chăm chỉ."
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "title": "Past events",
+    "canDo": "Tell what you did yesterday and last week.",
+    "words": [
+      {
+        "id": "l-a2-07-1",
+        "text": "tuần trước",
+        "en": "last week"
+      },
+      {
+        "id": "l-a2-07-2",
+        "text": "năm ngoái",
+        "en": "last year"
+      },
+      {
+        "id": "l-a2-07-3",
+        "text": "lúc nãy",
+        "en": "a moment ago",
+        "south": "hồi nãy"
+      },
+      {
+        "id": "l-a2-07-4",
+        "text": "đã từng",
+        "en": "once, have ever"
+      },
+      {
+        "id": "l-a2-07-5",
+        "text": "lần đầu",
+        "en": "first time"
+      },
+      {
+        "id": "l-a2-07-6",
+        "text": "xong",
+        "en": "finished"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Ever",
+        "body": "“Bạn đã từng đến Huế chưa?” asks if you have ever been."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“năm ngoái” is…",
+        "options": [
+          "last year",
+          "next year",
+          "this year"
+        ],
+        "why": "Ngoái: past."
+      },
+      {
+        "prompt": "“đã từng” expresses…",
+        "options": [
+          "experience",
+          "a wish",
+          "a command"
+        ],
+        "why": "Have ever."
+      },
+      {
+        "prompt": "“Tôi ăn xong rồi” means…",
+        "options": [
+          "I've finished eating",
+          "I'm about to eat",
+          "I want to eat"
+        ],
+        "why": "Xong: done."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-07-b1",
+        "en": "I went to Hue last year",
+        "parts": [
+          "năm ngoái tôi",
+          "đi",
+          "Huế"
+        ],
+        "why": "Time first."
+      },
+      {
+        "id": "l-a2-07-b2",
+        "en": "This is my first time",
+        "parts": [
+          "đây",
+          "là",
+          "lần đầu",
+          "của tôi"
+        ],
+        "why": "Lần đầu."
+      }
+    ],
+    "hook": {
+      "title": "Time words do the job",
+      "body": "Đã helps, but a time word alone is often enough."
+    },
+    "recap": "Tuần trước, đã từng, xong."
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "title": "Telling a simple story",
+    "canDo": "Order events with first, then and finally.",
+    "words": [
+      {
+        "id": "l-a2-08-1",
+        "text": "đầu tiên",
+        "en": "first"
+      },
+      {
+        "id": "l-a2-08-2",
+        "text": "sau đó",
+        "en": "after that"
+      },
+      {
+        "id": "l-a2-08-3",
+        "text": "cuối cùng",
+        "en": "finally"
+      },
+      {
+        "id": "l-a2-08-4",
+        "text": "bỗng nhiên",
+        "en": "suddenly"
+      },
+      {
+        "id": "l-a2-08-5",
+        "text": "trong khi",
+        "en": "while"
+      },
+      {
+        "id": "l-a2-08-6",
+        "text": "khi",
+        "en": "when"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Khi",
+        "body": "“Khi tôi đến, trời đang mưa” gives the background first."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“sau đó” means…",
+        "options": [
+          "after that",
+          "before that",
+          "because"
+        ],
+        "why": "Sequence."
+      },
+      {
+        "prompt": "“bỗng nhiên” means…",
+        "options": [
+          "suddenly",
+          "slowly",
+          "finally"
+        ],
+        "why": "Sudden."
+      },
+      {
+        "prompt": "“cuối cùng” introduces…",
+        "options": [
+          "the end",
+          "the start",
+          "a question"
+        ],
+        "why": "Finally."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-08-b1",
+        "en": "First we ate, then we walked",
+        "parts": [
+          "đầu tiên",
+          "chúng tôi ăn",
+          "sau đó",
+          "đi dạo"
+        ],
+        "why": "Đi dạo: stroll."
+      },
+      {
+        "id": "l-a2-08-b2",
+        "en": "While I waited it rained",
+        "parts": [
+          "trong khi",
+          "tôi đợi",
+          "thì",
+          "trời mưa"
+        ],
+        "why": "Thì introduces the main event."
+      }
+    ],
+    "hook": {
+      "title": "Beginning, middle, end",
+      "body": "Linking words make your story easy to follow."
+    },
+    "recap": "Đầu tiên, sau đó, cuối cùng."
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "title": "Future plans",
+    "canDo": "Talk about hopes and intentions.",
+    "words": [
+      {
+        "id": "l-a2-09-1",
+        "text": "hy vọng",
+        "en": "to hope"
+      },
+      {
+        "id": "l-a2-09-2",
+        "text": "ước mơ",
+        "en": "dream"
+      },
+      {
+        "id": "l-a2-09-3",
+        "text": "tương lai",
+        "en": "future"
+      },
+      {
+        "id": "l-a2-09-4",
+        "text": "sắp",
+        "en": "about to"
+      },
+      {
+        "id": "l-a2-09-5",
+        "text": "chắc chắn",
+        "en": "certainly"
+      },
+      {
+        "id": "l-a2-09-6",
+        "text": "có lẽ",
+        "en": "perhaps"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Degrees",
+        "body": "Chắc chắn is certain, chắc is probably, có lẽ is perhaps."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“có lẽ” means…",
+        "options": [
+          "perhaps",
+          "certainly",
+          "never"
+        ],
+        "why": "Possibility."
+      },
+      {
+        "prompt": "“sắp mưa” means…",
+        "options": [
+          "about to rain",
+          "it rained",
+          "rarely rains"
+        ],
+        "why": "Sắp: soon."
+      },
+      {
+        "prompt": "“ước mơ” is a…",
+        "options": [
+          "dream",
+          "debt",
+          "habit"
+        ],
+        "why": "A hope."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-09-b1",
+        "en": "I hope to see you again",
+        "parts": [
+          "tôi",
+          "hy vọng",
+          "gặp lại",
+          "bạn"
+        ],
+        "why": "Hope + verb."
+      },
+      {
+        "id": "l-a2-09-b2",
+        "en": "Perhaps I will move",
+        "parts": [
+          "có lẽ",
+          "tôi",
+          "sẽ",
+          "chuyển nhà"
+        ],
+        "why": "Chuyển nhà: move house."
+      }
+    ],
+    "hook": {
+      "title": "Looking ahead",
+      "body": "Sẽ, muốn and hy vọng each give a different strength."
+    },
+    "recap": "Sẽ, sắp, hy vọng, có lẽ."
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "title": "Renting a room",
+    "canDo": "Ask about rent, bills and rules.",
+    "words": [
+      {
+        "id": "l-a2-10-1",
+        "text": "thuê",
+        "en": "to rent"
+      },
+      {
+        "id": "l-a2-10-2",
+        "text": "chủ nhà",
+        "en": "landlord"
+      },
+      {
+        "id": "l-a2-10-3",
+        "text": "tiền nhà",
+        "en": "rent"
+      },
+      {
+        "id": "l-a2-10-4",
+        "text": "tiền điện",
+        "en": "electricity bill"
+      },
+      {
+        "id": "l-a2-10-5",
+        "text": "tiền nước",
+        "en": "water bill"
+      },
+      {
+        "id": "l-a2-10-6",
+        "text": "đặt cọc",
+        "en": "deposit"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Ask early",
+        "body": "Ask what is included: “Đã gồm điện nước chưa?”"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đặt cọc” is…",
+        "options": [
+          "a deposit",
+          "a discount",
+          "a contract end"
+        ],
+        "why": "Deposit."
+      },
+      {
+        "prompt": "“Đã gồm điện nước chưa?” asks…",
+        "options": [
+          "whether utilities are included",
+          "whether the water heater works well",
+          "when rent is due"
+        ],
+        "why": "Gồm: include."
+      },
+      {
+        "prompt": "“chủ nhà” is…",
+        "options": [
+          "the landlord",
+          "the neighbour",
+          "the guest"
+        ],
+        "why": "Owner of the house."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-10-b1",
+        "en": "How much is the rent each month?",
+        "parts": [
+          "tiền nhà",
+          "mỗi tháng",
+          "bao nhiêu"
+        ],
+        "why": "Mỗi: each."
+      },
+      {
+        "id": "l-a2-10-b2",
+        "en": "I want to rent this room",
+        "parts": [
+          "tôi",
+          "muốn",
+          "thuê",
+          "phòng này"
+        ],
+        "why": "Này follows."
+      }
+    ],
+    "hook": {
+      "title": "Finding a place",
+      "body": "Utilities are often charged separately by meter."
+    },
+    "recap": "Thuê, đặt cọc, chủ nhà."
+  },
+  {
+    "id": "a2-11",
+    "level": "A2",
+    "title": "Household problems",
+    "canDo": "Report something broken.",
+    "words": [
+      {
+        "id": "l-a2-11-1",
+        "text": "hỏng",
+        "en": "broken",
+        "south": "hư"
+      },
+      {
+        "id": "l-a2-11-2",
+        "text": "sửa",
+        "en": "to fix"
+      },
+      {
+        "id": "l-a2-11-3",
+        "text": "vòi nước",
+        "en": "tap"
+      },
+      {
+        "id": "l-a2-11-4",
+        "text": "máy lạnh",
+        "en": "air conditioner"
+      },
+      {
+        "id": "l-a2-11-5",
+        "text": "bóng đèn",
+        "en": "light bulb"
+      },
+      {
+        "id": "l-a2-11-6",
+        "text": "thợ",
+        "en": "tradesperson"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Urgency",
+        "body": "Add “gấp” for urgent: cần sửa gấp."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“sửa” means…",
+        "options": [
+          "repair",
+          "buy",
+          "clean"
+        ],
+        "why": "Fix."
+      },
+      {
+        "prompt": "“Vòi nước bị rò” means…",
+        "options": [
+          "the tap is leaking",
+          "the tap is new",
+          "there is no tap"
+        ],
+        "why": "Rò: leak."
+      },
+      {
+        "prompt": "“thợ điện” is…",
+        "options": [
+          "an electrician",
+          "a plumber who fixes pipes",
+          "a painter"
+        ],
+        "why": "Thợ + field."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-11-b1",
+        "en": "The air conditioner is broken",
+        "parts": [
+          "máy lạnh",
+          "bị",
+          "hỏng"
+        ],
+        "why": "Bị marks trouble."
+      },
+      {
+        "id": "l-a2-11-b2",
+        "en": "Can you send someone to fix it?",
+        "parts": [
+          "anh",
+          "cho người",
+          "đến sửa",
+          "được không"
+        ],
+        "why": "Softened request."
+      }
+    ],
+    "hook": {
+      "title": "It's broken",
+      "body": "Bị hỏng describes a fault; sửa is to fix."
+    },
+    "recap": "Hỏng, sửa, thợ."
+  },
+  {
+    "id": "a2-12",
+    "level": "A2",
+    "title": "At the doctor",
+    "canDo": "Describe symptoms and how long they've lasted.",
+    "words": [
+      {
+        "id": "l-a2-12-1",
+        "text": "bác sĩ",
+        "en": "doctor"
+      },
+      {
+        "id": "l-a2-12-2",
+        "text": "triệu chứng",
+        "en": "symptom"
+      },
+      {
+        "id": "l-a2-12-3",
+        "text": "từ hôm qua",
+        "en": "since yesterday"
+      },
+      {
+        "id": "l-a2-12-4",
+        "text": "chóng mặt",
+        "en": "dizzy"
+      },
+      {
+        "id": "l-a2-12-5",
+        "text": "đau lưng",
+        "en": "backache"
+      },
+      {
+        "id": "l-a2-12-6",
+        "text": "đơn thuốc",
+        "en": "prescription"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Since",
+        "body": "Từ + time, then the symptom."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“triệu chứng” means…",
+        "options": [
+          "symptom",
+          "medicine",
+          "hospital"
+        ],
+        "why": "Symptom."
+      },
+      {
+        "prompt": "“chóng mặt” is feeling…",
+        "options": [
+          "dizzy",
+          "hungry",
+          "cold"
+        ],
+        "why": "Dizzy."
+      },
+      {
+        "prompt": "“đơn thuốc” is a…",
+        "options": [
+          "prescription",
+          "receipt",
+          "appointment"
+        ],
+        "why": "Medicine list."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-12-b1",
+        "en": "I've had a fever since yesterday",
+        "parts": [
+          "tôi",
+          "bị sốt",
+          "từ",
+          "hôm qua"
+        ],
+        "why": "Từ: since."
+      },
+      {
+        "id": "l-a2-12-b2",
+        "en": "Do I need to take medicine?",
+        "parts": [
+          "tôi",
+          "có cần",
+          "uống thuốc",
+          "không"
+        ],
+        "why": "Có … không."
+      }
+    ],
+    "hook": {
+      "title": "Tell the story",
+      "body": "Say where it hurts, since when, and how bad."
+    },
+    "recap": "Triệu chứng, đơn thuốc."
+  },
+  {
+    "id": "a2-13",
+    "level": "A2",
+    "title": "Healthy habits",
+    "canDo": "Talk about exercise, sleep and diet.",
+    "words": [
+      {
+        "id": "l-a2-13-1",
+        "text": "tập thể dục",
+        "en": "to exercise"
+      },
+      {
+        "id": "l-a2-13-2",
+        "text": "chạy bộ",
+        "en": "to jog"
+      },
+      {
+        "id": "l-a2-13-3",
+        "text": "ngủ đủ giấc",
+        "en": "to sleep enough"
+      },
+      {
+        "id": "l-a2-13-4",
+        "text": "ăn uống",
+        "en": "eating and drinking"
+      },
+      {
+        "id": "l-a2-13-5",
+        "text": "lành mạnh",
+        "en": "healthy"
+      },
+      {
+        "id": "l-a2-13-6",
+        "text": "bỏ thuốc lá",
+        "en": "to quit smoking"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Advice",
+        "body": "Nên means should: bạn nên ngủ sớm."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“nên” means…",
+        "options": [
+          "should",
+          "must not",
+          "already"
+        ],
+        "why": "Advice."
+      },
+      {
+        "prompt": "“chạy bộ” is…",
+        "options": [
+          "jogging",
+          "swimming",
+          "cycling"
+        ],
+        "why": "Bộ: on foot."
+      },
+      {
+        "prompt": "“lành mạnh” describes a…",
+        "options": [
+          "healthy way of life",
+          "something broken at home",
+          "long road"
+        ],
+        "why": "Wholesome."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-13-b1",
+        "en": "You should drink more water",
+        "parts": [
+          "bạn",
+          "nên",
+          "uống",
+          "nhiều nước"
+        ],
+        "why": "Nên before the verb."
+      },
+      {
+        "id": "l-a2-13-b2",
+        "en": "I exercise every morning",
+        "parts": [
+          "sáng nào",
+          "tôi",
+          "cũng",
+          "tập thể dục"
+        ],
+        "why": "Nào … cũng: every."
+      }
+    ],
+    "hook": {
+      "title": "Parks at dawn",
+      "body": "Many people exercise in parks early in the morning."
+    },
+    "recap": "Nên, lành mạnh."
+  },
+  {
+    "id": "a2-14",
+    "level": "A2",
+    "title": "Food flavours",
+    "canDo": "Describe taste and texture.",
+    "words": [
+      {
+        "id": "l-a2-14-1",
+        "text": "chua",
+        "en": "sour"
+      },
+      {
+        "id": "l-a2-14-2",
+        "text": "mặn",
+        "en": "salty"
+      },
+      {
+        "id": "l-a2-14-3",
+        "text": "ngọt",
+        "en": "sweet"
+      },
+      {
+        "id": "l-a2-14-4",
+        "text": "đắng",
+        "en": "bitter"
+      },
+      {
+        "id": "l-a2-14-5",
+        "text": "giòn",
+        "en": "crispy"
+      },
+      {
+        "id": "l-a2-14-6",
+        "text": "đậm đà",
+        "en": "rich, full flavoured"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Adjusting",
+        "body": "“Bớt mặn một chút” asks for less salt."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“chua” is…",
+        "options": [
+          "sour",
+          "salty",
+          "bitter"
+        ],
+        "why": "Sour."
+      },
+      {
+        "prompt": "“giòn” describes something…",
+        "options": [
+          "crispy",
+          "soft",
+          "cold"
+        ],
+        "why": "Texture."
+      },
+      {
+        "prompt": "“đậm đà” praises…",
+        "options": [
+          "rich flavour",
+          "a low price",
+          "fast service"
+        ],
+        "why": "Full taste."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-14-b1",
+        "en": "This soup is a bit salty",
+        "parts": [
+          "canh này",
+          "hơi",
+          "mặn"
+        ],
+        "why": "Hơi: slightly."
+      },
+      {
+        "id": "l-a2-14-b2",
+        "en": "The spring rolls are very crispy",
+        "parts": [
+          "nem",
+          "rất",
+          "giòn"
+        ],
+        "why": "Nem is the northern fried roll."
+      }
+    ],
+    "hook": {
+      "title": "Balance",
+      "body": "Vietnamese cooking balances sour, salty, sweet, bitter and spicy."
+    },
+    "recap": "Chua, mặn, ngọt, đắng, cay."
+  },
+  {
+    "id": "a2-15",
+    "level": "A2",
+    "title": "Cooking at home",
+    "canDo": "Name ingredients and simple steps.",
+    "words": [
+      {
+        "id": "l-a2-15-1",
+        "text": "tỏi",
+        "en": "garlic"
+      },
+      {
+        "id": "l-a2-15-2",
+        "text": "hành",
+        "en": "onion, scallion"
+      },
+      {
+        "id": "l-a2-15-3",
+        "text": "gạo",
+        "en": "uncooked rice"
+      },
+      {
+        "id": "l-a2-15-4",
+        "text": "xào",
+        "en": "to stir-fry"
+      },
+      {
+        "id": "l-a2-15-5",
+        "text": "luộc",
+        "en": "to boil"
+      },
+      {
+        "id": "l-a2-15-6",
+        "text": "nướng",
+        "en": "to grill"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Rice words",
+        "body": "Lúa grows, gạo is bought, cơm is eaten."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“cơm” is…",
+        "options": [
+          "cooked rice",
+          "rice plant",
+          "raw rice"
+        ],
+        "why": "Three words for rice."
+      },
+      {
+        "prompt": "“luộc” means…",
+        "options": [
+          "boil",
+          "grill",
+          "fry"
+        ],
+        "why": "Boil."
+      },
+      {
+        "prompt": "“tỏi” is…",
+        "options": [
+          "garlic",
+          "ginger",
+          "salt"
+        ],
+        "why": "Garlic."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-15-b1",
+        "en": "Stir-fry the greens with garlic",
+        "parts": [
+          "xào",
+          "rau",
+          "với",
+          "tỏi"
+        ],
+        "why": "Với: with."
+      },
+      {
+        "id": "l-a2-15-b2",
+        "en": "First boil the water",
+        "parts": [
+          "đầu tiên",
+          "đun",
+          "nước",
+          "sôi"
+        ],
+        "why": "Đun sôi: bring to the boil."
+      }
+    ],
+    "hook": {
+      "title": "From market to table",
+      "body": "Recipes use short commands."
+    },
+    "recap": "Xào, luộc, nướng."
+  },
+  {
+    "id": "a2-16",
+    "level": "A2",
+    "title": "Shopping for clothes",
+    "canDo": "Try on, compare and exchange.",
+    "words": [
+      {
+        "id": "l-a2-16-1",
+        "text": "thử",
+        "en": "to try"
+      },
+      {
+        "id": "l-a2-16-2",
+        "text": "chật",
+        "en": "tight"
+      },
+      {
+        "id": "l-a2-16-3",
+        "text": "rộng",
+        "en": "loose, wide"
+      },
+      {
+        "id": "l-a2-16-4",
+        "text": "vừa",
+        "en": "fits well"
+      },
+      {
+        "id": "l-a2-16-5",
+        "text": "phòng thử đồ",
+        "en": "fitting room"
+      },
+      {
+        "id": "l-a2-16-6",
+        "text": "đổi hàng",
+        "en": "to exchange goods"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Vừa",
+        "body": "“Vừa quá” means it fits perfectly."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“chật” means…",
+        "options": [
+          "tight",
+          "loose",
+          "cheap"
+        ],
+        "why": "Too small."
+      },
+      {
+        "prompt": "“Tôi thử được không?” asks…",
+        "options": [
+          "may I try it on?",
+          "may I pay later?",
+          "may I return it?"
+        ],
+        "why": "Thử: try."
+      },
+      {
+        "prompt": "“vừa” can mean…",
+        "options": [
+          "fits well",
+          "too big",
+          "dirty"
+        ],
+        "why": "Just right."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-16-b1",
+        "en": "This shirt is a bit loose",
+        "parts": [
+          "áo này",
+          "hơi",
+          "rộng"
+        ],
+        "why": "Quality after the noun."
+      },
+      {
+        "id": "l-a2-16-b2",
+        "en": "Where is the fitting room?",
+        "parts": [
+          "phòng thử đồ",
+          "ở đâu"
+        ],
+        "why": "Place then ở đâu."
+      }
+    ],
+    "hook": {
+      "title": "The right fit",
+      "body": "Say what is wrong: chật (tight) or rộng (loose)."
+    },
+    "recap": "Thử, chật, rộng, vừa."
+  },
+  {
+    "id": "a2-17",
+    "level": "A2",
+    "title": "Complaining politely",
+    "canDo": "Say something is wrong without causing offence.",
+    "words": [
+      {
+        "id": "l-a2-17-1",
+        "text": "nhầm",
+        "en": "to be mistaken",
+        "south": "lộn"
+      },
+      {
+        "id": "l-a2-17-2",
+        "text": "thiếu",
+        "en": "to be missing"
+      },
+      {
+        "id": "l-a2-17-3",
+        "text": "thừa",
+        "en": "extra",
+        "south": "dư"
+      },
+      {
+        "id": "l-a2-17-4",
+        "text": "phàn nàn",
+        "en": "to complain"
+      },
+      {
+        "id": "l-a2-17-5",
+        "text": "kiểm tra",
+        "en": "to check"
+      },
+      {
+        "id": "l-a2-17-6",
+        "text": "thông cảm",
+        "en": "to understand, sympathise"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Soft opening",
+        "body": "Start with “Anh ơi, hình như…” (it seems…)."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hình như” softens a…",
+        "options": [
+          "statement of a problem",
+          "a friendly greeting to a neighbour",
+          "goodbye"
+        ],
+        "why": "It seems."
+      },
+      {
+        "prompt": "“thiếu một món” means…",
+        "options": [
+          "one dish is missing",
+          "one extra dish",
+          "one dish is spoiled"
+        ],
+        "why": "Thiếu: lacking."
+      },
+      {
+        "prompt": "“Mong anh thông cảm” asks for…",
+        "options": [
+          "understanding",
+          "money",
+          "directions"
+        ],
+        "why": "Sympathy."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-17-b1",
+        "en": "I think the bill is wrong",
+        "parts": [
+          "hình như",
+          "hóa đơn",
+          "bị",
+          "nhầm"
+        ],
+        "why": "Softened."
+      },
+      {
+        "id": "l-a2-17-b2",
+        "en": "Please check it again",
+        "parts": [
+          "anh",
+          "kiểm tra",
+          "lại",
+          "giúp tôi"
+        ],
+        "why": "Lại: again."
+      }
+    ],
+    "hook": {
+      "title": "Save face",
+      "body": "A calm voice and a smile get better results than anger."
+    },
+    "recap": "Nhầm, thiếu, kiểm tra lại."
+  },
+  {
+    "id": "a2-18",
+    "level": "A2",
+    "title": "Making requests",
+    "canDo": "Ask for help in polite ways.",
+    "words": [
+      {
+        "id": "l-a2-18-1",
+        "text": "làm ơn",
+        "en": "please"
+      },
+      {
+        "id": "l-a2-18-2",
+        "text": "nhờ",
+        "en": "to ask a favour"
+      },
+      {
+        "id": "l-a2-18-3",
+        "text": "phiền",
+        "en": "to bother"
+      },
+      {
+        "id": "l-a2-18-4",
+        "text": "giùm",
+        "en": "for (me), Southern “giúp”"
+      },
+      {
+        "id": "l-a2-18-5",
+        "text": "một lát",
+        "en": "a short while"
+      },
+      {
+        "id": "l-a2-18-6",
+        "text": "sẵn lòng",
+        "en": "happy to help"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Three shapes",
+        "body": "“Làm ơn…”, “Nhờ anh…” and “… giúp em với ạ”."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“Phiền chị” begins a…",
+        "options": [
+          "polite request",
+          "refusal",
+          "a casual greeting in passing"
+        ],
+        "why": "Sorry to bother you."
+      },
+      {
+        "prompt": "“nhờ” means…",
+        "options": [
+          "ask a favour",
+          "remember",
+          "pay"
+        ],
+        "why": "Request help."
+      },
+      {
+        "prompt": "“sẵn lòng” shows…",
+        "options": [
+          "willingness",
+          "anger at being asked",
+          "doubt"
+        ],
+        "why": "Glad to."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-18-b1",
+        "en": "May I ask you a favour?",
+        "parts": [
+          "em",
+          "nhờ",
+          "anh",
+          "một chút được không"
+        ],
+        "why": "Soft and short."
+      },
+      {
+        "id": "l-a2-18-b2",
+        "en": "Please take a photo for us",
+        "parts": [
+          "làm ơn",
+          "chụp ảnh",
+          "giúp",
+          "chúng tôi"
+        ],
+        "why": "Giúp after the verb."
+      }
+    ],
+    "hook": {
+      "title": "Levels of politeness",
+      "body": "Giúp, nhờ and làm ơn each soften a request."
+    },
+    "recap": "Làm ơn, nhờ, phiền."
+  },
+  {
+    "id": "a2-19",
+    "level": "A2",
+    "title": "Giving advice",
+    "canDo": "Suggest what someone should or shouldn't do.",
+    "words": [
+      {
+        "id": "l-a2-19-1",
+        "text": "nên",
+        "en": "should"
+      },
+      {
+        "id": "l-a2-19-2",
+        "text": "không nên",
+        "en": "should not"
+      },
+      {
+        "id": "l-a2-19-3",
+        "text": "thử",
+        "en": "try"
+      },
+      {
+        "id": "l-a2-19-4",
+        "text": "khuyên",
+        "en": "to advise"
+      },
+      {
+        "id": "l-a2-19-5",
+        "text": "cẩn thận",
+        "en": "careful"
+      },
+      {
+        "id": "l-a2-19-6",
+        "text": "tốt hơn",
+        "en": "better"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Thử…xem",
+        "body": "“Bạn thử ăn xem” means have a taste and see."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“khuyên” means…",
+        "options": [
+          "advise",
+          "forbid",
+          "promise"
+        ],
+        "why": "Advise."
+      },
+      {
+        "prompt": "“cẩn thận” means…",
+        "options": [
+          "careful",
+          "quick",
+          "quiet"
+        ],
+        "why": "Take care."
+      },
+      {
+        "prompt": "“Bạn thử hỏi xem” suggests…",
+        "options": [
+          "trying asking",
+          "never asking",
+          "asking yesterday"
+        ],
+        "why": "Thử…xem."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-19-b1",
+        "en": "You should not go at night",
+        "parts": [
+          "bạn",
+          "không nên",
+          "đi",
+          "ban đêm"
+        ],
+        "why": "Không nên."
+      },
+      {
+        "id": "l-a2-19-b2",
+        "en": "It is better to take a taxi",
+        "parts": [
+          "đi",
+          "taxi",
+          "thì",
+          "tốt hơn"
+        ],
+        "why": "Thì marks the topic."
+      }
+    ],
+    "hook": {
+      "title": "Gently does it",
+      "body": "Thử … xem means try and see."
+    },
+    "recap": "Nên, không nên, thử xem."
+  },
+  {
+    "id": "a2-20",
+    "level": "A2",
+    "title": "Money and banking",
+    "canDo": "Open an account and send money.",
+    "words": [
+      {
+        "id": "l-a2-20-1",
+        "text": "tài khoản",
+        "en": "account"
+      },
+      {
+        "id": "l-a2-20-2",
+        "text": "rút tiền",
+        "en": "to withdraw money"
+      },
+      {
+        "id": "l-a2-20-3",
+        "text": "gửi tiền",
+        "en": "to deposit money"
+      },
+      {
+        "id": "l-a2-20-4",
+        "text": "tỷ giá",
+        "en": "exchange rate"
+      },
+      {
+        "id": "l-a2-20-5",
+        "text": "phí",
+        "en": "fee"
+      },
+      {
+        "id": "l-a2-20-6",
+        "text": "hộ chiếu",
+        "en": "passport"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Triệu",
+        "body": "A triệu is a million. Daily sums reach millions quickly."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“rút tiền” is…",
+        "options": [
+          "withdraw",
+          "deposit",
+          "exchange"
+        ],
+        "why": "Pull money out."
+      },
+      {
+        "prompt": "“tỷ giá” is the…",
+        "options": [
+          "exchange rate",
+          "bank fee",
+          "account number"
+        ],
+        "why": "Rate."
+      },
+      {
+        "prompt": "“một triệu” is…",
+        "options": [
+          "1,000,000",
+          "100,000",
+          "10,000,000"
+        ],
+        "why": "A million."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-20-b1",
+        "en": "I want to open an account",
+        "parts": [
+          "tôi",
+          "muốn",
+          "mở",
+          "tài khoản"
+        ],
+        "why": "Mở: open."
+      },
+      {
+        "id": "l-a2-20-b2",
+        "en": "What is the fee?",
+        "parts": [
+          "phí",
+          "là",
+          "bao nhiêu"
+        ],
+        "why": "Phí."
+      }
+    ],
+    "hook": {
+      "title": "At the counter",
+      "body": "Banks ask for your passport."
+    },
+    "recap": "Tài khoản, rút, gửi, phí."
+  },
+  {
+    "id": "a2-21",
+    "level": "A2",
+    "title": "Post and delivery",
+    "canDo": "Send a parcel and track it.",
+    "words": [
+      {
+        "id": "l-a2-21-1",
+        "text": "bưu kiện",
+        "en": "parcel"
+      },
+      {
+        "id": "l-a2-21-2",
+        "text": "giao hàng",
+        "en": "to deliver"
+      },
+      {
+        "id": "l-a2-21-3",
+        "text": "người nhận",
+        "en": "recipient"
+      },
+      {
+        "id": "l-a2-21-4",
+        "text": "người gửi",
+        "en": "sender"
+      },
+      {
+        "id": "l-a2-21-5",
+        "text": "theo dõi",
+        "en": "to track, follow"
+      },
+      {
+        "id": "l-a2-21-6",
+        "text": "nặng",
+        "en": "heavy"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Cash on delivery",
+        "body": "Many buyers pay when the parcel arrives."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“người nhận” is the…",
+        "options": [
+          "recipient",
+          "sender",
+          "courier"
+        ],
+        "why": "Nhận: receive."
+      },
+      {
+        "prompt": "“giao hàng” means…",
+        "options": [
+          "deliver goods",
+          "buy goods",
+          "return goods"
+        ],
+        "why": "Deliver."
+      },
+      {
+        "prompt": "“Bưu kiện nặng bao nhiêu?” asks…",
+        "options": [
+          "the parcel's weight",
+          "its price",
+          "the colour of its wrapping"
+        ],
+        "why": "Nặng: heavy."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-21-b1",
+        "en": "I want to send this parcel",
+        "parts": [
+          "tôi",
+          "muốn",
+          "gửi",
+          "bưu kiện này"
+        ],
+        "why": "Gửi: send."
+      },
+      {
+        "id": "l-a2-21-b2",
+        "en": "When will it arrive?",
+        "parts": [
+          "bao giờ",
+          "thì",
+          "đến nơi"
+        ],
+        "why": "Bao giờ: when."
+      }
+    ],
+    "hook": {
+      "title": "Everyday delivery",
+      "body": "Couriers on motorbikes deliver almost anything."
+    },
+    "recap": "Gửi, giao, nhận."
+  },
+  {
+    "id": "a2-22",
+    "level": "A2",
+    "title": "At work and school",
+    "canDo": "Describe your workplace or classes.",
+    "words": [
+      {
+        "id": "l-a2-22-1",
+        "text": "công ty",
+        "en": "company"
+      },
+      {
+        "id": "l-a2-22-2",
+        "text": "đồng nghiệp",
+        "en": "colleague"
+      },
+      {
+        "id": "l-a2-22-3",
+        "text": "cuộc họp",
+        "en": "meeting"
+      },
+      {
+        "id": "l-a2-22-4",
+        "text": "lớp học",
+        "en": "class"
+      },
+      {
+        "id": "l-a2-22-5",
+        "text": "bài tập",
+        "en": "homework"
+      },
+      {
+        "id": "l-a2-22-6",
+        "text": "nghỉ phép",
+        "en": "to take leave"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Titles",
+        "body": "Teachers are thầy (man) and cô (woman), even by adults."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đồng nghiệp” is a…",
+        "options": [
+          "colleague",
+          "classmate only",
+          "boss only"
+        ],
+        "why": "Same trade."
+      },
+      {
+        "prompt": "You call a male teacher…",
+        "options": [
+          "thầy",
+          "cô",
+          "bạn"
+        ],
+        "why": "Thầy."
+      },
+      {
+        "prompt": "“nghỉ phép” means…",
+        "options": [
+          "take leave",
+          "work late",
+          "quit"
+        ],
+        "why": "Permitted rest."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-22-b1",
+        "en": "I have a meeting this afternoon",
+        "parts": [
+          "chiều nay",
+          "tôi",
+          "có",
+          "cuộc họp"
+        ],
+        "why": "Time first."
+      },
+      {
+        "id": "l-a2-22-b2",
+        "en": "The homework is difficult",
+        "parts": [
+          "bài tập",
+          "khó",
+          "quá"
+        ],
+        "why": "Quá after."
+      }
+    ],
+    "hook": {
+      "title": "Daily duties",
+      "body": "Say where, what and how you feel about it."
+    },
+    "recap": "Công ty, đồng nghiệp, họp."
+  },
+  {
+    "id": "a2-23",
+    "level": "A2",
+    "title": "Comparing places",
+    "canDo": "Say how two cities differ.",
+    "words": [
+      {
+        "id": "l-a2-23-1",
+        "text": "đông đúc",
+        "en": "crowded"
+      },
+      {
+        "id": "l-a2-23-2",
+        "text": "yên tĩnh",
+        "en": "quiet"
+      },
+      {
+        "id": "l-a2-23-3",
+        "text": "nhộn nhịp",
+        "en": "bustling"
+      },
+      {
+        "id": "l-a2-23-4",
+        "text": "khí hậu",
+        "en": "climate"
+      },
+      {
+        "id": "l-a2-23-5",
+        "text": "giống",
+        "en": "similar"
+      },
+      {
+        "id": "l-a2-23-6",
+        "text": "khác",
+        "en": "different"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Giống and khác",
+        "body": "“A giống B” and “A khác B” use no extra word."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“nhộn nhịp” means…",
+        "options": [
+          "bustling",
+          "silent",
+          "poor"
+        ],
+        "why": "Lively."
+      },
+      {
+        "prompt": "“khác nhau” is…",
+        "options": [
+          "different from each other",
+          "the same",
+          "a long way away from each other"
+        ],
+        "why": "Differ."
+      },
+      {
+        "prompt": "“khí hậu” is…",
+        "options": [
+          "climate",
+          "history",
+          "traffic"
+        ],
+        "why": "Climate."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-23-b1",
+        "en": "Saigon is busier than Hue",
+        "parts": [
+          "Sài Gòn",
+          "nhộn nhịp",
+          "hơn",
+          "Huế"
+        ],
+        "why": "Quality + hơn."
+      },
+      {
+        "id": "l-a2-23-b2",
+        "en": "The two cities are very different",
+        "parts": [
+          "hai thành phố",
+          "rất",
+          "khác nhau"
+        ],
+        "why": "Nhau: each other."
+      }
+    ],
+    "hook": {
+      "title": "North and South",
+      "body": "Climate, food and speech differ, and locals enjoy discussing it."
+    },
+    "recap": "Giống, khác, hơn."
+  },
+  {
+    "id": "a2-24",
+    "level": "A2",
+    "title": "Festivals",
+    "canDo": "Describe Tết and Mid-Autumn.",
+    "words": [
+      {
+        "id": "l-a2-24-1",
+        "text": "lễ hội",
+        "en": "festival"
+      },
+      {
+        "id": "l-a2-24-2",
+        "text": "Trung Thu",
+        "en": "Mid-Autumn Festival"
+      },
+      {
+        "id": "l-a2-24-3",
+        "text": "bánh chưng",
+        "en": "square sticky rice cake"
+      },
+      {
+        "id": "l-a2-24-4",
+        "text": "hoa đào",
+        "en": "peach blossom"
+      },
+      {
+        "id": "l-a2-24-5",
+        "text": "hoa mai",
+        "en": "yellow apricot blossom"
+      },
+      {
+        "id": "l-a2-24-6",
+        "text": "sum họp",
+        "en": "to reunite"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Two flowers",
+        "body": "Peach blossom marks Tết in the North, yellow apricot in the South."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“sum họp” means family…",
+        "options": [
+          "gathering together",
+          "moving far away from home",
+          "arguing"
+        ],
+        "why": "Reunion."
+      },
+      {
+        "prompt": "The southern Tết flower is…",
+        "options": [
+          "hoa mai",
+          "hoa đào",
+          "hoa sen"
+        ],
+        "why": "Mai."
+      },
+      {
+        "prompt": "Trung Thu falls in the lunar…",
+        "options": [
+          "eighth month",
+          "first month",
+          "fifth month"
+        ],
+        "why": "Full moon of month eight."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-24-b1",
+        "en": "At Tet families reunite",
+        "parts": [
+          "Tết",
+          "gia đình",
+          "sum họp"
+        ],
+        "why": "Time, who, action."
+      },
+      {
+        "id": "l-a2-24-b2",
+        "en": "Children carry lanterns",
+        "parts": [
+          "trẻ em",
+          "rước",
+          "đèn"
+        ],
+        "why": "Rước đèn: lantern parade."
+      }
+    ],
+    "hook": {
+      "title": "The lunar calendar",
+      "body": "Major festivals follow the moon."
+    },
+    "recap": "Lễ hội, sum họp."
+  },
+  {
+    "id": "a2-25",
+    "level": "A2",
+    "title": "Messages and social media",
+    "canDo": "Read and write short chats.",
+    "words": [
+      {
+        "id": "l-a2-25-1",
+        "text": "mạng xã hội",
+        "en": "social media"
+      },
+      {
+        "id": "l-a2-25-2",
+        "text": "đăng",
+        "en": "to post"
+      },
+      {
+        "id": "l-a2-25-3",
+        "text": "bình luận",
+        "en": "to comment"
+      },
+      {
+        "id": "l-a2-25-4",
+        "text": "chia sẻ",
+        "en": "to share"
+      },
+      {
+        "id": "l-a2-25-5",
+        "text": "mật khẩu",
+        "en": "password"
+      },
+      {
+        "id": "l-a2-25-6",
+        "text": "sạc pin",
+        "en": "to charge a battery"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Shorthand",
+        "body": "“ko” or “k” stands for không, and “ạ” keeps it polite."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“ko” in a message means…",
+        "options": [
+          "không",
+          "có",
+          "cô"
+        ],
+        "why": "Shortened không."
+      },
+      {
+        "prompt": "“chia sẻ” is…",
+        "options": [
+          "share",
+          "delete",
+          "block"
+        ],
+        "why": "Share."
+      },
+      {
+        "prompt": "“sạc pin” means…",
+        "options": [
+          "charge the battery",
+          "buy a phone",
+          "send a photo to a friend"
+        ],
+        "why": "Charge."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-25-b1",
+        "en": "My phone is out of battery",
+        "parts": [
+          "điện thoại",
+          "tôi",
+          "hết",
+          "pin"
+        ],
+        "why": "Hết: used up."
+      },
+      {
+        "id": "l-a2-25-b2",
+        "en": "I'll send you the photo",
+        "parts": [
+          "mình",
+          "sẽ",
+          "gửi",
+          "ảnh cho bạn"
+        ],
+        "why": "Cho: to."
+      }
+    ],
+    "hook": {
+      "title": "Chat shorthand",
+      "body": "Messages often drop words and shorten them."
+    },
+    "recap": "Đăng, bình luận, chia sẻ."
+  },
+  {
+    "id": "a2-26",
+    "level": "A2",
+    "title": "Opinions, simply",
+    "canDo": "Say what you think and why.",
+    "words": [
+      {
+        "id": "l-a2-26-1",
+        "text": "theo tôi",
+        "en": "in my opinion"
+      },
+      {
+        "id": "l-a2-26-2",
+        "text": "tôi nghĩ",
+        "en": "I think"
+      },
+      {
+        "id": "l-a2-26-3",
+        "text": "đồng ý",
+        "en": "to agree"
+      },
+      {
+        "id": "l-a2-26-4",
+        "text": "không đồng ý",
+        "en": "to disagree"
+      },
+      {
+        "id": "l-a2-26-5",
+        "text": "đúng",
+        "en": "correct"
+      },
+      {
+        "id": "l-a2-26-6",
+        "text": "sai",
+        "en": "wrong"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Soft disagreement",
+        "body": "“Tôi nghĩ hơi khác” (I see it a bit differently) is polite."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“theo tôi” means…",
+        "options": [
+          "in my opinion",
+          "please follow me this way",
+          "after me"
+        ],
+        "why": "According to me."
+      },
+      {
+        "prompt": "A gentle way to disagree…",
+        "options": [
+          "Tôi nghĩ hơi khác",
+          "Không, anh sai hoàn toàn rồi!",
+          "Không!"
+        ],
+        "why": "Soft wording."
+      },
+      {
+        "prompt": "“đồng ý” means…",
+        "options": [
+          "agree",
+          "refuse",
+          "ask"
+        ],
+        "why": "Agree."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-26-b1",
+        "en": "I think it is very good",
+        "parts": [
+          "tôi",
+          "nghĩ",
+          "nó",
+          "rất hay"
+        ],
+        "why": "Nó: it."
+      },
+      {
+        "id": "l-a2-26-b2",
+        "en": "I agree with you",
+        "parts": [
+          "tôi",
+          "đồng ý",
+          "với",
+          "bạn"
+        ],
+        "why": "Với: with."
+      }
+    ],
+    "hook": {
+      "title": "Start with “I think”",
+      "body": "Theo tôi and tôi thấy open an opinion gently."
+    },
+    "recap": "Theo tôi, tôi nghĩ, đồng ý."
+  },
+  {
+    "id": "a2-27",
+    "level": "A2",
+    "title": "Emergencies",
+    "canDo": "Call for help and give your location.",
+    "words": [
+      {
+        "id": "l-a2-27-1",
+        "text": "cứu",
+        "en": "to rescue, help"
+      },
+      {
+        "id": "l-a2-27-2",
+        "text": "tai nạn",
+        "en": "accident"
+      },
+      {
+        "id": "l-a2-27-3",
+        "text": "công an",
+        "en": "police"
+      },
+      {
+        "id": "l-a2-27-4",
+        "text": "cấp cứu",
+        "en": "emergency care"
+      },
+      {
+        "id": "l-a2-27-5",
+        "text": "cháy",
+        "en": "fire"
+      },
+      {
+        "id": "l-a2-27-6",
+        "text": "mất",
+        "en": "to lose"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Numbers",
+        "body": "In Vietnam 113 is police, 114 fire and 115 ambulance."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“Cứu tôi với!” means…",
+        "options": [
+          "Help me!",
+          "Follow me",
+          "Call me later"
+        ],
+        "why": "Cứu: rescue."
+      },
+      {
+        "prompt": "The ambulance number is…",
+        "options": [
+          "115",
+          "113",
+          "114"
+        ],
+        "why": "115."
+      },
+      {
+        "prompt": "“Tôi bị mất hộ chiếu” reports…",
+        "options": [
+          "a lost passport",
+          "a new passport",
+          "a stolen car"
+        ],
+        "why": "Mất: lose."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-27-b1",
+        "en": "There has been an accident",
+        "parts": [
+          "có",
+          "tai nạn",
+          "ở",
+          "đây"
+        ],
+        "why": "Có: there is."
+      },
+      {
+        "id": "l-a2-27-b2",
+        "en": "Please call an ambulance",
+        "parts": [
+          "làm ơn",
+          "gọi",
+          "cấp cứu",
+          "giúp tôi"
+        ],
+        "why": "Giúp: for me."
+      }
+    ],
+    "hook": {
+      "title": "Say the essentials",
+      "body": "What happened, where, and whether anyone is hurt."
+    },
+    "recap": "113, 114, 115."
+  },
+  {
+    "id": "a2-28",
+    "level": "A2",
+    "title": "Nature outings",
+    "canDo": "Talk about a day in the countryside.",
+    "words": [
+      {
+        "id": "l-a2-28-1",
+        "text": "cánh đồng",
+        "en": "field"
+      },
+      {
+        "id": "l-a2-28-2",
+        "text": "thác nước",
+        "en": "waterfall"
+      },
+      {
+        "id": "l-a2-28-3",
+        "text": "hang động",
+        "en": "cave"
+      },
+      {
+        "id": "l-a2-28-4",
+        "text": "rừng",
+        "en": "forest"
+      },
+      {
+        "id": "l-a2-28-5",
+        "text": "cắm trại",
+        "en": "to camp"
+      },
+      {
+        "id": "l-a2-28-6",
+        "text": "phong cảnh",
+        "en": "scenery"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Admiring",
+        "body": "“Phong cảnh đẹp quá!” is a natural thing to say."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hang động” is a…",
+        "options": [
+          "cave",
+          "waterfall",
+          "forest"
+        ],
+        "why": "Cave."
+      },
+      {
+        "prompt": "“cắm trại” means…",
+        "options": [
+          "to camp",
+          "to swim",
+          "to climb"
+        ],
+        "why": "Pitch a camp."
+      },
+      {
+        "prompt": "“Phong cảnh” is…",
+        "options": [
+          "scenery",
+          "weather",
+          "a ticket"
+        ],
+        "why": "View of the land."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-28-b1",
+        "en": "The scenery here is beautiful",
+        "parts": [
+          "phong cảnh",
+          "ở đây",
+          "rất",
+          "đẹp"
+        ],
+        "why": "Place follows the noun."
+      },
+      {
+        "id": "l-a2-28-b2",
+        "en": "We went camping in the forest",
+        "parts": [
+          "chúng tôi",
+          "đi",
+          "cắm trại",
+          "trong rừng"
+        ],
+        "why": "Trong: in."
+      }
+    ],
+    "hook": {
+      "title": "Out of the city",
+      "body": "Weekends often mean a short trip to fields, waterfalls or caves."
+    },
+    "recap": "Rừng, thác, hang, phong cảnh."
+  },
+  {
+    "id": "a2-29",
+    "level": "A2",
+    "title": "Sport and games",
+    "canDo": "Say what you play and support.",
+    "words": [
+      {
+        "id": "l-a2-29-1",
+        "text": "đội",
+        "en": "team"
+      },
+      {
+        "id": "l-a2-29-2",
+        "text": "thắng",
+        "en": "to win"
+      },
+      {
+        "id": "l-a2-29-3",
+        "text": "thua",
+        "en": "to lose"
+      },
+      {
+        "id": "l-a2-29-4",
+        "text": "cổ vũ",
+        "en": "to cheer"
+      },
+      {
+        "id": "l-a2-29-5",
+        "text": "cầu lông",
+        "en": "badminton"
+      },
+      {
+        "id": "l-a2-29-6",
+        "text": "cờ tướng",
+        "en": "Vietnamese chess"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Đá, đánh, chơi",
+        "body": "Đá is for kicking sports, đánh for racket games and chơi is general."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“thắng” is to…",
+        "options": [
+          "win",
+          "lose",
+          "draw"
+        ],
+        "why": "Win."
+      },
+      {
+        "prompt": "You play badminton with…",
+        "options": [
+          "đánh cầu lông",
+          "đá cầu lông",
+          "uống cầu lông"
+        ],
+        "why": "Đánh: strike."
+      },
+      {
+        "prompt": "“cổ vũ” means…",
+        "options": [
+          "cheer for",
+          "referee",
+          "train"
+        ],
+        "why": "Support loudly."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-29-b1",
+        "en": "Our team won",
+        "parts": [
+          "đội",
+          "của mình",
+          "đã",
+          "thắng"
+        ],
+        "why": "Đã marks past."
+      },
+      {
+        "id": "l-a2-29-b2",
+        "en": "I often play badminton",
+        "parts": [
+          "tôi",
+          "thường",
+          "đánh",
+          "cầu lông"
+        ],
+        "why": "Đánh for rackets."
+      }
+    ],
+    "hook": {
+      "title": "Football fever",
+      "body": "A big football win fills the streets with motorbikes and flags."
+    },
+    "recap": "Thắng, thua, cổ vũ."
+  },
+  {
+    "id": "a2-30",
+    "level": "A2",
+    "title": "A2 review: a trip to Huế",
+    "canDo": "Plan, travel, stay and share a trip.",
+    "words": [
+      {
+        "id": "l-a2-30-1",
+        "text": "cố đô",
+        "en": "former capital"
+      },
+      {
+        "id": "l-a2-30-2",
+        "text": "lăng tẩm",
+        "en": "royal tombs"
+      },
+      {
+        "id": "l-a2-30-3",
+        "text": "sông Hương",
+        "en": "Perfume River"
+      },
+      {
+        "id": "l-a2-30-4",
+        "text": "tham quan",
+        "en": "to sightsee"
+      },
+      {
+        "id": "l-a2-30-5",
+        "text": "đặc sản",
+        "en": "local speciality"
+      },
+      {
+        "id": "l-a2-30-6",
+        "text": "kỷ niệm",
+        "en": "memory, souvenir"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Bún bò Huế",
+        "body": "The city's spicy beef noodle soup is famous across the country."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đặc sản” is a…",
+        "options": [
+          "local speciality",
+          "a cheap copy made elsewhere",
+          "bus ticket"
+        ],
+        "why": "Special produce."
+      },
+      {
+        "prompt": "“tham quan” means…",
+        "options": [
+          "sightsee",
+          "work",
+          "sleep"
+        ],
+        "why": "Visit."
+      },
+      {
+        "prompt": "“cố đô” refers to…",
+        "options": [
+          "an old capital",
+          "a new market",
+          "a long river"
+        ],
+        "why": "Former capital."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-a2-30-b1",
+        "en": "We visited the royal tombs",
+        "parts": [
+          "chúng tôi",
+          "đã",
+          "tham quan",
+          "lăng tẩm"
+        ],
+        "why": "Đã marks past."
+      },
+      {
+        "id": "l-a2-30-b2",
+        "en": "Hue food is delicious but spicy",
+        "parts": [
+          "món Huế",
+          "ngon",
+          "nhưng",
+          "cay"
+        ],
+        "why": "Nhưng: but."
+      }
+    ],
+    "hook": {
+      "title": "The old capital",
+      "body": "Huế is known for its royal city, cuisine and the Perfume River."
+    },
+    "recap": "You've finished A2. Tuyệt vời!"
+  }
+]

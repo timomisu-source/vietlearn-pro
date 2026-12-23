@@ -1,0 +1,3055 @@
+[
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "title": "Following the news",
+    "canDo": "Summarise a news item in your own words.",
+    "words": [
+      {
+        "id": "l-b2-01-1",
+        "text": "công bố",
+        "en": "to announce officially"
+      },
+      {
+        "id": "l-b2-01-2",
+        "text": "dự án",
+        "en": "project"
+      },
+      {
+        "id": "l-b2-01-3",
+        "text": "tăng trưởng",
+        "en": "growth"
+      },
+      {
+        "id": "l-b2-01-4",
+        "text": "giảm",
+        "en": "to fall, reduce"
+      },
+      {
+        "id": "l-b2-01-5",
+        "text": "chính sách",
+        "en": "policy"
+      },
+      {
+        "id": "l-b2-01-6",
+        "text": "chuyên gia",
+        "en": "expert"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Sino-Vietnamese",
+        "body": "Formal words often come in two syllables borrowed from Chinese: kinh tế, chính sách."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“công bố” means…",
+        "options": [
+          "announce officially",
+          "hide",
+          "publish privately"
+        ],
+        "why": "Make public."
+      },
+      {
+        "prompt": "“tăng trưởng” describes…",
+        "options": [
+          "growth",
+          "decline",
+          "delay"
+        ],
+        "why": "Increase."
+      },
+      {
+        "prompt": "“chuyên gia” is…",
+        "options": [
+          "an expert",
+          "a suburb",
+          "a customer"
+        ],
+        "why": "Specialist."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-01-b1",
+        "en": "The government announced a new policy",
+        "parts": [
+          "chính phủ",
+          "công bố",
+          "chính sách",
+          "mới"
+        ],
+        "why": "Adjective follows noun."
+      },
+      {
+        "id": "l-b2-01-b2",
+        "en": "Experts expect strong growth",
+        "parts": [
+          "chuyên gia",
+          "dự báo",
+          "tăng trưởng",
+          "mạnh"
+        ],
+        "why": "Dự báo: forecast."
+      }
+    ],
+    "hook": {
+      "title": "Headline Vietnamese",
+      "body": "News uses compact, formal words, many of them from Chinese roots."
+    },
+    "recap": "Công bố, chính sách, tăng trưởng."
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "title": "Economy and business",
+    "canDo": "Discuss markets and companies.",
+    "words": [
+      {
+        "id": "l-b2-02-1",
+        "text": "xuất khẩu",
+        "en": "to export"
+      },
+      {
+        "id": "l-b2-02-2",
+        "text": "nhập khẩu",
+        "en": "to import"
+      },
+      {
+        "id": "l-b2-02-3",
+        "text": "doanh nghiệp",
+        "en": "business, enterprise"
+      },
+      {
+        "id": "l-b2-02-4",
+        "text": "lợi nhuận",
+        "en": "profit"
+      },
+      {
+        "id": "l-b2-02-5",
+        "text": "cạnh tranh",
+        "en": "competition"
+      },
+      {
+        "id": "l-b2-02-6",
+        "text": "khởi nghiệp",
+        "en": "to start a business"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Xuất and nhập",
+        "body": "Xuất is going out and nhập coming in, as in xuất cảnh and nhập cảnh."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“xuất khẩu” is…",
+        "options": [
+          "export",
+          "import",
+          "tax"
+        ],
+        "why": "Goods going out."
+      },
+      {
+        "prompt": "“lợi nhuận” means…",
+        "options": [
+          "profit",
+          "loss",
+          "loan"
+        ],
+        "why": "Gain."
+      },
+      {
+        "prompt": "“khởi nghiệp” is to…",
+        "options": [
+          "start a business",
+          "stop working and retire early",
+          "resign"
+        ],
+        "why": "Begin an enterprise."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-02-b1",
+        "en": "Small businesses face stiff competition",
+        "parts": [
+          "doanh nghiệp nhỏ",
+          "phải",
+          "cạnh tranh",
+          "gay gắt"
+        ],
+        "why": "Gay gắt: fierce."
+      },
+      {
+        "id": "l-b2-02-b2",
+        "en": "Coffee is an important export",
+        "parts": [
+          "cà phê",
+          "là",
+          "mặt hàng xuất khẩu",
+          "quan trọng"
+        ],
+        "why": "Mặt hàng: item."
+      }
+    ],
+    "hook": {
+      "title": "A fast-growing economy",
+      "body": "Vietnam's export factories and start-ups are frequent topics."
+    },
+    "recap": "Xuất khẩu, lợi nhuận, khởi nghiệp."
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "title": "Society and change",
+    "canDo": "Talk about how life is changing.",
+    "words": [
+      {
+        "id": "l-b2-03-1",
+        "text": "xã hội",
+        "en": "society"
+      },
+      {
+        "id": "l-b2-03-2",
+        "text": "thế hệ",
+        "en": "generation"
+      },
+      {
+        "id": "l-b2-03-3",
+        "text": "đô thị hóa",
+        "en": "urbanisation"
+      },
+      {
+        "id": "l-b2-03-4",
+        "text": "thay đổi",
+        "en": "to change"
+      },
+      {
+        "id": "l-b2-03-5",
+        "text": "truyền thống",
+        "en": "tradition"
+      },
+      {
+        "id": "l-b2-03-6",
+        "text": "hiện đại",
+        "en": "modern"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Càng … càng",
+        "body": "“Thành phố càng phát triển, giao thông càng đông.” The more, the more."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đô thị hóa” is…",
+        "options": [
+          "urbanisation",
+          "democracy",
+          "globalisation"
+        ],
+        "why": "Turning urban."
+      },
+      {
+        "prompt": "“thế hệ” means…",
+        "options": [
+          "generation",
+          "government",
+          "system"
+        ],
+        "why": "Cohort."
+      },
+      {
+        "prompt": "“càng … càng …” expresses…",
+        "options": [
+          "the more … the more …",
+          "either … or …",
+          "neither the one nor the other"
+        ],
+        "why": "Correlation."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-03-b1",
+        "en": "The more the city grows the busier it gets",
+        "parts": [
+          "thành phố càng phát triển",
+          "thì càng",
+          "đông đúc"
+        ],
+        "why": "Càng … càng."
+      },
+      {
+        "id": "l-b2-03-b2",
+        "en": "Young people keep traditions in new ways",
+        "parts": [
+          "người trẻ",
+          "giữ",
+          "truyền thống",
+          "theo cách mới"
+        ],
+        "why": "Theo cách: in a way."
+      }
+    ],
+    "hook": {
+      "title": "Then and now",
+      "body": "Comparing generations is a rich topic."
+    },
+    "recap": "Xã hội, thế hệ, truyền thống."
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "title": "Education debate",
+    "canDo": "Weigh two sides of a school question.",
+    "words": [
+      {
+        "id": "l-b2-04-1",
+        "text": "áp lực",
+        "en": "pressure"
+      },
+      {
+        "id": "l-b2-04-2",
+        "text": "học thêm",
+        "en": "extra tutoring"
+      },
+      {
+        "id": "l-b2-04-3",
+        "text": "thành tích",
+        "en": "achievement, grades"
+      },
+      {
+        "id": "l-b2-04-4",
+        "text": "kỹ năng mềm",
+        "en": "soft skills"
+      },
+      {
+        "id": "l-b2-04-5",
+        "text": "sáng tạo",
+        "en": "creative"
+      },
+      {
+        "id": "l-b2-04-6",
+        "text": "tự chủ",
+        "en": "self-reliant"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Balanced form",
+        "body": "“Một mặt … mặt khác …”: on one hand, on the other."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“áp lực” means…",
+        "options": [
+          "pressure",
+          "holiday",
+          "pride"
+        ],
+        "why": "Stress."
+      },
+      {
+        "prompt": "“một mặt … mặt khác” introduces…",
+        "options": [
+          "two sides",
+          "two dates",
+          "a list of names"
+        ],
+        "why": "Balance."
+      },
+      {
+        "prompt": "“kỹ năng mềm” refers to…",
+        "options": [
+          "soft skills",
+          "light exercise",
+          "soft toys"
+        ],
+        "why": "Interpersonal ability."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-04-b1",
+        "en": "On one hand exams are fair, on the other they cause pressure",
+        "parts": [
+          "một mặt thi công bằng",
+          "mặt khác",
+          "gây áp lực"
+        ],
+        "why": "Two sides."
+      },
+      {
+        "id": "l-b2-04-b2",
+        "en": "Children need time to be creative",
+        "parts": [
+          "trẻ em",
+          "cần",
+          "thời gian",
+          "để sáng tạo"
+        ],
+        "why": "Để: in order to."
+      }
+    ],
+    "hook": {
+      "title": "A lively question",
+      "body": "Extra classes and exam pressure draw strong views."
+    },
+    "recap": "Một mặt, mặt khác."
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "title": "Expressing opinions with nuance",
+    "canDo": "Hedge, emphasise and concede.",
+    "words": [
+      {
+        "id": "l-b2-05-1",
+        "text": "theo tôi thấy",
+        "en": "as I see it"
+      },
+      {
+        "id": "l-b2-05-2",
+        "text": "tôi cho rằng",
+        "en": "I hold that"
+      },
+      {
+        "id": "l-b2-05-3",
+        "text": "phải công nhận là",
+        "en": "it must be admitted that"
+      },
+      {
+        "id": "l-b2-05-4",
+        "text": "chưa chắc",
+        "en": "not necessarily"
+      },
+      {
+        "id": "l-b2-05-5",
+        "text": "hoàn toàn",
+        "en": "completely"
+      },
+      {
+        "id": "l-b2-05-6",
+        "text": "phần nào",
+        "en": "to some extent"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Scale",
+        "body": "Chưa chắc, phần nào, khá là, hoàn toàn, run from doubt to certainty."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“phần nào” means…",
+        "options": [
+          "to some extent",
+          "not at all",
+          "every part"
+        ],
+        "why": "Partly."
+      },
+      {
+        "prompt": "“chưa chắc” signals…",
+        "options": [
+          "doubt",
+          "certainty",
+          "gratitude"
+        ],
+        "why": "Not sure."
+      },
+      {
+        "prompt": "“phải công nhận là” introduces…",
+        "options": [
+          "a concession",
+          "an insult",
+          "a goodbye"
+        ],
+        "why": "Admitting a point."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-05-b1",
+        "en": "I partly agree with you",
+        "parts": [
+          "tôi",
+          "đồng ý",
+          "với bạn",
+          "phần nào"
+        ],
+        "why": "Degree at the end."
+      },
+      {
+        "id": "l-b2-05-b2",
+        "en": "That is not necessarily true",
+        "parts": [
+          "điều đó",
+          "chưa chắc",
+          "đã",
+          "đúng"
+        ],
+        "why": "Chưa chắc đã."
+      }
+    ],
+    "hook": {
+      "title": "Soften or strengthen",
+      "body": "Good argument shows how sure you are."
+    },
+    "recap": "Phần nào, hoàn toàn, chưa chắc."
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "title": "Environment and climate",
+    "canDo": "Explain a problem and propose responses.",
+    "words": [
+      {
+        "id": "l-b2-06-1",
+        "text": "biến đổi khí hậu",
+        "en": "climate change"
+      },
+      {
+        "id": "l-b2-06-2",
+        "text": "nước biển dâng",
+        "en": "sea level rise"
+      },
+      {
+        "id": "l-b2-06-3",
+        "text": "xâm nhập mặn",
+        "en": "saltwater intrusion"
+      },
+      {
+        "id": "l-b2-06-4",
+        "text": "phát thải",
+        "en": "emissions"
+      },
+      {
+        "id": "l-b2-06-5",
+        "text": "năng lượng tái tạo",
+        "en": "renewable energy"
+      },
+      {
+        "id": "l-b2-06-6",
+        "text": "giải pháp",
+        "en": "solution"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Passive with bị",
+        "body": "“Nhiều ruộng lúa bị nhiễm mặn”: many rice fields are affected by salt."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“xâm nhập mặn” means…",
+        "options": [
+          "saltwater intrusion",
+          "long journeys across the sea",
+          "salt trade"
+        ],
+        "why": "Salt entering fields."
+      },
+      {
+        "prompt": "“năng lượng tái tạo” is…",
+        "options": [
+          "renewable energy",
+          "nuclear waste",
+          "petrol"
+        ],
+        "why": "Regenerating energy."
+      },
+      {
+        "prompt": "“phát thải” refers to…",
+        "options": [
+          "emissions",
+          "rainfall",
+          "imports"
+        ],
+        "why": "Release."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-06-b1",
+        "en": "The delta is affected by salt water",
+        "parts": [
+          "đồng bằng",
+          "bị",
+          "xâm nhập",
+          "mặn"
+        ],
+        "why": "Bị."
+      },
+      {
+        "id": "l-b2-06-b2",
+        "en": "We need long-term solutions",
+        "parts": [
+          "chúng ta",
+          "cần",
+          "giải pháp",
+          "lâu dài"
+        ],
+        "why": "Lâu dài: long term."
+      }
+    ],
+    "hook": {
+      "title": "A country of water",
+      "body": "Deltas and a long coast make climate change an urgent topic."
+    },
+    "recap": "Biến đổi khí hậu, giải pháp."
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "title": "Health systems and public health",
+    "canDo": "Discuss care and prevention.",
+    "words": [
+      {
+        "id": "l-b2-07-1",
+        "text": "bảo hiểm y tế",
+        "en": "health insurance"
+      },
+      {
+        "id": "l-b2-07-2",
+        "text": "phòng bệnh",
+        "en": "to prevent illness"
+      },
+      {
+        "id": "l-b2-07-3",
+        "text": "tiêm chủng",
+        "en": "vaccination"
+      },
+      {
+        "id": "l-b2-07-4",
+        "text": "quá tải",
+        "en": "overloaded"
+      },
+      {
+        "id": "l-b2-07-5",
+        "text": "tư vấn",
+        "en": "to consult, advise"
+      },
+      {
+        "id": "l-b2-07-6",
+        "text": "tuổi thọ",
+        "en": "life expectancy"
+      }
+    ],
+    "notes": [
+      {
+        "title": "The saying",
+        "body": "“Phòng bệnh hơn chữa bệnh” is quoted constantly."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“quá tải” describes a hospital that is…",
+        "options": [
+          "overloaded",
+          "closed",
+          "new"
+        ],
+        "why": "Over capacity."
+      },
+      {
+        "prompt": "“tiêm chủng” is…",
+        "options": [
+          "vaccination",
+          "surgery",
+          "diet"
+        ],
+        "why": "Injection programme."
+      },
+      {
+        "prompt": "“tuổi thọ” means…",
+        "options": [
+          "life expectancy",
+          "the legal age limit for work",
+          "birthday"
+        ],
+        "why": "Lifespan."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-07-b1",
+        "en": "Prevention is better than cure",
+        "parts": [
+          "phòng bệnh",
+          "hơn",
+          "chữa bệnh"
+        ],
+        "why": "The proverb."
+      },
+      {
+        "id": "l-b2-07-b2",
+        "en": "Do you have health insurance?",
+        "parts": [
+          "bạn",
+          "có",
+          "bảo hiểm y tế",
+          "không"
+        ],
+        "why": "Có … không."
+      }
+    ],
+    "hook": {
+      "title": "Prevention first",
+      "body": "Phòng bệnh hơn chữa bệnh: prevention beats cure."
+    },
+    "recap": "Phòng bệnh hơn chữa bệnh."
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "title": "Law and rules",
+    "canDo": "Understand rules, fines and rights.",
+    "words": [
+      {
+        "id": "l-b2-08-1",
+        "text": "quy định",
+        "en": "regulation"
+      },
+      {
+        "id": "l-b2-08-2",
+        "text": "cấm",
+        "en": "to forbid"
+      },
+      {
+        "id": "l-b2-08-3",
+        "text": "vi phạm",
+        "en": "to violate"
+      },
+      {
+        "id": "l-b2-08-4",
+        "text": "quyền",
+        "en": "right"
+      },
+      {
+        "id": "l-b2-08-5",
+        "text": "nghĩa vụ",
+        "en": "duty"
+      },
+      {
+        "id": "l-b2-08-6",
+        "text": "thủ tục",
+        "en": "procedure"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Signs",
+        "body": "“Cấm hút thuốc” and “Cấm đỗ xe” are everyday notices."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“thủ tục” means…",
+        "options": [
+          "procedure",
+          "furniture",
+          "secret"
+        ],
+        "why": "Formalities."
+      },
+      {
+        "prompt": "“Cấm đỗ xe” says…",
+        "options": [
+          "no parking",
+          "free parking",
+          "car wash"
+        ],
+        "why": "Forbidden to park."
+      },
+      {
+        "prompt": "“nghĩa vụ” is a…",
+        "options": [
+          "duty",
+          "hobby",
+          "discount"
+        ],
+        "why": "Obligation."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-08-b1",
+        "en": "This violates the rules",
+        "parts": [
+          "việc này",
+          "vi phạm",
+          "quy định"
+        ],
+        "why": "Verb then object."
+      },
+      {
+        "id": "l-b2-08-b2",
+        "en": "What documents are needed?",
+        "parts": [
+          "thủ tục",
+          "cần",
+          "những giấy tờ",
+          "gì"
+        ],
+        "why": "Những: plural."
+      }
+    ],
+    "hook": {
+      "title": "Plain legal words",
+      "body": "Notices use formal verbs like cấm and yêu cầu."
+    },
+    "recap": "Quy định, quyền, nghĩa vụ."
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "title": "Arguing a point",
+    "canDo": "Structure an argument with evidence.",
+    "words": [
+      {
+        "id": "l-b2-09-1",
+        "text": "luận điểm",
+        "en": "argument, point"
+      },
+      {
+        "id": "l-b2-09-2",
+        "text": "dẫn chứng",
+        "en": "evidence"
+      },
+      {
+        "id": "l-b2-09-3",
+        "text": "chứng minh",
+        "en": "to prove"
+      },
+      {
+        "id": "l-b2-09-4",
+        "text": "phản bác",
+        "en": "to refute"
+      },
+      {
+        "id": "l-b2-09-5",
+        "text": "kết luận",
+        "en": "conclusion"
+      },
+      {
+        "id": "l-b2-09-6",
+        "text": "hơn nữa",
+        "en": "furthermore"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Signposting",
+        "body": "Thứ nhất, thứ hai, cuối cùng organise your case."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“dẫn chứng” is…",
+        "options": [
+          "evidence",
+          "a guide dog",
+          "a certificate"
+        ],
+        "why": "Supporting fact."
+      },
+      {
+        "prompt": "“hơn nữa” adds…",
+        "options": [
+          "a further point",
+          "a contradiction",
+          "a farewell"
+        ],
+        "why": "Moreover."
+      },
+      {
+        "prompt": "“phản bác” means…",
+        "options": [
+          "refute",
+          "agree",
+          "repeat"
+        ],
+        "why": "Argue against."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-09-b1",
+        "en": "Firstly it saves time",
+        "parts": [
+          "thứ nhất",
+          "nó",
+          "tiết kiệm",
+          "thời gian"
+        ],
+        "why": "Signpost first."
+      },
+      {
+        "id": "l-b2-09-b2",
+        "en": "Moreover there is clear evidence",
+        "parts": [
+          "hơn nữa",
+          "có",
+          "dẫn chứng",
+          "rõ ràng"
+        ],
+        "why": "Rõ ràng: clear."
+      }
+    ],
+    "hook": {
+      "title": "Claim, reason, example",
+      "body": "State it, support it, show it."
+    },
+    "recap": "Luận điểm, dẫn chứng, kết luận."
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "title": "Idioms in argument",
+    "canDo": "Use sayings to support a view.",
+    "words": [
+      {
+        "id": "l-b2-10-1",
+        "text": "một cây làm chẳng nên non",
+        "en": "one tree does not make a hill"
+      },
+      {
+        "id": "l-b2-10-2",
+        "text": "nước chảy đá mòn",
+        "en": "flowing water wears stone"
+      },
+      {
+        "id": "l-b2-10-3",
+        "text": "ăn quả nhớ kẻ trồng cây",
+        "en": "when eating fruit remember who planted the tree"
+      },
+      {
+        "id": "l-b2-10-4",
+        "text": "gần mực thì đen",
+        "en": "near ink you turn black"
+      },
+      {
+        "id": "l-b2-10-5",
+        "text": "uống nước nhớ nguồn",
+        "en": "drinking water, remember the source"
+      },
+      {
+        "id": "l-b2-10-6",
+        "text": "đi một ngày đàng, học một sàng khôn",
+        "en": "a day's travel teaches much"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Matching",
+        "body": "Choose the proverb whose moral fits, not just the topic."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“Uống nước nhớ nguồn” teaches…",
+        "options": [
+          "gratitude",
+          "thrift",
+          "caution"
+        ],
+        "why": "Remember origins."
+      },
+      {
+        "prompt": "“Gần mực thì đen” warns about…",
+        "options": [
+          "bad company",
+          "dirty hands",
+          "the dark"
+        ],
+        "why": "Influence."
+      },
+      {
+        "prompt": "“Một cây làm chẳng nên non” praises…",
+        "options": [
+          "cooperation",
+          "forests",
+          "solitude"
+        ],
+        "why": "Unity."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-10-b1",
+        "en": "Flowing water wears away stone",
+        "parts": [
+          "nước chảy",
+          "đá",
+          "mòn"
+        ],
+        "why": "Persistence."
+      },
+      {
+        "id": "l-b2-10-b2",
+        "en": "Remember those who planted the tree",
+        "parts": [
+          "ăn quả",
+          "nhớ",
+          "kẻ trồng cây"
+        ],
+        "why": "Gratitude."
+      }
+    ],
+    "hook": {
+      "title": "Borrowed wisdom",
+      "body": "A proverb can close a point gracefully."
+    },
+    "recap": "Uống nước nhớ nguồn."
+  },
+  {
+    "id": "b2-11",
+    "level": "B2",
+    "title": "Technology and society",
+    "canDo": "Weigh benefits and risks of new technology.",
+    "words": [
+      {
+        "id": "l-b2-11-1",
+        "text": "trí tuệ nhân tạo",
+        "en": "artificial intelligence"
+      },
+      {
+        "id": "l-b2-11-2",
+        "text": "dữ liệu",
+        "en": "data"
+      },
+      {
+        "id": "l-b2-11-3",
+        "text": "quyền riêng tư",
+        "en": "privacy"
+      },
+      {
+        "id": "l-b2-11-4",
+        "text": "tự động hóa",
+        "en": "automation"
+      },
+      {
+        "id": "l-b2-11-5",
+        "text": "lừa đảo",
+        "en": "scam"
+      },
+      {
+        "id": "l-b2-11-6",
+        "text": "tiện lợi",
+        "en": "convenient"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Warning",
+        "body": "Scam calls are a common topic: “Coi chừng lừa đảo!”."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“quyền riêng tư” is…",
+        "options": [
+          "privacy",
+          "private property only",
+          "secret recipe"
+        ],
+        "why": "Right to one's own."
+      },
+      {
+        "prompt": "“lừa đảo” means…",
+        "options": [
+          "fraud",
+          "journey",
+          "invitation"
+        ],
+        "why": "Deception."
+      },
+      {
+        "prompt": "“tự động hóa” is…",
+        "options": [
+          "automation",
+          "independence",
+          "driving test"
+        ],
+        "why": "Becoming automatic."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-11-b1",
+        "en": "Artificial intelligence changes many jobs",
+        "parts": [
+          "trí tuệ nhân tạo",
+          "đang thay đổi",
+          "nhiều",
+          "công việc"
+        ],
+        "why": "Đang: ongoing."
+      },
+      {
+        "id": "l-b2-11-b2",
+        "en": "Protect your personal data",
+        "parts": [
+          "hãy",
+          "bảo vệ",
+          "dữ liệu",
+          "cá nhân"
+        ],
+        "why": "Hãy: imperative."
+      }
+    ],
+    "hook": {
+      "title": "Both sides",
+      "body": "Speakers like to praise convenience and warn about privacy."
+    },
+    "recap": "Tiện lợi nhưng cần cẩn thận."
+  },
+  {
+    "id": "b2-12",
+    "level": "B2",
+    "title": "Work culture",
+    "canDo": "Describe expectations and conflicts at work.",
+    "words": [
+      {
+        "id": "l-b2-12-1",
+        "text": "cấp trên",
+        "en": "superior"
+      },
+      {
+        "id": "l-b2-12-2",
+        "text": "cấp dưới",
+        "en": "subordinate"
+      },
+      {
+        "id": "l-b2-12-3",
+        "text": "giữ thể diện",
+        "en": "to save face"
+      },
+      {
+        "id": "l-b2-12-4",
+        "text": "góp ý thẳng",
+        "en": "to give frank feedback"
+      },
+      {
+        "id": "l-b2-12-5",
+        "text": "thăng chức",
+        "en": "promotion"
+      },
+      {
+        "id": "l-b2-12-6",
+        "text": "gắn bó",
+        "en": "committed, attached"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Face",
+        "body": "Criticising in private helps everyone “giữ thể diện”."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“giữ thể diện” means…",
+        "options": [
+          "save face",
+          "keep fit",
+          "hold a meeting"
+        ],
+        "why": "Preserve dignity."
+      },
+      {
+        "prompt": "“thăng chức” is…",
+        "options": [
+          "promotion",
+          "resignation",
+          "demotion"
+        ],
+        "why": "Rise in rank."
+      },
+      {
+        "prompt": "“cấp trên” are…",
+        "options": [
+          "superiors",
+          "upstairs rooms",
+          "upper shelves"
+        ],
+        "why": "Higher level."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-12-b1",
+        "en": "I prefer to give feedback privately",
+        "parts": [
+          "tôi",
+          "thích",
+          "góp ý",
+          "riêng hơn"
+        ],
+        "why": "Riêng: in private."
+      },
+      {
+        "id": "l-b2-12-b2",
+        "en": "She has been with the company ten years",
+        "parts": [
+          "chị ấy",
+          "gắn bó",
+          "với công ty",
+          "mười năm"
+        ],
+        "why": "Duration last."
+      }
+    ],
+    "hook": {
+      "title": "Hierarchy and harmony",
+      "body": "Keeping harmony often matters as much as being right."
+    },
+    "recap": "Thể diện, góp ý, gắn bó."
+  },
+  {
+    "id": "b2-13",
+    "level": "B2",
+    "title": "Negotiating",
+    "canDo": "Offer, counter and close a deal.",
+    "words": [
+      {
+        "id": "l-b2-13-1",
+        "text": "đàm phán",
+        "en": "to negotiate"
+      },
+      {
+        "id": "l-b2-13-2",
+        "text": "nhượng bộ",
+        "en": "to concede"
+      },
+      {
+        "id": "l-b2-13-3",
+        "text": "điều khoản",
+        "en": "clause, term"
+      },
+      {
+        "id": "l-b2-13-4",
+        "text": "đôi bên cùng có lợi",
+        "en": "win-win"
+      },
+      {
+        "id": "l-b2-13-5",
+        "text": "hợp đồng",
+        "en": "contract"
+      },
+      {
+        "id": "l-b2-13-6",
+        "text": "khả thi",
+        "en": "feasible"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Counter-offers",
+        "body": "“Nếu … thì bên em có thể …” frames a conditional concession."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“nhượng bộ” is to…",
+        "options": [
+          "concede",
+          "insist",
+          "cancel"
+        ],
+        "why": "Give ground."
+      },
+      {
+        "prompt": "“điều khoản” are…",
+        "options": [
+          "terms in a contract",
+          "goods",
+          "the monthly salaries of the staff"
+        ],
+        "why": "Clauses."
+      },
+      {
+        "prompt": "“đôi bên cùng có lợi” means…",
+        "options": [
+          "both sides benefit",
+          "both sides lose",
+          "one side pays"
+        ],
+        "why": "Win-win."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-13-b1",
+        "en": "If you order more we can lower the price",
+        "parts": [
+          "nếu anh đặt nhiều hơn",
+          "thì bên em",
+          "có thể giảm giá"
+        ],
+        "why": "Conditional offer."
+      },
+      {
+        "id": "l-b2-13-b2",
+        "en": "This term is not feasible",
+        "parts": [
+          "điều khoản này",
+          "không",
+          "khả thi"
+        ],
+        "why": "Khả thi."
+      }
+    ],
+    "hook": {
+      "title": "Win together",
+      "body": "Đôi bên cùng có lợi means both sides benefit."
+    },
+    "recap": "Đàm phán, nhượng bộ, đôi bên."
+  },
+  {
+    "id": "b2-14",
+    "level": "B2",
+    "title": "Formal speech at events",
+    "canDo": "Open and close a short speech.",
+    "words": [
+      {
+        "id": "l-b2-14-1",
+        "text": "kính thưa",
+        "en": "respected (opening address)"
+      },
+      {
+        "id": "l-b2-14-2",
+        "text": "quý vị",
+        "en": "ladies and gentlemen"
+      },
+      {
+        "id": "l-b2-14-3",
+        "text": "đại diện",
+        "en": "to represent"
+      },
+      {
+        "id": "l-b2-14-4",
+        "text": "phát biểu",
+        "en": "to give a speech"
+      },
+      {
+        "id": "l-b2-14-5",
+        "text": "chân thành cảm ơn",
+        "en": "sincerely thank"
+      },
+      {
+        "id": "l-b2-14-6",
+        "text": "xin trân trọng giới thiệu",
+        "en": "I respectfully introduce"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Order of address",
+        "body": "Greet the most senior guests first."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A formal speech often opens with…",
+        "options": [
+          "Kính thưa quý vị",
+          "Ê mọi người, nghe nè",
+          "Bai nhé"
+        ],
+        "why": "Respectful address."
+      },
+      {
+        "prompt": "“đại diện” means…",
+        "options": [
+          "represent",
+          "object",
+          "attend online"
+        ],
+        "why": "Stand for."
+      },
+      {
+        "prompt": "“phát biểu” is to…",
+        "options": [
+          "speak formally",
+          "publish a novel",
+          "play music"
+        ],
+        "why": "Deliver remarks."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-14-b1",
+        "en": "Ladies and gentlemen",
+        "parts": [
+          "kính thưa",
+          "quý vị",
+          "và",
+          "các bạn"
+        ],
+        "why": "Formal order."
+      },
+      {
+        "id": "l-b2-14-b2",
+        "en": "On behalf of the team, thank you",
+        "parts": [
+          "thay mặt nhóm",
+          "tôi",
+          "chân thành",
+          "cảm ơn"
+        ],
+        "why": "Thay mặt: on behalf."
+      }
+    ],
+    "hook": {
+      "title": "Set phrases",
+      "body": "Ceremonies use fixed, respectful openings."
+    },
+    "recap": "Kính thưa, chân thành cảm ơn."
+  },
+  {
+    "id": "b2-15",
+    "level": "B2",
+    "title": "Media comprehension: interviews",
+    "canDo": "Follow questions and hedged answers.",
+    "words": [
+      {
+        "id": "l-b2-15-1",
+        "text": "phỏng vấn",
+        "en": "interview"
+      },
+      {
+        "id": "l-b2-15-2",
+        "text": "chia sẻ",
+        "en": "to share"
+      },
+      {
+        "id": "l-b2-15-3",
+        "text": "trăn trở",
+        "en": "a nagging concern"
+      },
+      {
+        "id": "l-b2-15-4",
+        "text": "bứt phá",
+        "en": "breakthrough"
+      },
+      {
+        "id": "l-b2-15-5",
+        "text": "hành trình",
+        "en": "journey"
+      },
+      {
+        "id": "l-b2-15-6",
+        "text": "truyền cảm hứng",
+        "en": "inspiring"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Feature style",
+        "body": "Human-interest pieces love hành trình and truyền cảm hứng."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“trăn trở” is…",
+        "options": [
+          "something that weighs on the mind",
+          "a quick joke told between friends",
+          "a tax"
+        ],
+        "why": "Persistent worry."
+      },
+      {
+        "prompt": "“truyền cảm hứng” means…",
+        "options": [
+          "inspire",
+          "broadcast news",
+          "transfer money"
+        ],
+        "why": "Pass on inspiration."
+      },
+      {
+        "prompt": "“hành trình” is a…",
+        "options": [
+          "journey",
+          "timetable",
+          "reward"
+        ],
+        "why": "Path travelled."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-15-b1",
+        "en": "She shared her journey",
+        "parts": [
+          "cô ấy",
+          "chia sẻ",
+          "về",
+          "hành trình của mình"
+        ],
+        "why": "Của mình: her own."
+      },
+      {
+        "id": "l-b2-15-b2",
+        "en": "His story inspires many people",
+        "parts": [
+          "câu chuyện của anh",
+          "truyền",
+          "cảm hứng",
+          "cho nhiều người"
+        ],
+        "why": "Cho: to."
+      }
+    ],
+    "hook": {
+      "title": "Listen for the point",
+      "body": "Interview answers often start with thanks or context before the point."
+    },
+    "recap": "Phỏng vấn, truyền cảm hứng."
+  },
+  {
+    "id": "b2-16",
+    "level": "B2",
+    "title": "Describing trends and figures",
+    "canDo": "Report rises, falls and comparisons.",
+    "words": [
+      {
+        "id": "l-b2-16-1",
+        "text": "tỷ lệ",
+        "en": "rate, ratio"
+      },
+      {
+        "id": "l-b2-16-2",
+        "text": "phần trăm",
+        "en": "per cent"
+      },
+      {
+        "id": "l-b2-16-3",
+        "text": "trung bình",
+        "en": "average"
+      },
+      {
+        "id": "l-b2-16-4",
+        "text": "gấp đôi",
+        "en": "double"
+      },
+      {
+        "id": "l-b2-16-5",
+        "text": "tăng đột biến",
+        "en": "to surge"
+      },
+      {
+        "id": "l-b2-16-6",
+        "text": "ổn định",
+        "en": "stable"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Gấp",
+        "body": "“Gấp ba lần” is three times as much."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“gấp đôi” means…",
+        "options": [
+          "double",
+          "half",
+          "equal"
+        ],
+        "why": "Twice."
+      },
+      {
+        "prompt": "“trung bình” is…",
+        "options": [
+          "average",
+          "extreme",
+          "middle school only"
+        ],
+        "why": "Mean."
+      },
+      {
+        "prompt": "“tăng đột biến” describes…",
+        "options": [
+          "a sudden surge",
+          "a slow fall",
+          "no change"
+        ],
+        "why": "Spike."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-16-b1",
+        "en": "Sales rose by twenty per cent",
+        "parts": [
+          "doanh số",
+          "tăng",
+          "hai mươi",
+          "phần trăm"
+        ],
+        "why": "Number before unit."
+      },
+      {
+        "id": "l-b2-16-b2",
+        "en": "Prices have remained stable",
+        "parts": [
+          "giá cả",
+          "vẫn",
+          "giữ",
+          "ổn định"
+        ],
+        "why": "Vẫn: still."
+      }
+    ],
+    "hook": {
+      "title": "Numbers in words",
+      "body": "Phần trăm, gấp đôi and trung bình are essential."
+    },
+    "recap": "Tỷ lệ, trung bình, ổn định."
+  },
+  {
+    "id": "b2-17",
+    "level": "B2",
+    "title": "Comparing cultures",
+    "canDo": "Discuss customs without judging.",
+    "words": [
+      {
+        "id": "l-b2-17-1",
+        "text": "phong tục",
+        "en": "custom"
+      },
+      {
+        "id": "l-b2-17-2",
+        "text": "tập quán",
+        "en": "practice, habit of a people"
+      },
+      {
+        "id": "l-b2-17-3",
+        "text": "khác biệt",
+        "en": "difference"
+      },
+      {
+        "id": "l-b2-17-4",
+        "text": "hòa nhập",
+        "en": "to integrate"
+      },
+      {
+        "id": "l-b2-17-5",
+        "text": "tôn trọng",
+        "en": "to respect"
+      },
+      {
+        "id": "l-b2-17-6",
+        "text": "định kiến",
+        "en": "prejudice"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Careful wording",
+        "body": "“Ở nước tôi thì …, còn ở đây …” compares without ranking."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“định kiến” is…",
+        "options": [
+          "prejudice",
+          "custom",
+          "decision"
+        ],
+        "why": "Fixed view."
+      },
+      {
+        "prompt": "“hòa nhập” means…",
+        "options": [
+          "integrate",
+          "argue",
+          "leave"
+        ],
+        "why": "Blend in."
+      },
+      {
+        "prompt": "“tôn trọng” is…",
+        "options": [
+          "respect",
+          "ignore",
+          "copy"
+        ],
+        "why": "Regard highly."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-17-b1",
+        "en": "We should respect local customs",
+        "parts": [
+          "chúng ta",
+          "nên",
+          "tôn trọng",
+          "phong tục địa phương"
+        ],
+        "why": "Địa phương: local."
+      },
+      {
+        "id": "l-b2-17-b2",
+        "en": "It took me a year to fit in",
+        "parts": [
+          "tôi",
+          "mất",
+          "một năm",
+          "để hòa nhập"
+        ],
+        "why": "Mất: take time."
+      }
+    ],
+    "hook": {
+      "title": "Different, not better",
+      "body": "Careful comparison earns respect."
+    },
+    "recap": "Phong tục, tôn trọng."
+  },
+  {
+    "id": "b2-18",
+    "level": "B2",
+    "title": "Humour and irony, first steps",
+    "canDo": "Notice when words mean the opposite.",
+    "words": [
+      {
+        "id": "l-b2-18-1",
+        "text": "mỉa mai",
+        "en": "sarcastic"
+      },
+      {
+        "id": "l-b2-18-2",
+        "text": "nói đùa",
+        "en": "to joke"
+      },
+      {
+        "id": "l-b2-18-3",
+        "text": "chơi chữ",
+        "en": "wordplay"
+      },
+      {
+        "id": "l-b2-18-4",
+        "text": "hay ghê",
+        "en": "great (often ironic)"
+      },
+      {
+        "id": "l-b2-18-5",
+        "text": "khéo quá",
+        "en": "how skilful (sometimes teasing)"
+      },
+      {
+        "id": "l-b2-18-6",
+        "text": "đùa thôi",
+        "en": "just kidding",
+        "south": "giỡn thôi"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Listen to context",
+        "body": "Irony shows in drawn-out vowels and the situation."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“Đùa thôi!” means…",
+        "options": [
+          "just kidding",
+          "stop it",
+          "hurry up"
+        ],
+        "why": "Softens a tease."
+      },
+      {
+        "prompt": "After someone spills tea, “Khéo quá!” is likely…",
+        "options": [
+          "teasing",
+          "sincere praise",
+          "a request"
+        ],
+        "why": "Irony."
+      },
+      {
+        "prompt": "“chơi chữ” is…",
+        "options": [
+          "wordplay",
+          "a board game",
+          "handwriting"
+        ],
+        "why": "Play on words."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-18-b1",
+        "en": "He was only joking",
+        "parts": [
+          "anh ấy",
+          "chỉ",
+          "nói đùa",
+          "thôi"
+        ],
+        "why": "Chỉ … thôi: only."
+      },
+      {
+        "id": "l-b2-18-b2",
+        "en": "Don't take it seriously",
+        "parts": [
+          "đừng",
+          "coi",
+          "là thật",
+          "nhé"
+        ],
+        "why": "Coi là: take as."
+      }
+    ],
+    "hook": {
+      "title": "Said with a smile",
+      "body": "“Hay ghê!” can praise or mock, depending on tone."
+    },
+    "recap": "Mỉa mai, nói đùa."
+  },
+  {
+    "id": "b2-19",
+    "level": "B2",
+    "title": "Stories and folk tales",
+    "canDo": "Retell a well-known legend.",
+    "words": [
+      {
+        "id": "l-b2-19-1",
+        "text": "truyền thuyết",
+        "en": "legend"
+      },
+      {
+        "id": "l-b2-19-2",
+        "text": "ngày xửa ngày xưa",
+        "en": "once upon a time"
+      },
+      {
+        "id": "l-b2-19-3",
+        "text": "con rồng cháu tiên",
+        "en": "children of the dragon and the fairy"
+      },
+      {
+        "id": "l-b2-19-4",
+        "text": "nhân hậu",
+        "en": "kind-hearted"
+      },
+      {
+        "id": "l-b2-19-5",
+        "text": "phép màu",
+        "en": "magic, miracle"
+      },
+      {
+        "id": "l-b2-19-6",
+        "text": "bài học",
+        "en": "lesson, moral"
+      }
+    ],
+    "notes": [
+      {
+        "title": "A founding myth",
+        "body": "Vietnamese speak of themselves as children of the dragon and the fairy, from Lạc Long Quân and Âu Cơ."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“ngày xửa ngày xưa” opens…",
+        "options": [
+          "a tale",
+          "a contract",
+          "a weather report"
+        ],
+        "why": "Once upon a time."
+      },
+      {
+        "prompt": "“truyền thuyết” is…",
+        "options": [
+          "legend",
+          "rumour about prices",
+          "manual"
+        ],
+        "why": "Passed-down story."
+      },
+      {
+        "prompt": "“Con rồng cháu tiên” refers to…",
+        "options": [
+          "the Vietnamese people's origin myth",
+          "a zoo",
+          "a folk dance performed at weddings"
+        ],
+        "why": "Dragon and fairy."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-19-b1",
+        "en": "Once upon a time there was a fisherman",
+        "parts": [
+          "ngày xửa ngày xưa",
+          "có",
+          "một ông",
+          "đánh cá"
+        ],
+        "why": "Có: there was."
+      },
+      {
+        "id": "l-b2-19-b2",
+        "en": "The story teaches us to be kind",
+        "parts": [
+          "câu chuyện",
+          "dạy ta",
+          "sống",
+          "nhân hậu"
+        ],
+        "why": "Ta: us."
+      }
+    ],
+    "hook": {
+      "title": "Once upon a time",
+      "body": "Tales open with ngày xửa ngày xưa."
+    },
+    "recap": "Truyền thuyết, bài học."
+  },
+  {
+    "id": "b2-20",
+    "level": "B2",
+    "title": "Travel and heritage",
+    "canDo": "Talk about preserving sites.",
+    "words": [
+      {
+        "id": "l-b2-20-1",
+        "text": "di sản",
+        "en": "heritage"
+      },
+      {
+        "id": "l-b2-20-2",
+        "text": "bảo tồn",
+        "en": "to conserve"
+      },
+      {
+        "id": "l-b2-20-3",
+        "text": "du khách",
+        "en": "tourist, visitor"
+      },
+      {
+        "id": "l-b2-20-4",
+        "text": "phố cổ",
+        "en": "old quarter"
+      },
+      {
+        "id": "l-b2-20-5",
+        "text": "quá đông",
+        "en": "overcrowded"
+      },
+      {
+        "id": "l-b2-20-6",
+        "text": "bền vững",
+        "en": "sustainable"
+      }
+    ],
+    "notes": [
+      {
+        "title": "UNESCO",
+        "body": "Hội An and the Huế monuments are on the World Heritage list."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“bảo tồn” means…",
+        "options": [
+          "conserve",
+          "demolish",
+          "advertise"
+        ],
+        "why": "Keep safe."
+      },
+      {
+        "prompt": "“bền vững” is…",
+        "options": [
+          "sustainable",
+          "temporary",
+          "expensive"
+        ],
+        "why": "Lasting."
+      },
+      {
+        "prompt": "“phố cổ” is…",
+        "options": [
+          "an old quarter",
+          "a new mall",
+          "a highway"
+        ],
+        "why": "Ancient streets."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-20-b1",
+        "en": "Tourism must be sustainable",
+        "parts": [
+          "du lịch",
+          "phải",
+          "phát triển",
+          "bền vững"
+        ],
+        "why": "Phải."
+      },
+      {
+        "id": "l-b2-20-b2",
+        "en": "Visitors should protect the heritage",
+        "parts": [
+          "du khách",
+          "nên",
+          "giữ gìn",
+          "di sản"
+        ],
+        "why": "Giữ gìn: preserve."
+      }
+    ],
+    "hook": {
+      "title": "Heritage and tourism",
+      "body": "Old towns and caves draw crowds, and locals debate the cost."
+    },
+    "recap": "Di sản, bảo tồn."
+  },
+  {
+    "id": "b2-21",
+    "level": "B2",
+    "title": "Cuisine writing",
+    "canDo": "Describe a dish richly, as a reviewer would.",
+    "words": [
+      {
+        "id": "l-b2-21-1",
+        "text": "thơm lừng",
+        "en": "wonderfully fragrant"
+      },
+      {
+        "id": "l-b2-21-2",
+        "text": "béo ngậy",
+        "en": "rich and creamy"
+      },
+      {
+        "id": "l-b2-21-3",
+        "text": "thanh mát",
+        "en": "light and refreshing"
+      },
+      {
+        "id": "l-b2-21-4",
+        "text": "dai",
+        "en": "chewy"
+      },
+      {
+        "id": "l-b2-21-5",
+        "text": "hài hòa",
+        "en": "harmonious"
+      },
+      {
+        "id": "l-b2-21-6",
+        "text": "khó quên",
+        "en": "unforgettable"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Layering",
+        "body": "“Vừa … vừa …” joins two qualities: vừa thơm vừa béo."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“thanh mát” describes…",
+        "options": [
+          "something light and refreshing",
+          "something rich, greasy and filling",
+          "something burnt"
+        ],
+        "why": "Cooling."
+      },
+      {
+        "prompt": "“dai” refers to…",
+        "options": [
+          "chewy texture",
+          "sweetness",
+          "colour"
+        ],
+        "why": "Chewy."
+      },
+      {
+        "prompt": "“vừa … vừa …” means…",
+        "options": [
+          "both … and …",
+          "either … or …",
+          "from … to …"
+        ],
+        "why": "Two at once."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-21-b1",
+        "en": "The broth is both clear and sweet",
+        "parts": [
+          "nước dùng",
+          "vừa",
+          "trong",
+          "vừa ngọt"
+        ],
+        "why": "Vừa … vừa."
+      },
+      {
+        "id": "l-b2-21-b2",
+        "en": "It's a flavour you won't forget",
+        "parts": [
+          "đó là",
+          "một hương vị",
+          "khó",
+          "quên"
+        ],
+        "why": "Khó quên."
+      }
+    ],
+    "hook": {
+      "title": "Five senses",
+      "body": "Good food writing moves through sight, smell and taste."
+    },
+    "recap": "Vừa … vừa, hài hòa."
+  },
+  {
+    "id": "b2-22",
+    "level": "B2",
+    "title": "Generations at home",
+    "canDo": "Talk about family expectations.",
+    "words": [
+      {
+        "id": "l-b2-22-1",
+        "text": "hiếu thảo",
+        "en": "filial"
+      },
+      {
+        "id": "l-b2-22-2",
+        "text": "khoảng cách thế hệ",
+        "en": "generation gap"
+      },
+      {
+        "id": "l-b2-22-3",
+        "text": "kỳ vọng",
+        "en": "expectation"
+      },
+      {
+        "id": "l-b2-22-4",
+        "text": "tự lập",
+        "en": "independent"
+      },
+      {
+        "id": "l-b2-22-5",
+        "text": "phụng dưỡng",
+        "en": "to support elderly parents"
+      },
+      {
+        "id": "l-b2-22-6",
+        "text": "thấu hiểu",
+        "en": "to understand deeply"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Value words",
+        "body": "Hiếu thảo remains high praise."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hiếu thảo” praises…",
+        "options": [
+          "devotion to parents",
+          "cleverness at doing business",
+          "wealth"
+        ],
+        "why": "Filial."
+      },
+      {
+        "prompt": "“kỳ vọng” is…",
+        "options": [
+          "expectation",
+          "disappointment",
+          "celebration"
+        ],
+        "why": "Hope placed on someone."
+      },
+      {
+        "prompt": "“tự lập” means…",
+        "options": [
+          "independent",
+          "self-centred",
+          "retired"
+        ],
+        "why": "Standing alone."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-22-b1",
+        "en": "Parents expect much of their children",
+        "parts": [
+          "cha mẹ",
+          "kỳ vọng",
+          "nhiều",
+          "ở con cái"
+        ],
+        "why": "Ở: of."
+      },
+      {
+        "id": "l-b2-22-b2",
+        "en": "Young people want to be independent",
+        "parts": [
+          "người trẻ",
+          "muốn",
+          "sống",
+          "tự lập"
+        ],
+        "why": "Sống tự lập."
+      }
+    ],
+    "hook": {
+      "title": "Under one roof",
+      "body": "Many households hold three generations, with affection and friction."
+    },
+    "recap": "Hiếu thảo, thấu hiểu."
+  },
+  {
+    "id": "b2-23",
+    "level": "B2",
+    "title": "Sport and national pride",
+    "canDo": "Discuss a match and the feelings around it.",
+    "words": [
+      {
+        "id": "l-b2-23-1",
+        "text": "đội tuyển",
+        "en": "national team"
+      },
+      {
+        "id": "l-b2-23-2",
+        "text": "chiến thắng",
+        "en": "victory"
+      },
+      {
+        "id": "l-b2-23-3",
+        "text": "tự hào",
+        "en": "proud"
+      },
+      {
+        "id": "l-b2-23-4",
+        "text": "cổ động viên",
+        "en": "supporter"
+      },
+      {
+        "id": "l-b2-23-5",
+        "text": "đi bão",
+        "en": "to celebrate by riding through the streets"
+      },
+      {
+        "id": "l-b2-23-6",
+        "text": "trọng tài",
+        "en": "referee"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Đi bão",
+        "body": "Literally “go storm”, a wave of motorbikes and flags."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“đi bão” means…",
+        "options": [
+          "celebrate in the streets on motorbikes",
+          "run away from an approaching storm",
+          "go fishing"
+        ],
+        "why": "Victory parade."
+      },
+      {
+        "prompt": "“trọng tài” is the…",
+        "options": [
+          "referee",
+          "goalkeeper",
+          "coach"
+        ],
+        "why": "Judge of the game."
+      },
+      {
+        "prompt": "“tự hào” is…",
+        "options": [
+          "proud",
+          "ashamed",
+          "bored"
+        ],
+        "why": "Pride."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-23-b1",
+        "en": "The whole country was proud",
+        "parts": [
+          "cả nước",
+          "đều",
+          "rất",
+          "tự hào"
+        ],
+        "why": "Đều: all."
+      },
+      {
+        "id": "l-b2-23-b2",
+        "en": "Supporters filled the streets",
+        "parts": [
+          "cổ động viên",
+          "đổ",
+          "ra",
+          "đường"
+        ],
+        "why": "Đổ ra: pour out."
+      }
+    ],
+    "hook": {
+      "title": "The whole street",
+      "body": "After big wins, people celebrate in the streets."
+    },
+    "recap": "Đội tuyển, chiến thắng."
+  },
+  {
+    "id": "b2-24",
+    "level": "B2",
+    "title": "Giving a presentation",
+    "canDo": "Open, guide the audience and take questions.",
+    "words": [
+      {
+        "id": "l-b2-24-1",
+        "text": "trình bày",
+        "en": "to present"
+      },
+      {
+        "id": "l-b2-24-2",
+        "text": "phần tiếp theo",
+        "en": "the next part"
+      },
+      {
+        "id": "l-b2-24-3",
+        "text": "biểu đồ",
+        "en": "chart"
+      },
+      {
+        "id": "l-b2-24-4",
+        "text": "nhấn mạnh",
+        "en": "to emphasise"
+      },
+      {
+        "id": "l-b2-24-5",
+        "text": "đặt câu hỏi",
+        "en": "to ask questions"
+      },
+      {
+        "id": "l-b2-24-6",
+        "text": "tổng kết",
+        "en": "to sum up"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Invite questions",
+        "body": "“Mời quý vị đặt câu hỏi” opens the floor."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“nhấn mạnh” means…",
+        "options": [
+          "emphasise",
+          "rub out what was written",
+          "delay"
+        ],
+        "why": "Stress a point."
+      },
+      {
+        "prompt": "“biểu đồ” is a…",
+        "options": [
+          "chart",
+          "poem",
+          "ticket"
+        ],
+        "why": "Diagram."
+      },
+      {
+        "prompt": "“tổng kết” comes at the…",
+        "options": [
+          "end",
+          "start",
+          "middle only"
+        ],
+        "why": "Summing up."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-24-b1",
+        "en": "Let me move to the next part",
+        "parts": [
+          "tôi xin",
+          "chuyển sang",
+          "phần",
+          "tiếp theo"
+        ],
+        "why": "Xin: politely."
+      },
+      {
+        "id": "l-b2-24-b2",
+        "en": "I'd like to stress one point",
+        "parts": [
+          "tôi muốn",
+          "nhấn mạnh",
+          "một",
+          "điểm"
+        ],
+        "why": "Classifier + noun."
+      }
+    ],
+    "hook": {
+      "title": "Signpost everything",
+      "body": "Audiences follow when you say where you are going."
+    },
+    "recap": "Trình bày, nhấn mạnh."
+  },
+  {
+    "id": "b2-25",
+    "level": "B2",
+    "title": "Formal letters and requests",
+    "canDo": "Write a request to an office.",
+    "words": [
+      {
+        "id": "l-b2-25-1",
+        "text": "đơn xin",
+        "en": "application, request form"
+      },
+      {
+        "id": "l-b2-25-2",
+        "text": "kính đề nghị",
+        "en": "respectfully request"
+      },
+      {
+        "id": "l-b2-25-3",
+        "text": "xác nhận",
+        "en": "to certify"
+      },
+      {
+        "id": "l-b2-25-4",
+        "text": "chấp thuận",
+        "en": "to approve"
+      },
+      {
+        "id": "l-b2-25-5",
+        "text": "cam đoan",
+        "en": "to declare, guarantee"
+      },
+      {
+        "id": "l-b2-25-6",
+        "text": "cơ quan",
+        "en": "office, agency"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Closing",
+        "body": "“Tôi xin chân thành cảm ơn” closes most requests."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“chấp thuận” means…",
+        "options": [
+          "approve",
+          "reject",
+          "forward"
+        ],
+        "why": "Grant."
+      },
+      {
+        "prompt": "“cam đoan” is a…",
+        "options": [
+          "solemn declaration",
+          "an angry complaint to a manager",
+          "receipt"
+        ],
+        "why": "Guarantee truth."
+      },
+      {
+        "prompt": "“cơ quan” here is…",
+        "options": [
+          "an agency",
+          "a bodily organ only",
+          "a machine"
+        ],
+        "why": "Office."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-25-b1",
+        "en": "I respectfully request confirmation",
+        "parts": [
+          "tôi",
+          "kính đề nghị",
+          "quý cơ quan",
+          "xác nhận"
+        ],
+        "why": "Formal order."
+      },
+      {
+        "id": "l-b2-25-b2",
+        "en": "I declare the above is true",
+        "parts": [
+          "tôi xin",
+          "cam đoan",
+          "những điều trên",
+          "là đúng"
+        ],
+        "why": "Xin cam đoan."
+      }
+    ],
+    "hook": {
+      "title": "Official style",
+      "body": "Start with the national heading in real documents and keep sentences formal."
+    },
+    "recap": "Kính đề nghị, cam đoan."
+  },
+  {
+    "id": "b2-26",
+    "level": "B2",
+    "title": "Debating tradition and change",
+    "canDo": "Argue whether a custom should change.",
+    "words": [
+      {
+        "id": "l-b2-26-1",
+        "text": "hủ tục",
+        "en": "outdated custom"
+      },
+      {
+        "id": "l-b2-26-2",
+        "text": "gìn giữ",
+        "en": "to preserve"
+      },
+      {
+        "id": "l-b2-26-3",
+        "text": "thích nghi",
+        "en": "to adapt"
+      },
+      {
+        "id": "l-b2-26-4",
+        "text": "tốn kém",
+        "en": "costly"
+      },
+      {
+        "id": "l-b2-26-5",
+        "text": "ý nghĩa",
+        "en": "meaning"
+      },
+      {
+        "id": "l-b2-26-6",
+        "text": "tùy hoàn cảnh",
+        "en": "it depends on circumstances"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Distinguish",
+        "body": "Praise the meaning while questioning the form."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hủ tục” is…",
+        "options": [
+          "a harmful or outdated custom",
+          "a new law",
+          "a special food eaten at festivals"
+        ],
+        "why": "Backward practice."
+      },
+      {
+        "prompt": "“thích nghi” means…",
+        "options": [
+          "adapt",
+          "refuse",
+          "copy"
+        ],
+        "why": "Adjust."
+      },
+      {
+        "prompt": "“tốn kém” is…",
+        "options": [
+          "costly",
+          "cheap",
+          "quick"
+        ],
+        "why": "Expensive."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-26-b1",
+        "en": "The meaning matters more than the form",
+        "parts": [
+          "ý nghĩa",
+          "quan trọng",
+          "hơn",
+          "hình thức"
+        ],
+        "why": "Hơn."
+      },
+      {
+        "id": "l-b2-26-b2",
+        "en": "Customs must adapt to the times",
+        "parts": [
+          "phong tục",
+          "cần",
+          "thích nghi",
+          "với thời đại"
+        ],
+        "why": "Với: to."
+      }
+    ],
+    "hook": {
+      "title": "A real debate",
+      "body": "Firecrackers, lucky money and wedding costs have all been argued over."
+    },
+    "recap": "Gìn giữ, thích nghi."
+  },
+  {
+    "id": "b2-27",
+    "level": "B2",
+    "title": "Philanthropy and fairness",
+    "canDo": "Discuss inequality and help.",
+    "words": [
+      {
+        "id": "l-b2-27-1",
+        "text": "bất bình đẳng",
+        "en": "inequality"
+      },
+      {
+        "id": "l-b2-27-2",
+        "text": "nông thôn",
+        "en": "countryside"
+      },
+      {
+        "id": "l-b2-27-3",
+        "text": "thành thị",
+        "en": "urban areas"
+      },
+      {
+        "id": "l-b2-27-4",
+        "text": "hộ nghèo",
+        "en": "poor household"
+      },
+      {
+        "id": "l-b2-27-5",
+        "text": "cơ hội",
+        "en": "opportunity"
+      },
+      {
+        "id": "l-b2-27-6",
+        "text": "trợ cấp",
+        "en": "subsidy, allowance"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Careful terms",
+        "body": "“Hoàn cảnh khó khăn” is a gentle way to say poor."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“bất bình đẳng” is…",
+        "options": [
+          "inequality",
+          "balance",
+          "friendship"
+        ],
+        "why": "Unequal."
+      },
+      {
+        "prompt": "A gentle phrase for “poor” is…",
+        "options": [
+          "hoàn cảnh khó khăn",
+          "không có gì đáng nói cả",
+          "đồ bỏ"
+        ],
+        "why": "Tactful."
+      },
+      {
+        "prompt": "“cơ hội” means…",
+        "options": [
+          "opportunity",
+          "accident",
+          "office"
+        ],
+        "why": "Chance."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-27-b1",
+        "en": "Rural children need more opportunity",
+        "parts": [
+          "trẻ em nông thôn",
+          "cần",
+          "thêm",
+          "cơ hội"
+        ],
+        "why": "Thêm: more."
+      },
+      {
+        "id": "l-b2-27-b2",
+        "en": "The gap is still large",
+        "parts": [
+          "khoảng cách",
+          "vẫn",
+          "còn",
+          "lớn"
+        ],
+        "why": "Vẫn còn: still."
+      }
+    ],
+    "hook": {
+      "title": "Who gets left behind",
+      "body": "Talk about gaps between city and countryside with care."
+    },
+    "recap": "Cơ hội, bất bình đẳng."
+  },
+  {
+    "id": "b2-28",
+    "level": "B2",
+    "title": "Language about feelings",
+    "canDo": "Name subtle emotions.",
+    "words": [
+      {
+        "id": "l-b2-28-1",
+        "text": "bâng khuâng",
+        "en": "wistful"
+      },
+      {
+        "id": "l-b2-28-2",
+        "text": "tiếc nuối",
+        "en": "regretful"
+      },
+      {
+        "id": "l-b2-28-3",
+        "text": "nhẹ nhõm",
+        "en": "relieved"
+      },
+      {
+        "id": "l-b2-28-4",
+        "text": "chạnh lòng",
+        "en": "a pang of sadness"
+      },
+      {
+        "id": "l-b2-28-5",
+        "text": "háo hức",
+        "en": "eagerly excited"
+      },
+      {
+        "id": "l-b2-28-6",
+        "text": "bồi hồi",
+        "en": "stirred by memory"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Reduplication",
+        "body": "Many feeling words echo sounds: bâng khuâng, bồi hồi."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“nhẹ nhõm” is…",
+        "options": [
+          "relieved",
+          "furious",
+          "sleepy"
+        ],
+        "why": "Lightened."
+      },
+      {
+        "prompt": "“háo hức” describes…",
+        "options": [
+          "eager excitement",
+          "a long, dull feeling of boredom",
+          "fear"
+        ],
+        "why": "Looking forward."
+      },
+      {
+        "prompt": "“bâng khuâng” is a…",
+        "options": [
+          "wistful mood",
+          "sharp pain",
+          "loud joy"
+        ],
+        "why": "Hazy longing."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-28-b1",
+        "en": "I was relieved to hear that",
+        "parts": [
+          "nghe vậy",
+          "tôi",
+          "thấy",
+          "nhẹ nhõm"
+        ],
+        "why": "Reaction after."
+      },
+      {
+        "id": "l-b2-28-b2",
+        "en": "The children were excited for Tet",
+        "parts": [
+          "bọn trẻ",
+          "háo hức",
+          "đón",
+          "Tết"
+        ],
+        "why": "Đón: welcome."
+      }
+    ],
+    "hook": {
+      "title": "Words with texture",
+      "body": "Vietnamese has fine shades of missing, regret and relief."
+    },
+    "recap": "Bâng khuâng, háo hức."
+  },
+  {
+    "id": "b2-29",
+    "level": "B2",
+    "title": "Cities and planning",
+    "canDo": "Discuss housing, transport and green space.",
+    "words": [
+      {
+        "id": "l-b2-29-1",
+        "text": "quy hoạch",
+        "en": "planning"
+      },
+      {
+        "id": "l-b2-29-2",
+        "text": "hạ tầng",
+        "en": "infrastructure"
+      },
+      {
+        "id": "l-b2-29-3",
+        "text": "đường sắt đô thị",
+        "en": "urban rail, metro"
+      },
+      {
+        "id": "l-b2-29-4",
+        "text": "chung cư",
+        "en": "apartment block"
+      },
+      {
+        "id": "l-b2-29-5",
+        "text": "không gian xanh",
+        "en": "green space"
+      },
+      {
+        "id": "l-b2-29-6",
+        "text": "giá nhà",
+        "en": "house prices"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Đô thị",
+        "body": "Đô thị means an urban area."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“hạ tầng” is…",
+        "options": [
+          "infrastructure",
+          "basement only",
+          "staircase"
+        ],
+        "why": "Base systems."
+      },
+      {
+        "prompt": "“quy hoạch” means…",
+        "options": [
+          "planning",
+          "protesting",
+          "painting"
+        ],
+        "why": "Plan of land use."
+      },
+      {
+        "prompt": "“chung cư” is an…",
+        "options": [
+          "apartment block",
+          "a desk in a shared office",
+          "empty field"
+        ],
+        "why": "Shared housing."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-29-b1",
+        "en": "The city needs more green space",
+        "parts": [
+          "thành phố",
+          "cần",
+          "thêm",
+          "không gian xanh"
+        ],
+        "why": "Thêm."
+      },
+      {
+        "id": "l-b2-29-b2",
+        "en": "House prices have risen quickly",
+        "parts": [
+          "giá nhà",
+          "đã",
+          "tăng",
+          "nhanh"
+        ],
+        "why": "Đã."
+      }
+    ],
+    "hook": {
+      "title": "A growing city",
+      "body": "Debates about metro lines, parks and housing prices."
+    },
+    "recap": "Quy hoạch, hạ tầng."
+  },
+  {
+    "id": "b2-30",
+    "level": "B2",
+    "title": "B2 review: a panel discussion",
+    "canDo": "Join a discussion with opinions, evidence and courtesy.",
+    "words": [
+      {
+        "id": "l-b2-30-1",
+        "text": "đúng như anh nói",
+        "en": "just as you say"
+      },
+      {
+        "id": "l-b2-30-2",
+        "text": "tôi xin bổ sung",
+        "en": "may I add"
+      },
+      {
+        "id": "l-b2-30-3",
+        "text": "quay lại vấn đề",
+        "en": "back to the question"
+      },
+      {
+        "id": "l-b2-30-4",
+        "text": "nhìn chung",
+        "en": "on the whole"
+      },
+      {
+        "id": "l-b2-30-5",
+        "text": "theo số liệu",
+        "en": "according to the figures"
+      },
+      {
+        "id": "l-b2-30-6",
+        "text": "ý kiến của chị thế nào",
+        "en": "what is your view?"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Turn-taking",
+        "body": "Start by crediting the previous speaker."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "“tôi xin bổ sung” means…",
+        "options": [
+          "may I add something",
+          "may I leave",
+          "may I please make a complaint"
+        ],
+        "why": "Add a point."
+      },
+      {
+        "prompt": "“nhìn chung” introduces…",
+        "options": [
+          "an overall view",
+          "a detail",
+          "a single question from the floor"
+        ],
+        "why": "Broadly."
+      },
+      {
+        "prompt": "“quay lại vấn đề” is used to…",
+        "options": [
+          "return to the topic",
+          "bring the whole meeting to an end",
+          "change seats"
+        ],
+        "why": "Refocus."
+      }
+    ],
+    "builds": [
+      {
+        "id": "l-b2-30-b1",
+        "en": "As you said, cost matters",
+        "parts": [
+          "đúng như anh nói",
+          "chi phí",
+          "rất",
+          "quan trọng"
+        ],
+        "why": "Credit first."
+      },
+      {
+        "id": "l-b2-30-b2",
+        "en": "On the whole the results are positive",
+        "parts": [
+          "nhìn chung",
+          "kết quả",
+          "khá",
+          "tích cực"
+        ],
+        "why": "Khá: fairly."
+      }
+    ],
+    "hook": {
+      "title": "Your turn to speak",
+      "body": "Acknowledge, add, and invite others in."
+    },
+    "recap": "You've finished B2. Đáng nể!"
+  }
+]

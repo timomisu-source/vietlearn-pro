@@ -1,0 +1,302 @@
+[
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t1-1",
+        "vi": "Anh đổi xưng hô, em thấy lạ quá.",
+        "en": "You changed how you address me, it feels odd.",
+        "options": [
+          "Xin lỗi, anh không cố ý xa cách đâu.",
+          "Xin lỗi, anh không cố tình gần gũi đâu.",
+          "Lạ thì kệ, xưng sao chẳng được."
+        ],
+        "why": "Reassure."
+      },
+      {
+        "id": "l-c1-t1-2",
+        "vi": "Theo bạn, giai đoạn đó nên nhìn nhận ra sao?",
+        "en": "How should that period be seen?",
+        "options": [
+          "Nên lắng nghe nhiều góc nhìn và tư liệu.",
+          "Nên chỉ nghe một góc nhìn cho chắc chắn.",
+          "Nên lắng tai nhiều góc cạnh và tư trang."
+        ],
+        "why": "Balanced answer."
+      },
+      {
+        "id": "l-c1-t1-3",
+        "vi": "Lạm phát năm nay đáng lo không?",
+        "en": "Is inflation worrying this year?",
+        "options": [
+          "Cũng đáng lưu ý, tuy nhiên chưa đến mức báo động.",
+          "Cũng đáng lưu ý, vì vậy chẳng có gì phải lưu ý cả.",
+          "Đáng lo mức báo động chưa đến nhưng mà tuy."
+        ],
+        "why": "Nuanced."
+      },
+      {
+        "id": "l-c1-t1-4",
+        "vi": "Quán này ăn được không?",
+        "en": "Is this place any good?",
+        "options": [
+          "Hơi bị ngon đấy, thử đi.",
+          "Hơi bị ngon đấy, đừng thử.",
+          "Hơi được ngon đấy, thử đi."
+        ],
+        "why": "Slang praise."
+      }
+    ]
+  },
+  {
+    "id": "c1-2",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t2-1",
+        "vi": "Tôi đọc Kiều mà chưa hiểu chữ “mệnh”.",
+        "en": "I read Kieu but don't get “mệnh”.",
+        "options": [
+          "Mệnh là số phận, điều người ta khó cưỡng lại.",
+          "Mệnh là mệnh lệnh, điều người ta phải chấp hành.",
+          "Mệnh là mạng lưới, điều người ta khó kết nối."
+        ],
+        "why": "Explain the term."
+      },
+      {
+        "id": "l-c1-t2-2",
+        "vi": "Bản kế hoạch này cũng tạm được.",
+        "en": "This plan is passable.",
+        "options": [
+          "Dạ, em sẽ chỉnh thêm cho tốt hơn ạ.",
+          "Tạm được là tốt rồi, sếp đòi gì nữa.",
+          "Dạ, em sẽ chỉnh sửa cho tệ hơn ạ."
+        ],
+        "why": "Read the understatement."
+      },
+      {
+        "id": "l-c1-t2-3",
+        "vi": "Phương án của tôi là tốt nhất, đúng không?",
+        "en": "My option is best, right?",
+        "options": [
+          "Em thiển nghĩ cũng nên cân nhắc thêm chi phí ạ.",
+          "Theo ngu ý của anh thì anh sai rõ ràng rồi.",
+          "Em thiển nghĩ là anh nhất, khỏi cân nhắc ạ."
+        ],
+        "why": "Tactful doubt."
+      },
+      {
+        "id": "l-c1-t2-4",
+        "vi": "Trời ơi, ở đây đông quá trời!",
+        "en": "Goodness, it's packed!",
+        "options": [
+          "Ừa, cuối tuần nào cũng dzậy đó.",
+          "Ừa, cuối tuần nào cũng vắng teo dzậy đó.",
+          "Dạ vâng, kính thưa quý vị, quả là đông đúc."
+        ],
+        "why": "Southern reply."
+      }
+    ]
+  },
+  {
+    "id": "c1-3",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t3-1",
+        "vi": "Chính sách mới có bất cập gì không?",
+        "en": "Any shortcomings in the new policy?",
+        "options": [
+          "Vẫn còn vài điểm cần điều chỉnh khi thực thi.",
+          "Vẫn còn vài điểm cần điều hòa khi thực tập.",
+          "Không có bất cập, nên rất cần sửa gấp."
+        ],
+        "why": "Measured critique."
+      },
+      {
+        "id": "l-c1-t3-2",
+        "vi": "Uống cà phê là sống lâu, đúng chứ?",
+        "en": "Coffee makes you live longer, right?",
+        "options": [
+          "Mới chỉ có thể liên quan, chưa đủ bằng chứng.",
+          "Đúng rồi, cứ uống là chắc chắn sống lâu.",
+          "Mới chỉ có thể liên can, chưa đủ bằng khen."
+        ],
+        "why": "Hedge."
+      },
+      {
+        "id": "l-c1-t3-3",
+        "vi": "Em định cãi lại sếp cho bằng được.",
+        "en": "I'm determined to argue back with the boss.",
+        "options": [
+          "Bình tĩnh, một điều nhịn chín điều lành.",
+          "Đúng đó, cãi cho tới cùng mới thôi.",
+          "Bình tĩnh, một điều nhịn là chín điều nhục."
+        ],
+        "why": "Advise restraint."
+      },
+      {
+        "id": "l-c1-t3-4",
+        "vi": "“Độc giả” nghĩa là gì nhỉ?",
+        "en": "What does “độc giả” mean?",
+        "options": [
+          "Là người đọc, “giả” chỉ người.",
+          "Là người độc thân, “giả” là giả vờ.",
+          "Là chất độc, “giả” nghĩa là không thật."
+        ],
+        "why": "Explain roots."
+      }
+    ]
+  },
+  {
+    "id": "c1-4",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t4-1",
+        "vi": "Câu này đọc nghe êm tai nhỉ?",
+        "en": "This line sounds lovely, doesn't it?",
+        "options": [
+          "Vâng, nhờ thanh bằng và vần nhịp nhàng.",
+          "Vâng, nhờ toàn thanh trắc và không có vần điệu gì.",
+          "Vâng, vì êm tai nên nghe rất chói."
+        ],
+        "why": "Notice form."
+      },
+      {
+        "id": "l-c1-t4-2",
+        "vi": "Theo anh, bản sắc có bị mai một không?",
+        "en": "Is identity fading?",
+        "options": [
+          "Có nguy cơ, nhưng văn hóa cũng biết tiếp biến.",
+          "Có nguy cơ, nên văn hóa không bao giờ thay đổi được.",
+          "Mai một thì mốt hai, lo gì bản sắc."
+        ],
+        "why": "Nuanced."
+      },
+      {
+        "id": "l-c1-t4-3",
+        "vi": "Mai anh chuyển công tác rồi.",
+        "en": "I'm transferring tomorrow.",
+        "options": [
+          "Em cảm ơn anh đã dìu dắt, chúc anh thành công.",
+          "Đi thì đi, em cũng chẳng quan tâm.",
+          "Em cảm ơn anh đã dắt mũi, chúc anh thành công."
+        ],
+        "why": "Farewell."
+      },
+      {
+        "id": "l-c1-t4-4",
+        "vi": "Sao lại chọn hát ru cho bài nói?",
+        "en": "Why open with a lullaby?",
+        "options": [
+          "Vì nó gợi cội nguồn của mỗi người.",
+          "Vì nó gợi nguồn cội của mỗi cái người ta một.",
+          "Tại vì hát ru thì chẳng liên quan gì đến tuổi thơ."
+        ],
+        "why": "Give a reason."
+      }
+    ]
+  },
+  {
+    "id": "c1-5",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t5-1",
+        "vi": "Câu “vầng trăng nhớ ai” dùng biện pháp gì?",
+        "en": "What device is “the moon misses someone”?",
+        "options": [
+          "Nhân hóa, vì trăng được tả biết nhớ.",
+          "So sánh, vì trăng được ví với từ “như”.",
+          "Nói quá, vì trăng to hơn bình thường."
+        ],
+        "why": "Name the device."
+      },
+      {
+        "id": "l-c1-t5-2",
+        "vi": "Hạn này bên tôi không thể lùi.",
+        "en": "We cannot move this deadline.",
+        "options": [
+          "Chúng tôi hiểu, xin đề xuất giao trước một phần.",
+          "Không lùi thì thôi, bên tôi nghỉ làm.",
+          "Chúng tôi hiểu, xin đề nghị giao trễ toàn bộ mà sớm."
+        ],
+        "why": "Offer a path."
+      },
+      {
+        "id": "l-c1-t5-3",
+        "vi": "Con bé bên Sài Gòn khen em ốm, sao kỳ vậy?",
+        "en": "Why was saying I'm “ốm” a compliment?",
+        "options": [
+          "Trong Nam, ốm nghĩa là gầy đó.",
+          "Trong Nam, ốm nghĩa là bị bệnh chứ gì.",
+          "Trong Nam, ốm là khen mập mạp đó."
+        ],
+        "why": "Regional meaning."
+      },
+      {
+        "id": "l-c1-t5-4",
+        "vi": "Lập trường của anh là gì?",
+        "en": "What is your position?",
+        "options": [
+          "Chúng tôi giữ chất lượng, còn giá thì có thể bàn.",
+          "Chúng tôi giữ chất lượng, còn giá thì cấm có bàn được.",
+          "Lập trường hả, tụi tui sao cũng được hết trơn."
+        ],
+        "why": "State limits."
+      }
+    ]
+  },
+  {
+    "id": "c1-6",
+    "level": "C1",
+    "turns": [
+      {
+        "id": "l-c1-t6-1",
+        "vi": "Tin này đăng khắp nơi, chắc đúng rồi.",
+        "en": "It's posted everywhere, so it must be true.",
+        "options": [
+          "Chưa chắc, mình nên xác thực nguồn tin.",
+          "Ừ, đăng nhiều nơi thì khỏi cần kiểm tra.",
+          "Chưa chắc, mình nên xác nhận thực nguồn đi tin."
+        ],
+        "why": "Caution."
+      },
+      {
+        "id": "l-c1-t6-2",
+        "vi": "Luận cứ của anh còn yếu ở phần hai.",
+        "en": "Your argument is weak in part two.",
+        "options": [
+          "Xin ghi nhận, tôi sẽ bổ sung dẫn chứng.",
+          "Yếu chỗ nào, anh đọc chưa kỹ thì có.",
+          "Xin ghi nhận, tôi sẽ cắt hết dẫn chứng cho mạnh."
+        ],
+        "why": "Accept critique."
+      },
+      {
+        "id": "l-c1-t6-3",
+        "vi": "Sống xa quê, anh giữ tiếng cho con thế nào?",
+        "en": "How do you keep your children's Vietnamese?",
+        "options": [
+          "Ở nhà chúng tôi chỉ nói tiếng Việt.",
+          "Ở nhà chúng tôi chỉ nói tiếng nước ngoài để giữ tiếng Việt.",
+          "Ở nhà tiếng Việt chỉ chúng tôi nói được giữ."
+        ],
+        "why": "Answer plainly."
+      },
+      {
+        "id": "l-c1-t6-4",
+        "vi": "Xử đúng luật thì mất tình anh em.",
+        "en": "Following the rules would hurt our bond.",
+        "options": [
+          "Mình tìm cách nào có lý có tình đi.",
+          "Mình tìm cách nào vô lý vô tình đi.",
+          "Cứ kiện cho ra lẽ, anh em gì tầm này."
+        ],
+        "why": "Balance."
+      }
+    ]
+  }
+]

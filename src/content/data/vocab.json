@@ -1,0 +1,1153 @@
+{
+ "topics": [
+  {
+   "id": "people",
+   "title": "People and family"
+  },
+  {
+   "id": "food",
+   "title": "Food"
+  },
+  {
+   "id": "drinks",
+   "title": "Drinks and the table"
+  },
+  {
+   "id": "numbers",
+   "title": "Numbers"
+  },
+  {
+   "id": "time",
+   "title": "Time"
+  },
+  {
+   "id": "places",
+   "title": "Places"
+  },
+  {
+   "id": "travel",
+   "title": "Getting around"
+  },
+  {
+   "id": "shopping",
+   "title": "Shopping"
+  },
+  {
+   "id": "verbs",
+   "title": "Everyday verbs"
+  },
+  {
+   "id": "describe",
+   "title": "Describing things"
+  },
+  {
+   "id": "nature",
+   "title": "Nature and animals"
+  }
+ ],
+ "words": [
+  {
+   "id": "v-me",
+   "text": "mẹ",
+   "en": "mother",
+   "topic": "people",
+   "level": "A0",
+   "south": "má"
+  },
+  {
+   "id": "v-bo",
+   "text": "bố",
+   "en": "father",
+   "topic": "people",
+   "level": "A0",
+   "south": "ba"
+  },
+  {
+   "id": "v-con",
+   "text": "con",
+   "en": "child",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-anh",
+   "text": "anh",
+   "en": "older brother",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-chi",
+   "text": "chị",
+   "en": "older sister",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-em",
+   "text": "em",
+   "en": "younger sibling",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-ong",
+   "text": "ông",
+   "en": "grandfather",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-ba",
+   "text": "bà",
+   "en": "grandmother",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-ban",
+   "text": "bạn",
+   "en": "friend",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-thay-giao",
+   "text": "thầy giáo",
+   "en": "teacher (man)",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-co-giao",
+   "text": "cô giáo",
+   "en": "teacher (woman)",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-bac-si",
+   "text": "bác sĩ",
+   "en": "doctor",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-gia-dinh",
+   "text": "gia đình",
+   "en": "family",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-vo",
+   "text": "vợ",
+   "en": "wife",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-chong",
+   "text": "chồng",
+   "en": "husband",
+   "topic": "people",
+   "level": "A0"
+  },
+  {
+   "id": "v-com",
+   "text": "cơm",
+   "en": "cooked rice",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-pho",
+   "text": "phở",
+   "en": "noodle soup",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-banh-mi",
+   "text": "bánh mì",
+   "en": "bread roll",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-thit-bo",
+   "text": "thịt bò",
+   "en": "beef",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-thit-ga",
+   "text": "thịt gà",
+   "en": "chicken meat",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-thit-lon",
+   "text": "thịt lợn",
+   "en": "pork",
+   "topic": "food",
+   "level": "A0",
+   "south": "thịt heo"
+  },
+  {
+   "id": "v-ca",
+   "text": "cá",
+   "en": "fish",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-trung",
+   "text": "trứng",
+   "en": "egg",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-rau",
+   "text": "rau",
+   "en": "vegetables",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-hoa-qua",
+   "text": "hoa quả",
+   "en": "fruit",
+   "topic": "food",
+   "level": "A0",
+   "south": "trái cây"
+  },
+  {
+   "id": "v-chuoi",
+   "text": "chuối",
+   "en": "banana",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-xoai",
+   "text": "xoài",
+   "en": "mango",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-dua",
+   "text": "dứa",
+   "en": "pineapple",
+   "topic": "food",
+   "level": "A0",
+   "south": "thơm"
+  },
+  {
+   "id": "v-ngo",
+   "text": "ngô",
+   "en": "corn",
+   "topic": "food",
+   "level": "A0",
+   "south": "bắp"
+  },
+  {
+   "id": "v-lac",
+   "text": "lạc",
+   "en": "peanut",
+   "topic": "food",
+   "level": "A0",
+   "south": "đậu phộng"
+  },
+  {
+   "id": "v-duong",
+   "text": "đường",
+   "en": "sugar",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-muoi",
+   "text": "muối",
+   "en": "salt",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-ot",
+   "text": "ớt",
+   "en": "chilli",
+   "topic": "food",
+   "level": "A0"
+  },
+  {
+   "id": "v-nem-ran",
+   "text": "nem rán",
+   "en": "fried spring rolls",
+   "topic": "food",
+   "level": "A0",
+   "south": "chả giò"
+  },
+  {
+   "id": "v-nuoc",
+   "text": "nước",
+   "en": "water",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-ca-phe",
+   "text": "cà phê",
+   "en": "coffee",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-tra",
+   "text": "trà",
+   "en": "tea",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-sua",
+   "text": "sữa",
+   "en": "milk",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-bia",
+   "text": "bia",
+   "en": "beer",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-da",
+   "text": "đá",
+   "en": "ice",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-nuoc-cam",
+   "text": "nước cam",
+   "en": "orange juice",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-coc",
+   "text": "cốc",
+   "en": "drinking glass",
+   "topic": "drinks",
+   "level": "A1",
+   "south": "ly"
+  },
+  {
+   "id": "v-bat",
+   "text": "bát",
+   "en": "bowl",
+   "topic": "drinks",
+   "level": "A1",
+   "south": "chén"
+  },
+  {
+   "id": "v-dia",
+   "text": "đĩa",
+   "en": "plate",
+   "topic": "drinks",
+   "level": "A1",
+   "south": "dĩa"
+  },
+  {
+   "id": "v-thia",
+   "text": "thìa",
+   "en": "spoon",
+   "topic": "drinks",
+   "level": "A1",
+   "south": "muỗng"
+  },
+  {
+   "id": "v-dua-2",
+   "text": "đũa",
+   "en": "chopsticks",
+   "topic": "drinks",
+   "level": "A1"
+  },
+  {
+   "id": "v-mot",
+   "text": "một",
+   "en": "one",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-hai",
+   "text": "hai",
+   "en": "two",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-ba-muoi",
+   "text": "ba mươi",
+   "en": "thirty",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-bon",
+   "text": "bốn",
+   "en": "four",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-nam",
+   "text": "năm",
+   "en": "five",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-sau",
+   "text": "sáu",
+   "en": "six",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-bay",
+   "text": "bảy",
+   "en": "seven",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-tam",
+   "text": "tám",
+   "en": "eight",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-chin",
+   "text": "chín",
+   "en": "nine",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-muoi-2",
+   "text": "mười",
+   "en": "ten",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-mot-tram",
+   "text": "một trăm",
+   "en": "one hundred",
+   "topic": "numbers",
+   "level": "A0"
+  },
+  {
+   "id": "v-mot-nghin",
+   "text": "một nghìn",
+   "en": "one thousand",
+   "topic": "numbers",
+   "level": "A0",
+   "south": "một ngàn"
+  },
+  {
+   "id": "v-hom-nay",
+   "text": "hôm nay",
+   "en": "today",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-ngay-mai",
+   "text": "ngày mai",
+   "en": "tomorrow",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-hom-qua",
+   "text": "hôm qua",
+   "en": "yesterday",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-buoi-sang",
+   "text": "buổi sáng",
+   "en": "morning",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-buoi-chieu",
+   "text": "buổi chiều",
+   "en": "afternoon",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-buoi-toi",
+   "text": "buổi tối",
+   "en": "evening",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-tuan",
+   "text": "tuần",
+   "en": "week",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-thang",
+   "text": "tháng",
+   "en": "month",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-nam-moi",
+   "text": "năm mới",
+   "en": "new year",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-bay-gio",
+   "text": "bây giờ",
+   "en": "now",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-som",
+   "text": "sớm",
+   "en": "early",
+   "topic": "time",
+   "level": "A1"
+  },
+  {
+   "id": "v-muon",
+   "text": "muộn",
+   "en": "late",
+   "topic": "time",
+   "level": "A1",
+   "south": "trễ"
+  },
+  {
+   "id": "v-nha",
+   "text": "nhà",
+   "en": "house",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-cho",
+   "text": "chợ",
+   "en": "market",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-truong-hoc",
+   "text": "trường học",
+   "en": "school",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-benh-vien",
+   "text": "bệnh viện",
+   "en": "hospital",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-nha-hang",
+   "text": "nhà hàng",
+   "en": "restaurant",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-khach-san",
+   "text": "khách sạn",
+   "en": "hotel",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-san-bay",
+   "text": "sân bay",
+   "en": "airport",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-nha-ga",
+   "text": "nhà ga",
+   "en": "train station",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-cong-vien",
+   "text": "công viên",
+   "en": "park",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-hieu-thuoc",
+   "text": "hiệu thuốc",
+   "en": "pharmacy",
+   "topic": "places",
+   "level": "A1",
+   "south": "nhà thuốc"
+  },
+  {
+   "id": "v-ngan-hang",
+   "text": "ngân hàng",
+   "en": "bank",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-chua",
+   "text": "chùa",
+   "en": "pagoda",
+   "topic": "places",
+   "level": "A1"
+  },
+  {
+   "id": "v-xe-may",
+   "text": "xe máy",
+   "en": "motorbike",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-o-to",
+   "text": "ô tô",
+   "en": "car",
+   "topic": "travel",
+   "level": "A1",
+   "south": "xe hơi"
+  },
+  {
+   "id": "v-xe-buyt",
+   "text": "xe buýt",
+   "en": "bus",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-may-bay",
+   "text": "máy bay",
+   "en": "aeroplane",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-tau-hoa",
+   "text": "tàu hỏa",
+   "en": "train",
+   "topic": "travel",
+   "level": "A1",
+   "south": "xe lửa"
+  },
+  {
+   "id": "v-ve",
+   "text": "vé",
+   "en": "ticket",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-ban-do",
+   "text": "bản đồ",
+   "en": "map",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-re-trai",
+   "text": "rẽ trái",
+   "en": "turn left",
+   "topic": "travel",
+   "level": "A1",
+   "south": "quẹo trái"
+  },
+  {
+   "id": "v-re-phai",
+   "text": "rẽ phải",
+   "en": "turn right",
+   "topic": "travel",
+   "level": "A1",
+   "south": "quẹo phải"
+  },
+  {
+   "id": "v-di-thang",
+   "text": "đi thẳng",
+   "en": "go straight",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-gan",
+   "text": "gần",
+   "en": "near",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-xa",
+   "text": "xa",
+   "en": "far",
+   "topic": "travel",
+   "level": "A1"
+  },
+  {
+   "id": "v-tien",
+   "text": "tiền",
+   "en": "money",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-gia",
+   "text": "giá",
+   "en": "price",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-dat",
+   "text": "đắt",
+   "en": "expensive",
+   "topic": "shopping",
+   "level": "A1",
+   "south": "mắc"
+  },
+  {
+   "id": "v-re",
+   "text": "rẻ",
+   "en": "cheap",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-mua",
+   "text": "mua",
+   "en": "to buy",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-ban-2",
+   "text": "bán",
+   "en": "to sell",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-ao",
+   "text": "áo",
+   "en": "shirt",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-quan",
+   "text": "quần",
+   "en": "trousers",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-giay",
+   "text": "giày",
+   "en": "shoes",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-mu",
+   "text": "mũ",
+   "en": "hat",
+   "topic": "shopping",
+   "level": "A1",
+   "south": "nón"
+  },
+  {
+   "id": "v-tui",
+   "text": "túi",
+   "en": "bag",
+   "topic": "shopping",
+   "level": "A1"
+  },
+  {
+   "id": "v-kinh",
+   "text": "kính",
+   "en": "glasses",
+   "topic": "shopping",
+   "level": "A1",
+   "south": "kiếng"
+  },
+  {
+   "id": "v-an",
+   "text": "ăn",
+   "en": "to eat",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-uong",
+   "text": "uống",
+   "en": "to drink",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-di",
+   "text": "đi",
+   "en": "to go",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-den",
+   "text": "đến",
+   "en": "to arrive",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-ngu",
+   "text": "ngủ",
+   "en": "to sleep",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-hoc",
+   "text": "học",
+   "en": "to study",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-lam-viec",
+   "text": "làm việc",
+   "en": "to work",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-doc",
+   "text": "đọc",
+   "en": "to read",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-viet",
+   "text": "viết",
+   "en": "to write",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-noi",
+   "text": "nói",
+   "en": "to speak",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-nghe",
+   "text": "nghe",
+   "en": "to listen",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-xem",
+   "text": "xem",
+   "en": "to watch",
+   "topic": "verbs",
+   "level": "A1",
+   "south": "coi"
+  },
+  {
+   "id": "v-thich",
+   "text": "thích",
+   "en": "to like",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-yeu",
+   "text": "yêu",
+   "en": "to love",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-hieu",
+   "text": "hiểu",
+   "en": "to understand",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-biet",
+   "text": "biết",
+   "en": "to know",
+   "topic": "verbs",
+   "level": "A1"
+  },
+  {
+   "id": "v-to",
+   "text": "to",
+   "en": "big",
+   "topic": "describe",
+   "level": "A1",
+   "south": "bự"
+  },
+  {
+   "id": "v-nho",
+   "text": "nhỏ",
+   "en": "small",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-nong",
+   "text": "nóng",
+   "en": "hot",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-lanh",
+   "text": "lạnh",
+   "en": "cold",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-ngon",
+   "text": "ngon",
+   "en": "tasty",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-dep",
+   "text": "đẹp",
+   "en": "beautiful",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-moi",
+   "text": "mới",
+   "en": "new",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-cu",
+   "text": "cũ",
+   "en": "old (of things)",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-nhanh",
+   "text": "nhanh",
+   "en": "fast",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-cham",
+   "text": "chậm",
+   "en": "slow",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-vui",
+   "text": "vui",
+   "en": "happy",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-buon",
+   "text": "buồn",
+   "en": "sad",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-met",
+   "text": "mệt",
+   "en": "tired",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-doi",
+   "text": "đói",
+   "en": "hungry",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-khat",
+   "text": "khát",
+   "en": "thirsty",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-cay",
+   "text": "cay",
+   "en": "spicy",
+   "topic": "describe",
+   "level": "A1"
+  },
+  {
+   "id": "v-troi",
+   "text": "trời",
+   "en": "sky",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-mua-2",
+   "text": "mưa",
+   "en": "rain",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-nang",
+   "text": "nắng",
+   "en": "sunshine",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-gio",
+   "text": "gió",
+   "en": "wind",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-song",
+   "text": "sông",
+   "en": "river",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-bien",
+   "text": "biển",
+   "en": "sea",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-nui",
+   "text": "núi",
+   "en": "mountain",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-cay-2",
+   "text": "cây",
+   "en": "tree",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-hoa",
+   "text": "hoa",
+   "en": "flower",
+   "topic": "nature",
+   "level": "A2",
+   "south": "bông"
+  },
+  {
+   "id": "v-con-cho",
+   "text": "con chó",
+   "en": "dog",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-con-meo",
+   "text": "con mèo",
+   "en": "cat",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-con-trau",
+   "text": "con trâu",
+   "en": "water buffalo",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-con-chim",
+   "text": "con chim",
+   "en": "bird",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-mat-trang",
+   "text": "mặt trăng",
+   "en": "moon",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-lua",
+   "text": "lúa",
+   "en": "rice plant",
+   "topic": "nature",
+   "level": "A2"
+  },
+  {
+   "id": "v-lang",
+   "text": "làng",
+   "en": "village",
+   "topic": "nature",
+   "level": "A2"
+  }
+ ]
+}

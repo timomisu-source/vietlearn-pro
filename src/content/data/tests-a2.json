@@ -1,0 +1,302 @@
+[
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t1-1",
+        "vi": "Chị đi đâu đấy?",
+        "en": "Where are you going?",
+        "options": [
+          "Tôi đi ra ga tàu hỏa.",
+          "Tôi đi ra ga mua một cái vé ăn.",
+          "Ga đi tôi đâu."
+        ],
+        "why": "Say where you're headed."
+      },
+      {
+        "id": "l-a2-t1-2",
+        "vi": "Đến ngã tư thì làm gì?",
+        "en": "What do I do at the crossroads?",
+        "options": [
+          "Chị rẽ phải nhé.",
+          "Chị ngã phải nhé.",
+          "Ngã tư là bốn."
+        ],
+        "why": "Rẽ is turn."
+      },
+      {
+        "id": "l-a2-t1-3",
+        "vi": "Anh muốn vé một chiều hay khứ hồi?",
+        "en": "One way or return?",
+        "options": [
+          "Cho tôi vé khứ hồi.",
+          "Cho tôi vé khứ giờ.",
+          "Tôi một chiều về không vé."
+        ],
+        "why": "Khứ hồi is return."
+      },
+      {
+        "id": "l-a2-t1-4",
+        "vi": "Xin lỗi, hết chỗ rồi ạ.",
+        "en": "Sorry, we're full.",
+        "options": [
+          "Vậy đổi sang ngày mai được không?",
+          "Vậy tôi hết vé rồi thì đi về hôm qua được không?",
+          "Cảm ơn, còn chỗ quá."
+        ],
+        "why": "Offer another date."
+      }
+    ]
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t2-1",
+        "vi": "Anh trai bạn trông thế nào?",
+        "en": "What does your brother look like?",
+        "options": [
+          "Anh ấy cao và đeo kính.",
+          "Anh ấy là kính đeo.",
+          "Anh ấy bao nhiêu tuổi."
+        ],
+        "why": "Describe looks."
+      },
+      {
+        "id": "l-a2-t2-2",
+        "vi": "Bạn đã từng đến Huế chưa?",
+        "en": "Have you ever been to Hue?",
+        "options": [
+          "Chưa, nhưng tôi muốn đi.",
+          "Không, tôi đã đi nơi đó chưa bao giờ rồi.",
+          "Huế từng tôi."
+        ],
+        "why": "Chưa, not yet."
+      },
+      {
+        "id": "l-a2-t2-3",
+        "vi": "Cuối tuần bạn làm gì?",
+        "en": "What did you do at the weekend?",
+        "options": [
+          "Đầu tiên đi chợ, sau đó nấu ăn.",
+          "Sau đó thì đầu tiên tôi đi chợ rồi cuối cùng trước.",
+          "Cuối tuần là thứ Bảy."
+        ],
+        "why": "Use sequence words."
+      },
+      {
+        "id": "l-a2-t2-4",
+        "vi": "Tương lai bạn muốn làm gì?",
+        "en": "What do you want to do in future?",
+        "options": [
+          "Tôi hy vọng mở một quán cà phê.",
+          "Tôi đã mở năm ngoái hy vọng.",
+          "Tương lai là ngày mai."
+        ],
+        "why": "Hy vọng states hope."
+      }
+    ]
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t3-1",
+        "vi": "Tiền nhà đã gồm điện nước chưa?",
+        "en": "Are bills included?",
+        "options": [
+          "Chưa em, tính riêng.",
+          "Chưa em, gồm riêng không.",
+          "Điện nước ở đâu."
+        ],
+        "why": "Tính riêng: charged separately."
+      },
+      {
+        "id": "l-a2-t3-2",
+        "vi": "Nhà mình có gì bị hỏng?",
+        "en": "What's broken at your place?",
+        "options": [
+          "Máy lạnh không chạy nữa ạ.",
+          "Máy lạnh nhà em sáng nào cũng chạy bộ ạ.",
+          "Hỏng là tốt ạ."
+        ],
+        "why": "Say what fails."
+      },
+      {
+        "id": "l-a2-t3-3",
+        "vi": "Anh bị đau từ bao giờ?",
+        "en": "Since when has it hurt?",
+        "options": [
+          "Từ hôm qua ạ.",
+          "Đến hôm qua mai ạ.",
+          "Đau bao nhiêu tiền ạ."
+        ],
+        "why": "Từ: since."
+      },
+      {
+        "id": "l-a2-t3-4",
+        "vi": "Dạo này khỏe không?",
+        "en": "How have you been lately?",
+        "options": [
+          "Khỏe, sáng nào mình cũng chạy bộ.",
+          "Khỏe lắm, nhưng sáng nào chạy bộ tôi cũng không chạy.",
+          "Dạo này là chạy."
+        ],
+        "why": "Nào…cũng: every."
+      }
+    ]
+  },
+  {
+    "id": "a2-4",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t4-1",
+        "vi": "Món này có hợp khẩu vị không?",
+        "en": "Is this to your taste?",
+        "options": [
+          "Ngon lắm, nhưng hơi cay.",
+          "Ngon không cay hơi là lắm.",
+          "Khẩu vị bao nhiêu."
+        ],
+        "why": "Praise, then comment."
+      },
+      {
+        "id": "l-a2-t4-2",
+        "vi": "Nấu món này thế nào?",
+        "en": "How do you cook this?",
+        "options": [
+          "Xào với tỏi là được.",
+          "Xào tỏi là bao nhiêu.",
+          "Luộc điện thoại."
+        ],
+        "why": "Cooking verbs."
+      },
+      {
+        "id": "l-a2-t4-3",
+        "vi": "Áo này em mặc vừa không?",
+        "en": "Does this fit?",
+        "options": [
+          "Hơi chật chị ạ.",
+          "Hơi chợ chị ạ.",
+          "Áo vừa hôm qua."
+        ],
+        "why": "Chật is tight."
+      },
+      {
+        "id": "l-a2-t4-4",
+        "vi": "Xin lỗi, chúng tôi làm nhầm món.",
+        "en": "Sorry, we made a mistake.",
+        "options": [
+          "Không sao, anh đổi giúp tôi nhé.",
+          "Không sao, anh nhầm thêm nhé.",
+          "Xin lỗi tôi thiếu."
+        ],
+        "why": "Stay calm and ask for a swap."
+      }
+    ]
+  },
+  {
+    "id": "a2-5",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t5-1",
+        "vi": "Em nhờ chị một chút được không?",
+        "en": "Could I ask a favour?",
+        "options": [
+          "Được, chị sẵn lòng.",
+          "Được, chị sẵn lòng phiền em trả tiền.",
+          "Không được không."
+        ],
+        "why": "Agree warmly."
+      },
+      {
+        "id": "l-a2-t5-2",
+        "vi": "Tôi nên đi xe gì?",
+        "en": "What should I take?",
+        "options": [
+          "Anh nên đi taxi cho an toàn.",
+          "Anh không nên đi taxi vì taxi rất là an toàn.",
+          "Xe là gì gì."
+        ],
+        "why": "Nên: should."
+      },
+      {
+        "id": "l-a2-t5-3",
+        "vi": "Anh cần gì ạ?",
+        "en": "How can I help?",
+        "options": [
+          "Tôi muốn mở tài khoản.",
+          "Tôi muốn mở bưu kiện phí.",
+          "Tài khoản tôi cần gì ạ."
+        ],
+        "why": "Say the service."
+      },
+      {
+        "id": "l-a2-t5-4",
+        "vi": "Người nhận là ai ạ?",
+        "en": "Who is the recipient?",
+        "options": [
+          "Chị Lan, ở Đà Nẵng.",
+          "Bưu kiện đó nặng lắm, tôi không ăn hết.",
+          "Người gửi hôm qua."
+        ],
+        "why": "Name and place."
+      }
+    ]
+  },
+  {
+    "id": "a2-6",
+    "level": "A2",
+    "turns": [
+      {
+        "id": "l-a2-t6-1",
+        "vi": "Theo bạn, du lịch bằng tàu có hay không?",
+        "en": "Is train travel good?",
+        "options": [
+          "Theo tôi rất hay, ngắm được cảnh.",
+          "Theo tôi đi sau hay theo.",
+          "Tàu đúng sai."
+        ],
+        "why": "Give a reason."
+      },
+      {
+        "id": "l-a2-t6-2",
+        "vi": "Mình đi ăn gì ở Huế nhỉ?",
+        "en": "What shall we eat in Hue?",
+        "options": [
+          "Thử bún bò đi, đặc sản đấy.",
+          "Thử ăn lăng tẩm đi, ở đó người ta nấu ngon lắm.",
+          "Huế ăn ở đâu gì."
+        ],
+        "why": "Suggest a speciality."
+      },
+      {
+        "id": "l-a2-t6-3",
+        "vi": "Chuyến đi thế nào?",
+        "en": "How was the trip?",
+        "options": [
+          "Đáng nhớ lắm, mình sẽ quay lại.",
+          "Đáng nhớ lắm, tôi chưa quay lại nên đã về rồi.",
+          "Chuyến là mấy giờ."
+        ],
+        "why": "Share the feeling."
+      },
+      {
+        "id": "l-a2-t6-4",
+        "vi": "Bạn chụp nhiều ảnh không?",
+        "en": "Did you take many photos?",
+        "options": [
+          "Nhiều lắm, để mình gửi cho.",
+          "Nhiều lắm, mình ăn ảnh rồi gửi ai.",
+          "Ảnh là kỷ niệm không."
+        ],
+        "why": "Offer to share."
+      }
+    ]
+  }
+]

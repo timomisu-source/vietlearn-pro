@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "family",
+    "topic": "life",
+    "title": "Everyone is family",
+    "place": "In every conversation",
+    "minutes": 2,
+    "teaser": "There’s no simple word for “you”. First you work out who’s older.",
+    "body": [
+      "Vietnamese people talk to strangers as if they were relatives. A man a little older than you is anh, older brother. A woman a little older is chị, older sister. Someone younger is em. Someone your grandparents’ age is ông or bà.",
+      "The words work both ways. If you call someone chị, you call yourself em. With someone much older you become cháu in the North, or con in the South.",
+      "That’s why people may ask your age a minute after meeting you. They aren’t being nosy. They need it to choose the right words."
+    ],
+    "words": [
+      {
+        "id": "story-anh-trai",
+        "text": "anh trai",
+        "en": "older brother"
+      },
+      {
+        "id": "story-em-gai",
+        "text": "em gái",
+        "en": "younger sister"
+      },
+      {
+        "id": "story-ong-ba",
+        "text": "ông bà",
+        "en": "grandparents"
+      }
+    ],
+    "check": {
+      "question": "A shopkeeper is a woman a few years older than you. What do you call her?",
+      "options": [
+        "chị",
+        "the eldest child",
+        "bà"
+      ],
+      "why": "Chị for her, em for yourself. Bà would add about forty years to her age."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Vietnamese pronouns",
+        "url": "https://en.wikipedia.org/wiki/Vietnamese_pronouns"
+      },
+      {
+        "name": "Michigan State University: Family terms",
+        "url": "https://openbooks.lib.msu.edu/vietnamese/chapter/u6-culture-notes"
+      }
+    ]
+  },
+  {
+    "id": "pho",
+    "topic": "food",
+    "title": "One soup, two cities",
+    "place": "Nam Định, Hà Nội, Sài Gòn",
+    "minutes": 2,
+    "teaser": "Ask for phở in Hà Nội and in Sài Gòn and you’ll get two different bowls.",
+    "body": [
+      "Phở as we know it took shape in northern Vietnam in the early 1900s, southeast of Hà Nội around Nam Định. Where it came from before that is still argued over. Some point to French demand for beef, some to Chinese noodle sellers, some to an older buffalo noodle dish.",
+      "When the country was divided in 1954, more than a million people moved south, and phở went with them. Southern cooks made it their own.",
+      "In Hà Nội the broth is clear and savoury, with little more than spring onion on top. In Sài Gòn it’s sweeter, and it comes with a plate of herbs and bean sprouts, lime, chilli and hoisin sauce so you can finish it yourself."
+    ],
+    "words": [
+      {
+        "id": "story-pho-bo",
+        "text": "phở bò",
+        "en": "beef phở"
+      },
+      {
+        "id": "story-nuoc-dung",
+        "text": "nước dùng",
+        "en": "broth"
+      },
+      {
+        "id": "story-rau-thom",
+        "text": "rau thơm",
+        "en": "fresh herbs"
+      }
+    ],
+    "check": {
+      "question": "Which bowl usually comes with bean sprouts and hoisin sauce?",
+      "options": [
+        "The one in Sài Gòn",
+        "The one in Hà Nội",
+        "Neither"
+      ],
+      "why": "Southern phở is built to be adjusted at the table. In Hà Nội the clear broth is meant to stand on its own."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Pho",
+        "url": "https://en.wikipedia.org/wiki/Pho"
+      },
+      {
+        "name": "VnExpress: Hanoi and Saigon, the pho divide explained",
+        "url": "https://e.vnexpress.net/news/travel/food-recipes/hanoi-and-saigon-the-pho-divide-explained-4963497.html"
+      }
+    ]
+  },
+  {
+    "id": "coffee",
+    "topic": "food",
+    "title": "Coffee, one slow drop at a time",
+    "place": "Hà Nội and the Central Highlands",
+    "minutes": 2,
+    "teaser": "Condensed milk, whipped egg and a small metal filter: how shortages made a coffee culture.",
+    "body": [
+      "French missionaries brought coffee in 1857. Arabica struggled in the climate, so farmers turned to robusta, which is hardier, more bitter and has almost twice the caffeine. Vietnam is now the world’s second-biggest coffee exporter, after Brazil.",
+      "Robusta’s bitterness is one reason sweet condensed milk suits it so well. Another is that a tin keeps without a fridge. The coffee drips through a phin, a small metal filter that sits on top of the glass.",
+      "Egg coffee came from a shortage too. In Hà Nội in 1946 milk was hard to find, so a barman named Nguyễn Văn Giảng whipped egg yolk with something sweet until it was like cream. His family still runs Café Giảng."
+    ],
+    "words": [
+      {
+        "id": "story-ca-phe-trung",
+        "text": "cà phê trứng",
+        "en": "egg coffee"
+      },
+      {
+        "id": "story-sua-dac",
+        "text": "sữa đặc",
+        "en": "condensed milk"
+      },
+      {
+        "id": "story-cai-phin",
+        "text": "cái phin",
+        "en": "coffee filter"
+      }
+    ],
+    "check": {
+      "question": "Why did egg coffee begin?",
+      "options": [
+        "Milk was hard to find",
+        "A French recipe asked for it",
+        "It was cheaper than tea"
+      ],
+      "why": "With fresh milk short in the 1940s, whipped egg yolk did the same job."
+    },
+    "sources": [
+      {
+        "name": "National Geographic: Vietnam’s coffee culture",
+        "url": "https://www.nationalgeographic.com/travel/article/vietnam-coffee-culture"
+      },
+      {
+        "name": "SBS Food: Vietnam’s strong love affair with coffee",
+        "url": "https://www.sbs.com.au/food/article/vietnams-strong-love-affair-with-coffee/ncbfl5yhq"
+      }
+    ]
+  },
+  {
+    "id": "tet",
+    "title": "One New Year, two flowers",
+    "place": "North and South",
+    "minutes": 2,
+    "teaser": "Pink peach blossom or yellow apricot? The flower in the living room tells you where you are.",
+    "body": [
+      "Tết Nguyên Đán is the lunar New Year and the biggest holiday of the year. People travel home, visit family and temples, and give children lì xì: lucky money in a small red envelope. A week before, families send the Kitchen Gods off to heaven, and carp are released to carry them.",
+      "In the North the flower of Tết is hoa đào, pink peach blossom. In the South, where it’s warm, it is hoa mai, a yellow blossom usually called apricot in English.",
+      "The sticky rice cake changes shape too. The North wraps bánh chưng into a square. The South rolls bánh tét into a log. Both are rice, mung bean and pork in green leaves, boiled for hours."
+    ],
+    "words": [
+      {
+        "id": "story-hoa-dao",
+        "text": "hoa đào",
+        "en": "peach blossom"
+      },
+      {
+        "id": "story-hoa-mai",
+        "text": "hoa mai",
+        "en": "yellow Tết blossom"
+      },
+      {
+        "id": "story-chuc-mung",
+        "text": "Chúc mừng năm mới!",
+        "en": "Happy New Year!"
+      }
+    ],
+    "check": {
+      "question": "You’re visiting a family in Saigon at Tết. What will you probably see?",
+      "options": [
+        "Yellow hoa mai and bánh tét",
+        "Pink hoa đào and bánh chưng",
+        "Lanterns on the river"
+      ],
+      "why": "The South has yellow blossom and the log-shaped cake. The North has pink blossom and the square one."
+    },
+    "sources": [
+      {
+        "name": "Vietnam Tourism: Vietnam calendar 2027",
+        "url": "https://www.vietnamtourism.com/en/calendar"
+      },
+      {
+        "name": "Vietcetera: The many flavours of Tết",
+        "url": "https://vietcetera.com/en/from-north-to-south-the-many-flavors-of-tet-in-vietnam"
+      },
+      {
+        "name": "Travel Sense Asia: Tết in the North and the South",
+        "url": "https://travelsense.asia/how-tet-festival-different-between-the-northern-and-the-southern-vietnam"
+      }
+    ],
+    "topic": "life"
+  },
+  {
+    "id": "bun-cha",
+    "topic": "food",
+    "title": "Follow the smoke at noon",
+    "place": "Hà Nội",
+    "minutes": 2,
+    "teaser": "Around midday, charcoal smoke tells you where lunch is.",
+    "body": [
+      "Bún chả is grilled pork, both sliced belly and small patties, served in a bowl of warm, tangy sauce made with fish sauce, sugar, vinegar and water. Beside it come cool rice noodles and a basket of herbs.",
+      "There’s no single right way to eat it, but the usual one is to dip a little of the noodles and herbs into the bowl with the pork, a mouthful at a time. In Hà Nội it’s a lunch dish.",
+      "Nobody is sure who made it first. It became famous abroad on 23 May 2016, when Barack Obama and Anthony Bourdain sat down to bún chả and beer in a small Hà Nội restaurant."
+    ],
+    "words": [
+      {
+        "id": "story-thit-nuong",
+        "text": "thịt nướng",
+        "en": "grilled meat"
+      },
+      {
+        "id": "story-nuoc-cham",
+        "text": "nước chấm",
+        "en": "dipping sauce"
+      },
+      {
+        "id": "story-buoi-trua",
+        "text": "buổi trưa",
+        "en": "midday"
+      }
+    ],
+    "check": {
+      "question": "How do most people eat bún chả?",
+      "options": [
+        "Dip the noodles and herbs into the bowl of sauce",
+        "Pour everything into a pot of hot broth and stir it",
+        "Roll it up in bread"
+      ],
+      "why": "The sauce and pork share one bowl. You add noodles and herbs a little at a time."
+    },
+    "sources": [
+      {
+        "name": "Michelin Guide: What is bún chả?",
+        "url": "https://guide.michelin.com/vn/en/article/features/iconic-dishes-what-is-vietnamese-bun-cha"
+      },
+      {
+        "name": "The World: What President Obama had for dinner in Hanoi",
+        "url": "https://theworld.org/stories/2016/05/24/what-exactly-did-president-obama-have-dinner-hanoi"
+      }
+    ]
+  },
+  {
+    "id": "nguyen",
+    "topic": "history",
+    "title": "The last dynasty",
+    "place": "Huế",
+    "minutes": 3,
+    "teaser": "From Gia Long in 1802 to Bảo Đại in 1945: 143 years on the Perfume River.",
+    "body": [
+      "After decades of civil war, Nguyễn Ánh took the throne in 1802 as Emperor Gia Long. He ruled from Huế, in the middle of a country that now stretched from north to south. Around 1804 it was officially named Việt Nam. Work on the Imperial City began the same year.",
+      "His son Minh Mạng renamed the country Đại Nam in 1839. But French power was growing, and treaties in 1883 and 1884 made the country a French protectorate. Emperors stayed on the throne with less and less control.",
+      "The last one, Bảo Đại, gave up the throne in August 1945. Much of the Imperial City was destroyed in fighting in 1947 and again in 1968. What survived joined the UNESCO list in 1993, and halls are still being restored."
+    ],
+    "words": [
+      {
+        "id": "story-hoang-de",
+        "text": "hoàng đế",
+        "en": "emperor"
+      },
+      {
+        "id": "story-kinh-thanh",
+        "text": "kinh thành",
+        "en": "the walled imperial city"
+      },
+      {
+        "id": "story-co-do",
+        "text": "cố đô",
+        "en": "former capital"
+      }
+    ],
+    "check": {
+      "question": "How did the Nguyễn dynasty end?",
+      "options": [
+        "Bảo Đại gave up the throne in 1945",
+        "It was defeated by the Mongols",
+        "The capital moved to Hà Nội in 1802"
+      ],
+      "why": "He stepped down in August 1945, a few days before independence was declared in Hà Nội."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: The Nguyễn dynasty",
+        "url": "https://en.wikipedia.org/wiki/Dai_Nam"
+      },
+      {
+        "name": "History Hit: Imperial City of Hue",
+        "url": "https://www.historyhit.com/locations/imperial-city-of-hue/"
+      }
+    ],
+    "year": 1802
+  },
+  {
+    "id": "table",
+    "topic": "food",
+    "title": "Before anyone picks up chopsticks",
+    "place": "At a family table",
+    "minutes": 2,
+    "teaser": "A meal starts with an invitation. Knowing one word will win over the whole table.",
+    "body": [
+      "In many northern families the youngest person speaks first: “Mời cả nhà ăn cơm”, please, everyone, eat. Then people wait for the eldest to begin. In the South this is often more relaxed.",
+      "Dishes sit in the middle and are shared. Take a little at a time into your own bowl, and lift the bowl to eat. Putting a good piece in someone else’s bowl is a kindness. Use the serving spoon, or the other end of your chopsticks.",
+      "One thing to avoid: never leave chopsticks standing upright in rice. They look like the incense sticks burned for the dead."
+    ],
+    "words": [
+      {
+        "id": "story-moi-ca-nha",
+        "text": "mời cả nhà",
+        "en": "please, everyone (before eating)"
+      },
+      {
+        "id": "story-doi-dua",
+        "text": "đôi đũa",
+        "en": "a pair of chopsticks"
+      },
+      {
+        "id": "story-an-com",
+        "text": "ăn cơm",
+        "en": "to have a meal"
+      }
+    ],
+    "check": {
+      "question": "Why shouldn’t you stand chopsticks upright in rice?",
+      "options": [
+        "It looks like incense for the dead",
+        "It means you want more",
+        "It is thought to make your chopsticks wear out"
+      ],
+      "why": "Rest them across your bowl or on a chopstick rest instead."
+    },
+    "sources": [
+      {
+        "name": "Cultural Atlas: Vietnamese etiquette",
+        "url": "https://theculturalatlas.org/vietnamese-culture/vietnamese-culture-etiquette"
+      },
+      {
+        "name": "Vietnam Tourism: Table and chopsticks etiquette",
+        "url": "https://www.vietnamtourism.com/en/table-and-chopsticks-etiquette-in-vietnam-how-to-eat-without-offending-anyone"
+      }
+    ]
+  },
+  {
+    "id": "lanterns",
+    "title": "The town that turns its lights off",
+    "place": "Hội An",
+    "minutes": 2,
+    "teaser": "Once a month Hội An switches off its street lights and lets silk lanterns do the work.",
+    "body": [
+      "From the 15th to the 19th century, ships from China, Japan and later Europe traded at Hội An. When trade moved elsewhere the old town was left almost as it was, and in 1999 it became a UNESCO World Heritage Site.",
+      "Lanterns came with the merchants. Accounts differ on exactly when: some say the late 1300s, others the 1500s or 1600s. The local kind is silk stretched over a bamboo frame that folds flat.",
+      "In 1998 the town made them a monthly event. On the 14th night of each lunar month, close to the full moon, the street lights go off, motorbikes stay out, and people set small paper lanterns afloat on the Hoài River."
+    ],
+    "words": [
+      {
+        "id": "story-den-long",
+        "text": "đèn lồng",
+        "en": "lantern"
+      },
+      {
+        "id": "story-song",
+        "text": "dòng sông",
+        "en": "river"
+      },
+      {
+        "id": "story-pho-co",
+        "text": "phố cổ",
+        "en": "old town"
+      }
+    ],
+    "check": {
+      "question": "When does Hội An turn its street lights off?",
+      "options": [
+        "On the 14th night of each lunar month",
+        "Every Saturday evening, all through the year",
+        "Only at Tết"
+      ],
+      "why": "It follows the lunar calendar, so the date moves in the calendar you use."
+    },
+    "sources": [
+      {
+        "name": "UNESCO: Hoi An Ancient Town",
+        "url": "https://whc.unesco.org/en/list/948"
+      },
+      {
+        "name": "Google Arts & Culture: The colourful lanterns of Hoi An",
+        "url": "https://artsandculture.google.com/story/the-colorful-lanterns-of-hoi-an/qwJizMzesu9PIA"
+      },
+      {
+        "name": "Seasia: Hoi An’s lantern festival",
+        "url": "https://seasia.co/2026/10/10/every-full-moon-hoi-an-turns-off-its-lights-for-a-lantern-festival"
+      }
+    ],
+    "topic": "life"
+  },
+  {
+    "id": "banh-mi",
+    "topic": "food",
+    "title": "The baguette that changed sides",
+    "place": "Sài Gòn",
+    "minutes": 2,
+    "teaser": "The bread came with the French. What went inside it, and who it was for, did not stay French.",
+    "body": [
+      "The French brought the baguette in the 1860s. During the First World War wheat ran short, so bakers mixed in cheaper rice flour, which made the bread lighter.",
+      "At first a sandwich meant ham and butter, in the French style. In the 1950s Sài Gòn turned it into something else. A couple who had moved from the North, Lê Minh Ngọc and Nguyễn Thị Tịnh, ran a shop called Hòa Mã. In 1958 it was one of the first to sell bread filled with meat and vegetables, ready to carry away.",
+      "The name is plain Vietnamese. Bánh covers cakes, breads and dumplings, and mì means wheat. The story that it comes from the French “pain de mie” is a myth."
+    ],
+    "words": [
+      {
+        "id": "story-banh-mi",
+        "text": "bánh mì",
+        "en": "bread; a filled baguette"
+      },
+      {
+        "id": "story-bot-gao",
+        "text": "bột gạo",
+        "en": "rice flour"
+      },
+      {
+        "id": "story-tiem-banh",
+        "text": "tiệm bánh",
+        "en": "bakery"
+      }
+    ],
+    "check": {
+      "question": "What does mì mean in bánh mì?",
+      "options": [
+        "Wheat",
+        "Meat",
+        "French"
+      ],
+      "why": "Bánh is the big family of cakes and breads. Mì tells you this one is made from wheat."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Bánh mì",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC"
+      },
+      {
+        "name": "Saigoneer: How the bánh mì became world famous",
+        "url": "https://saigoneer.com/saigon-food-culture/7336-how-the-b%C3%A1nh-m%C3%AC-became-world-famous"
+      }
+    ]
+  },
+  {
+    "id": "drum",
+    "title": "A sun cast in bronze",
+    "place": "Red River Delta",
+    "minutes": 2,
+    "teaser": "The star turning behind the lanterns on your homepage copies a design more than two thousand years old.",
+    "body": [
+      "The Đông Sơn people of northern Vietnam cast large bronze drums from around 600 BCE until the early centuries CE. More than 200 have been found, some as far away as eastern Indonesia.",
+      "The best known is the Ngọc Lũ drum, found by chance in 1893 by people building an embankment. A sun with fourteen rays sits in the middle. Around it run rings of birds, deer, and people drumming and pounding rice. It’s now in the National Museum of History in Hà Nội.",
+      "Nobody left a written record of what the drums were for. Scholars have suggested harvest rituals, war and funerals, and they still disagree."
+    ],
+    "words": [
+      {
+        "id": "story-trong-dong",
+        "text": "trống đồng",
+        "en": "bronze drum"
+      },
+      {
+        "id": "story-mat-troi",
+        "text": "mặt trời",
+        "en": "sun"
+      },
+      {
+        "id": "story-con-chim",
+        "text": "con chim",
+        "en": "bird"
+      }
+    ],
+    "check": {
+      "question": "What do we know for certain about why the drums were made?",
+      "options": [
+        "Very little. Scholars still disagree",
+        "They were cooking pots",
+        "They were used as a form of money to buy rice"
+      ],
+      "why": "The makers left no writing, so every explanation is read from the pictures and from where the drums were found."
+    },
+    "sources": [
+      {
+        "name": "Vietnam National Museum of History: The Ngọc Lũ drum",
+        "url": "https://baotanglichsu.vn/en/Articles/1004/73640/national-treasures-the-ngoc-lu-drum.html"
+      },
+      {
+        "name": "Smarthistory: Đông Sơn drums",
+        "url": "https://smarthistory.org/?p=69520"
+      },
+      {
+        "name": "Wikipedia: Dong Son drum",
+        "url": "https://en.wikipedia.org/wiki/Dong_Son_drum"
+      }
+    ],
+    "topic": "history",
+    "year": -500
+  },
+  {
+    "id": "ao-dai",
+    "topic": "life",
+    "title": "The dress that kept changing",
+    "place": "Huế, Hà Nội, Sài Gòn",
+    "minutes": 2,
+    "teaser": "Vietnam’s national dress looks timeless. It has been redesigned again and again.",
+    "body": [
+      "In 1744 Lord Nguyễn Phúc Khoát, who ruled the south from Huế, told his court to wear trousers under a gown that buttoned down the front. It set them apart from the rival court in Hà Nội. A five-panel gown, looser than today’s, grew out of that.",
+      "In the 1930s the artist Nguyễn Cát Tường, who signed himself Le Mur, borrowed from Paris fashion. He made it longer and closer to the body. In the 1950s tailors in Sài Gòn tightened it again into the shape you know.",
+      "Today people wear it at weddings, at Tết and for formal occasions, and many schoolgirls wear a white one. Men wear it too, mostly for weddings and ceremonies."
+    ],
+    "words": [
+      {
+        "id": "story-ao-dai",
+        "text": "áo dài",
+        "en": "the national dress; “long shirt”"
+      },
+      {
+        "id": "story-dam-cuoi",
+        "text": "đám cưới",
+        "en": "wedding"
+      },
+      {
+        "id": "story-hoc-sinh",
+        "text": "học sinh",
+        "en": "school pupil"
+      }
+    ],
+    "check": {
+      "question": "What did Le Mur change in the 1930s?",
+      "options": [
+        "He made it longer and more fitted",
+        "He added the trousers",
+        "He made it a uniform for soldiers"
+      ],
+      "why": "The trousers go back to 1744. The close fit came with him, and got closer in the 1950s."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Áo dài",
+        "url": "https://en.wikipedia.org/wiki/%C3%81o_d%C3%A0i"
+      },
+      {
+        "name": "Vietnam Travel: All about áo dài",
+        "url": "https://www.vietnam.travel/things-to-do/ao-dai-vietnam"
+      }
+    ]
+  },
+  {
+    "id": "regions",
+    "topic": "food",
+    "title": "Three regions, three kitchens",
+    "place": "North, Centre and South",
+    "minutes": 2,
+    "teaser": "Balanced, fiery or sweet: the flavour tells you how far south you are.",
+    "body": [
+      "In the North, food is light and balanced. Winters are cool, chilli is used sparingly, and black pepper often does the work instead. Think of phở, bún chả and bún thang.",
+      "The Centre likes it hot. Huế was the royal capital, so its food is also careful and pretty, with many small dishes. Bún bò Huế, a spicy beef noodle soup, is its best-known export.",
+      "The South has the warmest weather and the widest choice of fruit and vegetables. Cooks add sugar and coconut milk, and piles of fresh herbs. Gỏi cuốn, fresh rolls of prawn, pork and herbs in rice paper, fit right in."
+    ],
+    "words": [
+      {
+        "id": "story-mien-bac",
+        "text": "miền Bắc",
+        "en": "the North"
+      },
+      {
+        "id": "story-mien-trung",
+        "text": "miền Trung",
+        "en": "the Centre"
+      },
+      {
+        "id": "story-mien-nam",
+        "text": "miền Nam",
+        "en": "the South"
+      }
+    ],
+    "check": {
+      "question": "Where would you expect the spiciest food?",
+      "options": [
+        "The Centre",
+        "The North",
+        "The South"
+      ],
+      "why": "Central cooking, especially in Huế, is known for its chilli."
+    },
+    "sources": [
+      {
+        "name": "Michelin Guide: Regional cuisine in Vietnam explained",
+        "url": "https://guide.michelin.com/vn/en/article/features/vietnam-101-regional-cuisine-in-vietnam-explained"
+      },
+      {
+        "name": "Culture Trip: How northern cuisine differs from southern",
+        "url": "https://theculturetrip.com/asia/vietnam/articles/how-northern-vietnamese-cuisine-differs-from-southern"
+      }
+    ]
+  },
+  {
+    "id": "dynasties",
+    "topic": "history",
+    "title": "Stakes under the river",
+    "place": "Thăng Long and Bạch Đằng",
+    "minutes": 3,
+    "teaser": "Three dynasties, one capital, and a fleet caught by the tide.",
+    "body": [
+      "In 1010 the first Lý king moved the capital to Thăng Long, “rising dragon”. Today it’s Hà Nội. The Lý built up schools and Buddhism, and founded the Temple of Literature in 1070.",
+      "The Trần, who followed in 1225, drove back three Mongol invasions. In 1288 Trần Hưng Đạo had iron-tipped stakes driven into the riverbed at Bạch Đằng. A small force lured the enemy fleet in at high tide, then the water fell and the ships were stuck. Ngô Quyền had used the same trick there in 938.",
+      "China’s Ming dynasty ruled the country from 1407 to 1427. Lê Lợi led the revolt that ended it and became king in 1428. His dynasty, the Later Lê, rebuilt the state on Confucian lines."
+    ],
+    "words": [
+      {
+        "id": "story-trieu-dai",
+        "text": "triều đại",
+        "en": "dynasty"
+      },
+      {
+        "id": "story-van-mieu",
+        "text": "Văn Miếu",
+        "en": "the Temple of Literature"
+      },
+      {
+        "id": "story-thuy-trieu",
+        "text": "thủy triều",
+        "en": "tide"
+      }
+    ],
+    "check": {
+      "question": "What trapped the fleet at Bạch Đằng in 1288?",
+      "options": [
+        "The tide went out and left it on hidden stakes",
+        "A storm",
+        "A wall across the river"
+      ],
+      "why": "The timing was everything: in on the high tide, stuck when it dropped."
+    },
+    "sources": [
+      {
+        "name": "Musée Cernuschi: The Đại Việt period",
+        "url": "https://www.cernuschi.paris.fr/en/collections/vietnamese-collections/dai-viet-period"
+      },
+      {
+        "name": "Vietnam Tourism: Vietnamese dynasties, a timeline",
+        "url": "https://www.vietnamtourism.com/en/vietnamese-dynasties-a-timeline-from-the-hung-kings"
+      },
+      {
+        "name": "Wikipedia: Battle of Bạch Đằng (1288)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)"
+      }
+    ],
+    "year": 1010
+  },
+  {
+    "id": "mid-autumn",
+    "topic": "life",
+    "title": "A man lives in the moon",
+    "place": "Everywhere, on the 15th of the 8th lunar month",
+    "minutes": 2,
+    "teaser": "The night when children own the street, and light the way for someone who floated off.",
+    "body": [
+      "Tết Trung Thu, the Mid-Autumn Festival, falls on the full moon of the eighth lunar month. It’s also called the Children’s Festival. Children parade with lanterns, most famously a red star, and drums follow the lion dancers from door to door.",
+      "Look at the moon and you may see a man sitting under a tree. That’s Cuội. His magic banyan tree floated up to the sky, and he held on. Some say the children’s lanterns light his way home.",
+      "Families put fruit on the altar, then share mooncakes and tea outside. Bánh nướng are baked and golden. Bánh dẻo are soft, white and sticky."
+    ],
+    "words": [
+      {
+        "id": "story-banh-trung-thu",
+        "text": "bánh trung thu",
+        "en": "mooncake"
+      },
+      {
+        "id": "story-mua-lan",
+        "text": "múa lân",
+        "en": "lion dance"
+      },
+      {
+        "id": "story-den-ong-sao",
+        "text": "đèn ông sao",
+        "en": "star lantern"
+      }
+    ],
+    "check": {
+      "question": "How did Cuội end up on the moon?",
+      "options": [
+        "He held on to a magic tree that floated away",
+        "He climbed a ladder",
+        "He was sent there by a king"
+      ],
+      "why": "On a clear full moon, people point out his shadow under the banyan tree."
+    },
+    "sources": [
+      {
+        "name": "Vietnam Travel: Vietnam’s magical Mid-Autumn Festival",
+        "url": "https://www.vietnam.travel/things-to-do/vietnams-magical-mid-autumn-festival"
+      },
+      {
+        "name": "Transparent Language: Mid-Autumn Festival",
+        "url": "https://blogs.transparent.com/vietnamese/mid-autumn-festival/"
+      }
+    ]
+  },
+  {
+    "id": "mekong",
+    "topic": "life",
+    "title": "Shopping from a boat",
+    "place": "Cần Thơ, Mekong Delta",
+    "minutes": 2,
+    "teaser": "If you see a pineapple on a pole, you know what the boat sells.",
+    "body": [
+      "The Mekong reaches the sea in southern Vietnam, where it’s called Cửu Long, “nine dragons”. More than 17 million people live in the delta, among rice fields, orchards and canals.",
+      "Before there were roads, the river was the road, and markets grew where channels met. At Cái Răng near Cần Thơ, trade starts long before dawn. Each boat hangs a sample of its goods from a tall pole, a cây bẹo, because nobody can hear a shout over the engines.",
+      "The markets are shrinking. About 200 boats still trade at Cái Răng, fewer than half as many as in the 1990s. Roads are faster, and many young people choose other work. The delta also faces rising seas and salt water moving inland."
+    ],
+    "words": [
+      {
+        "id": "story-cho-noi",
+        "text": "chợ nổi",
+        "en": "floating market"
+      },
+      {
+        "id": "story-dong-bang",
+        "text": "đồng bằng",
+        "en": "delta; plain"
+      },
+      {
+        "id": "story-mien-tay",
+        "text": "miền Tây",
+        "en": "the Mekong Delta region; “the West”"
+      }
+    ],
+    "check": {
+      "question": "Why do boats hang fruit from a pole?",
+      "options": [
+        "To show what they sell",
+        "To keep it dry",
+        "To bring good luck to the boat and its family"
+      ],
+      "why": "It works better than shouting over boat engines."
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera: Vietnam’s floating markets",
+        "url": "https://www.aljazeera.com/features/2025/2/28/vietnams-floating-markets-face-uncertain-future-as-life-moves-onshore"
+      },
+      {
+        "name": "Wikipedia: Cái Răng Floating Market",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A1i_R%C4%83ng_Floating_Market"
+      },
+      {
+        "name": "Vietnam Travel: The Mekong Delta’s floating markets",
+        "url": "https://vietnam.travel/things-to-do/chasing-floating-flavour-mekong-deltas-floating-markets"
+      }
+    ]
+  },
+  {
+    "id": "alphabet",
+    "title": "Who put the marks on the letters?",
+    "place": "Hội An and Rome",
+    "minutes": 2,
+    "teaser": "Vietnamese uses Latin letters because of language notes made by Jesuits four centuries ago.",
+    "body": [
+      "For centuries Vietnamese was written with characters: chữ Hán, taken from Chinese, and chữ Nôm, adapted for Vietnamese words. In the early 1600s Jesuit missionaries began spelling what they heard in Latin letters, to help themselves learn.",
+      "Francisco de Pina, who was Portuguese and lived in Hội An, is credited with the first system. His student Alexandre de Rhodes built on it and on two earlier dictionaries by other Jesuits. His own Vietnamese, Portuguese and Latin dictionary was printed in Rome in 1651.",
+      "For about 200 years mostly Catholics used the new script. The French colonial government made it official in 1910, and it became the everyday script from the 1920s. It’s called chữ Quốc ngữ, “national language script”."
+    ],
+    "words": [
+      {
+        "id": "story-chu",
+        "text": "chữ Quốc ngữ",
+        "en": "the Vietnamese alphabet"
+      },
+      {
+        "id": "story-tu-dien",
+        "text": "từ điển",
+        "en": "dictionary"
+      },
+      {
+        "id": "story-tieng-viet",
+        "text": "tiếng Việt",
+        "en": "the Vietnamese language"
+      }
+    ],
+    "check": {
+      "question": "Why did the Jesuits first write Vietnamese in Latin letters?",
+      "options": [
+        "To help themselves learn it",
+        "To replace Chinese characters at court",
+        "To print newspapers"
+      ],
+      "why": "It began as a learner’s tool, much like the notes you might make today."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Vietnamese alphabet",
+        "url": "https://en.wikipedia.org/wiki/Quoc_ngu"
+      },
+      {
+        "name": "Wikipedia: Francisco de Pina",
+        "url": "https://en.wikipedia.org/wiki/Francisco_de_Pina"
+      },
+      {
+        "name": "Wikipedia: The 1651 dictionary",
+        "url": "https://en.wikipedia.org/wiki/Dictionarium_Annamiticum_Lusitanum_et_Latinum"
+      }
+    ],
+    "topic": "history",
+    "year": 1651
+  },
+  {
+    "id": "hue-court",
+    "topic": "history",
+    "title": "Elegant music, tiny plates",
+    "place": "Huế",
+    "minutes": 2,
+    "teaser": "What the Nguyễn court listened to, and what it ate.",
+    "body": [
+      "Nhã nhạc means “elegant music”. Large orchestras of drums, strings and wind instruments played it at coronations, funerals and receptions. It goes back to the 15th century, and the Nguyễn court fixed its rules in detail. When the monarchy ended it nearly vanished. UNESCO recognised it in 2003, and it’s performed in Huế today.",
+      "The court kitchen was just as exact. The emperors were Buddhists who ate no meat on certain days, so their cooks became masters of vegetarian food. One legend says Emperor Tự Đức wanted a different meal every day for a year.",
+      "You can still taste that care. Bánh bèo are steamed rice cakes the size of a large coin, each with dried shrimp and spring onion oil, served many at a time."
+    ],
+    "words": [
+      {
+        "id": "story-nha-nhac",
+        "text": "nhã nhạc",
+        "en": "court music"
+      },
+      {
+        "id": "story-an-chay",
+        "text": "ăn chay",
+        "en": "to eat vegetarian food"
+      },
+      {
+        "id": "story-banh-beo",
+        "text": "bánh bèo",
+        "en": "small steamed rice cakes"
+      }
+    ],
+    "check": {
+      "question": "What does nhã nhạc mean?",
+      "options": [
+        "Elegant music",
+        "New music",
+        "Temple drum"
+      ],
+      "why": "It was the music of royal ceremonies, not of everyday life."
+    },
+    "sources": [
+      {
+        "name": "UNESCO: Nha Nhac, Vietnamese court music",
+        "url": "https://ich.unesco.org/en/RL/00074"
+      },
+      {
+        "name": "Google Arts & Culture: Vietnam’s royal court music",
+        "url": "https://artsandculture.google.com/story/VgWhsKVJUHR5IA"
+      },
+      {
+        "name": "National Geographic: How Hue became the vegetarian food capital",
+        "url": "https://www.nationalgeographic.com/travel/article/how-hue-became-the-vegetarian-food-capital-of-vietnam"
+      },
+      {
+        "name": "Vietnam Travel: How to eat like a local in Hue",
+        "url": "https://vietnam.travel/things-to-do/how-eat-local-hue"
+      }
+    ],
+    "year": 1840
+  },
+  {
+    "id": "independence",
+    "topic": "history",
+    "title": "From colony to independence",
+    "place": "Hà Nội and Điện Biên Phủ",
+    "minutes": 3,
+    "teaser": "French rule, a famine, a declaration in a square, and a war that ended in partition.",
+    "body": [
+      "France conquered Vietnam in stages between 1858 and 1885, and joined it to Cambodia in French Indochina in 1887. Resistance never fully stopped, from the Cần Vương movement of the 1880s to the Yên Bái mutiny in 1930.",
+      "Japan moved in from 1940. In the famine of 1944 and 1945, between one and two million people are thought to have died in the north. On 2 September 1945, the day Japan surrendered, Hồ Chí Minh declared independence in Ba Đình Square in Hà Nội.",
+      "France came back, and war broke out in late 1946. It turned on Điện Biên Phủ, which fell to the Việt Minh on 7 May 1954 after a siege of 57 days. The Geneva agreements then split the country at the 17th parallel. It was meant to be temporary, with elections planned for 1956."
+    ],
+    "words": [
+      {
+        "id": "story-doc-lap",
+        "text": "độc lập",
+        "en": "independence"
+      },
+      {
+        "id": "story-thuoc-dia",
+        "text": "thuộc địa",
+        "en": "colony"
+      },
+      {
+        "id": "story-quang-truong",
+        "text": "quảng trường",
+        "en": "public square"
+      }
+    ],
+    "check": {
+      "question": "What did the Geneva agreements of 1954 do?",
+      "options": [
+        "Divided the country, for a time, at the 17th parallel",
+        "Forced France to leave the whole country straight away in 1945",
+        "Reunited North and South"
+      ],
+      "why": "The line was supposed to last only until elections in 1956. They never took place."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: French Indochina",
+        "url": "https://en.wikipedia.org/wiki/French_Vietnam"
+      },
+      {
+        "name": "History.com: Vietnam independence proclaimed",
+        "url": "https://www.history.com/this-day-in-history/September-2/vietnam-independence-proclaimed"
+      },
+      {
+        "name": "History.com: French defeated at Dien Bien Phu",
+        "url": "https://www.history.com/this-day-in-history/may-7/french-defeated-at-dien-bien-phu"
+      },
+      {
+        "name": "Vassar College: Vietnam War overview",
+        "url": "https://www.vassar.edu/the-wars-for-vietnam/vietnam-war-overview"
+      }
+    ],
+    "year": 1945,
+    "solemn": true
+  },
+  {
+    "id": "war",
+    "topic": "history",
+    "title": "One war, many names",
+    "place": "Vietnam, 1955 to 1975",
+    "minutes": 4,
+    "teaser": "How it began, what happened, and why people still name it differently.",
+    "body": [
+      "The elections planned for 1956 were never held. The North was led by Hồ Chí Minh’s communist government, supported by China and the Soviet Union. The South was led by Ngô Đình Diệm, supported by the United States. In 1960 the National Liberation Front formed to fight the southern government.",
+      "The United States began sustained bombing and sent combat troops in 1965. In early 1968 the Tết Offensive struck cities across the South. It cost the attackers heavily, but it turned many Americans against the war. A peace agreement in January 1973 took American troops home. The fighting went on until 30 April 1975, when northern forces took Sài Gòn.",
+      "Nobody knows exactly how many died. Estimates for Vietnamese deaths run from under one million to more than three million, depending on who counted and for which years. Many were civilians. Chemicals such as Agent Orange, sprayed over more than a tenth of the South, still affect land and health."
+    ],
+    "words": [
+      {
+        "id": "story-chien-tranh",
+        "text": "chiến tranh",
+        "en": "war"
+      },
+      {
+        "id": "story-hoa-binh",
+        "text": "hòa bình",
+        "en": "peace"
+      },
+      {
+        "id": "story-thong-nhat",
+        "text": "thống nhất",
+        "en": "to reunify"
+      }
+    ],
+    "check": {
+      "question": "Why does 30 April have several names?",
+      "options": [
+        "It meant victory to some people and loss to others",
+        "Nobody agrees on the date",
+        "It was renamed to celebrate the autumn harvest festival"
+      ],
+      "why": "Hearing which name someone uses, and not correcting them, is good manners as well as good history."
+    },
+    "sources": [
+      {
+        "name": "Vassar College: Vietnam War overview",
+        "url": "https://www.vassar.edu/the-wars-for-vietnam/vietnam-war-overview"
+      },
+      {
+        "name": "History.com: Vietnam War",
+        "url": "https://www.history.com/articles/vietnam-war-history"
+      },
+      {
+        "name": "Wikipedia: Vietnam War casualties",
+        "url": "https://en.wikipedia.org/wiki/Vietnam_War_casualties"
+      },
+      {
+        "name": "The Diplomat: The contested memory of April 30, 1975",
+        "url": "https://sv7.thediplomat.com/2025/05/vietnam-and-the-contested-memory-of-april-30-1975"
+      }
+    ],
+    "year": 1965,
+    "solemn": true,
+    "perspectives": [
+      {
+        "who": "In official Vietnamese history",
+        "body": "It’s the Resistance War against America (Kháng chiến chống Mỹ). 30 April is a public holiday for the liberation of the South and reunification."
+      },
+      {
+        "who": "Among many who left the South",
+        "body": "The day is the Fall of Saigon, or Black April: the loss of a country, a home and often family."
+      },
+      {
+        "who": "In the United States",
+        "body": "It’s the Vietnam War. More than 58,000 Americans died, and the protests against it changed the country’s politics."
+      }
+    ]
+  },
+  {
+    "id": "after-war",
+    "topic": "history",
+    "title": "Leaving, staying, queuing",
+    "place": "Vietnam after 1975",
+    "minutes": 3,
+    "teaser": "Peace came, but for many families the hardest years weren’t over.",
+    "body": [
+      "North and South were formally joined in 1976 as the Socialist Republic of Vietnam. About a million people linked to the old southern government went through “re-education”. For soldiers and senior officials that could mean years in camps, under harsh conditions.",
+      "Many people fled by sea. By the end of 1978 about 62,000 “boat people” had reached camps in Southeast Asia. Perhaps one in ten died on the way. Families who settled abroad are the reason you can hear Vietnamese today in California, Paris or Sydney, often with a southern accent from before 1975.",
+      "Those who stayed lived through the thời bao cấp, the subsidy period. Rice, cloth, sugar and fuel were rationed with coupons called tem phiếu, and goods often ran out before the queue did. Older people still tell stories about it."
+    ],
+    "words": [
+      {
+        "id": "story-tem-phieu",
+        "text": "tem phiếu",
+        "en": "ration coupon"
+      },
+      {
+        "id": "story-que-huong",
+        "text": "quê hương",
+        "en": "homeland"
+      },
+      {
+        "id": "story-chiec-thuyen",
+        "text": "chiếc thuyền",
+        "en": "boat"
+      }
+    ],
+    "check": {
+      "question": "What were tem phiếu?",
+      "options": [
+        "Coupons for rationed goods",
+        "Boat tickets",
+        "School exams"
+      ],
+      "why": "In the subsidy period you needed coupons as well as money."
+    },
+    "sources": [
+      {
+        "name": "Asia Pacific Curriculum: Vietnam after the war",
+        "url": "https://asiapacificcurriculum.ca/node/65"
+      },
+      {
+        "name": "Wikipedia: Subsidy period",
+        "url": "https://en.wikipedia.org/wiki/Subsidy_period"
+      }
+    ],
+    "year": 1976,
+    "solemn": true
+  },
+  {
+    "id": "doi-moi",
+    "topic": "history",
+    "title": "The year everything changed",
+    "place": "Hà Nội, 1986",
+    "minutes": 2,
+    "teaser": "Đổi Mới means renewal. Within three years a country that imported food was exporting rice.",
+    "body": [
+      "By the mid-1980s the planned economy was failing. In December 1986 the Communist Party’s Sixth Congress chose a new course, called Đổi Mới. The Party kept political control, but markets were allowed back in.",
+      "In 1988 farming families could make their own decisions again. The country had been importing about half a million tonnes of food a year. In 1989 it exported 1.4 million tonnes of rice.",
+      "Extreme poverty fell from 57.5% in 1992 to 1.6% in 2022. Ties with the United States were restored in 1995. Most Vietnamese people today have never known a ration coupon."
+    ],
+    "words": [
+      {
+        "id": "story-doi-moi",
+        "text": "đổi mới",
+        "en": "renewal; to renew"
+      },
+      {
+        "id": "story-nong-dan",
+        "text": "nông dân",
+        "en": "farmer"
+      },
+      {
+        "id": "story-xuat-khau",
+        "text": "xuất khẩu",
+        "en": "to export"
+      }
+    ],
+    "check": {
+      "question": "What changed for farming families in 1988?",
+      "options": [
+        "They could make their own decisions",
+        "They had to leave their land and move to the city",
+        "They were paid in coupons"
+      ],
+      "why": "Letting households decide what to grow was one of the reforms with the fastest results."
+    },
+    "sources": [
+      {
+        "name": "Vietcetera: 40 years after Đổi Mới",
+        "url": "https://vietcetera.com/en/40-years-after-doi-moi-how-vietnam-went-from-under-500-to-over-5000-per-capita"
+      },
+      {
+        "name": "Asia Pacific Curriculum: Vietnam after the war",
+        "url": "https://asiapacificcurriculum.ca/node/65"
+      }
+    ],
+    "year": 1986
+  },
+  {
+    "id": "provinces",
+    "topic": "today",
+    "title": "A new map in one summer",
+    "place": "Nationwide · checked December 2026",
+    "minutes": 2,
+    "teaser": "In July 2025 Vietnam went from 63 provinces and cities to 34. Addresses changed overnight.",
+    "body": [
+      "On 1 July 2025 a large reorganisation took effect. Vietnam’s 63 provinces and cities were merged into 34, and the district level of government was removed, leaving two local tiers: province, and ward or commune.",
+      "The government’s stated aim is a leaner, cheaper state with room for bigger regional economies. For residents it has meant new place names, longer trips to some offices, and old habits that die slowly.",
+      "When you ask for directions, you may still hear the old names. That is normal, and a good chance to practise asking “Bây giờ gọi là gì?” (What is it called now?)."
+    ],
+    "words": [
+      {
+        "id": "story-sap-nhap",
+        "text": "sáp nhập",
+        "en": "to merge"
+      },
+      {
+        "id": "story-tinh-thanh",
+        "text": "tỉnh thành",
+        "en": "provinces and cities"
+      },
+      {
+        "id": "story-dia-chi-moi",
+        "text": "địa chỉ mới",
+        "en": "new address"
+      }
+    ],
+    "check": {
+      "question": "How many provinces and cities are there after July 2025?",
+      "options": [
+        "34",
+        "63",
+        "45"
+      ],
+      "why": "63 units were merged into 34, and districts were abolished as a level."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: 2025 Vietnamese administrative reform",
+        "url": "https://en.wikipedia.org/wiki/2025_Vietnamese_administrative_reform"
+      },
+      {
+        "name": "VnEconomy: Resolutions on the mergers announced",
+        "url": "https://en.vneconomy.vn/resolutions-and-decisions-on-merger-of-local-administrative-units-nationwide-announced.htm"
+      }
+    ]
+  },
+  {
+    "id": "clean-air",
+    "topic": "today",
+    "title": "Cleaner air, one street at a time",
+    "place": "Hà Nội · checked December 2026",
+    "minutes": 2,
+    "teaser": "Hà Nội has some of the region’s worst smog days, and it is testing a low-emission zone in its old centre.",
+    "body": [
+      "Smog is a serious problem in Hà Nội, especially in the cooler months. From 1 July 2026 the city began a trial low-emission zone in Hoàn Kiếm, around the old centre.",
+      "In December 2026 officials reported fewer large passenger vehicles at peak hours and lower bus emissions, while warning that the trial is still small. In 2027 the zone grows, heavy diesel trucks are barred from it, and petrol motorbikes used for ride-hailing are banned there.",
+      "Private petrol motorbikes are not generally banned. Plans to restrict them more widely have been scaled back once already, so treat any future date as a plan."
+    ],
+    "words": [
+      {
+        "id": "story-o-nhiem",
+        "text": "ô nhiễm không khí",
+        "en": "air pollution"
+      },
+      {
+        "id": "story-xe-dien",
+        "text": "xe điện",
+        "en": "electric vehicle"
+      },
+      {
+        "id": "story-khau-trang",
+        "text": "khẩu trang",
+        "en": "face mask"
+      }
+    ],
+    "check": {
+      "question": "In 2027, which motorbikes are banned from the zone?",
+      "options": [
+        "Petrol ones used for ride-hailing",
+        "Every private petrol motorbike, without any exception",
+        "Electric ones"
+      ],
+      "why": "The ban covers app-based transport. Private owners are only encouraged to retire older bikes."
+    },
+    "sources": [
+      {
+        "name": "Tuổi Trẻ, 22 Dec 2026: low-emission zone to expand (in Vietnamese)",
+        "url": "https://tuoitre.vn/tu-1-1-2027-ha-noi-mo-rong-vung-phat-thai-thap-xe-cong-nghe-chay-xang-bi-cam-luu-thong-100261222131016702.htm"
+      },
+      {
+        "name": "The Viet Media: how the 2026 trial was scaled back",
+        "url": "https://en.thevietmedia.net/hanoi-petrol-motorbike-ban-pilot/"
+      }
+    ]
+  },
+  {
+    "id": "salt",
+    "topic": "today",
+    "title": "When the river turns salty",
+    "place": "Mekong Delta · checked December 2026",
+    "minutes": 2,
+    "teaser": "In the dry season the sea pushes up the delta’s rivers, and farmers check salt levels like a weather report.",
+    "body": [
+      "The Mekong Delta grows much of Vietnam’s rice and fruit. In the dry season salt water creeps inland. In 2016 it reached more than 90 km and destroyed nearly 240,000 hectares of rice.",
+      "Several pressures add up: a rising sea, sinking land from pumping groundwater, sand dredged from riverbeds, and dams upstream that hold back water and silt.",
+      "Responses differ. Large sluice gates keep salt out for some farms, while some scientists warn that they move the problem elsewhere. Families store rainwater, switch to hardier plants and share salinity readings in chat groups."
+    ],
+    "words": [
+      {
+        "id": "story-xam-nhap-man",
+        "text": "xâm nhập mặn",
+        "en": "salt intrusion"
+      },
+      {
+        "id": "story-mua-kho",
+        "text": "mùa khô",
+        "en": "dry season"
+      },
+      {
+        "id": "story-nuoc-ngot",
+        "text": "nước ngọt",
+        "en": "fresh water"
+      }
+    ],
+    "check": {
+      "question": "Which of these makes the salt problem worse?",
+      "options": [
+        "Sinking land from pumping groundwater",
+        "Storing rainwater in ponds",
+        "Planting hardier crops"
+      ],
+      "why": "As the land sinks, salt water reaches further. Storing rain and changing crops are ways of coping."
+    },
+    "sources": [
+      {
+        "name": "Mongabay, April 2026: saline intrusion in the Mekong Delta",
+        "url": "https://news.mongabay.com/2026/04/saline-intrusion-in-mekong-delta-leaves-farmers-and-scientists-at-odds/"
+      },
+      {
+        "name": "East Asia Forum, November 2025: salinity and the rice bowl",
+        "url": "https://eastasiaforum.org/2025/11/22/salinity-intrusion-threatens-vietnams-rice-bowl/"
+      }
+    ]
+  },
+  {
+    "id": "storms",
+    "topic": "today",
+    "title": "A record year of storms",
+    "place": "Central Vietnam · 2025 season",
+    "minutes": 2,
+    "teaser": "2025 brought more storms than any year on record, and floods that put whole neighbourhoods under water.",
+    "body": [
+      "By late November 2025, 21 storms and tropical depressions had formed in the East Sea, more than in any earlier year. Central Vietnam was hit again and again.",
+      "In early December the government reported 419 people dead or missing for the year and damage of about four billion US dollars.",
+      "Neighbours often reach each other first, with boats, food and clothes. You will hear the phrase “lá lành đùm lá rách”: the whole leaf wraps the torn one."
+    ],
+    "words": [
+      {
+        "id": "story-bao-lu",
+        "text": "bão lũ",
+        "en": "storms and floods"
+      },
+      {
+        "id": "story-cuu-tro",
+        "text": "cứu trợ",
+        "en": "disaster relief"
+      },
+      {
+        "id": "story-so-tan",
+        "text": "sơ tán",
+        "en": "to evacuate"
+      }
+    ],
+    "check": {
+      "question": "What does “lá lành đùm lá rách” ask of people?",
+      "options": [
+        "That those who are better off help those in trouble",
+        "That leaves should be saved up and kept for wrapping food to share",
+        "That everyone should leave the coast"
+      ],
+      "why": "A whole leaf wraps a torn one: help from whoever can give it."
+    },
+    "sources": [
+      {
+        "name": "VietNamNet, December 2025: extreme weather toll",
+        "url": "https://vietnamnet.vn/en/vietnam-faces-deadly-toll-as-extreme-weather-in-2025-breaks-all-limits-2469358.html"
+      },
+      {
+        "name": "Al Jazeera, November 2025: floods in central Vietnam",
+        "url": "https://www.aljazeera.com/news/2025/11/23/death-toll-from-vietnam-floods-rises-to-90-several-still-missing"
+      }
+    ]
+  },
+  {
+    "id": "rail",
+    "topic": "today",
+    "title": "Fast trains and a giant airport",
+    "place": "Hà Nội to Sài Gòn · checked December 2026",
+    "minutes": 2,
+    "teaser": "A new airport near Sài Gòn and a planned 350 km/h railway show how fast the country wants to move.",
+    "body": [
+      "Long Thành airport, east of Hồ Chí Minh City, held its first ceremonial flights in December 2025. Full commercial service was due in December 2026, with room for about 25 million passengers a year in its first phase.",
+      "A North–South high-speed railway is planned: about 1,541 km between Hà Nội and Hồ Chí Minh City, at a design speed of 350 km/h, with an estimated cost of US$67 billion.",
+      "The schedule reported in November 2026 has building start in late 2028 and largely finish in 2035. Earlier targets have moved, so these may too."
+    ],
+    "words": [
+      {
+        "id": "story-san-bay",
+        "text": "sân bay",
+        "en": "airport"
+      },
+      {
+        "id": "story-duong-sat",
+        "text": "đường sắt",
+        "en": "railway"
+      },
+      {
+        "id": "story-cao-toc",
+        "text": "cao tốc",
+        "en": "high-speed; expressway"
+      }
+    ],
+    "check": {
+      "question": "When is building of the high-speed line scheduled to start?",
+      "options": [
+        "Late 2028",
+        "It opened in 2025",
+        "Not before 2050"
+      ],
+      "why": "The November 2026 schedule names late 2028, with completion targeted for 2035."
+    },
+    "sources": [
+      {
+        "name": "The Star, November 2026: high-speed rail schedule",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/26/vietnam-schedules-north-south-high-speed-railway-groundbreaking-for-late-2028"
+      },
+      {
+        "name": "Wikipedia: Long Thanh International Airport",
+        "url": "https://en.wikipedia.org/wiki/Long_Thanh_International_Airport"
+      }
+    ]
+  },
+  {
+    "id": "ageing",
+    "topic": "today",
+    "title": "Fewer babies, more grandparents",
+    "place": "Nationwide · checked December 2026",
+    "minutes": 2,
+    "teaser": "A young country is growing old quickly, and it has dropped its old limit on children.",
+    "body": [
+      "For decades families were urged to have no more than two children. That limit has now been removed, because the worry has flipped.",
+      "The health ministry estimated 1.9 children per woman in 2026, the lowest on record and the fifth year running below the 2.1 needed to keep a population steady. Average life expectancy was 74.8 years.",
+      "A new Population Law took effect in July 2026, and some places now pay a bonus to mothers who have two children before 35. High costs of housing and schooling are part of the debate."
+    ],
+    "words": [
+      {
+        "id": "story-gia-hoa",
+        "text": "già hóa dân số",
+        "en": "population ageing"
+      },
+      {
+        "id": "story-sinh-con",
+        "text": "sinh con",
+        "en": "to have a baby"
+      },
+      {
+        "id": "story-tuoi-tho",
+        "text": "tuổi thọ",
+        "en": "life expectancy"
+      }
+    ],
+    "check": {
+      "question": "What is the concern today?",
+      "options": [
+        "Too few births and a fast-ageing population",
+        "Families having far too many children",
+        "People living far shorter lives than earlier generations did"
+      ],
+      "why": "Fertility is below replacement while people live longer."
+    },
+    "sources": [
+      {
+        "name": "VietNamNet, December 2026: fertility at a record low",
+        "url": "https://vietnamnet.vn/en/vietnam-s-fertility-rate-hits-record-low-as-life-expectancy-rises-2583573.html"
+      },
+      {
+        "name": "Vietnam Briefing: the Population Law",
+        "url": "https://www.vietnam-briefing.com/news/vietnam-advances-population-law-to-address-demographic-shift.html/"
+      }
+    ]
+  },
+  {
+    "id": "qr",
+    "topic": "today",
+    "title": "Scan to pay, even for noodles",
+    "place": "Everywhere · checked December 2026",
+    "minutes": 2,
+    "teaser": "Street stalls now tape a QR code beside the chilli jar.",
+    "body": [
+      "Paying by phone has become ordinary. Banks share a common QR standard, VietQR, so one code on a stall can take money from many different banking apps.",
+      "The State Bank of Vietnam counted more than 15 billion cashless transactions in the first half of 2026, about a third more than a year earlier.",
+      "Cash still matters, above all for small sellers, older people and visitors without a local bank account. Ask “Em chuyển khoản được không?” (Can I pay by transfer?)."
+    ],
+    "words": [
+      {
+        "id": "story-chuyen-khoan",
+        "text": "chuyển khoản",
+        "en": "bank transfer"
+      },
+      {
+        "id": "story-tien-mat",
+        "text": "tiền mặt",
+        "en": "cash"
+      },
+      {
+        "id": "story-quet-ma",
+        "text": "quét mã",
+        "en": "to scan a code"
+      }
+    ],
+    "check": {
+      "question": "What does “chuyển khoản” mean?",
+      "options": [
+        "Paying by bank transfer",
+        "Asking for small change",
+        "Paying only in coins"
+      ],
+      "why": "Chuyển is to move and khoản is a sum or account."
+    },
+    "sources": [
+      {
+        "name": "VnEconomy, August 2026: cashless payments up 34%",
+        "url": "https://en.vneconomy.vn/vietnams-cashless-payment-transactions-rise-343-in-first-half.htm"
+      },
+      {
+        "name": "Vietnam News: QR payments rise",
+        "url": "https://vietnamnews.vn/economy/1779035/qr-and-mobile-payments-on-the-rise-atm-usage-declines.html"
+      }
+    ]
+  },
+  {
+    "id": "factory",
+    "topic": "today",
+    "title": "From coffee beans to circuit boards",
+    "place": "Industrial belts · checked December 2026",
+    "minutes": 2,
+    "teaser": "Vietnam’s biggest export is now electronics, and the next question is who makes the parts.",
+    "body": [
+      "Electronics, computers and components led Vietnam’s exports in the first eleven months of 2026. Phones and laptops assembled here are sold around the world.",
+      "Farming still counts. Coffee exports reached a record US$8.5 billion in the 2025–26 crop year.",
+      "Much of the high-value work and many parts still come from foreign firms and suppliers. Building local ones, and coping with changing tariffs in big markets such as the United States, are live subjects."
+    ],
+    "words": [
+      {
+        "id": "story-xuat-khau-hang",
+        "text": "hàng xuất khẩu",
+        "en": "export goods"
+      },
+      {
+        "id": "story-dien-tu",
+        "text": "điện tử",
+        "en": "electronics"
+      },
+      {
+        "id": "story-nha-may",
+        "text": "nhà máy",
+        "en": "factory"
+      }
+    ],
+    "check": {
+      "question": "What led Vietnam’s exports in 2026?",
+      "options": [
+        "Electronics and computers",
+        "Coffee and nothing else",
+        "Rice and fresh fruit"
+      ],
+      "why": "Electronics, computers and components topped the list. Coffee set its own record but is much smaller."
+    },
+    "sources": [
+      {
+        "name": "VietnamPlus, December 2026: largest export groups",
+        "url": "https://en.vietnamplus.vn/seven-export-products-exceed-15-billion-usd-in-first-11-months-of-2026-post356674.vnp"
+      },
+      {
+        "name": "East Asia Forum, December 2026: the need for homegrown suppliers",
+        "url": "https://eastasiaforum.org/2026/12/16/vietnams-ai-export-boom-needs-homegrown-suppliers/"
+      },
+      {
+        "name": "Dân Trí, October 2026: record coffee exports",
+        "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-coffee-exports-hit-record-usd-85-billion-20261019150542996.htm"
+      }
+    ]
+  },
+  {
+    "id": "visitors",
+    "topic": "today",
+    "title": "A record crowd of visitors",
+    "place": "Hạ Long, Hội An, Phú Quốc · checked December 2026",
+    "minutes": 2,
+    "teaser": "More people are visiting than ever before, and popular places feel it.",
+    "body": [
+      "Vietnam recorded 21.6 million international arrivals from January to November 2026, up 12.6% on a year earlier.",
+      "China sent the most, followed by South Korea, Russia and Taiwan.",
+      "Tourism brings jobs, and crowds bring strain on old towns, bays and islands. Simple courtesy helps: ask before photographing people, carry your rubbish, and learn “cho tôi hỏi” (may I ask)."
+    ],
+    "words": [
+      {
+        "id": "story-du-lich",
+        "text": "du lịch",
+        "en": "tourism; to travel"
+      },
+      {
+        "id": "story-khach-nuoc-ngoai",
+        "text": "khách nước ngoài",
+        "en": "foreign visitors"
+      },
+      {
+        "id": "story-ben-canh-vinh",
+        "text": "vịnh",
+        "en": "bay"
+      }
+    ],
+    "check": {
+      "question": "Which country sent the most visitors?",
+      "options": [
+        "China",
+        "South Korea",
+        "The United States"
+      ],
+      "why": "China was first with about 4.8 million, ahead of South Korea."
+    },
+    "sources": [
+      {
+        "name": "Vietnam Investment Review, December 2026: arrivals record",
+        "url": "https://vir.com.vn/vietnam-sets-new-tourist-arrival-records-in-first-11-months-of-2026-167006.html"
+      },
+      {
+        "name": "Dân Trí, December 2026: 21.6 million foreign visitors",
+        "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-welcomes-record-216-million-foreign-visitors-in-11-months-20261204133618142.htm"
+      }
+    ]
+  },
+  {
+    "id": "football",
+    "topic": "today",
+    "title": "The night the streets turned red",
+    "place": "Hà Nội · August 2026",
+    "minutes": 2,
+    "teaser": "When the national team wins, the whole city seems to ride out on motorbikes with flags.",
+    "body": [
+      "On 26 August 2026 Vietnam drew 2–2 with Thailand at Mỹ Đình stadium and won the ASEAN Championship final 4–2 over two matches. It was the country’s fourth title.",
+      "Big wins are followed by “đi bão”, literally going on a storm: crowds on motorbikes, red flags with a gold star, horns and drums late into the night.",
+      "To join a conversation, ask “Bạn có xem bóng đá không?” (Do you watch football?)."
+    ],
+    "words": [
+      {
+        "id": "story-bong-da",
+        "text": "bóng đá",
+        "en": "football"
+      },
+      {
+        "id": "story-vo-dich",
+        "text": "vô địch",
+        "en": "champion"
+      },
+      {
+        "id": "story-di-bao",
+        "text": "đi bão",
+        "en": "to celebrate on the streets"
+      }
+    ],
+    "check": {
+      "question": "What is “đi bão”?",
+      "options": [
+        "Riding out to celebrate a win",
+        "Driving through a real typhoon",
+        "Buying tickets for a match"
+      ],
+      "why": "Bão means storm; after a big victory the streets are one."
+    },
+    "sources": [
+      {
+        "name": "Geo Super: Vietnam win the 2026 ASEAN Championship",
+        "url": "https://www.geosuper.tv/latest/59065-vietnam-beat-thailand-on-aggregate-in-final-to-win-asean-championship-2026"
+      },
+      {
+        "name": "ESPN: Vietnam 2–2 Thailand, 26 August 2026",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401912500/thailand-vietnam"
+      }
+    ]
+  }
+]
