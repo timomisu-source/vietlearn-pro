@@ -1,674 +1,677 @@
 [
- {
-  "id": "s-01",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "tên là",
-    "en": "am called"
-   },
-   {
-    "vi": "Lan",
-    "en": "Lan"
-   }
-  ],
-  "en": "My name is Lan."
- },
- {
-  "id": "s-02",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "là",
-    "en": "am"
-   },
-   {
-    "vi": "người Mỹ",
-    "en": "American"
-   }
-  ],
-  "en": "I am American."
- },
- {
-  "id": "s-03",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Đây",
-    "en": "this"
-   },
-   {
-    "vi": "là",
-    "en": "is"
-   },
-   {
-    "vi": "mẹ tôi",
-    "en": "my mother"
-   }
-  ],
-  "en": "This is my mother."
- },
- {
-  "id": "s-04",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "thích",
-    "en": "like"
-   },
-   {
-    "vi": "cà phê",
-    "en": "coffee"
-   }
-  ],
-  "en": "I like coffee."
- },
- {
-  "id": "s-05",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Cảm ơn",
-    "en": "thank"
-   },
-   {
-    "vi": "chị",
-    "en": "you (older woman)"
-   },
-   {
-    "vi": "rất nhiều",
-    "en": "very much"
-   }
-  ],
-  "en": "Thank you very much."
- },
- {
-  "id": "s-06",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Anh",
-    "en": "you (older man)"
-   },
-   {
-    "vi": "khỏe",
-    "en": "well"
-   },
-   {
-    "vi": "không",
-    "en": "(question)"
-   }
-  ],
-  "en": "How are you?"
- },
- {
-  "id": "s-07",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "không",
-    "en": "not"
-   },
-   {
-    "vi": "hiểu",
-    "en": "understand"
-   }
-  ],
-  "en": "I don’t understand."
- },
- {
-  "id": "s-08",
-  "level": "A0",
-  "parts": [
-   {
-    "vi": "Cái này",
-    "en": "this thing"
-   },
-   {
-    "vi": "là",
-    "en": "is"
-   },
-   {
-    "vi": "cái gì",
-    "en": "what"
-   }
-  ],
-  "en": "What is this?"
- },
- {
-  "id": "s-09",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Cho",
-    "en": "give"
-   },
-   {
-    "vi": "tôi",
-    "en": "me"
-   },
-   {
-    "vi": "một",
-    "en": "one"
-   },
-   {
-    "vi": "bát",
-    "en": "bowl"
-   },
-   {
-    "vi": "phở bò",
-    "en": "beef phở"
-   }
-  ],
-  "en": "A bowl of beef phở, please."
- },
- {
-  "id": "s-10",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Cái",
-    "en": "(classifier)"
-   },
-   {
-    "vi": "áo",
-    "en": "shirt"
-   },
-   {
-    "vi": "này",
-    "en": "this"
-   },
-   {
-    "vi": "bao nhiêu",
-    "en": "how much"
-   },
-   {
-    "vi": "tiền",
-    "en": "money"
-   }
-  ],
-  "en": "How much is this shirt?"
- },
- {
-  "id": "s-11",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Nhà vệ sinh",
-    "en": "toilet"
-   },
-   {
-    "vi": "ở",
-    "en": "is at"
-   },
-   {
-    "vi": "đâu",
-    "en": "where"
-   }
-  ],
-  "en": "Where is the toilet?"
- },
- {
-  "id": "s-12",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "muốn",
-    "en": "want"
-   },
-   {
-    "vi": "đi",
-    "en": "to go"
-   },
-   {
-    "vi": "chợ",
-    "en": "market"
-   }
-  ],
-  "en": "I want to go to the market."
- },
- {
-  "id": "s-13",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Hôm nay",
-    "en": "today"
-   },
-   {
-    "vi": "trời",
-    "en": "the sky"
-   },
-   {
-    "vi": "nóng",
-    "en": "hot"
-   },
-   {
-    "vi": "quá",
-    "en": "very"
-   }
-  ],
-  "en": "It’s very hot today."
- },
- {
-  "id": "s-14",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Em",
-    "en": "I (younger)"
-   },
-   {
-    "vi": "đang",
-    "en": "am (now)"
-   },
-   {
-    "vi": "học",
-    "en": "studying"
-   },
-   {
-    "vi": "tiếng Việt",
-    "en": "Vietnamese"
-   }
-  ],
-  "en": "I’m studying Vietnamese."
- },
- {
-  "id": "s-15",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Gia đình",
-    "en": "family"
-   },
-   {
-    "vi": "tôi",
-    "en": "my"
-   },
-   {
-    "vi": "có",
-    "en": "has"
-   },
-   {
-    "vi": "bốn",
-    "en": "four"
-   },
-   {
-    "vi": "người",
-    "en": "people"
-   }
-  ],
-  "en": "There are four people in my family."
- },
- {
-  "id": "s-16",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Món",
-    "en": "dish"
-   },
-   {
-    "vi": "này",
-    "en": "this"
-   },
-   {
-    "vi": "ngon",
-    "en": "tasty"
-   },
-   {
-    "vi": "lắm",
-    "en": "very"
-   }
-  ],
-  "en": "This dish is delicious."
- },
- {
-  "id": "s-17",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Bây giờ",
-    "en": "now"
-   },
-   {
-    "vi": "là",
-    "en": "is"
-   },
-   {
-    "vi": "bảy",
-    "en": "seven"
-   },
-   {
-    "vi": "giờ",
-    "en": "o’clock"
-   }
-  ],
-  "en": "It is seven o’clock now."
- },
- {
-  "id": "s-18",
-  "level": "A1",
-  "parts": [
-   {
-    "vi": "Chị",
-    "en": "you (older woman)"
-   },
-   {
-    "vi": "nói",
-    "en": "speak"
-   },
-   {
-    "vi": "chậm",
-    "en": "slow"
-   },
-   {
-    "vi": "được không",
-    "en": "can you"
-   }
-  ],
-  "en": "Can you speak more slowly?"
- },
- {
-  "id": "s-19",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Ngày mai",
-    "en": "tomorrow"
-   },
-   {
-    "vi": "chúng tôi",
-    "en": "we"
-   },
-   {
-    "vi": "sẽ",
-    "en": "will"
-   },
-   {
-    "vi": "đi",
-    "en": "go to"
-   },
-   {
-    "vi": "Huế",
-    "en": "Huế"
-   }
-  ],
-  "en": "Tomorrow we will go to Huế."
- },
- {
-  "id": "s-20",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "đã",
-    "en": "(past)"
-   },
-   {
-    "vi": "ăn",
-    "en": "eaten"
-   },
-   {
-    "vi": "cơm",
-    "en": "rice"
-   },
-   {
-    "vi": "rồi",
-    "en": "already"
-   }
-  ],
-  "en": "I have already eaten."
- },
- {
-  "id": "s-21",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Trà",
-    "en": "tea"
-   },
-   {
-    "vi": "đá",
-    "en": "iced"
-   },
-   {
-    "vi": "rẻ hơn",
-    "en": "cheaper than"
-   },
-   {
-    "vi": "cà phê",
-    "en": "coffee"
-   }
-  ],
-  "en": "Iced tea is cheaper than coffee."
- },
- {
-  "id": "s-22",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Vì",
-    "en": "because"
-   },
-   {
-    "vi": "trời",
-    "en": "the sky"
-   },
-   {
-    "vi": "mưa",
-    "en": "rains"
-   },
-   {
-    "vi": "nên",
-    "en": "so"
-   },
-   {
-    "vi": "tôi",
-    "en": "I"
-   },
-   {
-    "vi": "ở nhà",
-    "en": "stay home"
-   }
-  ],
-  "en": "Because it’s raining, I’m staying home."
- },
- {
-  "id": "s-23",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Anh ấy",
-    "en": "he"
-   },
-   {
-    "vi": "làm việc",
-    "en": "works"
-   },
-   {
-    "vi": "ở",
-    "en": "at"
-   },
-   {
-    "vi": "bệnh viện",
-    "en": "a hospital"
-   }
-  ],
-  "en": "He works at a hospital."
- },
- {
-  "id": "s-24",
-  "level": "A2",
-  "parts": [
-   {
-    "vi": "Tôi",
-    "en": "I"
-   },
-   {
-    "vi": "chưa",
-    "en": "not yet"
-   },
-   {
-    "vi": "bao giờ",
-    "en": "ever"
-   },
-   {
-    "vi": "đến",
-    "en": "been to"
-   },
-   {
-    "vi": "Đà Lạt",
-    "en": "Đà Lạt"
-   }
-  ],
-  "en": "I have never been to Đà Lạt."
- },
- {
-  "id": "s-25",
-  "level": "B1",
-  "parts": [
-   {
-    "vi": "Theo",
-    "en": "according to"
-   },
-   {
-    "vi": "tôi",
-    "en": "me"
-   },
-   {
-    "vi": "phở",
-    "en": "phở"
-   },
-   {
-    "vi": "buổi sáng",
-    "en": "in the morning"
-   },
-   {
-    "vi": "là",
-    "en": "is"
-   },
-   {
-    "vi": "ngon nhất",
-    "en": "the best"
-   }
-  ],
-  "en": "I think phở is best in the morning."
- },
- {
-  "id": "s-26",
-  "level": "B1",
-  "parts": [
-   {
-    "vi": "Nếu",
-    "en": "if"
-   },
-   {
-    "vi": "có",
-    "en": "there is"
-   },
-   {
-    "vi": "thời gian",
-    "en": "time"
-   },
-   {
-    "vi": "tôi",
-    "en": "I"
-   },
-   {
-    "vi": "sẽ",
-    "en": "will"
-   },
-   {
-    "vi": "học",
-    "en": "learn"
-   },
-   {
-    "vi": "nấu ăn",
-    "en": "cooking"
-   }
-  ],
-  "en": "If I have time, I’ll learn to cook."
- },
- {
-  "id": "s-27",
-  "level": "B1",
-  "parts": [
-   {
-    "vi": "Càng",
-    "en": "the more"
-   },
-   {
-    "vi": "học",
-    "en": "I study"
-   },
-   {
-    "vi": "tôi",
-    "en": "I"
-   },
-   {
-    "vi": "càng",
-    "en": "the more"
-   },
-   {
-    "vi": "thích",
-    "en": "like it"
-   }
-  ],
-  "en": "The more I study, the more I like it."
- },
- {
-  "id": "s-28",
-  "level": "B1",
-  "parts": [
-   {
-    "vi": "Mặc dù",
-    "en": "although"
-   },
-   {
-    "vi": "bận",
-    "en": "busy"
-   },
-   {
-    "vi": "chị ấy",
-    "en": "she"
-   },
-   {
-    "vi": "vẫn",
-    "en": "still"
-   },
-   {
-    "vi": "tập",
-    "en": "practises"
-   },
-   {
-    "vi": "mỗi ngày",
-    "en": "every day"
-   }
-  ],
-  "en": "Although she is busy, she still practises every day."
- }
+  {
+    "id": "s-01",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "tên là",
+        "en": "am called"
+      },
+      {
+        "vi": "Lan",
+        "en": "Lan"
+      }
+    ],
+    "en": "My name is Lan."
+  },
+  {
+    "id": "s-02",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "là",
+        "en": "am"
+      },
+      {
+        "vi": "người Mỹ",
+        "en": "American"
+      }
+    ],
+    "en": "I am American."
+  },
+  {
+    "id": "s-03",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Đây",
+        "en": "this"
+      },
+      {
+        "vi": "là",
+        "en": "is"
+      },
+      {
+        "vi": "mẹ tôi",
+        "en": "my mother"
+      }
+    ],
+    "en": "This is my mother."
+  },
+  {
+    "id": "s-04",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "thích",
+        "en": "like"
+      },
+      {
+        "vi": "cà phê",
+        "en": "coffee"
+      }
+    ],
+    "en": "I like coffee."
+  },
+  {
+    "id": "s-05",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Cảm ơn",
+        "en": "thank"
+      },
+      {
+        "vi": "chị",
+        "en": "you (older woman)"
+      },
+      {
+        "vi": "rất nhiều",
+        "en": "very much"
+      }
+    ],
+    "en": "Thank you very much."
+  },
+  {
+    "id": "s-06",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Anh",
+        "en": "you (older man)"
+      },
+      {
+        "vi": "khỏe",
+        "en": "well"
+      },
+      {
+        "vi": "không",
+        "en": "(question)"
+      }
+    ],
+    "en": "How are you?"
+  },
+  {
+    "id": "s-07",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "không",
+        "en": "not"
+      },
+      {
+        "vi": "hiểu",
+        "en": "understand"
+      }
+    ],
+    "en": "I don’t understand."
+  },
+  {
+    "id": "s-08",
+    "level": "A0",
+    "parts": [
+      {
+        "vi": "Cái này",
+        "en": "this thing"
+      },
+      {
+        "vi": "là",
+        "en": "is"
+      },
+      {
+        "vi": "cái gì",
+        "en": "what"
+      }
+    ],
+    "en": "What is this?"
+  },
+  {
+    "id": "s-09",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Cho",
+        "en": "give"
+      },
+      {
+        "vi": "tôi",
+        "en": "me"
+      },
+      {
+        "vi": "một",
+        "en": "one"
+      },
+      {
+        "vi": "bát",
+        "en": "bowl"
+      },
+      {
+        "vi": "phở bò",
+        "en": "beef phở"
+      }
+    ],
+    "en": "A bowl of beef phở, please."
+  },
+  {
+    "id": "s-10",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Cái",
+        "en": "(classifier)"
+      },
+      {
+        "vi": "áo",
+        "en": "shirt"
+      },
+      {
+        "vi": "này",
+        "en": "this"
+      },
+      {
+        "vi": "bao nhiêu",
+        "en": "how much"
+      },
+      {
+        "vi": "tiền",
+        "en": "money"
+      }
+    ],
+    "en": "How much is this shirt?"
+  },
+  {
+    "id": "s-11",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Nhà vệ sinh",
+        "en": "toilet"
+      },
+      {
+        "vi": "ở",
+        "en": "is at"
+      },
+      {
+        "vi": "đâu",
+        "en": "where"
+      }
+    ],
+    "en": "Where is the toilet?"
+  },
+  {
+    "id": "s-12",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "muốn",
+        "en": "want"
+      },
+      {
+        "vi": "đi",
+        "en": "to go"
+      },
+      {
+        "vi": "chợ",
+        "en": "market"
+      }
+    ],
+    "en": "I want to go to the market."
+  },
+  {
+    "id": "s-13",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Hôm nay",
+        "en": "today"
+      },
+      {
+        "vi": "trời",
+        "en": "the sky"
+      },
+      {
+        "vi": "nóng",
+        "en": "hot"
+      },
+      {
+        "vi": "quá",
+        "en": "very"
+      }
+    ],
+    "en": "It’s very hot today."
+  },
+  {
+    "id": "s-14",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Em",
+        "en": "I (younger)"
+      },
+      {
+        "vi": "đang",
+        "en": "am (now)"
+      },
+      {
+        "vi": "học",
+        "en": "studying"
+      },
+      {
+        "vi": "tiếng Việt",
+        "en": "Vietnamese"
+      }
+    ],
+    "en": "I’m studying Vietnamese."
+  },
+  {
+    "id": "s-15",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Gia đình",
+        "en": "family"
+      },
+      {
+        "vi": "tôi",
+        "en": "my"
+      },
+      {
+        "vi": "có",
+        "en": "has"
+      },
+      {
+        "vi": "bốn",
+        "en": "four"
+      },
+      {
+        "vi": "người",
+        "en": "people"
+      }
+    ],
+    "en": "There are four people in my family."
+  },
+  {
+    "id": "s-16",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Món",
+        "en": "dish"
+      },
+      {
+        "vi": "này",
+        "en": "this"
+      },
+      {
+        "vi": "ngon",
+        "en": "tasty"
+      },
+      {
+        "vi": "lắm",
+        "en": "very"
+      }
+    ],
+    "en": "This dish is delicious."
+  },
+  {
+    "id": "s-17",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Bây giờ",
+        "en": "now"
+      },
+      {
+        "vi": "là",
+        "en": "is"
+      },
+      {
+        "vi": "bảy",
+        "en": "seven"
+      },
+      {
+        "vi": "giờ",
+        "en": "o’clock"
+      }
+    ],
+    "en": "It is seven o’clock now."
+  },
+  {
+    "id": "s-18",
+    "level": "A1",
+    "parts": [
+      {
+        "vi": "Chị",
+        "en": "you (older woman)"
+      },
+      {
+        "vi": "nói",
+        "en": "speak"
+      },
+      {
+        "vi": "chậm",
+        "en": "slow"
+      },
+      {
+        "vi": "được không",
+        "en": "can you"
+      }
+    ],
+    "en": "Can you speak more slowly?"
+  },
+  {
+    "id": "s-19",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Ngày mai",
+        "en": "tomorrow"
+      },
+      {
+        "vi": "chúng tôi",
+        "en": "we"
+      },
+      {
+        "vi": "sẽ",
+        "en": "will"
+      },
+      {
+        "vi": "đi",
+        "en": "go to"
+      },
+      {
+        "vi": "Huế",
+        "en": "Huế"
+      }
+    ],
+    "en": "Tomorrow we will go to Huế.",
+    "also": [
+      "Chúng tôi sẽ đi Huế ngày mai"
+    ]
+  },
+  {
+    "id": "s-20",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "đã",
+        "en": "(past)"
+      },
+      {
+        "vi": "ăn",
+        "en": "eaten"
+      },
+      {
+        "vi": "cơm",
+        "en": "rice"
+      },
+      {
+        "vi": "rồi",
+        "en": "already"
+      }
+    ],
+    "en": "I have already eaten."
+  },
+  {
+    "id": "s-21",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Trà",
+        "en": "tea"
+      },
+      {
+        "vi": "đá",
+        "en": "iced"
+      },
+      {
+        "vi": "rẻ hơn",
+        "en": "cheaper than"
+      },
+      {
+        "vi": "cà phê",
+        "en": "coffee"
+      }
+    ],
+    "en": "Iced tea is cheaper than coffee."
+  },
+  {
+    "id": "s-22",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Vì",
+        "en": "because"
+      },
+      {
+        "vi": "trời",
+        "en": "the sky"
+      },
+      {
+        "vi": "mưa",
+        "en": "rains"
+      },
+      {
+        "vi": "nên",
+        "en": "so"
+      },
+      {
+        "vi": "tôi",
+        "en": "I"
+      },
+      {
+        "vi": "ở nhà",
+        "en": "stay home"
+      }
+    ],
+    "en": "Because it’s raining, I’m staying home."
+  },
+  {
+    "id": "s-23",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Anh ấy",
+        "en": "he"
+      },
+      {
+        "vi": "làm việc",
+        "en": "works"
+      },
+      {
+        "vi": "ở",
+        "en": "at"
+      },
+      {
+        "vi": "bệnh viện",
+        "en": "a hospital"
+      }
+    ],
+    "en": "He works at a hospital."
+  },
+  {
+    "id": "s-24",
+    "level": "A2",
+    "parts": [
+      {
+        "vi": "Tôi",
+        "en": "I"
+      },
+      {
+        "vi": "chưa",
+        "en": "not yet"
+      },
+      {
+        "vi": "bao giờ",
+        "en": "ever"
+      },
+      {
+        "vi": "đến",
+        "en": "been to"
+      },
+      {
+        "vi": "Đà Lạt",
+        "en": "Đà Lạt"
+      }
+    ],
+    "en": "I have never been to Đà Lạt."
+  },
+  {
+    "id": "s-25",
+    "level": "B1",
+    "parts": [
+      {
+        "vi": "Theo",
+        "en": "according to"
+      },
+      {
+        "vi": "tôi",
+        "en": "me"
+      },
+      {
+        "vi": "phở",
+        "en": "phở"
+      },
+      {
+        "vi": "buổi sáng",
+        "en": "in the morning"
+      },
+      {
+        "vi": "là",
+        "en": "is"
+      },
+      {
+        "vi": "ngon nhất",
+        "en": "the best"
+      }
+    ],
+    "en": "I think phở is best in the morning."
+  },
+  {
+    "id": "s-26",
+    "level": "B1",
+    "parts": [
+      {
+        "vi": "Nếu",
+        "en": "if"
+      },
+      {
+        "vi": "có",
+        "en": "there is"
+      },
+      {
+        "vi": "thời gian",
+        "en": "time"
+      },
+      {
+        "vi": "tôi",
+        "en": "I"
+      },
+      {
+        "vi": "sẽ",
+        "en": "will"
+      },
+      {
+        "vi": "học",
+        "en": "learn"
+      },
+      {
+        "vi": "nấu ăn",
+        "en": "cooking"
+      }
+    ],
+    "en": "If I have time, I’ll learn to cook."
+  },
+  {
+    "id": "s-27",
+    "level": "B1",
+    "parts": [
+      {
+        "vi": "Càng",
+        "en": "the more"
+      },
+      {
+        "vi": "học",
+        "en": "I study"
+      },
+      {
+        "vi": "tôi",
+        "en": "I"
+      },
+      {
+        "vi": "càng",
+        "en": "the more"
+      },
+      {
+        "vi": "thích",
+        "en": "like it"
+      }
+    ],
+    "en": "The more I study, the more I like it."
+  },
+  {
+    "id": "s-28",
+    "level": "B1",
+    "parts": [
+      {
+        "vi": "Mặc dù",
+        "en": "although"
+      },
+      {
+        "vi": "bận",
+        "en": "busy"
+      },
+      {
+        "vi": "chị ấy",
+        "en": "she"
+      },
+      {
+        "vi": "vẫn",
+        "en": "still"
+      },
+      {
+        "vi": "tập",
+        "en": "practises"
+      },
+      {
+        "vi": "mỗi ngày",
+        "en": "every day"
+      }
+    ],
+    "en": "Although she is busy, she still practises every day."
+  }
 ]

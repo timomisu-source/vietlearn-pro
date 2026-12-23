@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { answered } from '@/app/progress';
 import { Lac } from '@/design/Mascot';
 import { Petals } from '@/design/Petals';
+import { Teacher } from '@/design/Teacher';
 import { Button } from '@/design/ui';
 
 export interface Round {
@@ -122,7 +123,14 @@ export function Quiz({ rounds, question, onFinish, after, ending }: Props) {
       <div role="status">
         {chosen && (
           <div className={`settle mt-5 rounded-xl border-l-4 bg-card p-4 ${right ? 'border-jade' : 'border-lacquer'}`}>
+            <Teacher say={right ? 'right' : 'wrong'} turn={index} mood={right ? 'cheer' : 'think'} />
             <p className={`font-semibold ${right ? 'text-jade' : 'text-lacquer'}`}>{right ? 'Yes, that’s it.' : 'Not this time.'}</p>
+            {!right && (
+              <dl className="my-2 grid gap-2">
+                <div className="flex flex-wrap items-center gap-2"><dt className="font-semibold text-lacquer">✗ You chose</dt><dd className="flex items-center gap-2 line-through">{round.options.find((o) => o.id === chosen)?.label}</dd></div>
+                <div className="flex flex-wrap items-center gap-2"><dt className="font-semibold text-jade">✓ Right answer</dt><dd className="flex items-center gap-2">{round.options.find((o) => o.id === round.answer)?.label}</dd></div>
+              </dl>
+            )}
             <div className="mt-1">{round.explain(chosen)}</div>
           </div>
         )}

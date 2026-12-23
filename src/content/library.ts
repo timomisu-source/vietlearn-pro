@@ -74,6 +74,8 @@ export interface Sentence {
   level: string;
   parts: readonly Chunk[];
   en: string;
+  /** Other word orders that are just as natural. */
+  also?: readonly string[];
 }
 export interface Question {
   question: string;

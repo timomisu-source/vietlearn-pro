@@ -3,7 +3,7 @@ import type { Dialect } from '@/content/types';
 import { Speak } from '@/design/Speak';
 import { Vi } from '@/design/ui';
 import type { Question } from '@/engine/quiz';
-import { say } from '@/services/audio';
+import { hasClip, say, vietnameseVoice } from '@/services/audio';
 import type { Round } from './Quiz';
 
 export const Panel = ({ children }: { children: React.ReactNode }) => (
@@ -18,8 +18,10 @@ export const Answer = ({ item, dialect }: { item: Lexeme; dialect: Dialect }) =>
 );
 
 /** A multiple-choice question about one word. */
-export function toRound({ item, mode, options }: Question, dialect: Dialect): Round {
+export function toRound({ item, mode: asked, options }: Question, dialect: Dialect): Round {
   const line = { id: item.id, text: item[dialect], dialect };
+  // A listening question with nothing to hear can't be answered, so show the word.
+  const mode = asked === 'listening' && !hasClip(line) && !vietnameseVoice() ? 'easy' : asked;
   const play = () => void say(line);
   return {
     itemId: item.id,

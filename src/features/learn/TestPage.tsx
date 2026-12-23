@@ -5,6 +5,7 @@ import { useSettings } from '@/app/settings';
 import { NotFound } from '@/app/errors';
 import { clipId, covered, LESSONS, PASS, PASS_XP, TESTS, type LevelTest } from '@/content/lessons';
 import { Speak } from '@/design/Speak';
+import { Teacher } from '@/design/Teacher';
 import { Button, ButtonLink, PageHeader, Vi } from '@/design/ui';
 import { shuffle } from '@/engine/practice';
 import { say } from '@/services/audio';
@@ -87,7 +88,10 @@ function View({ test }: { test: LevelTest }) {
         Ten questions, then a short conversation. You pass with {PASS * 100}%.
       </PageHeader>
       {attempt === 0 ? (
-        <Button onClick={() => setAttempt(1)}>Start the test</Button>
+        <>
+          <Teacher say="test" />
+          <Button onClick={() => setAttempt(1)}>Start the test</Button>
+        </>
       ) : (
         <Quiz
           key={attempt}

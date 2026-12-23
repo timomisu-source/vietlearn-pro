@@ -78,3 +78,9 @@ export function lintVietnamese(phrase: string, allow: readonly string[] = []): s
   }
   return problems;
 }
+
+const STARTERS = new Set(['tôi', 'em', 'anh', 'chị', 'bạn', 'hôm', 'ngày', 'mẹ', 'bố', 'chúng', 'trời', 'con', 'cái', 'món', 'cho', 'xin', 'ở', 'đây', 'đó', 'hãy', 'bây', 'sáng', 'tối', 'chiều', 'nhà', 'quán', 'mỗi', 'một']);
+
+/** A tile with a capital would show it goes first, so ordinary words lose theirs. Names keep it. */
+export const unmarked = (text: string): string =>
+  STARTERS.has((text.split(' ')[0] ?? '').toLocaleLowerCase('vi')) ? text.charAt(0).toLocaleLowerCase('vi') + text.slice(1) : text;

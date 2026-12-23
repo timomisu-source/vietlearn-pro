@@ -1,7 +1,8 @@
+import { unmarked } from '@/engine/vietnamese';
 /** Games that are a short run of choices, each asking for a different skill. */
 import { useMemo } from 'react';
 import { useSettings } from '@/app/settings';
-import { SENTENCES, sentenceText, STORIES, WORDS } from '@/content/library';
+import { sentenceText, STORIES, WORDS } from '@/content/library';
 import { DECK_TOPICS } from '@/content/deck';
 import { TONE_INFO } from '@/content/tones';
 import { Vi } from '@/design/ui';
@@ -11,7 +12,7 @@ import { stripTone, toneOf } from '@/engine/vietnamese';
 import { Quiz, type Round } from '@/features/practice/Quiz';
 import { Panel, toRound } from '@/features/practice/rounds';
 import { say } from '@/services/audio';
-import { COMMON, deal, levelPool, type GameProps } from './shared';
+import { COMMON, deal, levelPool, type GameProps, sentencePool } from './shared';
 
 function Rounds({ rounds, onFinish, question = 'Choose one' }: { rounds: Round[]; onFinish: GameProps['onFinish']; question?: string }) {
   return (
@@ -29,10 +30,10 @@ const big = (text: string) => <Vi className="font-display text-3xl font-bold">{t
 const choices = (right: string, wrong: readonly string[]) => shuffle([right, ...wrong]).map((t) => ({ id: t, label: t }));
 
 export function FillGap({ onFinish }: GameProps) {
-  const rounds = useMemo(() => deal2(SENTENCES, 8).map((s): Round => {
+  const rounds = useMemo(() => deal2(sentencePool(), 8).map((s): Round => {
     const gap = randomInt(s.parts.length);
-    const right = s.parts[gap]?.vi ?? '';
-    const others = shuffle([...new Set(SENTENCES.flatMap((x) => x.parts.map((p) => p.vi)))].filter((v) => v !== right && !s.parts.some((p) => p.vi === v))).slice(0, 3);
+    const right = unmarked(s.parts[gap]?.vi ?? '');
+    const others = shuffle([...new Set(sentencePool().flatMap((x) => x.parts.map((p) => unmarked(p.vi))))].filter((v) => v !== right && !s.parts.some((p) => unmarked(p.vi) === v))).slice(0, 3);
     return {
       prompt: <Panel><div>{big(s.parts.map((p, i) => (i === gap ? '_____' : p.vi)).join(' '))}<span className="mt-2 block">{s.en}</span></div></Panel>,
       options: choices(right, others),
@@ -137,7 +138,7 @@ export function Clock({ onFinish }: GameProps) {
 export function NumberEar({ onFinish }: GameProps) {
   const dialect = useSettings((s) => s.dialect);
   const rounds = useMemo(() => Array.from({ length: 8 }, (): Round => {
-    const n = 11 + randomInt(980);
+    const n = 41 + randomInt(60) * 16; // every one of these has a recorded clip
     const near = [n + 10, n - 10 > 0 ? n - 10 : n + 20, n + 100, Math.abs(n - 100) || n + 1, n + 1].filter((x) => x !== n);
     const text = numberToVietnamese(n, dialect);
     const wrong = shuffle([...new Set(near)]).slice(0, 3).map(String);

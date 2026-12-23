@@ -34,7 +34,7 @@ export interface Lesson {
   notes: readonly { title: string; body: string }[];
   /** The first option is the right one. The player shuffles them. */
   checks: readonly { prompt: string; options: readonly string[]; why: string }[];
-  builds: readonly { id: string; en: string; parts: readonly string[]; why: string }[];
+  builds: readonly { id: string; en: string; parts: readonly string[]; also?: readonly string[] | undefined; why: string }[];
   recap: string;
 }
 

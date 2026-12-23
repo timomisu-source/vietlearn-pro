@@ -43,7 +43,7 @@ export const lessonSchema = z.strictObject({
   words: z.array(z.strictObject({ id, text, en: text, south: text.optional() })).min(3),
   notes: z.array(z.strictObject({ title: text, body: text })).min(1),
   checks: z.array(z.strictObject({ prompt: text, options: z.array(text).length(3), why: text })).min(3),
-  builds: z.array(z.strictObject({ id, en: text, parts: z.array(text).min(2), why: text })).min(1),
+  builds: z.array(z.strictObject({ id, en: text, parts: z.array(text).min(2), also: z.array(z.string()).optional(), why: text })).min(1),
   recap: text,
 });
 

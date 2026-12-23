@@ -1,3 +1,6 @@
+import { LESSONS } from '@/content/lessons';
+import { LEVELS } from '@/content/types';
+import { SENTENCES } from '@/content/library';
 import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { award } from '@/app/progress';
 import { useSettings } from '@/app/settings';
@@ -66,10 +69,20 @@ export function Tile({ state = 'idle', className = '', ...props }: React.Compone
   return (
     <button
       type="button"
-      className={`min-h-14 rounded-xl border bg-card px-3 py-2 text-center transition ${
+      className={`min-h-14 min-w-0 rounded-xl border bg-card px-2 py-2 text-center [overflow-wrap:anywhere] transition ${
         { idle: 'border-control hover:border-lacquer', picked: 'border-lacquer ring-2 ring-lacquer', right: 'border-jade ring-2 ring-jade', wrong: 'nudge border-lacquer ring-2 ring-lacquer' }[state]
       } ${className}`}
       {...props}
     />
   );
 }
+
+/** Beginners get the graded sentences; from B1 on, sentences from lessons near the learner's level. */
+export function sentencePool(): readonly { id: string; en: string; parts: readonly { vi: string; en: string }[]; also?: readonly string[] }[] {
+  const level = useSettings.getState().startLevel;
+  if (level === 'A0' || level === 'A1' || level === 'A2') return SENTENCES;
+  const near = LEVELS.indexOf(level);
+  return LESSONS.filter((l) => Math.abs(LEVELS.indexOf(l.level) - near) <= 1)
+    .flatMap((l) => l.builds.map((b) => ({ id: b.id, en: b.en, parts: b.parts.map((vi) => ({ vi, en: '' })), also: b.also })));
+}
+

@@ -9,8 +9,8 @@
         "en": "He's a modern Từ Hải!",
         "options": [
           "Ý là khen ông ấy gan dạ, hào hiệp nhỉ.",
-          "Rất tiếc, tôi chưa có điều kiện, xin hẹn dịp khác.",
-          "Ừ, dĩ hòa vi quý, mình bỏ qua đi."
+          "Ý là chê ông ấy nhút nhát, keo kiệt nhỉ.",
+          "Ý là ông ấy quê ở huyện Từ Hải nhỉ."
         ],
         "why": "Allusion to a hero."
       },
@@ -20,8 +20,8 @@
         "en": "My home is small, do visit.",
         "options": [
           "Dạ, được đến thăm là vinh hạnh cho em ạ.",
-          "Chắc có khúc mắc gì, anh thử nói chuyện xem.",
-          "Vì xã hội đã đẩy hắn đến đường cùng."
+          "Dạ, được đến thăm tệ xá của em là vinh hạnh cho anh ạ.",
+          "Chật thì thôi, em khỏi đến."
         ],
         "why": "Return the courtesy."
       },
@@ -31,8 +31,8 @@
         "en": "My old one has just gone far away.",
         "options": [
           "Xin chia buồn cùng gia đình ạ.",
-          "Gần hai mươi năm, mừng rơi nước mắt.",
-          "Là “cối đá” chứ gì."
+          "Ồ, cụ đi chơi xa vui quá nhỉ.",
+          "Xin chúc mừng cùng gia đình ạ."
         ],
         "why": "Catch the euphemism."
       },
@@ -42,8 +42,8 @@
         "en": "Well done, arriving just as the work's finished.",
         "options": [
           "Em xin lỗi, lần sau em đến sớm hơn.",
-          "Cảm ơn bác, cháu còn phải học nhiều ạ.",
-          "Ừ, dĩ hòa vi quý, mình bỏ qua đi."
+          "Dạ, cảm ơn anh đã khen em đúng giờ ạ.",
+          "Hết việc thì em về, gọi làm gì."
         ],
         "why": "Hear the sarcasm."
       }
@@ -59,8 +59,8 @@
         "en": "How do you read “rests on the people's peace”?",
         "options": [
           "Nhân nghĩa trước hết là lo cho dân được yên.",
-          "Anh hề diễn duyên lắm, khán giả cười suốt.",
-          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ."
+          "Nhân nghĩa trước hết là làm cho dân phải lo yên.",
+          "Là vua cần được dân chăm sóc trước hết."
         ],
         "why": "Interpret."
       },
@@ -70,8 +70,8 @@
         "en": "Why does Chí Phèo ask that?",
         "options": [
           "Vì xã hội đã đẩy hắn đến đường cùng.",
-          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ.",
-          "Em xin lỗi, lần sau em đến sớm hơn."
+          "Vì hắn vốn là người giàu có nên chẳng cần lương thiện.",
+          "Vì ai cũng cho hắn cơ hội mà hắn từ chối hết."
         ],
         "why": "Explain the theme."
       },
@@ -81,8 +81,8 @@
         "en": "This song sounds so sad.",
         "options": [
           "Giai điệu da diết, gợi bao hoài niệm.",
-          "Dự báo bão vào miền Trung, cần lưu ý.",
-          "Em xin lỗi, lần sau em đến sớm hơn."
+          "Giai điệu rộn ràng, gợi bao tưng bừng buồn.",
+          "Da diết giai điệu, hoài niệm bị gợi."
         ],
         "why": "Describe mood."
       },
@@ -92,8 +92,8 @@
         "en": "How does New Poetry differ?",
         "options": [
           "Nó phá khuôn luật để nói về cái tôi.",
-          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ.",
-          "Em xin lỗi, lần sau em đến sớm hơn."
+          "Nó giữ nguyên khuôn luật để giấu đi cái tôi.",
+          "Nó mới hơn vì được viết vào tuần trước."
         ],
         "why": "Form and self."
       }
@@ -109,8 +109,8 @@
         "en": "(Huế) Why is it so cold today?",
         "options": [
           "Ừ, chắc gió mùa về rồi.",
-          "Xin chia buồn cùng gia đình ạ.",
-          "Em xin phép uống tùy sức, chúc anh an khang!"
+          "Ừ, răng hàm mặt chắc đau rứa.",
+          "Ừ, chắc nắng hạn về rồi."
         ],
         "why": "Understand Central speech."
       },
@@ -120,8 +120,8 @@
         "en": "Spoonerise “cá đối”.",
         "options": [
           "Là “cối đá” chứ gì.",
-          "Gần hai mươi năm, mừng rơi nước mắt.",
-          "Anh hề diễn duyên lắm, khán giả cười suốt."
+          "Là “cá đuối” chứ gì.",
+          "Là “đối cá” chứ gì."
         ],
         "why": "Nói lái."
       },
@@ -131,8 +131,8 @@
         "en": "He says whoever disagrees doesn't love the country.",
         "options": [
           "Lập luận đó có vẻ ngụy biện.",
-          "Mạch lạc, kết bài để lại dư âm.",
-          "Nó phá khuôn luật để nói về cái tôi."
+          "Lập luận đó hoàn toàn chặt chẽ, khỏi bàn.",
+          "Lập luận đó có vẻ ngụy trang biện hộ bị."
         ],
         "why": "Spot the fallacy."
       },
@@ -142,8 +142,8 @@
         "en": "What are your study's limits?",
         "options": [
           "Phạm vi còn hẹp, mới khảo sát một tỉnh.",
-          "Rất tiếc, tôi chưa có điều kiện, xin hẹn dịp khác.",
-          "Giai điệu da diết, gợi bao hoài niệm."
+          "Không có hạn chế nào, đề tài của tôi hoàn hảo tuyệt đối.",
+          "Phạm vi còn hẹp, nên đã khảo sát cả thế giới."
         ],
         "why": "State limits."
       }
@@ -159,8 +159,8 @@
         "en": "Your piece is short, isn't it.",
         "options": [
           "Dạ, em muốn cô đọng, đi thẳng vào vấn đề.",
-          "Anh hề diễn duyên lắm, khán giả cười suốt.",
-          "Dạ, được đến thăm là vinh hạnh cho em ạ."
+          "Dạ, em muốn cô đơn, đi thẳng vào vấn nạn.",
+          "Ngắn thì sao, thầy đọc cho đỡ mệt."
         ],
         "why": "Defend concisely."
       },
@@ -170,8 +170,8 @@
         "en": "My sibling and I have been cross all week.",
         "options": [
           "Chắc có khúc mắc gì, anh thử nói chuyện xem.",
-          "Nhân nghĩa trước hết là lo cho dân được yên.",
-          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ."
+          "Chắc đang vui lắm, anh đừng nói gì hết.",
+          "Chắc có khúc gỗ gì, anh thử nói chuyện xem."
         ],
         "why": "Soothe."
       },
@@ -181,8 +181,8 @@
         "en": "Hearing your Vietnamese, I'm so touched.",
         "options": [
           "Cảm ơn bác, cháu còn phải học nhiều ạ.",
-          "Phạm vi còn hẹp, mới khảo sát một tỉnh.",
-          "Em xin lỗi, lần sau em đến sớm hơn."
+          "Cảm ơn bác, cháu giỏi rồi, khỏi học nữa.",
+          "Thương gì mà thương, bác nói quá."
         ],
         "why": "Modest thanks."
       },
@@ -192,8 +192,8 @@
         "en": "Come, bottoms up to prosperity!",
         "options": [
           "Em xin phép uống tùy sức, chúc anh an khang!",
-          "Rất tiếc, tôi chưa có điều kiện, xin hẹn dịp khác.",
-          "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ."
+          "Không uống, anh tự đi mà phát tài.",
+          "Em xin phép uống tùy thích sức anh, chúc an nghỉ!"
         ],
         "why": "Gracious reply."
       }
@@ -209,8 +209,8 @@
         "en": "How was last night's chèo?",
         "options": [
           "Anh hề diễn duyên lắm, khán giả cười suốt.",
-          "Em xin phép uống tùy sức, chúc anh an khang!",
-          "Dạ, được đến thăm là vinh hạnh cho em ạ."
+          "Anh hề diễn vô duyên lắm, khán giả cười suốt.",
+          "Vở chèo bị xem hay được, anh hề khóc cười duyên."
         ],
         "why": "Comment on the show."
       },
@@ -220,8 +220,8 @@
         "en": "What character would you like?",
         "options": [
           "Dạ, cháu xin chữ “Phúc” cho cả nhà ạ.",
-          "Giai điệu da diết, gợi bao hoài niệm.",
-          "Nó phá khuôn luật để nói về cái tôi."
+          "Cho cháu xin chữ ký vào tờ hóa đơn này.",
+          "Dạ, ông cho cháu chữ “Họa” cho cả nhà ạ."
         ],
         "why": "Ask for calligraphy."
       },
@@ -231,8 +231,8 @@
         "en": "After how long did your family reunite?",
         "options": [
           "Gần hai mươi năm, mừng rơi nước mắt.",
-          "Vì xã hội đã đẩy hắn đến đường cùng.",
-          "Ừ, chắc gió mùa về rồi."
+          "Gần hai mươi năm, buồn cười rơi nước mắt.",
+          "Đoàn tụ sau hai mươi năm nữa rồi đó."
         ],
         "why": "Answer gently."
       },
@@ -242,8 +242,8 @@
         "en": "You two, stop bickering.",
         "options": [
           "Ừ, dĩ hòa vi quý, mình bỏ qua đi.",
-          "Giai điệu da diết, gợi bao hoài niệm.",
-          "Lập luận đó có vẻ ngụy biện."
+          "Ừ, cãi tiếp đi cho ra ngô ra khoai luôn.",
+          "Ừ, dĩ hòa vi quái, mình bỏ lại đi."
         ],
         "why": "De-escalate."
       }
@@ -259,8 +259,8 @@
         "en": "Will you accept our invitation?",
         "options": [
           "Rất tiếc, tôi chưa có điều kiện, xin hẹn dịp khác.",
-          "Dạ, được đến thăm là vinh hạnh cho em ạ.",
-          "Nhân nghĩa trước hết là lo cho dân được yên."
+          "Không rảnh, đừng mời nữa.",
+          "Rất tiếc, tôi rất vui lòng từ chối nhận lời là có."
         ],
         "why": "Graceful refusal."
       },
@@ -270,8 +270,8 @@
         "en": "How was my essay?",
         "options": [
           "Mạch lạc, kết bài để lại dư âm.",
-          "Xin chia buồn cùng gia đình ạ.",
-          "Ừ, chắc gió mùa về rồi."
+          "Mạch lạc nên khó hiểu, kết bài để lại dư thừa.",
+          "Ổn áp phết, đọc cũng tạm tạm thôi má."
         ],
         "why": "Praise structure."
       },
@@ -281,8 +281,8 @@
         "en": "What's notable in tonight's bulletin?",
         "options": [
           "Dự báo bão vào miền Trung, cần lưu ý.",
-          "Cảm ơn bác, cháu còn phải học nhiều ạ.",
-          "Em xin lỗi, lần sau em đến sớm hơn."
+          "Dự đoán bão vào miền Trung, cần lưu luyến.",
+          "Bản tin hả, ai rảnh đâu mà coi."
         ],
         "why": "Summarise."
       },
@@ -292,8 +292,8 @@
         "en": "Do you still know that poem by heart?",
         "options": [
           "Còn chứ, học từ nhỏ, quên sao được.",
-          "Em xin lỗi, lần sau em đến sớm hơn.",
-          "Lập luận đó có vẻ ngụy biện."
+          "Quên rồi, mà cụ đọc thuộc lòng từng câu đây.",
+          "Còn chứ, học từ bé, nhớ sao được."
         ],
         "why": "Affirm."
       }

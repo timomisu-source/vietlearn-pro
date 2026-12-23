@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useParams } from 'react-router';
 import { award, learn } from '@/app/progress';
 import { useSettings } from '@/app/settings';
@@ -28,6 +28,15 @@ function View({ reading }: { reading: Reading }) {
   const dialect = useSettings((s) => s.dialect);
   const [english, setEnglish] = useState(false);
   const [open, setOpen] = useState<string | null>(null);
+  // A tap anywhere else, or Escape, closes the meaning.
+  useEffect(() => {
+    const close = (event: Event) => {
+      if (event instanceof KeyboardEvent ? event.key === 'Escape' : !(event.target instanceof Element && event.target.closest('[aria-expanded]'))) setOpen(null);
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', close);
+    return () => { document.removeEventListener('pointerdown', close); document.removeEventListener('keydown', close); };
+  }, []);
   const rounds = useMemo(() => questionRounds(reading.questions), [reading]);
 
   const tap = (key: string, word: string) => {
@@ -58,7 +67,7 @@ function View({ reading }: { reading: Reading }) {
                         className={`rounded-md px-0.5 underline decoration-dotted decoration-1 underline-offset-8 ${open === key ? 'bg-lacquer text-on-lacquer' : 'decoration-control'}`}>
                         {p.vi}
                       </button>
-                      {open === key && <span lang="en" role="status" className="settle absolute left-0 top-full z-10 w-max max-w-56 rounded-lg border border-line bg-card px-3 py-1.5 font-sans text-base leading-snug shadow-lg">{p.en}</span>}
+                      {open === key && <span lang="en" role="status" className="settle pointer-events-none absolute left-0 top-full z-10 w-max max-w-56 rounded-lg border border-line bg-card px-3 py-1.5 font-sans text-base leading-snug shadow-lg">{p.en}</span>}
                     </span>
                   );
                 })}

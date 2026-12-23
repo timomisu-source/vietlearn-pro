@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { answered } from '@/app/progress';
 import { useSettings } from '@/app/settings';
-import { SENTENCES, sentenceText, STORIES, VOCAB } from '@/content/library';
+import { sentenceText, STORIES, VOCAB } from '@/content/library';
 import { LanternShape } from '@/design/Lantern';
 import { Button, Vi } from '@/design/ui';
 import { randomInt, shuffle } from '@/engine/practice';
@@ -11,7 +11,8 @@ import { stripTone } from '@/engine/vietnamese';
 import { Typed } from '@/features/practice/Typed';
 import { say } from '@/services/audio';
 import { cue } from '@/services/sfx';
-import { deal, Tile, type GameProps } from './shared';
+import { unmarked } from '@/engine/vietnamese';
+import { deal, Tile, type GameProps, sentencePool } from './shared';
 import type { Lexeme } from '@/content/deck';
 
 /** Face-down cards: find each Vietnamese word and its meaning. */
@@ -89,7 +90,7 @@ export function MatchLines({ onFinish }: GameProps) {
 /** Put the chunks in order. */
 export function Builder({ onFinish }: GameProps) {
   const dialect = useSettings((s) => s.dialect);
-  const list = useMemo(() => shuffle(SENTENCES).slice(0, 5), []);
+  const list = useMemo(() => shuffle(sentencePool()).slice(0, 5), []);
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number[]>([]);
   const [score, setScore] = useState(0);
@@ -99,7 +100,7 @@ export function Builder({ onFinish }: GameProps) {
   if (!sentence) return null;
   const check = () => {
     const made = chosen.map((i) => sentence.parts[i]?.vi).join(' ');
-    const right = made === sentenceText(sentence.parts);
+    const right = [sentenceText(sentence.parts), ...(sentence.also ?? [])].some((ok) => ok.toLocaleLowerCase('vi') === made?.toLocaleLowerCase('vi'));
     cue(right ? 'right' : 'wrong');
     setState(right ? 'right' : 'wrong');
     if (right) { setScore(score + 1); void say({ id: sentence.id, text: made, dialect }); }
@@ -113,16 +114,16 @@ export function Builder({ onFinish }: GameProps) {
       <p className="text-sm font-semibold text-muted">{index + 1} of {list.length}</p>
       <p className="mt-1 text-lg font-semibold">{sentence.en}</p>
       <div aria-live="polite" className="mt-3 flex min-h-20 flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-control p-3">
-        {chosen.map((i) => <Tile key={i} disabled={state !== 'building'} onClick={() => setChosen(chosen.filter((x) => x !== i))}><Vi className="font-display text-lg font-bold">{sentence.parts[i]?.vi}</Vi></Tile>)}
+        {chosen.map((i) => <Tile key={i} disabled={state !== 'building'} onClick={() => setChosen(chosen.filter((x) => x !== i))}><Vi className="font-display text-lg font-bold">{unmarked(sentence.parts[i]?.vi ?? '')}</Vi></Tile>)}
       </div>
       <div className="mt-3 flex flex-wrap gap-2">
-        {tiles.filter((t) => !chosen.includes(t.i)).map((t) => <Tile key={t.i} disabled={state !== 'building'} onClick={() => setChosen([...chosen, t.i])}><Vi className="font-display text-lg font-bold">{t.vi}</Vi></Tile>)}
+        {tiles.filter((t) => !chosen.includes(t.i)).map((t) => <Tile key={t.i} disabled={state !== 'building'} onClick={() => setChosen([...chosen, t.i])}><Vi className="font-display text-lg font-bold">{unmarked(t.vi)}</Vi></Tile>)}
       </div>
       {state !== 'building' && (
         <div role="status" className={`settle mt-4 rounded-xl border-l-4 bg-card p-4 ${state === 'right' ? 'border-jade' : 'border-lacquer'}`}>
           <p className="font-semibold">{state === 'right' ? 'That’s the order.' : 'The usual order is:'}</p>
           <Vi className="font-display text-xl font-bold">{sentenceText(sentence.parts)}</Vi>
-          <p className="text-sm text-muted">{sentence.parts.map((p) => `${p.vi} (${p.en})`).join(' · ')}</p>
+          <p className="text-sm text-muted">{sentence.parts.filter((p) => p.en).map((p) => `${p.vi} (${p.en})`).join(' · ')}</p>
         </div>
       )}
       {state === 'building'
@@ -336,7 +337,7 @@ export function DrumEcho({ onFinish }: GameProps) {
   const timers = useRef<number[]>([]);
   useEffect(() => {
     timers.current = sequence.flatMap((n, i) => [
-      window.setTimeout(() => { setLit(n); void say({ id: `v-number-${n}`, text: numberToVietnamese(n, dialect), dialect }); }, 500 + i * 1100),
+      window.setTimeout(() => { setLit(n); void say({ id: `number-${n}`, text: numberToVietnamese(n, dialect), dialect }); }, 500 + i * 1100),
       window.setTimeout(() => { setLit(null); if (i === sequence.length - 1) setShowing(false); }, 1300 + i * 1100),
     ]);
     return () => timers.current.forEach(clearTimeout);

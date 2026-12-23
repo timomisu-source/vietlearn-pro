@@ -4,9 +4,9 @@ import { award, learn } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import { NotFound } from '@/app/errors';
 import { clipId, LESSONS, testAfter, type Lesson } from '@/content/lessons';
-import { Lac } from '@/design/Mascot';
 import { Petals } from '@/design/Petals';
 import { Speak } from '@/design/Speak';
+import { Teacher } from '@/design/Teacher';
 import { Button, ButtonLink, PageHeader, Vi } from '@/design/ui';
 import { shuffle } from '@/engine/practice';
 import { say, stopAudio } from '@/services/audio';
@@ -80,6 +80,8 @@ function View({ lesson }: { lesson: Lesson }) {
       )}
       <h2 ref={heading} tabIndex={-1} className="mb-4 text-2xl outline-none">{finished ? 'Lesson complete' : STAGES[stage]}</h2>
 
+      {!finished && <Teacher say={(['words', 'notes', 'check', 'build'] as const)[stage] ?? 'words'} mood={stage === 2 ? 'think' : 'hello'} />}
+
       {stage === 0 && (
         <div className="settle max-w-xl">
           <p className="font-semibold">{lesson.hook.title}</p>
@@ -123,7 +125,7 @@ function View({ lesson }: { lesson: Lesson }) {
       {finished && (
         <div className="settle max-w-xl">
           <Petals />
-          <Lac mood="cheer" className="mb-3 w-24" />
+          <Teacher say="done" mood="proud" />
           <p className="text-lg">{lesson.recap}</p>
           <p className="mt-2 text-muted">{lesson.words.length} words are now in your flashcards.</p>
           <p className="mt-5 flex flex-wrap gap-3">
@@ -146,7 +148,12 @@ function Build({ build, onDone, last }: { build: Lesson['builds'][number]; onDon
   const answer = build.parts.join(' ');
   const made = picked.map((i) => build.parts[i]).join(' ');
   const full = picked.length === build.parts.length;
-  const right = full && made === answer;
+  const right = full && (made === answer || (build.also?.includes(made) ?? false));
+  const group = useRef<HTMLDivElement>(null);
+  // A used piece disappears, so hand focus to the next one for keyboard users.
+  useEffect(() => {
+    if (picked.length && document.activeElement === document.body) group.current?.querySelector('button')?.focus();
+  }, [picked]);
 
   useEffect(() => {
     if (!right) return;
@@ -165,14 +172,21 @@ function Build({ build, onDone, last }: { build: Lesson['builds'][number]; onDon
           </button>
         ))}
       </div>
-      <div role="group" aria-label="Pieces" className="mt-4 flex flex-wrap gap-2">
+      <div ref={group} role="group" aria-label="Pieces" className="mt-4 flex flex-wrap gap-2">
         {tiles.filter((t) => !picked.includes(t.i)).map((t) => (
           <button key={t.i} type="button" lang="vi" className={tile} onClick={() => setPicked([...picked, t.i])}>{t.text}</button>
         ))}
       </div>
       <div role="status" className="mt-4">
         {right && <p className="rounded-xl border-l-4 border-jade bg-card p-4">Yes, that’s it. {build.why}</p>}
-        {full && !right && <p className="rounded-xl border-l-4 border-lacquer bg-card p-4">Not quite. Tap a piece to take it back. {build.why}</p>}
+        {full && !right && (
+          <div className="rounded-xl border-l-4 border-lacquer bg-card p-4">
+            <Teacher say="wrong" turn={2} mood="think" />
+            <p><span className="font-semibold text-lacquer">✗ </span><Vi className="line-through">{made}</Vi></p>
+            <p><span className="font-semibold text-jade">✓ </span><Vi className="font-bold">{answer}</Vi></p>
+            <p className="mt-1">{build.why} Tap a piece to take it back and try it.</p>
+          </div>
+        )}
       </div>
       {right && <Button ref={next} className="mt-4 w-full scroll-mb-28 sm:w-auto" onClick={onDone}>{last ? 'Finish lesson' : 'Next'}</Button>}
     </div>

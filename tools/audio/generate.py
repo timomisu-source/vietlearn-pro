@@ -144,6 +144,10 @@ def spoken_lines(dialect):
     for test in load("tests-a0") + load("tests-a1") + load("tests-a2") + load("tests-b1") + load("tests-b2") + load("tests-c1") + load("tests-c2"):
         for turn in test["turns"]:
             yield "f", turn["id"], turn["vi"]
+    for number in load("numbers"):
+        yield "f", f"number-{number['n']}", number[dialect]
+    for index, face in enumerate(["bầu", "cua", "tôm", "cá", "gà", "nai"]):
+        yield "f", f"baucua-{index}", face
     for p in load("phrases"):
         yield "f", p["id"], p[dialect]
     for p in load("proverbs"):

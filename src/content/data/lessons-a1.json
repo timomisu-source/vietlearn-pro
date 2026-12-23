@@ -1503,7 +1503,10 @@
           "trời",
           "nóng quá"
         ],
-        "why": "Time, sky, quality."
+        "why": "Time, sky, quality.",
+        "also": [
+          "trời hôm nay nóng quá"
+        ]
       },
       {
         "id": "l-a1-15-b2",
@@ -1514,7 +1517,11 @@
           "sẽ",
           "mưa"
         ],
-        "why": "Sẽ before the verb."
+        "why": "Sẽ before the verb.",
+        "also": [
+          "trời ngày mai sẽ mưa",
+          "trời sẽ mưa ngày mai"
+        ]
       }
     ],
     "hook": {

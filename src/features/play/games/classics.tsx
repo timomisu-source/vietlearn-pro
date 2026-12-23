@@ -65,7 +65,7 @@ export function OAnQuan({ onFinish }: GameProps) {
     if (picked === null) return;
     const next = quan.play(board, 0, picked, dir);
     const got = next.score[0] - board.score[0];
-    if (got) void say({ id: `v-number-${got}`, text: numberToVietnamese(Math.max(0, got), dialect), dialect });
+    if (got) void say({ id: `number-${got}`, text: numberToVietnamese(Math.max(0, got), dialect), dialect });
     setNote(got ? `You captured ${numberToVietnamese(got, dialect)} (${got}).` : 'No capture this turn.');
     setPicked(null);
     if (!settle(next)) setTheirs(true);
@@ -208,7 +208,8 @@ export function BauCua({ onFinish }: GameProps) {
     const name = (d: number) => FACES[d]?.[0] ?? '';
     const names = next.map(name).join(', ');
     setNote(`${names}. ${hits ? `${hits} × ${name(pick)}!` : `No ${name(pick)} this time.`}`);
-    void say({ id: `baucua-${names}`, text: names, dialect });
+    // One recorded clip per face, played one after another.
+    next.forEach((d, i) => window.setTimeout(() => void say({ id: `baucua-${d}`, text: name(d), dialect }), i * 900));
     if (round + 1 === 6 || total <= 0) onFinish({ score: Math.min(1, total / 12), message: `You finished with ${total} paper points.` });
   };
   return (

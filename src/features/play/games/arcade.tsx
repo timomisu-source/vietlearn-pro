@@ -1,5 +1,5 @@
 /** Quick reactions: a shuttlecock, a dragon boat, a penalty spot and falling words. */
-import { useEffect, useEffectEvent, useState } from 'react';
+import { useEffect, useEffectEvent, useState, useRef } from 'react';
 import { answered } from '@/app/progress';
 import { useSettings } from '@/app/settings';
 import type { Lexeme } from '@/content/deck';
@@ -37,7 +37,12 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
   const [count, setCount] = useState(0);
   const [lives, setLives] = useState(3);
   const [missed, setMissed] = useState<Lexeme | null>(null);
-  const over = lives <= 0 || (kind === 'rain' && count >= 15);
+  const over = lives <= 0 || (kind === 'rain' && count >= 15) || (kind === 'shuttle' && count >= 20);
+  const field = useRef<HTMLDivElement>(null);
+  // On a short phone screen, bring the whole play area above the bottom bar.
+  useEffect(() => {
+    if (pace !== null) field.current?.scrollIntoView({ block: 'start' });
+  }, [pace]);
 
   const next = (right: boolean) => {
     cue(right ? 'right' : 'wrong');
@@ -50,7 +55,7 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
     if (right) setQ(question());
     else setMissed(q.item);
     if (right) void say({ id: q.item.id, text: q.item[dialect], dialect });
-    if (left <= 0 || (kind === 'rain' && total >= 15)) {
+    if (left <= 0 || (kind === 'rain' && total >= 15) || (kind === 'shuttle' && total >= 20)) {
       const good = kind === 'rain' ? total - (3 - left) : total;
       onFinish({ score: good / (kind === 'rain' ? 15 : 10), message: kind === 'rain' ? `You caught ${good} words.` : `${total} kicks before the shuttle got away.` });
     }
@@ -70,9 +75,9 @@ function Faller({ onFinish, kind }: GameProps & { kind: 'shuttle' | 'rain' }) {
 
   if (pace === null) return <Start onStart={(slow) => setPace(slow ? 2.2 : 1)} />;
   return (
-    <div className="max-w-md">
+    <div ref={field} className="max-w-md scroll-mt-2 pb-24">
       <p className="font-semibold">{kind === 'shuttle' ? 'Kicks' : 'Words'}: {count} · Lives: {'●'.repeat(Math.max(0, lives))}<span className="sr-only">{lives}</span></p>
-      <div className="lacquer-panel relative mt-2 h-64 overflow-hidden rounded-2xl">
+      <div className="lacquer-panel relative mt-2 h-64 overflow-hidden [@media(max-height:760px)]:h-40 rounded-2xl">
         <div key={q.item.id + String(count) + String(lives)} style={{ animationDuration: `${fall}ms`, animationPlayState: missed ? 'paused' : 'running' }} className="falling absolute inset-x-0 text-center">
           {kind === 'shuttle' && <span aria-hidden="true" className="block text-4xl">🪶</span>}
           <Vi className="inline-block rounded-full bg-[#faf4e6] px-4 py-1 font-display text-2xl font-bold text-[#7e1620]">{q.item[dialect]}</Vi>

@@ -63,12 +63,12 @@
             "id": "t-hello-3-r"
           },
           {
-            "vi": "Em ở nước Úc người.",
+            "vi": "Em ở nước Úc người ạ.",
             "en": "(jumbled)",
             "why": "Say người + country: người Úc."
           },
           {
-            "vi": "Em là Úc nước.",
+            "vi": "Em là Úc nước người ạ.",
             "en": "(jumbled)",
             "why": "Nước comes first: nước Úc. For a person, người Úc."
           }
@@ -162,7 +162,7 @@
             "id": "t-cafe-3-r"
           },
           {
-            "vi": "Ít đá thôi.",
+            "vi": "Ít đá thôi là ít ngọt ạ.",
             "en": "Just a little ice.",
             "why": "Đá is ice; đường is sugar."
           },
@@ -184,12 +184,12 @@
             "id": "t-cafe-4-r"
           },
           {
-            "vi": "Đắt quá!",
+            "vi": "Đắt quá, tôi ạ!",
             "en": "Too expensive!",
             "why": "A polite customer just pays; this price is normal."
           },
           {
-            "vi": "Em gửi thư ạ.",
+            "vi": "Em gửi thư tính tiền ạ.",
             "en": "I send a letter.",
             "why": "Gửi tiền is “here’s the money”."
           }
@@ -239,12 +239,12 @@
             "id": "t-pho-2-r"
           },
           {
-            "vi": "Cháu không ăn anh ạ.",
+            "vi": "Cháu không ăn anh hành đâu ạ.",
             "en": "I don’t eat you.",
             "why": "Hành (falling) is onion; anh is “you, brother”."
           },
           {
-            "vi": "Cháu hành không.",
+            "vi": "Cháu hành không ăn bát ạ.",
             "en": "(jumbled)",
             "why": "Put không before the verb: không ăn hành."
           }
@@ -261,12 +261,12 @@
             "id": "t-pho-3-r"
           },
           {
-            "vi": "Dạ, cho cháu hai con ạ.",
+            "vi": "Dạ, cho cháu hai con quẩy sống ạ.",
             "en": "Two animals, please.",
             "why": "Cái counts objects; con counts animals."
           },
           {
-            "vi": "Quẩy là gì tiền, bác bán cho cháu đi?",
+            "vi": "Quẩy bao nhiêu tuổi, bác bán cho cháu đi?",
             "en": "What money is quẩy, sell it to me?",
             "why": "To ask the price: bao nhiêu tiền?"
           }
@@ -283,12 +283,12 @@
             "id": "t-pho-4-r"
           },
           {
-            "vi": "Ngon không bác ạ.",
+            "vi": "Ngon không bác ơi là ngon ạ.",
             "en": "Not tasty.",
             "why": "Không after the word makes a question. “Very” is lắm."
           },
           {
-            "vi": "No quá ngon.",
+            "vi": "No quá ngon không bác ạ.",
             "en": "(jumbled)",
             "why": "Say ngon lắm, or no quá when you’re full."
           }
@@ -459,12 +459,12 @@
             "id": "t-taxi-3-r"
           },
           {
-            "vi": "Không, rẽ trái cây.",
+            "vi": "Không, rẽ trái cây đi anh ạ.",
             "en": "No, turn fruit.",
             "why": "Trái is left; trái cây means fruit."
           },
           {
-            "vi": "Không, đi thẳng phải.",
+            "vi": "Không, đi thẳng phải trái ạ.",
             "en": "(jumbled)",
             "why": "Choose one: rẽ trái, rẽ phải or đi thẳng."
           }
@@ -536,7 +536,7 @@
             "id": "t-lost-2-r"
           },
           {
-            "vi": "Đi trái rồi rẽ thẳng ạ?",
+            "vi": "Đi trái rồi rẽ thẳng phải không ạ?",
             "en": "Left then turn straight?",
             "why": "Repeat it: thẳng first, then phải."
           },
@@ -558,12 +558,12 @@
             "id": "t-lost-3-r"
           },
           {
-            "vi": "Đi bộ bao nhiêu tiền ạ?",
+            "vi": "Đi bộ bao nhiêu tiền một mất ạ?",
             "en": "How much is walking?",
             "why": "Bao lâu asks how long."
           },
           {
-            "vi": "Đi bộ mấy tuổi ạ?",
+            "vi": "Đi bộ mấy tuổi thì tới ạ?",
             "en": "How old is walking?",
             "why": "Use bao lâu for time taken."
           }
@@ -613,12 +613,12 @@
             "id": "t-hotel-1-r"
           },
           {
-            "vi": "Có, tôi tên là phòng.",
+            "vi": "Có, tôi tên là phòng Nam.",
             "en": "My name is room.",
             "why": "Give the booking name."
           },
           {
-            "vi": "Tôi đặt món rồi.",
+            "vi": "Tôi đặt món tên Nam rồi.",
             "en": "I’ve ordered food.",
             "why": "Phòng is room; món is dish."
           }
@@ -635,12 +635,12 @@
             "id": "t-hotel-2-r"
           },
           {
-            "vi": "Tôi ở hai năm.",
+            "vi": "Tôi ở hai năm một đêm.",
             "en": "Two years.",
             "why": "Đêm is night; năm is year."
           },
           {
-            "vi": "Tôi ở phòng hai.",
+            "vi": "Tôi ở phòng số hai đêm.",
             "en": "I’m in room two.",
             "why": "She asked how many nights."
           }
@@ -734,12 +734,12 @@
             "id": "t-pharmacy-2-r"
           },
           {
-            "vi": "Được hai giờ chiều.",
+            "vi": "Được hai giờ chiều ngày rồi.",
             "en": "2pm.",
             "why": "Give a length of time: hai ngày."
           },
           {
-            "vi": "Chưa lâu chị là.",
+            "vi": "Chưa lâu chị là hai ngày.",
             "en": "(jumbled)",
             "why": "Say được … rồi."
           }
@@ -910,7 +910,7 @@
             "id": "t-family-1-r"
           },
           {
-            "vi": "Bà ăn đi nhanh.",
+            "vi": "Bà ăn đi nhanh cho cháu ăn.",
             "en": "Grandma, eat quickly.",
             "why": "Invite the eldest: cháu mời bà."
           },
@@ -1031,12 +1031,12 @@
             "id": "t-tet-2-r"
           },
           {
-            "vi": "Không dám, thầy học giỏi.",
+            "vi": "Không dám, thầy học giỏi quá ạ.",
             "en": "(odd)",
             "why": "Just thank him."
           },
           {
-            "vi": "Thầy chúc ai?",
+            "vi": "Thầy chúc em là chúc ai ạ?",
             "en": "Who do you wish?",
             "why": "The wish is for you."
           }
@@ -1053,12 +1053,12 @@
             "id": "t-tet-3-r"
           },
           {
-            "vi": "Dạ, em cho ạ.",
+            "vi": "Dạ, em cho bác xin ạ.",
             "en": "I give.",
             "why": "Xin is how you accept."
           },
           {
-            "vi": "Mất trà đi.",
+            "vi": "Mất trà đi, bác ạ.",
             "en": "The tea is gone.",
             "why": "Mứt is candied fruit."
           }
@@ -1075,12 +1075,12 @@
             "id": "t-tet-4-r"
           },
           {
-            "vi": "Mồng ba em về rồi hôm qua.",
+            "vi": "Mồng ba em về rồi vào hôm qua.",
             "en": "(mixed time)",
             "why": "Use mới for something still to come."
           },
           {
-            "vi": "Quê em là Tết.",
+            "vi": "Quê em là Tết mồng ba ạ.",
             "en": "My home town is Tết.",
             "why": "Say when you’re going."
           }
@@ -1152,12 +1152,12 @@
             "id": "t-office-3-r"
           },
           {
-            "vi": "Hay quá, mấy tiền đi vậy?",
+            "vi": "Hay quá, mấy tiền giờ đi vậy?",
             "en": "(jumbled)",
             "why": "Mấy giờ asks the time."
           },
           {
-            "vi": "Mình không ăn nhóm.",
+            "vi": "Mình không ăn nhóm đâu vậy.",
             "en": "I don’t eat teams.",
             "why": "Accept or decline politely."
           }
@@ -1174,7 +1174,7 @@
             "id": "t-office-4-r"
           },
           {
-            "vi": "Ok, mình đã đúng giờ.",
+            "vi": "Ok, mình đã đúng giờ ngày mai.",
             "en": "I was on time.",
             "why": "Sẽ marks the future."
           },
@@ -1526,12 +1526,12 @@
             "id": "t-weather-2-r"
           },
           {
-            "vi": "Em quên mất áo mua.",
+            "vi": "Em quên mất áo mua ở nhà.",
             "en": "(wrong tone)",
             "why": "Áo mưa, with ư."
           },
           {
-            "vi": "Em mang cơm.",
+            "vi": "Em mang cơm mưa đi rồi.",
             "en": "I brought rice.",
             "why": "She asked about a raincoat."
           }
@@ -1702,12 +1702,12 @@
             "id": "t-bank-1-r"
           },
           {
-            "vi": "Tôi muốn mở cửa sổ.",
+            "vi": "Tôi muốn mở cửa sổ tài khoản.",
             "en": "I want to open a window.",
             "why": "Tài khoản is an account."
           },
           {
-            "vi": "Tôi muốn mua tài khoản.",
+            "vi": "Tôi muốn mua một cái tài khoản.",
             "en": "I want to buy an account.",
             "why": "Open is mở."
           }
@@ -2021,12 +2021,12 @@
             "id": "t-cinema-2-r"
           },
           {
-            "vi": "Ghế giường nhé.",
+            "vi": "Ghế giường ở giữa nhé.",
             "en": "A bed, please.",
             "why": "Giữa is middle."
           },
           {
-            "vi": "Cuối cùng.",
+            "vi": "Cuối cùng ở giữa.",
             "en": "Finally.",
             "why": "Say ghế giữa or ghế cuối."
           }
@@ -2098,12 +2098,12 @@
             "id": "t-friend-1-r"
           },
           {
-            "vi": "Rảnh, kế hoạch bao nhiêu?",
+            "vi": "Rảnh, kế hoạch bao nhiêu một cái?",
             "en": "(jumbled)",
             "why": "Ask gì thế."
           },
           {
-            "vi": "Cuối tuần là thứ hai.",
+            "vi": "Cuối tuần này là thứ hai rảnh.",
             "en": "The weekend is Monday.",
             "why": "Say rảnh or bận."
           }
@@ -2164,7 +2164,7 @@
             "id": "t-friend-4-r"
           },
           {
-            "vi": "Ok, hẹn gặp hôm qua.",
+            "vi": "Ok, hẹn gặp hôm qua lúc thứ bảy.",
             "en": "See you yesterday.",
             "why": "Name a future day."
           },
@@ -2197,7 +2197,7 @@
             "id": "t-sorry-1-r"
           },
           {
-            "vi": "Ôi, em cảm ơn chị!",
+            "vi": "Ôi, em cảm ơn chị nhiều nhé!",
             "en": "Thank you!",
             "why": "Apologise: xin lỗi."
           },
@@ -2219,12 +2219,12 @@
             "id": "t-sorry-2-r"
           },
           {
-            "vi": "Để em lâu cho chị.",
+            "vi": "Để em lâu cho chị ngay ạ.",
             "en": "Let me be slow.",
             "why": "Lau is wipe; lâu is slow."
           },
           {
-            "vi": "Điện thoại mới đi.",
+            "vi": "Điện thoại mới đi ngay chị ạ.",
             "en": "Get a new one.",
             "why": "Offer to help."
           }
@@ -2263,7 +2263,7 @@
             "id": "t-sorry-4-r"
           },
           {
-            "vi": "Sao trên trời.",
+            "vi": "Sao ở trên trời em không biết.",
             "en": "Stars in the sky.",
             "why": "Không sao means it’s fine."
           },
@@ -2296,12 +2296,12 @@
             "id": "t-police-1-r"
           },
           {
-            "vi": "Tôi bị mất vị ở chợ.",
+            "vi": "Tôi bị mất vị ở trong chợ rồi.",
             "en": "I lost my sense of taste.",
             "why": "Ví is wallet; vị is flavour."
           },
           {
-            "vi": "Tôi được mất ví.",
+            "vi": "Tôi được mất ví ở chợ rồi.",
             "en": "I luckily lost it.",
             "why": "Use bị for misfortunes."
           }
@@ -2516,7 +2516,7 @@
             "id": "t-wedding-2-r"
           },
           {
-            "vi": "Em lấy rồi anh ạ.",
+            "vi": "Em lấy phong bì rồi anh ạ.",
             "en": "I’ve taken one.",
             "why": "Gửi is give; lấy is take!"
           },
