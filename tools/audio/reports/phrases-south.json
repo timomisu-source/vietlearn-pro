@@ -10266,5 +10266,1313 @@
   "text": "khởi nghiệp",
   "heard": "Khởi nghiệp.",
   "ms": 559
+ },
+ "south/f/l-b2-02-b1": {
+  "score": 0.9,
+  "kept": true,
+  "text": "doanh nghiệp nhỏ phải cạnh tranh gay gắt",
+  "heard": "do nghiệp nhỏ phải cạnh tranh gây ghét.",
+  "ms": 1685
+ },
+ "south/f/l-b2-02-b2": {
+  "score": 0.81,
+  "kept": true,
+  "text": "cà phê là mặt hàng xuất khẩu quan trọng",
+  "heard": "Và về là mặt hàng xứ khổ quan trọng.",
+  "ms": 1741
+ },
+ "south/f/l-b2-03-1": {
+  "score": 0.62,
+  "kept": false,
+  "text": "xã hội",
+  "heard": "Sao hội?"
+ },
+ "south/f/l-b2-03-2": {
+  "score": 0.43,
+  "kept": false,
+  "text": "thế hệ",
+  "heard": "Tạm biệt."
+ },
+ "south/f/l-b2-03-3": {
+  "score": 0.95,
+  "kept": true,
+  "text": "đô thị hóa",
+  "heard": "Đô thị khóa",
+  "ms": 713
+ },
+ "south/f/l-b2-03-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thay đổi",
+  "heard": "Thay đổi.",
+  "ms": 589
+ },
+ "south/f/l-b2-03-5": {
+  "score": 0.91,
+  "kept": true,
+  "text": "truyền thống",
+  "heard": "truy thống.",
+  "ms": 582
+ },
+ "south/f/l-b2-03-6": {
+  "score": 0.8,
+  "kept": true,
+  "text": "hiện đại",
+  "heard": "Hẹn đại!",
+  "ms": 618
+ },
+ "south/f/l-b2-03-b1": {
+  "score": 0.97,
+  "kept": true,
+  "text": "thành phố càng phát triển thì càng đông đúc",
+  "heard": "Thành phúc càng phát triển thì càng đông đúc.",
+  "ms": 1863
+ },
+ "south/f/l-b2-03-b2": {
+  "score": 0.92,
+  "kept": true,
+  "text": "người trẻ giữ truyền thống theo cách mới",
+  "heard": "với trẻ giữ truyền thống theo cách mới.",
+  "ms": 1824
+ },
+ "south/f/l-b2-04-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "áp lực",
+  "heard": "Áp lực!",
+  "ms": 513
+ },
+ "south/f/l-b2-04-2": {
+  "score": 0.21,
+  "kept": false,
+  "text": "học thêm",
+  "heard": "Hẹn gặp lại."
+ },
+ "south/f/l-b2-04-3": {
+  "score": 0.33,
+  "kept": false,
+  "text": "thành tích",
+  "heard": "Hẹn đừng!"
+ },
+ "south/f/l-b2-04-4": {
+  "score": 0.75,
+  "kept": false,
+  "text": "kỹ năng mềm",
+  "heard": "tính năng mềm."
+ },
+ "south/f/l-b2-04-5": {
+  "score": 0.8,
+  "kept": true,
+  "text": "sáng tạo",
+  "heard": "Sẵn tạo.",
+  "ms": 773
+ },
+ "south/f/l-b2-04-6": {
+  "score": 0.83,
+  "kept": true,
+  "text": "tự chủ",
+  "heard": "Từ chủ.",
+  "ms": 561
+ },
+ "south/f/l-b2-04-b1": {
+  "score": 0.84,
+  "kept": true,
+  "text": "một mặt thi công bằng mặt khác gây áp lực",
+  "heard": "bộ mặt kỳ công bằng mặt khác kế áp lực.",
+  "ms": 1922
+ },
+ "south/f/l-b2-04-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "trẻ em cần thời gian để sáng tạo",
+  "heard": "Trẻ em cần thời gian để sáng tạo.",
+  "ms": 1734
+ },
+ "south/f/l-b2-05-1": {
+  "score": 0.32,
+  "kept": false,
+  "text": "theo tôi thấy",
+  "heard": "Tạm biệt tạy"
+ },
+ "south/f/l-b2-05-2": {
+  "score": 0.72,
+  "kept": false,
+  "text": "tôi cho rằng",
+  "heard": "Cô y cho rang"
+ },
+ "south/f/l-b2-05-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phải công nhận là",
+  "heard": "Phải công nhận là...",
+  "ms": 920
+ },
+ "south/f/l-b2-05-4": {
+  "score": 0.3,
+  "kept": false,
+  "text": "chưa chắc",
+  "heard": "Chiều Giang!"
+ },
+ "south/f/l-b2-05-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hoàn toàn",
+  "heard": "Hoàn toàn",
+  "ms": 582
+ },
+ "south/f/l-b2-05-6": {
+  "score": 0.78,
+  "kept": false,
+  "text": "phần nào",
+  "heard": "Phương nào?"
+ },
+ "south/f/l-b2-05-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi đồng ý với bạn phần nào",
+  "heard": "Tôi đồng ý với bạn phần nào.",
+  "ms": 1424
+ },
+ "south/f/l-b2-05-b2": {
+  "score": 0.94,
+  "kept": true,
+  "text": "điều đó chưa chắc đã đúng",
+  "heard": "Điều đó chứ chắc đã đúng.",
+  "ms": 1320
+ },
+ "south/f/l-b2-06-1": {
+  "score": 0.73,
+  "kept": false,
+  "text": "biến đổi khí hậu",
+  "heard": "Biến đồ ký hầu."
+ },
+ "south/f/l-b2-06-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "nước biển dâng",
+  "heard": "Bức biển Trân."
+ },
+ "south/f/l-b2-06-3": {
+  "score": 0.72,
+  "kept": false,
+  "text": "xâm nhập mặn",
+  "heard": "Sạm nhập mang."
+ },
+ "south/f/l-b2-06-4": {
+  "score": 0.24,
+  "kept": false,
+  "text": "phát thải",
+  "heard": "Tạm khai."
+ },
+ "south/f/l-b2-06-5": {
+  "score": 0.83,
+  "kept": true,
+  "text": "năng lượng tái tạo",
+  "heard": "năng lượng tái cầu.",
+  "ms": 1063
+ },
+ "south/f/l-b2-06-6": {
+  "score": 0.47,
+  "kept": false,
+  "text": "giải pháp",
+  "heard": "Dạy phát!"
+ },
+ "south/f/l-b2-06-b1": {
+  "score": 0.73,
+  "kept": false,
+  "text": "đồng bằng bị xâm nhập mặn",
+  "heard": "được bàn bị xâm nhập bản."
+ },
+ "south/f/l-b2-06-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúng ta cần giải pháp lâu dài",
+  "heard": "Chúng ta cần giải pháp lâu dài.",
+  "ms": 1436
+ },
+ "south/f/l-b2-07-1": {
+  "score": 0.57,
+  "kept": false,
+  "text": "bảo hiểm y tế",
+  "heard": "Bao huyền mý tế?"
+ },
+ "south/f/l-b2-07-2": {
+  "score": 0.59,
+  "kept": false,
+  "text": "phòng bệnh",
+  "heard": "Phó ban"
+ },
+ "south/f/l-b2-07-3": {
+  "score": 0.74,
+  "kept": false,
+  "text": "tiêm chủng",
+  "heard": "Tìm chống."
+ },
+ "south/f/l-b2-07-4": {
+  "score": 0.67,
+  "kept": false,
+  "text": "quá tải",
+  "heard": "Qua thái."
+ },
+ "south/f/l-b2-07-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "tư vấn",
+  "heard": "Tụi vong."
+ },
+ "south/f/l-b2-07-6": {
+  "score": 0.53,
+  "kept": false,
+  "text": "tuổi thọ",
+  "heard": "đối thà."
+ },
+ "south/f/l-b2-07-b1": {
+  "score": 0.94,
+  "kept": true,
+  "text": "phòng bệnh hơn chữa bệnh",
+  "heard": "phong bệnh hơn chữ bệnh.",
+  "ms": 1002
+ },
+ "south/f/l-b2-07-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "bạn có bảo hiểm y tế không",
+  "heard": "Bản có bảo hiểm y tế không?",
+  "ms": 1487
+ },
+ "south/f/l-b2-08-1": {
+  "score": 0.24,
+  "kept": false,
+  "text": "quy định",
+  "heard": "We didn't."
+ },
+ "south/f/l-b2-08-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cấm",
+  "heard": "Cấm!",
+  "ms": 416
+ },
+ "south/f/l-b2-08-3": {
+  "score": 0.57,
+  "kept": false,
+  "text": "vi phạm",
+  "heard": "Vì thêm."
+ },
+ "south/f/l-b2-08-4": {
+  "score": 0.6,
+  "kept": false,
+  "text": "quyền",
+  "heard": "Quỳnh."
+ },
+ "south/f/l-b2-08-5": {
+  "score": 0.47,
+  "kept": false,
+  "text": "nghĩa vụ",
+  "heard": "Nhiều phụ."
+ },
+ "south/f/l-b2-08-6": {
+  "score": 0.31,
+  "kept": false,
+  "text": "thủ tục",
+  "heard": "Phụ đồ."
+ },
+ "south/f/l-b2-08-b1": {
+  "score": 0.82,
+  "kept": true,
+  "text": "việc này vi phạm quy định",
+  "heard": "việc này phía phạm quy đẩn.",
+  "ms": 1349
+ },
+ "south/f/l-b2-08-b2": {
+  "score": 0.76,
+  "kept": false,
+  "text": "thủ tục cần những giấy tờ gì",
+  "heard": "Phủ tục cần những thế cơ gì?"
+ },
+ "south/f/l-b2-09-1": {
+  "score": 0.38,
+  "kept": false,
+  "text": "luận điểm",
+  "heard": "Lúc đến!"
+ },
+ "south/f/l-b2-09-2": {
+  "score": 0.38,
+  "kept": false,
+  "text": "dẫn chứng",
+  "heard": "Gẹp chân nhé!"
+ },
+ "south/f/l-b2-09-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chứng minh",
+  "heard": "Chứng minh.",
+  "ms": 547
+ },
+ "south/f/l-b2-09-4": {
+  "score": 0.82,
+  "kept": true,
+  "text": "phản bác",
+  "heard": "Phong bác",
+  "ms": 572
+ },
+ "south/f/l-b2-09-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "kết luận",
+  "heard": "Kết luận.",
+  "ms": 596
+ },
+ "south/f/l-b2-09-6": {
+  "score": 0.62,
+  "kept": false,
+  "text": "hơn nữa",
+  "heard": "Hơ mưa!"
+ },
+ "south/f/l-b2-09-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thứ nhất nó tiết kiệm thời gian",
+  "heard": "Thứ nhất, nó tiết kiệm thời gian.",
+  "ms": 1516
+ },
+ "south/f/l-b2-09-b2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "hơn nữa có dẫn chứng rõ ràng",
+  "heard": "Hơn rửa có dặn chứng trọ ràng.",
+  "ms": 1656
+ },
+ "south/f/l-b2-10-1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "một cây làm chẳng nên non",
+  "heard": "Bột cây làm chẳng nền non.",
+  "ms": 1448
+ },
+ "south/f/l-b2-10-2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "nước chảy đá mòn",
+  "heard": "Nước chạy đã mòn.",
+  "ms": 1004
+ },
+ "south/f/l-b2-10-3": {
+  "score": 0.78,
+  "kept": false,
+  "text": "ăn quả nhớ kẻ trồng cây",
+  "heard": "Ăn quả nhất kệ trồng kỳ."
+ },
+ "south/f/l-b2-10-4": {
+  "score": 0.69,
+  "kept": false,
+  "text": "gần mực thì đen",
+  "heard": "gần bức kỳ đen."
+ },
+ "south/f/l-b2-10-5": {
+  "score": 0.85,
+  "kept": true,
+  "text": "uống nước nhớ nguồn",
+  "heard": "Buông nước nhãn nguồn.",
+  "ms": 876
+ },
+ "south/f/l-b2-10-6": {
+  "score": 0.87,
+  "kept": true,
+  "text": "đi một ngày đàng, học một sàng khôn",
+  "heard": "đi một ngày đàn học bộ sản khuông.",
+  "ms": 1846
+ },
+ "south/f/l-b2-10-b1": {
+  "score": 0.75,
+  "kept": false,
+  "text": "nước chảy đá mòn",
+  "heard": "Nước chạy đã mâu."
+ },
+ "south/f/l-b2-10-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "ăn quả nhớ kẻ trồng cây",
+  "heard": "Ăn quả nhớ kè trồng cây.",
+  "ms": 1220
+ },
+ "south/f/l-b2-11-1": {
+  "score": 0.91,
+  "kept": true,
+  "text": "trí tuệ nhân tạo",
+  "heard": "trí tuổi nhân tạo.",
+  "ms": 980
+ },
+ "south/f/l-b2-11-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "dữ liệu",
+  "heard": "Yêu liệu."
+ },
+ "south/f/l-b2-11-3": {
+  "score": 0.64,
+  "kept": false,
+  "text": "quyền riêng tư",
+  "heard": "Quỳnh Chinh Tư."
+ },
+ "south/f/l-b2-11-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "tự động hóa",
+  "heard": "Để đập hóa"
+ },
+ "south/f/l-b2-11-5": {
+  "score": 0.31,
+  "kept": false,
+  "text": "lừa đảo",
+  "heard": "Vì đâu..."
+ },
+ "south/f/l-b2-11-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "tiện lợi",
+  "heard": "Tiếng lời."
+ },
+ "south/f/l-b2-11-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "trí tuệ nhân tạo đang thay đổi nhiều công việc",
+  "heard": "trí tuệ nhân tạo đang khai đổi nhiều công việc.",
+  "ms": 1997
+ },
+ "south/f/l-b2-11-b2": {
+  "score": 0.94,
+  "kept": true,
+  "text": "hãy bảo vệ dữ liệu cá nhân",
+  "heard": "Hãy bảo vệ giữ liệu cá nhân.",
+  "ms": 1585
+ },
+ "south/f/l-b2-12-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cấp trên",
+  "heard": "Cấp trên!",
+  "ms": 550
+ },
+ "south/f/l-b2-12-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cấp dưới",
+  "heard": "Cấp dưới!",
+  "ms": 547
+ },
+ "south/f/l-b2-12-3": {
+  "score": 0.67,
+  "kept": false,
+  "text": "giữ thể diện",
+  "heard": "Dựa thí diện."
+ },
+ "south/f/l-b2-12-4": {
+  "score": 0.91,
+  "kept": true,
+  "text": "góp ý thẳng",
+  "heard": "Gặp ý thẳng!",
+  "ms": 823
+ },
+ "south/f/l-b2-12-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "thăng chức",
+  "heard": "Tạm chức!"
+ },
+ "south/f/l-b2-12-6": {
+  "score": 0.5,
+  "kept": false,
+  "text": "gắn bó",
+  "heard": "Vẫn bỏ."
+ },
+ "south/f/l-b2-12-b1": {
+  "score": 0.78,
+  "kept": false,
+  "text": "tôi thích góp ý riêng hơn",
+  "heard": "tự thích gấp ý xuyên hơn."
+ },
+ "south/f/l-b2-12-b2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "chị ấy gắn bó với công ty mười năm",
+  "heard": "Chỉ ấy gắn bó với công ty 10 năm.",
+  "ms": 1652
+ },
+ "south/f/l-b2-13-1": {
+  "score": 0.8,
+  "kept": true,
+  "text": "đàm phán",
+  "heard": "Đã phán.",
+  "ms": 596
+ },
+ "south/f/l-b2-13-2": {
+  "score": 0.42,
+  "kept": false,
+  "text": "nhượng bộ",
+  "heard": "Nhiều bông."
+ },
+ "south/f/l-b2-13-3": {
+  "score": 0.95,
+  "kept": true,
+  "text": "điều khoản",
+  "heard": "Điều khoảng.",
+  "ms": 626
+ },
+ "south/f/l-b2-13-4": {
+  "score": 0.95,
+  "kept": true,
+  "text": "đôi bên cùng có lợi",
+  "heard": "đôi bên cũng có lợi.",
+  "ms": 1123
+ },
+ "south/f/l-b2-13-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hợp đồng",
+  "heard": "Hợp đồng!",
+  "ms": 506
+ },
+ "south/f/l-b2-13-6": {
+  "score": 0.33,
+  "kept": false,
+  "text": "khả thi",
+  "heard": "Hẹn gặp lại."
+ },
+ "south/f/l-b2-13-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nếu anh đặt nhiều hơn thì bên em có thể giảm giá",
+  "heard": "Nếu anh đặt nhiều hơn thì bên em có thể giảm giá.",
+  "ms": 2276
+ },
+ "south/f/l-b2-13-b2": {
+  "score": 0.93,
+  "kept": true,
+  "text": "điều khoản này không khả thi",
+  "heard": "Điều khoảng này không cả thi.",
+  "ms": 1280
+ },
+ "south/f/l-b2-14-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "kính thưa",
+  "heard": "Kính thừa.",
+  "ms": 607
+ },
+ "south/f/l-b2-14-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "quý vị",
+  "heard": "Quý vị!",
+  "ms": 548
+ },
+ "south/f/l-b2-14-3": {
+  "score": 0.4,
+  "kept": false,
+  "text": "đại diện",
+  "heard": "Đã nhìn."
+ },
+ "south/f/l-b2-14-4": {
+  "score": 0.47,
+  "kept": false,
+  "text": "phát biểu",
+  "heard": "Tạm biệt!"
+ },
+ "south/f/l-b2-14-5": {
+  "score": 0.89,
+  "kept": true,
+  "text": "chân thành cảm ơn",
+  "heard": "Chuyện thành cảm ơn.",
+  "ms": 851
+ },
+ "south/f/l-b2-14-6": {
+  "score": 0.47,
+  "kept": false,
+  "text": "xin trân trọng giới thiệu",
+  "heard": "Phúc tầng chạm ý thiệu."
+ },
+ "south/f/l-b2-14-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "kính thưa quý vị và các bạn",
+  "heard": "Kính thưa quý vị và các bạn.",
+  "ms": 1321
+ },
+ "south/f/l-b2-14-b2": {
+  "score": 0.99,
+  "kept": true,
+  "text": "thay mặt nhóm tôi chân thành cảm ơn",
+  "heard": "Hay mặt nhóm, tôi chân thành cảm ơn.",
+  "ms": 1586
+ },
+ "south/f/l-b2-15-1": {
+  "score": 0.35,
+  "kept": false,
+  "text": "phỏng vấn",
+  "heard": "Phạm bân!"
+ },
+ "south/f/l-b2-15-2": {
+  "score": 0.77,
+  "kept": false,
+  "text": "chia sẻ",
+  "heard": "Chị sẻ."
+ },
+ "south/f/l-b2-15-3": {
+  "score": 0.82,
+  "kept": true,
+  "text": "trăn trở",
+  "heard": "Trang trở.",
+  "ms": 700
+ },
+ "south/f/l-b2-15-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "bứt phá",
+  "heard": "Bất phát",
+  "ms": 579
+ },
+ "south/f/l-b2-15-5": {
+  "score": 0.56,
+  "kept": false,
+  "text": "hành trình",
+  "heard": "Hàn chín."
+ },
+ "south/f/l-b2-15-6": {
+  "score": 0.81,
+  "kept": true,
+  "text": "truyền cảm hứng",
+  "heard": "Trùy cảm ứng.",
+  "ms": 696
+ },
+ "south/f/l-b2-15-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cô ấy chia sẻ về hành trình của mình",
+  "heard": "cô ấy chia sẻ về hành trình của mình.",
+  "ms": 1769
+ },
+ "south/f/l-b2-15-b2": {
+  "score": 0.94,
+  "kept": true,
+  "text": "câu chuyện của anh truyền cảm hứng cho nhiều người",
+  "heard": "Công chuyện của an truyền cảm hứng cho nhiều người.",
+  "ms": 1957
+ },
+ "south/f/l-b2-16-1": {
+  "score": 0.36,
+  "kept": false,
+  "text": "tỷ lệ",
+  "heard": "Đi lấy!"
+ },
+ "south/f/l-b2-16-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "phần trăm",
+  "heard": "Phận chăm."
+ },
+ "south/f/l-b2-16-3": {
+  "score": 0.35,
+  "kept": false,
+  "text": "trung bình",
+  "heard": "Chú Ben"
+ },
+ "south/f/l-b2-16-4": {
+  "score": 0.86,
+  "kept": true,
+  "text": "gấp đôi",
+  "heard": "Cấp đôi!",
+  "ms": 590
+ },
+ "south/f/l-b2-16-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tăng đột biến",
+  "heard": "Tăng đột biến.",
+  "ms": 954
+ },
+ "south/f/l-b2-16-6": {
+  "score": 0.86,
+  "kept": true,
+  "text": "ổn định",
+  "heard": "ổn đình",
+  "ms": 607
+ },
+ "south/f/l-b2-16-b1": {
+  "score": 0.72,
+  "kept": false,
+  "text": "doanh số tăng hai mươi phần trăm",
+  "heard": "Về số tăng 2 đôi phần trăm."
+ },
+ "south/f/l-b2-16-b2": {
+  "score": 0.86,
+  "kept": true,
+  "text": "giá cả vẫn giữ ổn định",
+  "heard": "Giá cả vẫn dựu ổn định.",
+  "ms": 1333
+ },
+ "south/f/l-b2-17-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phong tục",
+  "heard": "Phong tục.",
+  "ms": 484
+ },
+ "south/f/l-b2-17-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tập quán",
+  "heard": "tập quán",
+  "ms": 552
+ },
+ "south/f/l-b2-17-3": {
+  "score": 0.71,
+  "kept": false,
+  "text": "khác biệt",
+  "heard": "Cát biệt!"
+ },
+ "south/f/l-b2-17-4": {
+  "score": 0.32,
+  "kept": false,
+  "text": "hòa nhập",
+  "heard": "Hẹn gặp lại!"
+ },
+ "south/f/l-b2-17-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôn trọng",
+  "heard": "Tôn trọng.",
+  "ms": 607
+ },
+ "south/f/l-b2-17-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "định kiến",
+  "heard": "Định Kiến",
+  "ms": 594
+ },
+ "south/f/l-b2-17-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chúng ta nên tôn trọng phong tục địa phương",
+  "heard": "Chúng ta nên tôn trọng phong tục địa phương.",
+  "ms": 1987
+ },
+ "south/f/l-b2-17-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi mất một năm để hòa nhập",
+  "heard": "Tôi mất một năm để hòa nhập.",
+  "ms": 1540
+ },
+ "south/f/l-b2-18-1": {
+  "score": 0.77,
+  "kept": false,
+  "text": "mỉa mai",
+  "heard": "Mẹ mai!"
+ },
+ "south/f/l-b2-18-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nói đùa",
+  "heard": "Nói đùa.",
+  "ms": 657
+ },
+ "south/f/l-b2-18-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chơi chữ",
+  "heard": "Chơi chữ.",
+  "ms": 620
+ },
+ "south/f/l-b2-18-4": {
+  "score": 0.57,
+  "kept": false,
+  "text": "hay ghê",
+  "heard": "Hãy gây!"
+ },
+ "south/f/l-b2-18-5": {
+  "score": 0.67,
+  "kept": false,
+  "text": "khéo quá",
+  "heard": "Khi quả?"
+ },
+ "south/f/l-b2-18-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "giỡn thôi",
+  "heard": "Dẫn thôi."
+ },
+ "south/f/l-b2-18-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "anh ấy chỉ nói đùa thôi",
+  "heard": "Anh ấy chỉ nói đùa thôi.",
+  "ms": 1202
+ },
+ "south/f/l-b2-18-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đừng coi là thật nhé",
+  "heard": "Đừng coi là thật nhé!",
+  "ms": 1053
+ },
+ "south/f/l-b2-19-1": {
+  "score": 0.26,
+  "kept": false,
+  "text": "truyền thuyết",
+  "heard": "Chuyện quý"
+ },
+ "south/f/l-b2-19-2": {
+  "score": 0.82,
+  "kept": true,
+  "text": "ngày xửa ngày xưa",
+  "heard": "Ngày sớm ngày xưa",
+  "ms": 952
+ },
+ "south/f/l-b2-19-3": {
+  "score": 0.94,
+  "kept": true,
+  "text": "con rồng cháu tiên",
+  "heard": "Con rồng cháu tiền.",
+  "ms": 941
+ },
+ "south/f/l-b2-19-4": {
+  "score": 0.71,
+  "kept": false,
+  "text": "nhân hậu",
+  "heard": "Nhiệm hậu."
+ },
+ "south/f/l-b2-19-5": {
+  "score": 0.86,
+  "kept": true,
+  "text": "phép màu",
+  "heard": "ép màu.",
+  "ms": 652
+ },
+ "south/f/l-b2-19-6": {
+  "score": 0.71,
+  "kept": false,
+  "text": "bài học",
+  "heard": "Bay Học"
+ },
+ "south/f/l-b2-19-b1": {
+  "score": 0.9,
+  "kept": true,
+  "text": "ngày xửa ngày xưa có một ông đánh cá",
+  "heard": "Ngày sữa ngày xưa có một ông bán cá.",
+  "ms": 1805
+ },
+ "south/f/l-b2-19-b2": {
+  "score": 0.95,
+  "kept": true,
+  "text": "câu chuyện dạy ta sống nhân hậu",
+  "heard": "có chuyện dạy ta sống nhân hậu.",
+  "ms": 1664
+ },
+ "south/f/l-b2-20-1": {
+  "score": 0.77,
+  "kept": false,
+  "text": "di sản",
+  "heard": "Ghi sản!"
+ },
+ "south/f/l-b2-20-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bảo tồn",
+  "heard": "Bảo Tồn",
+  "ms": 665
+ },
+ "south/f/l-b2-20-3": {
+  "score": 0.88,
+  "kept": true,
+  "text": "du khách",
+  "heard": "Dũ khách!",
+  "ms": 473
+ },
+ "south/f/l-b2-20-4": {
+  "score": 0.4,
+  "kept": false,
+  "text": "phố cổ",
+  "heard": "Phúc quẩu."
+ },
+ "south/f/l-b2-20-5": {
+  "score": 0.75,
+  "kept": false,
+  "text": "quá đông",
+  "heard": "Qua đồng."
+ },
+ "south/f/l-b2-20-6": {
+  "score": 0.75,
+  "kept": false,
+  "text": "bền vững",
+  "heard": "Bẹt vững!"
+ },
+ "south/f/l-b2-20-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "du lịch phải phát triển bền vững",
+  "heard": "Duy lịch phải phát triển đần vững.",
+  "ms": 1537
+ },
+ "south/f/l-b2-20-b2": {
+  "score": 0.84,
+  "kept": true,
+  "text": "du khách nên giữ gìn di sản",
+  "heard": "Du khách nên dự trình di sản.",
+  "ms": 1509
+ },
+ "south/f/l-b2-21-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "thơm lừng",
+  "heard": "Thấm lừng!",
+  "ms": 609
+ },
+ "south/f/l-b2-21-2": {
+  "score": 0.75,
+  "kept": false,
+  "text": "béo ngậy",
+  "heard": "Bén ngày!"
+ },
+ "south/f/l-b2-21-3": {
+  "score": 0.82,
+  "kept": true,
+  "text": "thanh mát",
+  "heard": "Thần Mát",
+  "ms": 514
+ },
+ "south/f/l-b2-21-4": {
+  "score": 0.33,
+  "kept": false,
+  "text": "dai",
+  "heard": "Dạy"
+ },
+ "south/f/l-b2-21-5": {
+  "score": 0.4,
+  "kept": false,
+  "text": "hài hòa",
+  "heard": "Hãy quay!"
+ },
+ "south/f/l-b2-21-6": {
+  "score": 0.56,
+  "kept": false,
+  "text": "khó quên",
+  "heard": "Học nguyên!"
+ },
+ "south/f/l-b2-21-b1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "nước dùng vừa trong vừa ngọt",
+  "heard": "nước dùng vừa trong khuôn ngọt.",
+  "ms": 1347
+ },
+ "south/f/l-b2-21-b2": {
+  "score": 0.98,
+  "kept": true,
+  "text": "đó là một hương vị khó quên",
+  "heard": "Đó là một khương vị khó quên.",
+  "ms": 1492
+ },
+ "south/f/l-b2-22-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "hiếu thảo",
+  "heard": "Kiều khảo!"
+ },
+ "south/f/l-b2-22-2": {
+  "score": 0.76,
+  "kept": false,
+  "text": "khoảng cách thế hệ",
+  "heard": "Quảng cách kế hệ."
+ },
+ "south/f/l-b2-22-3": {
+  "score": 0.4,
+  "kept": false,
+  "text": "kỳ vọng",
+  "heard": "Gì thông."
+ },
+ "south/f/l-b2-22-4": {
+  "score": 0.83,
+  "kept": true,
+  "text": "tự lập",
+  "heard": "Từ lập.",
+  "ms": 447
+ },
+ "south/f/l-b2-22-5": {
+  "score": 0.91,
+  "kept": true,
+  "text": "phụng dưỡng",
+  "heard": "phong dưỡng",
+  "ms": 723
+ },
+ "south/f/l-b2-22-6": {
+  "score": 0.62,
+  "kept": false,
+  "text": "thấu hiểu",
+  "heard": "Tổ kiểu"
+ },
+ "south/f/l-b2-22-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cha mẹ kỳ vọng nhiều ở con cái",
+  "heard": "cha mẹ kỳ vọng nhiều ở con cái.",
+  "ms": 1771
+ },
+ "south/f/l-b2-22-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "người trẻ muốn sống tự lập",
+  "heard": "Người trẻ muốn sống tự lập.",
+  "ms": 1308
+ },
+ "south/f/l-b2-23-1": {
+  "score": 0.89,
+  "kept": true,
+  "text": "đội tuyển",
+  "heard": "Đôi tuyển.",
+  "ms": 620
+ },
+ "south/f/l-b2-23-2": {
+  "score": 0.86,
+  "kept": true,
+  "text": "chiến thắng",
+  "heard": "Kiến thắng!",
+  "ms": 610
+ },
+ "south/f/l-b2-23-3": {
+  "score": 0.77,
+  "kept": false,
+  "text": "tự hào",
+  "heard": "tự theo."
+ },
+ "south/f/l-b2-23-4": {
+  "score": 0.83,
+  "kept": true,
+  "text": "cổ động viên",
+  "heard": "Cố đồng viên.",
+  "ms": 766
+ },
+ "south/f/l-b2-23-5": {
+  "score": 0.5,
+  "kept": false,
+  "text": "đi bão",
+  "heard": "Vì Beo."
+ },
+ "south/f/l-b2-23-6": {
+  "score": 0.47,
+  "kept": false,
+  "text": "trọng tài",
+  "heard": "trầm tay."
+ },
+ "south/f/l-b2-23-b1": {
+  "score": 0.98,
+  "kept": true,
+  "text": "cả nước đều rất tự hào",
+  "heard": "Cả nước điều rất tự hào.",
+  "ms": 1277
+ },
+ "south/f/l-b2-23-b2": {
+  "score": 0.88,
+  "kept": true,
+  "text": "cổ động viên đổ ra đường",
+  "heard": "Cố đồng viên đổ xa đường.",
+  "ms": 1284
+ },
+ "south/f/l-b2-24-1": {
+  "score": 0.5,
+  "kept": false,
+  "text": "trình bày",
+  "heard": "Xin bay."
+ },
+ "south/f/l-b2-24-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phần tiếp theo",
+  "heard": "Phần tiếp theo.",
+  "ms": 710
+ },
+ "south/f/l-b2-24-3": {
+  "score": 0.62,
+  "kept": false,
+  "text": "biểu đồ",
+  "heard": "Nếu đồ."
+ },
+ "south/f/l-b2-24-4": {
+  "score": 0.56,
+  "kept": false,
+  "text": "nhấn mạnh",
+  "heard": "Diễn mình!"
+ },
+ "south/f/l-b2-24-5": {
+  "score": 0.6,
+  "kept": false,
+  "text": "đặt câu hỏi",
+  "heard": "Đã có hãi?"
+ },
+ "south/f/l-b2-24-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tổng kết",
+  "heard": "Tổng kết!",
+  "ms": 535
+ },
+ "south/f/l-b2-24-b1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi xin chuyển sang phần tiếp theo",
+  "heard": "Tôi xin chuyển sang phần tiếp theo.",
+  "ms": 1709
+ },
+ "south/f/l-b2-24-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi muốn nhấn mạnh một điểm",
+  "heard": "Tôi muốn nhấn mạnh một điểm.",
+  "ms": 1200
+ },
+ "south/f/l-b2-25-1": {
+  "score": 0.86,
+  "kept": true,
+  "text": "đơn xin",
+  "heard": "Đến xin!",
+  "ms": 560
+ },
+ "south/f/l-b2-25-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "kính đề nghị",
+  "heard": "Kính đề nghị.",
+  "ms": 726
+ },
+ "south/f/l-b2-25-3": {
+  "score": 0.75,
+  "kept": false,
+  "text": "xác nhận",
+  "heard": "Sát nhận."
+ },
+ "south/f/l-b2-25-4": {
+  "score": 0.63,
+  "kept": false,
+  "text": "chấp thuận",
+  "heard": "Chết thùn!"
+ },
+ "south/f/l-b2-25-5": {
+  "score": 0.62,
+  "kept": false,
+  "text": "cam đoan",
+  "heard": "Cần đoàn."
+ },
+ "south/f/l-b2-25-6": {
+  "score": 0.38,
+  "kept": false,
+  "text": "cơ quan",
+  "heard": "Cảm ơn các bạn!"
+ },
+ "south/f/l-b2-25-b1": {
+  "score": 0.94,
+  "kept": true,
+  "text": "tôi kính đề nghị quý cơ quan xác nhận",
+  "heard": "tư kính đề nghị quý cơ qua xác nhận.",
+  "ms": 1913
+ },
+ "south/f/l-b2-25-b2": {
+  "score": 0.96,
+  "kept": true,
+  "text": "tôi xin cam đoan những điều trên là đúng",
+  "heard": "Tôi xin chan đoan những điều trên là đúng.",
+  "ms": 1873
+ },
+ "south/f/l-b2-26-1": {
+  "score": 0.83,
+  "kept": true,
+  "text": "hủ tục",
+  "heard": "Hỗ tục!",
+  "ms": 472
+ },
+ "south/f/l-b2-26-2": {
+  "score": 0.44,
+  "kept": false,
+  "text": "gìn giữ",
+  "heard": "Hẹn gặp lại!"
+ },
+ "south/f/l-b2-26-3": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thích nghi",
+  "heard": "Thích nghi!",
+  "ms": 604
+ },
+ "south/f/l-b2-26-4": {
+  "score": 0.8,
+  "kept": true,
+  "text": "tốn kém",
+  "heard": "Tổng kém!",
+  "ms": 590
+ },
+ "south/f/l-b2-26-5": {
+  "score": 0.35,
+  "kept": false,
+  "text": "ý nghĩa",
+  "heard": "Ừ, đúng rồi."
+ },
+ "south/f/l-b2-26-6": {
+  "score": 0.96,
+  "kept": true,
+  "text": "tùy hoàn cảnh",
+  "heard": "Tùy hoàng cảnh.",
+  "ms": 782
+ },
+ "south/f/l-b2-26-b1": {
+  "score": 0.92,
+  "kept": true,
+  "text": "ý nghĩa quan trọng hơn hình thức",
+  "heard": "ít nghĩa quan trọng hơn hành thức.",
+  "ms": 1472
+ },
+ "south/f/l-b2-26-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "phong tục cần thích nghi với thời đại",
+  "heard": "Phong tục cần thích nghi với thời đại.",
+  "ms": 1766
+ },
+ "south/f/l-b2-27-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "bất bình đẳng",
+  "heard": "Bất bình đẳng!",
+  "ms": 715
+ },
+ "south/f/l-b2-27-2": {
+  "score": 0.6,
+  "kept": false,
+  "text": "nông thôn",
+  "heard": "Đồng thương."
+ },
+ "south/f/l-b2-27-3": {
+  "score": 0.35,
+  "kept": false,
+  "text": "thành thị",
+  "heard": "Tạm biệt."
+ },
+ "south/f/l-b2-27-4": {
+  "score": 0.47,
+  "kept": false,
+  "text": "hộ nghèo",
+  "heard": "Khôn nhau!"
+ },
+ "south/f/l-b2-27-5": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cơ hội",
+  "heard": "Cơ hội!",
+  "ms": 553
+ },
+ "south/f/l-b2-27-6": {
+  "score": 0.43,
+  "kept": false,
+  "text": "trợ cấp",
+  "heard": "Tiếp up!"
  }
 }
