@@ -115,3 +115,9 @@ it('counts days across months and picks one item a day', () => {
   expect(dailyPick(PROVERBS, '2026-12-23')).toBe(dailyPick(PROVERBS, '2026-12-23'));
   expect(dailyPick(PROVERBS, '2026-12-23')).not.toBe(dailyPick(PROVERBS, '2026-12-24'));
 });
+
+it('does not give the right conversation reply away by its length', () => {
+  const turns = SCENARIOS.flatMap((s) => s.turns);
+  const longest = turns.filter((t) => t.replies[0] !== undefined && t.replies[0].vi.length >= Math.max(...t.replies.map((r) => r.vi.length)));
+  expect(longest.length / turns.length).toBeLessThan(0.5);
+});
