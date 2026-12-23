@@ -2015,15 +2015,20 @@
  },
  "north/f/l-a0-03-5": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "lá",
-  "heard": "Là..."
+  "heard": "Là...",
+  "retried": true,
+  "tone": 0.75,
+  "ms": 513
  },
  "north/f/l-a0-03-6": {
   "score": 0.5,
   "kept": false,
   "text": "mẹ",
-  "heard": "mê"
+  "heard": "mê",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-03-b1": {
   "score": 0.6,
@@ -2033,39 +2038,55 @@
  },
  "north/f/l-a0-04-1": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "hỏi",
-  "heard": "Hồi!"
+  "heard": "Hồi!",
+  "retried": true,
+  "tone": 0.95,
+  "ms": 479
  },
  "north/f/l-a0-04-2": {
   "score": 0.4,
   "kept": false,
   "text": "ngã",
-  "heard": "nạ."
+  "heard": "nạ.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-04-3": {
   "score": 0.25,
   "kept": false,
   "text": "cả",
-  "heard": "Cảm ơn các bạn."
+  "heard": "Cảm ơn các bạn.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-04-4": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "cũ",
-  "heard": "Cũng?"
+  "heard": "Cũng?",
+  "retried": true,
+  "tone": 0.53,
+  "ms": 397
  },
  "north/f/l-a0-04-5": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "củ",
-  "heard": "Cũ."
+  "heard": "Cũ.",
+  "retried": true,
+  "tone": 0.53,
+  "ms": 412
  },
  "north/f/l-a0-04-6": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "sữa",
-  "heard": "Sứa"
+  "heard": "Sứa",
+  "retried": true,
+  "tone": 1.0,
+  "ms": 515
  },
  "north/f/l-a0-04-b1": {
   "score": 0.8,
@@ -2078,7 +2099,9 @@
   "score": 0.67,
   "kept": false,
   "text": "ăn",
-  "heard": "N."
+  "heard": "N.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-05-2": {
   "score": 1.0,
@@ -2091,7 +2114,9 @@
   "score": 0.67,
   "kept": false,
   "text": "ân",
-  "heard": "N."
+  "heard": "N.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-05-4": {
   "score": 1.0,
@@ -2123,9 +2148,12 @@
  },
  "north/f/l-a0-06-1": {
   "score": 0.5,
-  "kept": false,
+  "kept": true,
   "text": "co",
-  "heard": "Go!"
+  "heard": "Go!",
+  "retried": true,
+  "tone": 0.71,
+  "ms": 405
  },
  "north/f/l-a0-06-2": {
   "score": 1.0,
@@ -2145,7 +2173,9 @@
   "score": 0.5,
   "kept": false,
   "text": "bò",
-  "heard": "Ba"
+  "heard": "Ba",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-06-5": {
   "score": 1.0,
@@ -2171,13 +2201,17 @@
   "score": 0.5,
   "kept": false,
   "text": "me",
-  "heard": "Mi."
+  "heard": "Mi.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-07-2": {
   "score": 0.5,
   "kept": false,
   "text": "mê",
-  "heard": "Mì."
+  "heard": "Mì.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-07-3": {
   "score": 1.0,
@@ -2197,7 +2231,9 @@
   "score": 0.67,
   "kept": false,
   "text": "thư",
-  "heard": "Thu."
+  "heard": "Thu.",
+  "retried": true,
+  "tone": 0.0
  },
  "north/f/l-a0-07-6": {
   "score": 0.0,

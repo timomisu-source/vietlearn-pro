@@ -128,6 +128,7 @@ export const STORY_TOPICS = [
   { id: 'food', title: 'Food' },
   { id: 'history', title: 'History' },
   { id: 'life', title: 'Life and tradition' },
+  { id: 'today', title: 'Vietnam today' },
 ] as const;
 export type StoryTopic = (typeof STORY_TOPICS)[number]['id'];
 

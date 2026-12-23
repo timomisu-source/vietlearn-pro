@@ -1101,5 +1101,499 @@
       }
     ],
     "year": 1986
+  },
+  {
+    "id": "provinces",
+    "topic": "today",
+    "title": "A new map in one summer",
+    "place": "Nationwide · checked December 2026",
+    "minutes": 2,
+    "teaser": "In July 2025 Vietnam went from 63 provinces and cities to 34. Addresses changed overnight.",
+    "body": [
+      "On 1 July 2025 a large reorganisation took effect. Vietnam’s 63 provinces and cities were merged into 34, and the district level of government was removed, leaving two local tiers: province, and ward or commune.",
+      "The government’s stated aim is a leaner, cheaper state with room for bigger regional economies. For residents it has meant new place names, longer trips to some offices, and old habits that die slowly.",
+      "When you ask for directions, you may still hear the old names. That is normal, and a good chance to practise asking “Bây giờ gọi là gì?” (What is it called now?)."
+    ],
+    "words": [
+      {
+        "id": "story-sap-nhap",
+        "text": "sáp nhập",
+        "en": "to merge"
+      },
+      {
+        "id": "story-tinh-thanh",
+        "text": "tỉnh thành",
+        "en": "provinces and cities"
+      },
+      {
+        "id": "story-dia-chi-moi",
+        "text": "địa chỉ mới",
+        "en": "new address"
+      }
+    ],
+    "check": {
+      "question": "How many provinces and cities are there after July 2025?",
+      "options": [
+        "34",
+        "63",
+        "45"
+      ],
+      "why": "63 units were merged into 34, and districts were abolished as a level."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: 2025 Vietnamese administrative reform",
+        "url": "https://en.wikipedia.org/wiki/2025_Vietnamese_administrative_reform"
+      },
+      {
+        "name": "VnEconomy: Resolutions on the mergers announced",
+        "url": "https://en.vneconomy.vn/resolutions-and-decisions-on-merger-of-local-administrative-units-nationwide-announced.htm"
+      }
+    ]
+  },
+  {
+    "id": "clean-air",
+    "topic": "today",
+    "title": "Cleaner air, one street at a time",
+    "place": "Hà Nội · checked December 2026",
+    "minutes": 2,
+    "teaser": "Hà Nội has some of the region’s worst smog days, and it is testing a low-emission zone in its old centre.",
+    "body": [
+      "Smog is a serious problem in Hà Nội, especially in the cooler months. From 1 July 2026 the city began a trial low-emission zone in Hoàn Kiếm, around the old centre.",
+      "In December 2026 officials reported fewer large passenger vehicles at peak hours and lower bus emissions, while warning that the trial is still small. In 2027 the zone grows, heavy diesel trucks are barred from it, and petrol motorbikes used for ride-hailing are banned there.",
+      "Private petrol motorbikes are not generally banned. Plans to restrict them more widely have been scaled back once already, so treat any future date as a plan."
+    ],
+    "words": [
+      {
+        "id": "story-o-nhiem",
+        "text": "ô nhiễm không khí",
+        "en": "air pollution"
+      },
+      {
+        "id": "story-xe-dien",
+        "text": "xe điện",
+        "en": "electric vehicle"
+      },
+      {
+        "id": "story-khau-trang",
+        "text": "khẩu trang",
+        "en": "face mask"
+      }
+    ],
+    "check": {
+      "question": "In 2027, which motorbikes are banned from the zone?",
+      "options": [
+        "Petrol ones used for ride-hailing",
+        "Every private petrol motorbike",
+        "Electric ones"
+      ],
+      "why": "The ban covers app-based transport. Private owners are only encouraged to retire older bikes."
+    },
+    "sources": [
+      {
+        "name": "Tuổi Trẻ, 22 Dec 2026: low-emission zone to expand (in Vietnamese)",
+        "url": "https://tuoitre.vn/tu-1-1-2027-ha-noi-mo-rong-vung-phat-thai-thap-xe-cong-nghe-chay-xang-bi-cam-luu-thong-100261222131016702.htm"
+      },
+      {
+        "name": "The Viet Media: how the 2026 trial was scaled back",
+        "url": "https://en.thevietmedia.net/hanoi-petrol-motorbike-ban-pilot/"
+      }
+    ]
+  },
+  {
+    "id": "salt",
+    "topic": "today",
+    "title": "When the river turns salty",
+    "place": "Mekong Delta · checked December 2026",
+    "minutes": 2,
+    "teaser": "In the dry season the sea pushes up the delta’s rivers, and farmers check salt levels like a weather report.",
+    "body": [
+      "The Mekong Delta grows much of Vietnam’s rice and fruit. In the dry season salt water creeps inland. In 2016 it reached more than 90 km and destroyed nearly 240,000 hectares of rice.",
+      "Several pressures add up: a rising sea, sinking land from pumping groundwater, sand dredged from riverbeds, and dams upstream that hold back water and silt.",
+      "Responses differ. Large sluice gates keep salt out for some farms, while some scientists warn that they move the problem elsewhere. Families store rainwater, switch to hardier plants and share salinity readings in chat groups."
+    ],
+    "words": [
+      {
+        "id": "story-xam-nhap-man",
+        "text": "xâm nhập mặn",
+        "en": "salt intrusion"
+      },
+      {
+        "id": "story-mua-kho",
+        "text": "mùa khô",
+        "en": "dry season"
+      },
+      {
+        "id": "story-nuoc-ngot",
+        "text": "nước ngọt",
+        "en": "fresh water"
+      }
+    ],
+    "check": {
+      "question": "Which of these makes the salt problem worse?",
+      "options": [
+        "Sinking land from pumping groundwater",
+        "Storing rainwater in ponds",
+        "Planting hardier crops"
+      ],
+      "why": "As the land sinks, salt water reaches further. Storing rain and changing crops are ways of coping."
+    },
+    "sources": [
+      {
+        "name": "Mongabay, April 2026: saline intrusion in the Mekong Delta",
+        "url": "https://news.mongabay.com/2026/04/saline-intrusion-in-mekong-delta-leaves-farmers-and-scientists-at-odds/"
+      },
+      {
+        "name": "East Asia Forum, November 2025: salinity and the rice bowl",
+        "url": "https://eastasiaforum.org/2025/11/22/salinity-intrusion-threatens-vietnams-rice-bowl/"
+      }
+    ]
+  },
+  {
+    "id": "storms",
+    "topic": "today",
+    "title": "A record year of storms",
+    "place": "Central Vietnam · 2025 season",
+    "minutes": 2,
+    "teaser": "2025 brought more storms than any year on record, and floods that put whole neighbourhoods under water.",
+    "body": [
+      "By late November 2025, 21 storms and tropical depressions had formed in the East Sea, more than in any earlier year. Central Vietnam was hit again and again.",
+      "In early December the government reported 419 people dead or missing for the year and damage of about four billion US dollars.",
+      "Neighbours often reach each other first, with boats, food and clothes. You will hear the phrase “lá lành đùm lá rách”: the whole leaf wraps the torn one."
+    ],
+    "words": [
+      {
+        "id": "story-bao-lu",
+        "text": "bão lũ",
+        "en": "storms and floods"
+      },
+      {
+        "id": "story-cuu-tro",
+        "text": "cứu trợ",
+        "en": "disaster relief"
+      },
+      {
+        "id": "story-so-tan",
+        "text": "sơ tán",
+        "en": "to evacuate"
+      }
+    ],
+    "check": {
+      "question": "What does “lá lành đùm lá rách” ask of people?",
+      "options": [
+        "That those who are better off help those in trouble",
+        "That leaves should be saved for wrapping food",
+        "That everyone should leave the coast"
+      ],
+      "why": "A whole leaf wraps a torn one: help from whoever can give it."
+    },
+    "sources": [
+      {
+        "name": "VietNamNet, December 2025: extreme weather toll",
+        "url": "https://vietnamnet.vn/en/vietnam-faces-deadly-toll-as-extreme-weather-in-2025-breaks-all-limits-2469358.html"
+      },
+      {
+        "name": "Al Jazeera, November 2025: floods in central Vietnam",
+        "url": "https://www.aljazeera.com/news/2025/11/23/death-toll-from-vietnam-floods-rises-to-90-several-still-missing"
+      }
+    ]
+  },
+  {
+    "id": "rail",
+    "topic": "today",
+    "title": "Fast trains and a giant airport",
+    "place": "Hà Nội to Sài Gòn · checked December 2026",
+    "minutes": 2,
+    "teaser": "A new airport near Sài Gòn and a planned 350 km/h railway show how fast the country wants to move.",
+    "body": [
+      "Long Thành airport, east of Hồ Chí Minh City, held its first ceremonial flights in December 2025. Full commercial service was due in December 2026, with room for about 25 million passengers a year in its first phase.",
+      "A North–South high-speed railway is planned: about 1,541 km between Hà Nội and Hồ Chí Minh City, at a design speed of 350 km/h, with an estimated cost of US$67 billion.",
+      "The schedule reported in November 2026 has building start in late 2028 and largely finish in 2035. Earlier targets have moved, so these may too."
+    ],
+    "words": [
+      {
+        "id": "story-san-bay",
+        "text": "sân bay",
+        "en": "airport"
+      },
+      {
+        "id": "story-duong-sat",
+        "text": "đường sắt",
+        "en": "railway"
+      },
+      {
+        "id": "story-cao-toc",
+        "text": "cao tốc",
+        "en": "high-speed; expressway"
+      }
+    ],
+    "check": {
+      "question": "When is building of the high-speed line scheduled to start?",
+      "options": [
+        "Late 2028",
+        "It opened in 2025",
+        "Not before 2050"
+      ],
+      "why": "The November 2026 schedule names late 2028, with completion targeted for 2035."
+    },
+    "sources": [
+      {
+        "name": "The Star, November 2026: high-speed rail schedule",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/26/vietnam-schedules-north-south-high-speed-railway-groundbreaking-for-late-2028"
+      },
+      {
+        "name": "Wikipedia: Long Thanh International Airport",
+        "url": "https://en.wikipedia.org/wiki/Long_Thanh_International_Airport"
+      }
+    ]
+  },
+  {
+    "id": "ageing",
+    "topic": "today",
+    "title": "Fewer babies, more grandparents",
+    "place": "Nationwide · checked December 2026",
+    "minutes": 2,
+    "teaser": "A young country is growing old quickly, and it has dropped its old limit on children.",
+    "body": [
+      "For decades families were urged to have no more than two children. That limit has now been removed, because the worry has flipped.",
+      "The health ministry estimated 1.9 children per woman in 2026, the lowest on record and the fifth year running below the 2.1 needed to keep a population steady. Average life expectancy was 74.8 years.",
+      "A new Population Law took effect in July 2026, and some places now pay a bonus to mothers who have two children before 35. High costs of housing and schooling are part of the debate."
+    ],
+    "words": [
+      {
+        "id": "story-gia-hoa",
+        "text": "già hóa dân số",
+        "en": "population ageing"
+      },
+      {
+        "id": "story-sinh-con",
+        "text": "sinh con",
+        "en": "to have a baby"
+      },
+      {
+        "id": "story-tuoi-tho",
+        "text": "tuổi thọ",
+        "en": "life expectancy"
+      }
+    ],
+    "check": {
+      "question": "What is the concern today?",
+      "options": [
+        "Too few births and a fast-ageing population",
+        "Families having far too many children",
+        "People living shorter lives than before"
+      ],
+      "why": "Fertility is below replacement while people live longer."
+    },
+    "sources": [
+      {
+        "name": "VietNamNet, December 2026: fertility at a record low",
+        "url": "https://vietnamnet.vn/en/vietnam-s-fertility-rate-hits-record-low-as-life-expectancy-rises-2583573.html"
+      },
+      {
+        "name": "Vietnam Briefing: the Population Law",
+        "url": "https://www.vietnam-briefing.com/news/vietnam-advances-population-law-to-address-demographic-shift.html/"
+      }
+    ]
+  },
+  {
+    "id": "qr",
+    "topic": "today",
+    "title": "Scan to pay, even for noodles",
+    "place": "Everywhere · checked December 2026",
+    "minutes": 2,
+    "teaser": "Street stalls now tape a QR code beside the chilli jar.",
+    "body": [
+      "Paying by phone has become ordinary. Banks share a common QR standard, VietQR, so one code on a stall can take money from many different banking apps.",
+      "The State Bank of Vietnam counted more than 15 billion cashless transactions in the first half of 2026, about a third more than a year earlier.",
+      "Cash still matters, above all for small sellers, older people and visitors without a local bank account. Ask “Em chuyển khoản được không?” (Can I pay by transfer?)."
+    ],
+    "words": [
+      {
+        "id": "story-chuyen-khoan",
+        "text": "chuyển khoản",
+        "en": "bank transfer"
+      },
+      {
+        "id": "story-tien-mat",
+        "text": "tiền mặt",
+        "en": "cash"
+      },
+      {
+        "id": "story-quet-ma",
+        "text": "quét mã",
+        "en": "to scan a code"
+      }
+    ],
+    "check": {
+      "question": "What does “chuyển khoản” mean?",
+      "options": [
+        "Paying by bank transfer",
+        "Asking for small change",
+        "Paying only in coins"
+      ],
+      "why": "Chuyển is to move and khoản is a sum or account."
+    },
+    "sources": [
+      {
+        "name": "VnEconomy, August 2026: cashless payments up 34%",
+        "url": "https://en.vneconomy.vn/vietnams-cashless-payment-transactions-rise-343-in-first-half.htm"
+      },
+      {
+        "name": "Vietnam News: QR payments rise",
+        "url": "https://vietnamnews.vn/economy/1779035/qr-and-mobile-payments-on-the-rise-atm-usage-declines.html"
+      }
+    ]
+  },
+  {
+    "id": "factory",
+    "topic": "today",
+    "title": "From coffee beans to circuit boards",
+    "place": "Industrial belts · checked December 2026",
+    "minutes": 2,
+    "teaser": "Vietnam’s biggest export is now electronics, and the next question is who makes the parts.",
+    "body": [
+      "Electronics, computers and components led Vietnam’s exports in the first eleven months of 2026. Phones and laptops assembled here are sold around the world.",
+      "Farming still counts. Coffee exports reached a record US$8.5 billion in the 2025–26 crop year.",
+      "Much of the high-value work and many parts still come from foreign firms and suppliers. Building local ones, and coping with changing tariffs in big markets such as the United States, are live subjects."
+    ],
+    "words": [
+      {
+        "id": "story-xuat-khau-hang",
+        "text": "hàng xuất khẩu",
+        "en": "export goods"
+      },
+      {
+        "id": "story-dien-tu",
+        "text": "điện tử",
+        "en": "electronics"
+      },
+      {
+        "id": "story-nha-may",
+        "text": "nhà máy",
+        "en": "factory"
+      }
+    ],
+    "check": {
+      "question": "What led Vietnam’s exports in 2026?",
+      "options": [
+        "Electronics and computers",
+        "Coffee and nothing else",
+        "Rice and fresh fruit"
+      ],
+      "why": "Electronics, computers and components topped the list. Coffee set its own record but is much smaller."
+    },
+    "sources": [
+      {
+        "name": "VietnamPlus, December 2026: largest export groups",
+        "url": "https://en.vietnamplus.vn/seven-export-products-exceed-15-billion-usd-in-first-11-months-of-2026-post356674.vnp"
+      },
+      {
+        "name": "East Asia Forum, December 2026: the need for homegrown suppliers",
+        "url": "https://eastasiaforum.org/2026/12/16/vietnams-ai-export-boom-needs-homegrown-suppliers/"
+      },
+      {
+        "name": "Dân Trí, October 2026: record coffee exports",
+        "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-coffee-exports-hit-record-usd-85-billion-20261019150542996.htm"
+      }
+    ]
+  },
+  {
+    "id": "visitors",
+    "topic": "today",
+    "title": "A record crowd of visitors",
+    "place": "Hạ Long, Hội An, Phú Quốc · checked December 2026",
+    "minutes": 2,
+    "teaser": "More people are visiting than ever before, and popular places feel it.",
+    "body": [
+      "Vietnam recorded 21.6 million international arrivals from January to November 2026, up 12.6% on a year earlier.",
+      "China sent the most, followed by South Korea, Russia and Taiwan.",
+      "Tourism brings jobs, and crowds bring strain on old towns, bays and islands. Simple courtesy helps: ask before photographing people, carry your rubbish, and learn “cho tôi hỏi” (may I ask)."
+    ],
+    "words": [
+      {
+        "id": "story-du-lich",
+        "text": "du lịch",
+        "en": "tourism; to travel"
+      },
+      {
+        "id": "story-khach-nuoc-ngoai",
+        "text": "khách nước ngoài",
+        "en": "foreign visitors"
+      },
+      {
+        "id": "story-ben-canh-vinh",
+        "text": "vịnh",
+        "en": "bay"
+      }
+    ],
+    "check": {
+      "question": "Which country sent the most visitors?",
+      "options": [
+        "China",
+        "South Korea",
+        "The United States"
+      ],
+      "why": "China was first with about 4.8 million, ahead of South Korea."
+    },
+    "sources": [
+      {
+        "name": "Vietnam Investment Review, December 2026: arrivals record",
+        "url": "https://vir.com.vn/vietnam-sets-new-tourist-arrival-records-in-first-11-months-of-2026-167006.html"
+      },
+      {
+        "name": "Dân Trí, December 2026: 21.6 million foreign visitors",
+        "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-welcomes-record-216-million-foreign-visitors-in-11-months-20261204133618142.htm"
+      }
+    ]
+  },
+  {
+    "id": "football",
+    "topic": "today",
+    "title": "The night the streets turned red",
+    "place": "Hà Nội · August 2026",
+    "minutes": 2,
+    "teaser": "When the national team wins, the whole city seems to ride out on motorbikes with flags.",
+    "body": [
+      "On 26 August 2026 Vietnam drew 2–2 with Thailand at Mỹ Đình stadium and won the ASEAN Championship final 4–2 over two matches. It was the country’s fourth title.",
+      "Big wins are followed by “đi bão”, literally going on a storm: crowds on motorbikes, red flags with a gold star, horns and drums late into the night.",
+      "To join a conversation, ask “Bạn có xem bóng đá không?” (Do you watch football?)."
+    ],
+    "words": [
+      {
+        "id": "story-bong-da",
+        "text": "bóng đá",
+        "en": "football"
+      },
+      {
+        "id": "story-vo-dich",
+        "text": "vô địch",
+        "en": "champion"
+      },
+      {
+        "id": "story-di-bao",
+        "text": "đi bão",
+        "en": "to celebrate on the streets"
+      }
+    ],
+    "check": {
+      "question": "What is “đi bão”?",
+      "options": [
+        "Riding out to celebrate a win",
+        "Driving through a real typhoon",
+        "Buying tickets for a match"
+      ],
+      "why": "Bão means storm; after a big victory the streets are one."
+    },
+    "sources": [
+      {
+        "name": "Geo Super: Vietnam win the 2026 ASEAN Championship",
+        "url": "https://www.geosuper.tv/latest/59065-vietnam-beat-thailand-on-aggregate-in-final-to-win-asean-championship-2026"
+      },
+      {
+        "name": "ESPN: Vietnam 2–2 Thailand, 26 August 2026",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401912500/thailand-vietnam"
+      }
+    ]
   }
 ]
