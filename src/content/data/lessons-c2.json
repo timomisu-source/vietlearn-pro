@@ -167,7 +167,7 @@
         "prompt": "“đa nghĩa” is…",
         "options": [
           "having several meanings",
-          "very polite",
+          "being very polite to elders",
           "short"
         ],
         "why": "Many senses."
@@ -269,7 +269,7 @@
         "prompt": "Use “phu nhân” when…",
         "options": [
           "speaking formally of a wife",
-          "teasing a friend",
+          "teasing a close friend about marriage",
           "ordering food"
         ],
         "why": "Honorific."
@@ -361,7 +361,7 @@
         "prompt": "“khi các cụ trăm tuổi” refers to…",
         "options": [
           "after the elders pass",
-          "a birthday party",
+          "during a child's birthday party",
           "a long holiday"
         ],
         "why": "Euphemism."
@@ -371,7 +371,7 @@
         "options": [
           "a grave illness",
           "a cold",
-          "poverty"
+          "a long period of poverty"
         ],
         "why": "Serious disease."
       }
@@ -472,7 +472,7 @@
         "prompt": "“đá xéo” is to…",
         "options": [
           "take a sideways jab",
-          "play football",
+          "kick a football to one side",
           "leave quickly"
         ],
         "why": "Dig."
@@ -566,7 +566,7 @@
         "options": [
           "bring the people peace",
           "win riches",
-          "build temples"
+          "build temples to the ancestors"
         ],
         "why": "Yên dân."
       },
@@ -676,7 +676,7 @@
         "prompt": "“khắc khoải” describes…",
         "options": [
           "uneasy longing",
-          "calm joy",
+          "calm, settled happiness",
           "hunger"
         ],
         "why": "Unsettled."
@@ -778,7 +778,7 @@
         "prompt": "“lương thiện” means…",
         "options": [
           "honest and decent",
-          "wealthy",
+          "wealthy and well connected",
           "learned"
         ],
         "why": "Good character."
@@ -964,7 +964,7 @@
         "prompt": "“Quốc hội” is the…",
         "options": [
           "National Assembly",
-          "Supreme Court",
+          "Supreme People's Court",
           "central bank"
         ],
         "why": "Legislature."
@@ -982,7 +982,7 @@
         "prompt": "“nghị quyết” is a…",
         "options": [
           "formal resolution",
-          "private diary",
+          "a private diary entry",
           "price list"
         ],
         "why": "Decision."
@@ -1187,7 +1187,7 @@
         "options": [
           "these few days",
           "last year",
-          "next month"
+          "some time next month"
         ],
         "why": "Southern."
       }
@@ -1389,7 +1389,7 @@
         "prompt": "“cảm tính” reasoning is…",
         "options": [
           "driven by emotion",
-          "mathematical",
+          "proved by strict mathematics",
           "legal"
         ],
         "why": "Not reasoned."
@@ -1483,7 +1483,7 @@
         "options": [
           "hurt and sorry for oneself",
           "proud",
-          "hungry"
+          "hungry after missing a meal"
         ],
         "why": "Self-pity."
       },
@@ -1491,7 +1491,7 @@
         "prompt": "“nũng nịu” describes…",
         "options": [
           "coaxing, pouting sweetness",
-          "formal speech",
+          "formal speech at an official event",
           "anger at work"
         ],
         "why": "Cute pout."
@@ -1575,7 +1575,7 @@
         "prompt": "A polite way to drink less…",
         "options": [
           "Em xin phép uống tùy sức ạ.",
-          "Em không uống với anh.",
+          "Em không uống với anh đâu, thôi đi.",
           "Đổ đi thôi."
         ],
         "why": "Courteous."
@@ -1677,7 +1677,7 @@
         "prompt": "“khúc mắc” is…",
         "options": [
           "a lingering grievance",
-          "a kind of bamboo",
+          "a musical instrument of bamboo",
           "a discount"
         ],
         "why": "Knot."
@@ -1788,7 +1788,7 @@
         "prompt": "Chữ Quốc ngữ uses…",
         "options": [
           "Latin letters with diacritics",
-          "Chinese characters",
+          "Chinese characters adapted for sound",
           "Sanskrit letters"
         ],
         "why": "Romanised."
@@ -2187,7 +2187,7 @@
         "prompt": "“câu đối” are…",
         "options": [
           "matched couplets",
-          "riddles only",
+          "riddles for children to guess",
           "shop signs"
         ],
         "why": "Paired lines."
@@ -2196,7 +2196,7 @@
         "prompt": "“Phúc, Lộc, Thọ” are…",
         "options": [
           "blessing, prosperity, longevity",
-          "three rivers",
+          "three rivers in the north",
           "three dishes"
         ],
         "why": "Three wishes."
@@ -2298,7 +2298,7 @@
         "prompt": "“ước lệ” means…",
         "options": [
           "stylised convention",
-          "real estate",
+          "an estimate of the cost",
           "an estimate"
         ],
         "why": "Symbolic staging."
@@ -2391,7 +2391,7 @@
         "prompt": "Bamboo in poetry suggests…",
         "options": [
           "uprightness",
-          "greed",
+          "greed for power and wealth",
           "speed"
         ],
         "why": "Trúc."
@@ -2400,7 +2400,7 @@
         "prompt": "“quân tử” means…",
         "options": [
           "a person of integrity",
-          "a soldier's son",
+          "a soldier serving the ruler",
           "a ruler's army"
         ],
         "why": "Noble person."
@@ -2817,7 +2817,7 @@
         "prompt": "“bản tin” is a…",
         "options": [
           "news bulletin",
-          "bill",
+          "a bill for a public service",
           "map"
         ],
         "why": "Programme."

@@ -174,7 +174,7 @@
         "options": [
           "xe giường nằm",
           "xe ôm",
-          "xe đạp"
+          "xe đạp đôi cho hai người"
         ],
         "why": "Giường nằm: lying bed."
       }
@@ -562,7 +562,7 @@
         "prompt": "“chăm chỉ” means…",
         "options": [
           "hard-working",
-          "lazy",
+          "rather lazy at work",
           "shy"
         ],
         "why": "Diligent."
@@ -572,7 +572,7 @@
         "options": [
           "kind-hearted",
           "hungry",
-          "healthy"
+          "strong and in good health"
         ],
         "why": "Good + belly, a kind heart."
       },
@@ -977,7 +977,7 @@
         "prompt": "“Đã gồm điện nước chưa?” asks…",
         "options": [
           "whether utilities are included",
-          "whether water is hot",
+          "whether the water heater works well",
           "when rent is due"
         ],
         "why": "Gồm: include."
@@ -1088,7 +1088,7 @@
         "prompt": "“thợ điện” is…",
         "options": [
           "an electrician",
-          "a plumber",
+          "a plumber who fixes pipes",
           "a painter"
         ],
         "why": "Thợ + field."
@@ -1291,7 +1291,7 @@
         "prompt": "“lành mạnh” describes a…",
         "options": [
           "healthy way of life",
-          "broken thing",
+          "something broken at home",
           "long road"
         ],
         "why": "Wholesome."
@@ -1678,7 +1678,7 @@
         "prompt": "“hình như” softens a…",
         "options": [
           "statement of a problem",
-          "greeting",
+          "a friendly greeting to a neighbour",
           "goodbye"
         ],
         "why": "It seems."
@@ -1781,7 +1781,7 @@
         "options": [
           "polite request",
           "refusal",
-          "greeting"
+          "a casual greeting in passing"
         ],
         "why": "Sorry to bother you."
       },
@@ -1798,7 +1798,7 @@
         "prompt": "“sẵn lòng” shows…",
         "options": [
           "willingness",
-          "anger",
+          "anger at being asked",
           "doubt"
         ],
         "why": "Glad to."
@@ -2104,7 +2104,7 @@
         "options": [
           "the parcel's weight",
           "its price",
-          "its colour"
+          "the colour of its wrapping"
         ],
         "why": "Nặng: heavy."
       }
@@ -2297,7 +2297,7 @@
         "options": [
           "different from each other",
           "the same",
-          "far apart"
+          "a long way away from each other"
         ],
         "why": "Differ."
       },
@@ -2388,7 +2388,7 @@
         "prompt": "“sum họp” means family…",
         "options": [
           "gathering together",
-          "moving away",
+          "moving far away from home",
           "arguing"
         ],
         "why": "Reunion."
@@ -2507,7 +2507,7 @@
         "options": [
           "charge the battery",
           "buy a phone",
-          "send a photo"
+          "send a photo to a friend"
         ],
         "why": "Charge."
       }
@@ -2590,7 +2590,7 @@
         "prompt": "“theo tôi” means…",
         "options": [
           "in my opinion",
-          "follow me",
+          "please follow me this way",
           "after me"
         ],
         "why": "According to me."
@@ -2599,7 +2599,7 @@
         "prompt": "A gentle way to disagree…",
         "options": [
           "Tôi nghĩ hơi khác",
-          "Sai rồi!",
+          "Không, anh sai hoàn toàn rồi!",
           "Không!"
         ],
         "why": "Soft wording."
@@ -2998,7 +2998,7 @@
         "prompt": "“đặc sản” is a…",
         "options": [
           "local speciality",
-          "cheap copy",
+          "a cheap copy made elsewhere",
           "bus ticket"
         ],
         "why": "Special produce."

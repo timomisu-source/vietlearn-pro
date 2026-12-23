@@ -47,7 +47,7 @@
         "prompt": "Switching from “anh–em” to “tôi–cô” in a quarrel signals…",
         "options": [
           "distance and anger",
-          "affection",
+          "warm affection between old friends",
           "a joke"
         ],
         "why": "Intimacy withdrawn."
@@ -65,7 +65,7 @@
         "prompt": "“xã giao” means talk that is…",
         "options": [
           "polite but superficial",
-          "deeply personal",
+          "deeply personal and very open",
           "legally binding"
         ],
         "why": "Social courtesy."
@@ -473,7 +473,7 @@
         "prompt": "“Cơ mà” adds…",
         "options": [
           "an afterthought or objection",
-          "a greeting",
+          "a warm greeting at the start of a letter",
           "a number"
         ],
         "why": "But."
@@ -667,7 +667,7 @@
         "prompt": "“Lục bát” alternates lines of…",
         "options": [
           "six and eight syllables",
-          "five and seven",
+          "five syllables then seven",
           "four and four"
         ],
         "why": "Lục is six, bát eight."
@@ -769,7 +769,7 @@
         "prompt": "A mother's care is like…",
         "options": [
           "water flowing from a spring",
-          "a mountain peak",
+          "a sharp peak high in the mountains",
           "the autumn moon"
         ],
         "why": "Nước trong nguồn."
@@ -778,7 +778,7 @@
         "prompt": "“truyền miệng” means passed on…",
         "options": [
           "by word of mouth",
-          "by letter",
+          "by a sealed letter from the court",
           "by law"
         ],
         "why": "Oral."
@@ -983,7 +983,7 @@
         "options": [
           "Liệu ta có nên cân nhắc thêm?",
           "Sai rồi.",
-          "Không được."
+          "Không được, tôi cấm anh làm chuyện đó."
         ],
         "why": "Question form."
       }
@@ -1271,7 +1271,7 @@
         "options": [
           "a person who does",
           "fake",
-          "price"
+          "the price of a thing"
         ],
         "why": "Agent suffix."
       },
@@ -1373,7 +1373,7 @@
         "options": [
           "holding back in a quarrel",
           "fasting",
-          "bargaining hard"
+          "bargaining hard over a price"
         ],
         "why": "Restraint."
       },
@@ -1381,7 +1381,7 @@
         "prompt": "“chọn mặt gửi vàng” is about…",
         "options": [
           "trusting the right person",
-          "buying jewellery",
+          "buying jewellery as a present",
           "make-up"
         ],
         "why": "Trust."
@@ -1492,7 +1492,7 @@
         "prompt": "“êm tai” means…",
         "options": [
           "pleasant to hear",
-          "too loud",
+          "far too loud to bear",
           "silent"
         ],
         "why": "Smooth."
@@ -1687,7 +1687,7 @@
         "prompt": "“tri ân” means…",
         "options": [
           "express gratitude",
-          "analyse",
+          "analyse the causes in detail",
           "apply"
         ],
         "why": "Gratitude."
@@ -1780,7 +1780,7 @@
         "prompt": "“nhân hóa” is…",
         "options": [
           "personification",
-          "simile",
+          "comparison using “like”",
           "rhyme"
         ],
         "why": "Giving things human traits."
@@ -1900,7 +1900,7 @@
         "prompt": "“tháo gỡ” is…",
         "options": [
           "resolve difficulties",
-          "take photos",
+          "take photographs as evidence",
           "pay taxes"
         ],
         "why": "Untangle."
@@ -2188,7 +2188,7 @@
         "prompt": "“duyên” refers to…",
         "options": [
           "a destined connection",
-          "a debt of money",
+          "a debt of money between families",
           "a type of boat"
         ],
         "why": "Affinity."
@@ -2299,7 +2299,7 @@
         "prompt": "“xuất trình” is to…",
         "options": [
           "present for inspection",
-          "print",
+          "print several copies for filing",
           "hide"
         ],
         "why": "Show."
@@ -2401,7 +2401,7 @@
         "prompt": "“tinh tế” is…",
         "options": [
           "subtle, refined",
-          "rough",
+          "rough and unfinished",
           "cheap"
         ],
         "why": "Delicate."
@@ -2494,7 +2494,7 @@
         "prompt": "“chưa đạt” implies…",
         "options": [
           "not yet, but possible",
-          "never possible",
+          "never possible under any conditions",
           "already passed"
         ],
         "why": "Hope remains."
@@ -2503,7 +2503,7 @@
         "prompt": "“đồng hành” means…",
         "options": [
           "support someone along the way",
-          "travel alone",
+          "set off and travel the road alone",
           "fire someone"
         ],
         "why": "Walk with."
@@ -2597,7 +2597,7 @@
         "options": [
           "wit against the powerful",
           "ghosts",
-          "recipes"
+          "detailed recipes for royal dishes"
         ],
         "why": "Satire."
       },
@@ -2801,7 +2801,7 @@
         "options": [
           "both reasonable and humane",
           "legal but cruel",
-          "purely emotional"
+          "driven purely by strong emotion"
         ],
         "why": "Balance."
       },
@@ -2818,7 +2818,7 @@
         "prompt": "“khó xử” is feeling…",
         "options": [
           "caught in a dilemma",
-          "relieved",
+          "relieved after a hard choice",
           "sleepy"
         ],
         "why": "Hard to handle."
@@ -2920,7 +2920,7 @@
         "prompt": "“đúc kết” is…",
         "options": [
           "draw conclusions together",
-          "cast metal only",
+          "make objects out of cast metal",
           "leave"
         ],
         "why": "Distil."
@@ -3005,7 +3005,7 @@
         "options": [
           "critical response",
           "applause",
-          "translation"
+          "a translation into another language"
         ],
         "why": "Critique."
       },
@@ -3022,7 +3022,7 @@
         "prompt": "A graceful reply to criticism…",
         "options": [
           "Tôi xin ghi nhận và sẽ xem xét thêm.",
-          "Anh chẳng hiểu gì.",
+          "Anh chẳng hiểu gì về việc này, khỏi bàn đi.",
           "Thôi khỏi nói."
         ],
         "why": "Accept and consider."

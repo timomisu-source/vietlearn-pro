@@ -47,7 +47,7 @@
         "prompt": "“đang … thì” describes…",
         "options": [
           "one event interrupting another",
-          "a habit",
+          "a habit that repeats every day",
           "a wish"
         ],
         "why": "Background, then event."
@@ -454,7 +454,7 @@
         "options": [
           "second-hand information",
           "a command",
-          "a question"
+          "a direct question to the listener"
         ],
         "why": "Hearsay."
       },
@@ -462,7 +462,7 @@
         "prompt": "“Mẹ bảo tôi về sớm” means…",
         "options": [
           "Mum told me to come home early",
-          "Mum came home early",
+          "Mum herself came home early yesterday",
           "I asked Mum to come"
         ],
         "why": "Bảo: tell to."
@@ -564,7 +564,7 @@
         "prompt": "“ứng tuyển” is to…",
         "options": [
           "apply for a job",
-          "resign",
+          "hand in notice and resign",
           "hire"
         ],
         "why": "Apply."
@@ -961,7 +961,7 @@
         "prompt": "“tiến độ” refers to…",
         "options": [
           "progress against schedule",
-          "salary",
+          "how much the salary will be",
           "office"
         ],
         "why": "How far along."
@@ -1389,7 +1389,7 @@
         "prompt": "A helmet in Saigon is often called…",
         "options": [
           "nón bảo hiểm",
-          "mũ len",
+          "mũ len để đội mùa đông",
           "nón lá"
         ],
         "why": "Nón: hat."
@@ -1492,7 +1492,7 @@
         "options": [
           "according to the latest news",
           "after the news",
-          "follow the new person"
+          "follow the person who just arrived"
         ],
         "why": "Theo: according to."
       }
@@ -1575,7 +1575,7 @@
         "options": [
           "advice that doesn't stick",
           "heavy rain",
-          "a tasty dish"
+          "a dish that tastes especially good"
         ],
         "why": "Water rolls off the leaf."
       },
@@ -1583,7 +1583,7 @@
         "prompt": "“nói như vẹt” is to…",
         "options": [
           "repeat without understanding",
-          "speak beautifully",
+          "speak with great beauty and skill",
           "whisper"
         ],
         "why": "Parrot."
@@ -1685,7 +1685,7 @@
         "prompt": "“chuột sa chĩnh gạo” means…",
         "options": [
           "a stroke of good fortune",
-          "a kitchen problem",
+          "a small problem in the kitchen",
           "bad manners"
         ],
         "why": "Falls into plenty."
@@ -1880,7 +1880,7 @@
         "prompt": "“hiểu lầm” is…",
         "options": [
           "misunderstanding",
-          "agreement",
+          "full agreement between friends",
           "promise"
         ],
         "why": "Mistaken understanding."
@@ -2203,7 +2203,7 @@
         "options": [
           "passed down in a family",
           "from a book",
-          "newly invented"
+          "invented by a company only recently"
         ],
         "why": "Heirloom."
       },
@@ -2211,7 +2211,7 @@
         "prompt": "“quán bình dân” is…",
         "options": [
           "an everyday, cheap eatery",
-          "a luxury restaurant",
+          "an expensive restaurant for tourists",
           "a closed shop"
         ],
         "why": "Ordinary people's."
@@ -2396,7 +2396,7 @@
         "prompt": "“Lá lành đùm lá rách” teaches…",
         "options": [
           "helping those in need",
-          "wrapping food",
+          "wrapping food in banana leaves",
           "tree care"
         ],
         "why": "Solidarity."
@@ -2499,7 +2499,7 @@
         "options": [
           "the anniversary of a death",
           "a birth",
-          "a house move"
+          "the day a family moves house"
         ],
         "why": "Remembrance."
       },
@@ -2914,7 +2914,7 @@
         "prompt": "“làm quen” is to…",
         "options": [
           "get to know someone",
-          "work overtime",
+          "stay late to work overtime",
           "make noise"
         ],
         "why": "Acquaint."
@@ -2923,7 +2923,7 @@
         "prompt": "“đồ đạc” are…",
         "options": [
           "belongings",
-          "roads",
+          "the roads around the neighbourhood",
           "rules"
         ],
         "why": "Things."
@@ -3017,7 +3017,7 @@
         "options": [
           "mild interest or surprise",
           "anger",
-          "refusal"
+          "a flat and final refusal to go"
         ],
         "why": "Is that so?"
       },

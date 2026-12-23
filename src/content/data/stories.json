@@ -32,7 +32,7 @@
       "question": "A shopkeeper is a woman a few years older than you. What do you call her?",
       "options": [
         "chị",
-        "em",
+        "the eldest child",
         "bà"
       ],
       "why": "Chị for her, em for yourself. Bà would add about forty years to her age."
@@ -232,7 +232,7 @@
       "question": "How do most people eat bún chả?",
       "options": [
         "Dip the noodles and herbs into the bowl of sauce",
-        "Pour everything into a hot broth",
+        "Pour everything into a pot of hot broth and stir it",
         "Roll it up in bread"
       ],
       "why": "The sauce and pork share one bowl. You add noodles and herbs a little at a time."
@@ -332,7 +332,7 @@
       "options": [
         "It looks like incense for the dead",
         "It means you want more",
-        "It’s bad for the chopsticks"
+        "It is thought to make your chopsticks wear out"
       ],
       "why": "Rest them across your bowl or on a chopstick rest instead."
     },
@@ -379,7 +379,7 @@
       "question": "When does Hội An turn its street lights off?",
       "options": [
         "On the 14th night of each lunar month",
-        "Every Saturday",
+        "Every Saturday evening, all through the year",
         "Only at Tết"
       ],
       "why": "It follows the lunar calendar, so the date moves in the calendar you use."
@@ -482,7 +482,7 @@
       "options": [
         "Very little. Scholars still disagree",
         "They were cooking pots",
-        "They were a kind of money"
+        "They were used as a form of money to buy rice"
       ],
       "why": "The makers left no writing, so every explanation is read from the pictures and from where the drums were found."
     },
@@ -738,7 +738,7 @@
       "options": [
         "To show what they sell",
         "To keep it dry",
-        "To bring good luck"
+        "To bring good luck to the boat and its family"
       ],
       "why": "It works better than shouting over boat engines."
     },
@@ -902,7 +902,7 @@
       "question": "What did the Geneva agreements of 1954 do?",
       "options": [
         "Divided the country, for a time, at the 17th parallel",
-        "Made France leave in 1945",
+        "Forced France to leave the whole country straight away in 1945",
         "Reunited North and South"
       ],
       "why": "The line was supposed to last only until elections in 1956. They never took place."
@@ -962,7 +962,7 @@
       "options": [
         "It meant victory to some people and loss to others",
         "Nobody agrees on the date",
-        "It was renamed after a festival"
+        "It was renamed to celebrate the autumn harvest festival"
       ],
       "why": "Hearing which name someone uses, and not correcting them, is good manners as well as good history."
     },
@@ -1085,7 +1085,7 @@
       "question": "What changed for farming families in 1988?",
       "options": [
         "They could make their own decisions",
-        "They had to leave the land",
+        "They had to leave their land and move to the city",
         "They were paid in coupons"
       ],
       "why": "Letting households decide what to grow was one of the reforms with the fastest results."
@@ -1184,7 +1184,7 @@
       "question": "In 2027, which motorbikes are banned from the zone?",
       "options": [
         "Petrol ones used for ride-hailing",
-        "Every private petrol motorbike",
+        "Every private petrol motorbike, without any exception",
         "Electric ones"
       ],
       "why": "The ban covers app-based transport. Private owners are only encouraged to retire older bikes."
@@ -1282,7 +1282,7 @@
       "question": "What does “lá lành đùm lá rách” ask of people?",
       "options": [
         "That those who are better off help those in trouble",
-        "That leaves should be saved for wrapping food",
+        "That leaves should be saved up and kept for wrapping food to share",
         "That everyone should leave the coast"
       ],
       "why": "A whole leaf wraps a torn one: help from whoever can give it."
@@ -1381,7 +1381,7 @@
       "options": [
         "Too few births and a fast-ageing population",
         "Families having far too many children",
-        "People living shorter lives than before"
+        "People living far shorter lives than earlier generations did"
       ],
       "why": "Fertility is below replacement while people live longer."
     },

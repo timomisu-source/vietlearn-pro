@@ -249,7 +249,7 @@
         "prompt": "“điện thoại của anh” means…",
         "options": [
           "your phone (to an older man)",
-          "a phone for sale",
+          "a phone that someone nearby is selling",
           "my phone"
         ],
         "why": "Anh is “you” here."
@@ -1268,7 +1268,7 @@
         "prompt": "“Tôi biết bơi” means…",
         "options": [
           "I can swim (I know how)",
-          "I like swimming",
+          "I really like going swimming",
           "I am swimming"
         ],
         "why": "Biết is learned skill."
@@ -1793,7 +1793,7 @@
         "options": [
           "a motorbike taxi",
           "a bus",
-          "a bicycle"
+          "a bicycle that you pedal yourself"
         ],
         "why": "Literally “hugging vehicle”."
       }
@@ -2511,7 +2511,7 @@
         "options": [
           "you (older brother) are taller than me",
           "I am taller than you",
-          "we are the same height"
+          "you are exactly as tall as your older brother"
         ],
         "why": "Hơn: more than."
       },
@@ -2610,7 +2610,7 @@
         "prompt": "“Để lần khác nhé” is…",
         "options": [
           "a polite “another time”",
-          "a firm yes",
+          "a firm yes with a time already fixed",
           "a greeting"
         ],
         "why": "Lần khác: another time."

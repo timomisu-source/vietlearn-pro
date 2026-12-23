@@ -2,7 +2,7 @@ import { LESSONS, TESTS } from '@/content/lessons';
 import { readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { CLIPS, EPISODES, PHRASE_GROUPS, PHRASES, PROVERBS, READINGS, SCENARIOS, SENTENCES, sentenceText, STORIES, VOCAB, WORDS } from '@/content/library';
-import { DIALECTS } from '@/content/types';
+import { DIALECTS, LEVELS } from '@/content/types';
 import { choicesFor, dailyPick, daysBetween, questsFor, shuffle, sniperWords, soundOf, stageTones, suggestedStage } from '@/engine/practice';
 import { lintVietnamese, stripTone, toneOf } from '@/engine/vietnamese';
 
@@ -123,4 +123,18 @@ it('does not give the right conversation reply away by its length', () => {
   const turns = SCENARIOS.flatMap((s) => s.turns);
   const longest = turns.filter((t) => t.replies[0] !== undefined && t.replies[0].vi.length >= Math.max(...t.replies.map((r) => r.vi.length)));
   expect(longest.length / turns.length).toBeLessThan(0.5);
+});
+
+it('never lets the longest answer give the question away', () => {
+  const share = (sets: readonly (readonly string[])[]) =>
+    sets.filter(([right = '', ...wrong]) => wrong.every((other) => right.length > other.length)).length / sets.length;
+  const groups = {
+    ...Object.fromEntries(LEVELS.map((level) => [`${level} lessons`, LESSONS.filter((l) => l.level === level).flatMap((l) => l.checks.map((c) => c.options))])),
+    ...Object.fromEntries(LEVELS.map((level) => [`${level} tests`, TESTS.filter((t) => t.level === level).flatMap((t) => t.turns.map((u) => u.options))])),
+    stories: STORIES.map((s) => s.check.options),
+    'reading and listening': [...READINGS, ...EPISODES].flatMap((r) => r.questions.map((q) => q.options)),
+    talk: SCENARIOS.flatMap((s) => s.turns.map((t) => t.replies.map((r) => r.vi))),
+  };
+  // Chance is one in three.
+  for (const [name, sets] of Object.entries(groups)) expect(share(sets), name).toBeLessThanOrEqual(0.4);
 });
