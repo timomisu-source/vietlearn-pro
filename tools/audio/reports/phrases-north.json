@@ -7732,5 +7732,39 @@
   "kept": false,
   "text": "giường nằm",
   "heard": "Dừng năm."
+ },
+ "north/f/l-a2-02-b1": {
+  "score": 0.88,
+  "kept": true,
+  "text": "một vé khứ hồi đi Đà Nẵng",
+  "heard": "Một váy khứ hối đi đàn nẵng.",
+  "ms": 1727
+ },
+ "north/f/l-a2-02-b2": {
+  "score": 0.9,
+  "kept": true,
+  "text": "xe đến nơi lúc sáu giờ",
+  "heard": "xe đến nơi lúc 6 giờ.",
+  "ms": 1590
+ },
+ "north/f/l-a2-03-1": {
+  "score": 1.0,
+  "kept": true,
+  "text": "dự định",
+  "heard": "dự định.",
+  "ms": 628
+ },
+ "north/f/l-a2-03-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chuyến đi",
+  "heard": "Chuyến đi.",
+  "ms": 697
+ },
+ "north/f/l-a2-03-3": {
+  "score": 0.36,
+  "kept": false,
+  "text": "ở lại",
+  "heard": "Alight."
  }
 }

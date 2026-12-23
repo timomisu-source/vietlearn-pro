@@ -634,11 +634,16 @@ On the owner's instruction, each agent scanned the finished foundation, picked t
 - [x] R93 Mistakes review, listening and speaking tests, badges, short audio episodes
 - [x] R94 A dedicated security check before publishing (nothing critical or high found)
 - [x] R95 At least 30 conversations across varied themes (30)
-- [ ] R96 At least 30 lesson parts in every level A0 to C2. **A0 done (30), A1 to C2 to write** (replaces the 70-lesson plan)
+- [x] R96 At least 30 lesson parts in every level A0 to C2. **all 210 written** (replaces the 70-lesson plan)
 - [x] R97 15 simulated learners tried the app (one agent, not real people); urgent findings fixed
 - [x] R98 Use Sonnet 5.6 for all work unless the owner asks for another model
 
-Still open from the simulated learners: a travel phrase pack, and word games and suggestions that follow the chosen level.
+Second round, 20 simulated learners (one agent, not real people): level-aware games and quizzes, plausible wrong replies in B1 to C2 tests, single-order build tiles, six travel phrases, start at B2 to C2, and fixes to five lines of content. Still open: longest answer is still right more often than chance in B2+ Talk replies, lesson checks and story checks; content needs a native-speaker review.
+
+- [x] R99 Ten Explore sections on modern Vietnam, dated (31 stories)
+- [x] R100 A test with a conversation after every five lessons
+- [x] R101 Sound and interaction across tabs, with an off switch
+- [ ] R102 Recorded voices for every lesson part (recording in batches)
 
 ### 8.10 Phases
 - [x] Phase 1: Audit & Blueprint

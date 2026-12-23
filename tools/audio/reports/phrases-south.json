@@ -7124,5 +7124,37 @@
   "kept": false,
   "text": "một chiều",
   "heard": "Một kiểu."
+ },
+ "south/f/l-a2-02-3": {
+  "score": 0.62,
+  "kept": false,
+  "text": "khứ hồi",
+  "heard": "Cứ hội!"
+ },
+ "south/f/l-a2-02-4": {
+  "score": 0.82,
+  "kept": true,
+  "text": "khởi hành",
+  "heard": "Khởi hắn.",
+  "ms": 630
+ },
+ "south/f/l-a2-02-5": {
+  "score": 0.57,
+  "kept": false,
+  "text": "đến nơi",
+  "heard": "Đến đây"
+ },
+ "south/f/l-a2-02-6": {
+  "score": 1.0,
+  "kept": true,
+  "text": "xe lửa",
+  "heard": "Xe lửa",
+  "ms": 649
+ },
+ "south/f/l-a2-02-7": {
+  "score": 0.44,
+  "kept": false,
+  "text": "giường nằm",
+  "heard": "Kiểu nắm."
  }
 }
