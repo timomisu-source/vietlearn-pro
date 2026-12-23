@@ -32,6 +32,7 @@ RATE = 48_000
 WORD_TAKES = 10
 PHRASE_TAKES = 2
 PHRASE_MATCH = 0.8
+AGAIN_ROUNDS = 2
 MARKS = {"\u0300": "huyen", "\u0301": "sac", "\u0309": "hoi", "\u0303": "nga", "\u0323": "nang"}
 
 
@@ -218,7 +219,7 @@ def record_phrases(tts, voices, shard, only_missing, again=False):
     # A second go at longer lines that failed, those heard with figures first.
     lines = list(spoken_lines(dialect))
     if again:
-        lines = [line for line in lines if (e := old.get(f"{dialect}/{line[0]}/{line[1]}")) and not e["kept"] and "again" not in e and len(plain(e["text"]).split()) > 1]
+        lines = [line for line in lines if (e := old.get(f"{dialect}/{line[0]}/{line[1]}")) and not e["kept"] and int(e.get("again", 0)) < AGAIN_ROUNDS and len(plain(e["text"]).split()) > 1]
         lines.sort(key=lambda line: not re.search(r"\d", old[f"{dialect}/{line[0]}/{line[1]}"]["heard"]))
     for speaker, clip, text in lines:
         key = f"{dialect}/{speaker}/{clip}"
@@ -238,7 +239,7 @@ def record_phrases(tts, voices, shard, only_missing, again=False):
         match, wave, heard = best
         report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
         if again:
-            report[key]["again"] = True
+            report[key]["again"] = int(old[key].get("again", 0)) + 1
         if match >= PHRASE_MATCH:
             report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
         if len(report) % 5 == 0:
