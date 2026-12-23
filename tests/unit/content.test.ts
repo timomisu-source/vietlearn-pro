@@ -1,5 +1,7 @@
+import { lessonSchema } from '@/content/schema';
+import { LESSONS } from '@/content/lessons';
 import { expect, it } from 'vitest';
-import { A0_LESSONS, LEVEL_PLANS } from '@/content/curriculum';
+import { LEVEL_PLANS } from '@/content/curriculum';
 import { lexemeSchema, scenarioSchema } from '@/content/schema';
 import { LEVELS, TONES } from '@/content/types';
 import { TONE_INFO } from '@/content/tones';
@@ -34,10 +36,15 @@ it('merges hỏi and ngã in the South only', () => {
   expect(hoi?.contour.north).not.toEqual(nga?.contour.north);
 });
 
-it('plans all seven levels in order, 70 lessons in total', () => {
+it('plans all seven levels in order, 30 lesson parts each', () => {
   expect(LEVEL_PLANS.map((p) => p.level)).toEqual([...LEVELS]);
-  expect(LEVEL_PLANS.reduce((sum, p) => sum + p.lessons, 0)).toBe(70);
-  expect(A0_LESSONS).toHaveLength(LEVEL_PLANS[0]?.lessons ?? 0);
+  expect(LEVEL_PLANS.reduce((sum, p) => sum + p.lessons, 0)).toBe(210);
+  expect(LESSONS).toHaveLength(LEVEL_PLANS[0]?.lessons ?? 0);
+  for (const lesson of LESSONS) lessonSchema.parse(lesson);
+  const ids = LESSONS.flatMap((l) => [l.id, ...l.words.map((w) => w.id), ...l.builds.map((b) => b.id)]);
+  expect(new Set(ids).size).toBe(ids.length);
+  for (const l of LESSONS) for (const c of l.checks) expect(new Set(c.options).size).toBe(3);
+  for (const l of LESSONS) for (const w of l.words) expect(lintVietnamese(w.south ?? w.text), w.text).toEqual([]);
 });
 
 it('uses possible Vietnamese for places and ranks', () => {

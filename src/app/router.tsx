@@ -26,6 +26,7 @@ export const routes: RouteObject[] = [
           { path: 'learn', lazy: async () => ({ Component: (await import('@/features/learn/Learn')).Learn }) },
           { path: 'learn/tones', lazy: async () => ({ Component: (await import('@/features/learn/ToneExplorer')).ToneExplorer }) },
           { path: 'learn/phrases', lazy: async () => ({ Component: (await import('@/features/learn/Phrases')).Phrases }) },
+          { path: 'learn/:id', lazy: async () => ({ Component: (await import('@/features/learn/LessonPage')).LessonPage }) },
           { path: 'talk', lazy: async () => ({ Component: (await import('@/features/talk/Talk')).Talk }) },
           { path: 'play', lazy: async () => ({ Component: (await import('@/features/play/Play')).Play }) },
           { path: 'play/tone-sniper', lazy: async () => ({ Component: (await import('@/features/play/ToneSniper')).ToneSniper }) },

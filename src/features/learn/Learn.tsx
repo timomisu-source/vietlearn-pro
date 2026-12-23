@@ -1,18 +1,26 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
+import { Link } from 'react-router';
 import { useSettings } from '@/app/settings';
-import { A0_LESSONS, LEVEL_PLANS } from '@/content/curriculum';
+import { useProgress } from '@/app/progress';
+import { LEVEL_PLANS } from '@/content/curriculum';
+import { LESSONS } from '@/content/lessons';
 import { ButtonLink, PageHeader } from '@/design/ui';
 
 export function Learn() {
   const startLevel = useSettings((s) => s.startLevel);
+  const activities = useProgress((s) => s.activities);
+  const done = new Set(activities.map((a) => a.refId));
+  const next = LESSONS.find((l) => !done.has(`lesson:${l.id}`));
+
   return (
     <>
       <title>Learn · VietLearn Pro</title>
       <PageHeader title="Your path, north to south">
-        Seven levels, each named for a stop on the way from Hà Nội to Cà Mau. Lessons are being written now, starting with A0.
+        Seven levels, each named for a stop on the way from Hà Nội to Cà Mau. A0 is ready now; the other levels are being written one at a time.
       </PageHeader>
       <p className="mb-8 flex flex-wrap gap-3">
-        <ButtonLink to="/practice">Practice and review</ButtonLink>
+        {next && <ButtonLink to={`/learn/${next.id}`}>{next.id === 'a0-01' ? 'Start lesson 1' : `Continue: ${next.title}`}</ButtonLink>}
+        <ButtonLink to="/practice" variant="quiet">Practice and review</ButtonLink>
         <ButtonLink to="/talk" variant="quiet">Conversations</ButtonLink>
         <ButtonLink to="/read" variant="quiet">Read and listen</ButtonLink>
       </p>
@@ -24,7 +32,7 @@ export function Learn() {
               {plan.level} · {plan.title}
             </h2>
             <p className="text-sm font-semibold text-gold">
-              <span lang="vi">{plan.stop}</span> · {plan.lessons} lessons planned{plan.level === startLevel && ' · You start here'}
+              <span lang="vi">{plan.stop}</span> · {plan.lessons} lesson parts{plan.level !== 'A0' && ' planned'}{plan.level === startLevel && ' · You start here'}
             </p>
             <p className="mt-2 max-w-xl">{plan.canDo}</p>
             {plan.level === 'A0' && (
@@ -33,10 +41,21 @@ export function Learn() {
                   Explore the six tones <ArrowRight aria-hidden="true" size={18} />
                 </ButtonLink>
                 <ButtonLink to="/learn/phrases" variant="quiet" className="ml-3 mt-4">First phrases</ButtonLink>
-                <details className="mt-4 max-w-xl">
-                  <summary className="min-h-11 cursor-pointer py-2 font-semibold text-lacquer">See the 12 lessons in A0</summary>
-                  <ol className="mt-2 list-decimal space-y-1.5 pl-6 text-muted">
-                    {A0_LESSONS.map((title) => <li key={title}>{title}</li>)}
+                <details className="mt-4 max-w-xl" open={Boolean(next)}>
+                  <summary className="min-h-11 cursor-pointer py-2 font-semibold text-lacquer">
+                    All {LESSONS.length} lessons in A0 · {LESSONS.filter((l) => done.has(`lesson:${l.id}`)).length} done
+                  </summary>
+                  <ol className="mt-2 divide-y divide-line">
+                    {LESSONS.map((lesson, n) => (
+                      <li key={lesson.id}>
+                        <Link to={`/learn/${lesson.id}`} viewTransition className="flex min-h-12 items-center gap-3 py-2">
+                          <span className={`grid size-8 shrink-0 place-items-center rounded-full border-2 text-sm font-bold ${done.has(`lesson:${lesson.id}`) ? 'border-jade text-jade' : lesson === next ? 'border-lacquer text-lacquer' : 'border-line text-muted'}`}>
+                            {done.has(`lesson:${lesson.id}`) ? <Check aria-hidden="true" size={16} /> : n + 1}
+                          </span>
+                          <span>{lesson.title}{done.has(`lesson:${lesson.id}`) && <span className="sr-only"> (done)</span>}</span>
+                        </Link>
+                      </li>
+                    ))}
                   </ol>
                 </details>
               </>

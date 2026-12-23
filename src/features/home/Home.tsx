@@ -2,6 +2,7 @@ import { ArrowRight, Check, Flame } from 'lucide-react';
 import { Link } from 'react-router';
 import { useProgress } from '@/app/progress';
 import { useSettings } from '@/app/settings';
+import { LESSONS } from '@/content/lessons';
 import { PROVERBS, STORIES, TET_DAYS } from '@/content/library';
 import { LacSays } from '@/design/Mascot';
 import { Speak } from '@/design/Speak';
@@ -34,8 +35,12 @@ export function Home() {
   const tet = TET_DAYS.find((t) => t.date >= today);
   const daysToTet = tet ? daysBetween(today, tet.date) : null;
 
+  const lessonDone = activities.some((a) => a.day === today && a.kind === 'lesson' && a.refId.startsWith('lesson:'));
+  const lesson = LESSONS.find((l) => !read.has(`lesson:${l.id}`));
   const steps = [
-    { done: quests.voice, to: '/learn/phrases', title: 'Learn a set of phrases', detail: 'Listen, then test yourself' },
+    lesson || lessonDone
+      ? { done: lessonDone, to: lesson ? `/learn/${lesson.id}` : '/learn', title: 'Take one lesson', detail: lesson?.title ?? 'A0 is finished' }
+      : { done: quests.voice, to: '/learn/phrases', title: 'Learn a set of phrases', detail: 'Listen, then test yourself' },
     { done: quests.ear, to: '/play/tone-sniper', title: 'Play one Tone Sniper', detail: 'Ten words, about a minute' },
     { done: quests.culture, to: `/explore/${story?.id ?? ''}`, title: 'Read a story', detail: story?.title ?? '' },
   ];

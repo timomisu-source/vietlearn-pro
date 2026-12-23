@@ -33,27 +33,18 @@ export const lexemeSchema = z.strictObject({
   review: reviewSchema,
 });
 
-const choice = z.strictObject({ text, correct: z.boolean(), feedback: text });
-
-export const lessonStepSchema = z.discriminatedUnion('kind', [
-  z.strictObject({ kind: z.literal('hook'), title: text, body: text }),
-  z.strictObject({ kind: z.literal('present'), lexemeId: id }),
-  z.strictObject({ kind: z.literal('notice'), title: text, body: text }),
-  z.strictObject({ kind: z.literal('choose'), prompt: text, choices: z.array(choice).min(2) }),
-  z.strictObject({ kind: z.literal('build'), en: text, answer: z.array(text).min(2), explanation: text }),
-  z.strictObject({ kind: z.literal('recap'), body: text }),
-]);
 
 export const lessonSchema = z.strictObject({
-  id,
+  id: z.string().regex(/^(a0|a1|a2|b1|b2|c1|c2)-\d{2}$/),
   level: levelSchema,
-  order: z.int().positive(),
   title: text,
-  minutes: z.int().min(3).max(15),
   canDo: text,
-  steps: z.array(lessonStepSchema).min(3),
-  lexemeIds: z.array(id),
-  cultureId: id.optional(),
+  hook: z.strictObject({ title: text, body: text }),
+  words: z.array(z.strictObject({ id, text, en: text, south: text.optional() })).min(3),
+  notes: z.array(z.strictObject({ title: text, body: text })).min(1),
+  checks: z.array(z.strictObject({ prompt: text, options: z.array(text).length(3), why: text })).min(3),
+  builds: z.array(z.strictObject({ id, en: text, parts: z.array(text).min(2), why: text })).min(1),
+  recap: text,
 });
 
 const replySchema = z.strictObject({
@@ -89,6 +80,5 @@ export const cultureStorySchema = z.strictObject({
 
 export type Lexeme = z.infer<typeof lexemeSchema>;
 export type Lesson = z.infer<typeof lessonSchema>;
-export type LessonStep = z.infer<typeof lessonStepSchema>;
 export type Scenario = z.infer<typeof scenarioSchema>;
 export type CultureStory = z.infer<typeof cultureStorySchema>;

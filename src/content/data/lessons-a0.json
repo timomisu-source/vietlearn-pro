@@ -1,0 +1,2931 @@
+[
+ {
+  "id": "a0-01",
+  "level": "A0",
+  "title": "How Vietnamese sounds",
+  "canDo": "Say what a syllable and a tone are, and hear that tone changes meaning.",
+  "words": [
+   {
+    "id": "l-a0-01-1",
+    "text": "ma",
+    "en": "ghost"
+   },
+   {
+    "id": "l-a0-01-2",
+    "text": "má",
+    "en": "mother (Southern), cheek"
+   },
+   {
+    "id": "l-a0-01-3",
+    "text": "mà",
+    "en": "but"
+   },
+   {
+    "id": "l-a0-01-4",
+    "text": "mả",
+    "en": "grave"
+   },
+   {
+    "id": "l-a0-01-5",
+    "text": "mã",
+    "en": "horse (in Sino-Vietnamese words), code"
+   },
+   {
+    "id": "l-a0-01-6",
+    "text": "mạ",
+    "en": "rice seedling"
+   }
+  ],
+  "notes": [
+   {
+    "title": "One syllable at a time",
+    "body": "Each written chunk is one beat: Việt Nam is two beats. Say each beat clearly and give it its own tune."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "What changes between “ma” and “má”?",
+    "options": [
+     "The tone, and with it the meaning",
+     "Only how loudly you say it",
+     "Nothing, they are the same word"
+    ],
+    "why": "The mark over the vowel is a tone, and a different tone makes a different word."
+   },
+   {
+    "prompt": "How many syllables are in “Việt Nam”?",
+    "options": [
+     "Two",
+     "One",
+     "Three"
+    ],
+    "why": "Each space separates one syllable."
+   },
+   {
+    "prompt": "Which word has no tone mark?",
+    "options": [
+     "ma",
+     "mà",
+     "mạ"
+    ],
+    "why": "No mark means the level tone, ngang."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-01-b1",
+    "en": "This is mum (Southern)",
+    "parts": [
+     "đây",
+     "là",
+     "má"
+    ],
+    "why": "Má rises with sắc."
+   }
+  ],
+  "hook": {
+   "title": "Every beat carries a tune",
+   "body": "Vietnamese is written with Latin letters, so you can already recognise most of them. The new part is that each syllable is sung on a tone, and the tone is part of the word."
+  },
+  "recap": "Tone is part of the word. Listen to the tune, not only the letters."
+ },
+ {
+  "id": "a0-02",
+  "level": "A0",
+  "title": "Two tones: ngang and huyền",
+  "canDo": "Say a level syllable and a low falling one.",
+  "words": [
+   {
+    "id": "l-a0-02-1",
+    "text": "ba",
+    "en": "three, or father (Southern)"
+   },
+   {
+    "id": "l-a0-02-2",
+    "text": "bà",
+    "en": "grandmother, or a polite word for an older woman"
+   },
+   {
+    "id": "l-a0-02-3",
+    "text": "la",
+    "en": "to shout"
+   },
+   {
+    "id": "l-a0-02-4",
+    "text": "là",
+    "en": "to be"
+   },
+   {
+    "id": "l-a0-02-5",
+    "text": "cha",
+    "en": "father"
+   },
+   {
+    "id": "l-a0-02-6",
+    "text": "chà",
+    "en": "to rub"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Keep ngang flat",
+    "body": "English voices tend to fall at the end of a sentence. Hold ngang level right to the end."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which one falls?",
+    "options": [
+     "bà",
+     "ba",
+     "la"
+    ],
+    "why": "The huyền mark ` means a low, falling tune."
+   },
+   {
+    "prompt": "“là” means…",
+    "options": [
+     "to be",
+     "to shout",
+     "three"
+    ],
+    "why": "Là with huyền links a name or a thing: Tôi là Lan."
+   },
+   {
+    "prompt": "Which tone has no mark?",
+    "options": [
+     "ngang",
+     "huyền",
+     "sắc"
+    ],
+    "why": "Ngang is the unmarked, level tone."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-02-b1",
+    "en": "Grandmother is…",
+    "parts": [
+     "bà",
+     "là"
+    ],
+    "why": "Both fall: hear how low they stay."
+   }
+  ],
+  "hook": {
+   "title": "Start with the calm pair",
+   "body": "Ngang is flat and relaxed, with no mark. Huyền has a mark leaning left and slides gently down, like a sigh."
+  },
+  "recap": "Ngang stays flat. Huyền slides down."
+ },
+ {
+  "id": "a0-03",
+  "level": "A0",
+  "title": "Two more: sắc and nặng",
+  "canDo": "Say a rising syllable and a heavy, short one.",
+  "words": [
+   {
+    "id": "l-a0-03-1",
+    "text": "cá",
+    "en": "fish"
+   },
+   {
+    "id": "l-a0-03-2",
+    "text": "cà",
+    "en": "eggplant (small round kind)"
+   },
+   {
+    "id": "l-a0-03-3",
+    "text": "đá",
+    "en": "ice, or stone"
+   },
+   {
+    "id": "l-a0-03-4",
+    "text": "lạ",
+    "en": "strange"
+   },
+   {
+    "id": "l-a0-03-5",
+    "text": "lá",
+    "en": "leaf"
+   },
+   {
+    "id": "l-a0-03-6",
+    "text": "mẹ",
+    "en": "mother"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Nặng is short",
+    "body": "Do not let nặng trail on. Drop your voice and close your throat."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which word means “fish”?",
+    "options": [
+     "cá",
+     "cà",
+     "ca"
+    ],
+    "why": "Cá rises with sắc."
+   },
+   {
+    "prompt": "Where is the nặng mark?",
+    "options": [
+     "Under the vowel",
+     "Over the vowel",
+     "After the word"
+    ],
+    "why": "Nặng is the only tone marked underneath."
+   },
+   {
+    "prompt": "Which of these rises?",
+    "options": [
+     "đá",
+     "lạ",
+     "cà"
+    ],
+    "why": "Sắc rises."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-03-b1",
+    "en": "A strange leaf",
+    "parts": [
+     "lá",
+     "lạ"
+    ],
+    "why": "The noun comes first and the describing word after it."
+   }
+  ],
+  "hook": {
+   "title": "Up, and down with a stop",
+   "body": "Sắc (a mark leaning right) rises, like a surprised “huh?”. Nặng (a dot below) drops and stops short."
+  },
+  "recap": "Sắc goes up. Nặng drops and stops."
+ },
+ {
+  "id": "a0-04",
+  "level": "A0",
+  "title": "Hỏi and ngã, and why Saigon merges them",
+  "canDo": "Recognise the two bending tones in both accents.",
+  "words": [
+   {
+    "id": "l-a0-04-1",
+    "text": "hỏi",
+    "en": "to ask"
+   },
+   {
+    "id": "l-a0-04-2",
+    "text": "ngã",
+    "en": "to fall over",
+    "south": "té"
+   },
+   {
+    "id": "l-a0-04-3",
+    "text": "cả",
+    "en": "all"
+   },
+   {
+    "id": "l-a0-04-4",
+    "text": "cũ",
+    "en": "old (of things)"
+   },
+   {
+    "id": "l-a0-04-5",
+    "text": "củ",
+    "en": "bulb, root vegetable"
+   },
+   {
+    "id": "l-a0-04-6",
+    "text": "sữa",
+    "en": "milk"
+   }
+  ],
+  "notes": [
+   {
+    "title": "If you speak Southern",
+    "body": "You can say hỏi and ngã the same way, as many Southerners do. You still need both marks when writing."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which word means “old”, for objects?",
+    "options": [
+     "cũ",
+     "củ",
+     "cú"
+    ],
+    "why": "Cũ has ngã. Củ with hỏi is a root vegetable."
+   },
+   {
+    "prompt": "In everyday Southern speech, hỏi and ngã are…",
+    "options": [
+     "usually pronounced alike",
+     "never used",
+     "swapped with sắc"
+    ],
+    "why": "The spelling keeps them apart even though the sound often does not."
+   },
+   {
+    "prompt": "Which mark is hỏi?",
+    "options": [
+     "The small hook",
+     "The wave",
+     "The dot"
+    ],
+    "why": "Think of the hook as a question mark without its dot, and hỏi means “to ask”."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-04-b1",
+    "en": "An old bulb",
+    "parts": [
+     "củ",
+     "cũ"
+    ],
+    "why": "Hỏi then ngã: củ is the thing, cũ describes it."
+   }
+  ],
+  "hook": {
+   "title": "The two tricky ones",
+   "body": "Hỏi (a small hook) dips. In the North, ngã (a wave) breaks in the middle and jumps up. In Southern speech the two usually sound alike."
+  },
+  "recap": "You have now met all six tones."
+ },
+ {
+  "id": "a0-05",
+  "level": "A0",
+  "title": "Vowels: a, ă, â",
+  "canDo": "Tell the three a-like vowels apart.",
+  "words": [
+   {
+    "id": "l-a0-05-1",
+    "text": "ăn",
+    "en": "to eat"
+   },
+   {
+    "id": "l-a0-05-2",
+    "text": "an",
+    "en": "peaceful, safe"
+   },
+   {
+    "id": "l-a0-05-3",
+    "text": "ân",
+    "en": "kindness, favour"
+   },
+   {
+    "id": "l-a0-05-4",
+    "text": "năm",
+    "en": "five, or year"
+   },
+   {
+    "id": "l-a0-05-5",
+    "text": "nấm",
+    "en": "mushroom"
+   },
+   {
+    "id": "l-a0-05-6",
+    "text": "Nam",
+    "en": "south, or a name"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Long, short, and in between",
+    "body": "a is long and open, ă is the same mouth shape but quick, â is like the u in “cup”."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which means “to eat”?",
+    "options": [
+     "ăn",
+     "an",
+     "ân"
+    ],
+    "why": "The curve over ă makes it short."
+   },
+   {
+    "prompt": "“nấm” is a…",
+    "options": [
+     "mushroom",
+     "year",
+     "direction"
+    ],
+    "why": "Â plus sắc."
+   },
+   {
+    "prompt": "The hat on â is…",
+    "options": [
+     "part of the letter",
+     "a tone",
+     "optional"
+    ],
+    "why": "Â is its own letter and can also carry a tone: ấ, ầ, ẩ."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-05-b1",
+    "en": "Five mushrooms",
+    "parts": [
+     "năm",
+     "cây",
+     "nấm"
+    ],
+    "why": "Number, counting word, thing."
+   }
+  ],
+  "hook": {
+   "title": "Three letters, three sounds",
+   "body": "The marks on these letters are not tones. They make different vowels."
+  },
+  "recap": "a long, ă short, â like “cup”."
+ },
+ {
+  "id": "a0-06",
+  "level": "A0",
+  "title": "Vowels: o, ô, ơ",
+  "canDo": "Tell the three o-like vowels apart.",
+  "words": [
+   {
+    "id": "l-a0-06-1",
+    "text": "co",
+    "en": "to curl up"
+   },
+   {
+    "id": "l-a0-06-2",
+    "text": "cô",
+    "en": "aunt, female teacher, Miss"
+   },
+   {
+    "id": "l-a0-06-3",
+    "text": "cơ",
+    "en": "muscle"
+   },
+   {
+    "id": "l-a0-06-4",
+    "text": "bò",
+    "en": "cow, beef"
+   },
+   {
+    "id": "l-a0-06-5",
+    "text": "bố",
+    "en": "father (Northern)",
+    "south": "ba"
+   },
+   {
+    "id": "l-a0-06-6",
+    "text": "bơ",
+    "en": "butter, avocado"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Round or flat",
+    "body": "For ô round your lips. For ơ relax them flat."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which means “beef”?",
+    "options": [
+     "bò",
+     "bỏ",
+     "bơ"
+    ],
+    "why": "Bò also means cow."
+   },
+   {
+    "prompt": "You would call a female teacher…",
+    "options": [
+     "cô",
+     "co",
+     "cơ"
+    ],
+    "why": "Cô is also a polite word for a woman of your parents' generation."
+   },
+   {
+    "prompt": "“bơ” can mean…",
+    "options": [
+     "avocado",
+     "shoe",
+     "road"
+    ],
+    "why": "It also means butter."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-06-b1",
+    "en": "Avocado and beef",
+    "parts": [
+     "bơ",
+     "và",
+     "bò"
+    ],
+    "why": "One mark changes both the vowel and the word."
+   }
+  ],
+  "hook": {
+   "title": "Watch your lips",
+   "body": "o is open, ô is rounded like “go” without the glide, ơ is unrounded like “her” without the r."
+  },
+  "recap": "o open, ô round, ơ flat."
+ },
+ {
+  "id": "a0-07",
+  "level": "A0",
+  "title": "Vowels: e, ê, i, u, ư",
+  "canDo": "Finish the vowel set.",
+  "words": [
+   {
+    "id": "l-a0-07-1",
+    "text": "me",
+    "en": "tamarind"
+   },
+   {
+    "id": "l-a0-07-2",
+    "text": "mê",
+    "en": "to be crazy about"
+   },
+   {
+    "id": "l-a0-07-3",
+    "text": "đi",
+    "en": "to go"
+   },
+   {
+    "id": "l-a0-07-4",
+    "text": "thu",
+    "en": "autumn"
+   },
+   {
+    "id": "l-a0-07-5",
+    "text": "thư",
+    "en": "letter"
+   },
+   {
+    "id": "l-a0-07-6",
+    "text": "tư",
+    "en": "four (in some uses), private"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The odd one: ư",
+    "body": "Say “oo”, then spread your lips into a smile without moving your tongue."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which means “letter”, the kind you post?",
+    "options": [
+     "thư",
+     "thu",
+     "the"
+    ],
+    "why": "The horn on ư changes the sound."
+   },
+   {
+    "prompt": "Which means “to go”?",
+    "options": [
+     "đi",
+     "đe",
+     "đu"
+    ],
+    "why": "Đi is one of the most useful verbs."
+   },
+   {
+    "prompt": "“mùa thu” is…",
+    "options": [
+     "autumn",
+     "a letter",
+     "a market"
+    ],
+    "why": "Mùa means season."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-07-b1",
+    "en": "To go in autumn",
+    "parts": [
+     "đi",
+     "vào",
+     "mùa thu"
+    ],
+    "why": "Vào means in or into."
+   }
+  ],
+  "hook": {
+   "title": "The smile and the grin",
+   "body": "e is like “bed”, ê like “café”, i and y like “see”, u like “too”, and ư is “oo” with spread lips."
+  },
+  "recap": "You know all the vowels."
+ },
+ {
+  "id": "a0-08",
+  "level": "A0",
+  "title": "Easy consonants and the surprises",
+  "canDo": "Read the consonants that sound different from English.",
+  "words": [
+   {
+    "id": "l-a0-08-1",
+    "text": "ca",
+    "en": "a mug, or a work shift"
+   },
+   {
+    "id": "l-a0-08-2",
+    "text": "to",
+    "en": "big"
+   },
+   {
+    "id": "l-a0-08-3",
+    "text": "tô",
+    "en": "big bowl"
+   },
+   {
+    "id": "l-a0-08-4",
+    "text": "xa",
+    "en": "far"
+   },
+   {
+    "id": "l-a0-08-5",
+    "text": "sa",
+    "en": "to fall (in literary words)"
+   },
+   {
+    "id": "l-a0-08-6",
+    "text": "phở",
+    "en": "phở, rice noodle soup"
+   }
+  ],
+  "notes": [
+   {
+    "title": "t, c, k, p have no puff",
+    "body": "Say t as in “stop”, not as in “top”. c, k and q all sound like that k."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "How does “ph” sound?",
+    "options": [
+     "like f",
+     "like p",
+     "like a puff of p"
+    ],
+    "why": "Phở begins with an f sound."
+   },
+   {
+    "prompt": "Vietnamese “t” is closest to the t in…",
+    "options": [
+     "stop",
+     "top",
+     "think"
+    ],
+    "why": "No puff of air."
+   },
+   {
+    "prompt": "A large noodle bowl is a…",
+    "options": [
+     "tô",
+     "to",
+     "tơ"
+    ],
+    "why": "In the South tô is the usual word. In the North people also say bát."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-08-b1",
+    "en": "A big bowl",
+    "parts": [
+     "tô",
+     "to"
+    ],
+    "why": "Thing first, then how it is."
+   }
+  ],
+  "hook": {
+   "title": "Mostly friendly",
+   "body": "b, m, n, l, h and v sound much as you expect. A few look familiar but behave differently."
+  },
+  "recap": "ph is f. t and c come without a puff."
+ },
+ {
+  "id": "a0-09",
+  "level": "A0",
+  "title": "đ, d, gi and r",
+  "canDo": "Say đ correctly and know how d changes by region.",
+  "words": [
+   {
+    "id": "l-a0-09-1",
+    "text": "đa",
+    "en": "banyan tree"
+   },
+   {
+    "id": "l-a0-09-2",
+    "text": "da",
+    "en": "skin, leather"
+   },
+   {
+    "id": "l-a0-09-3",
+    "text": "gia",
+    "en": "family (in compounds)"
+   },
+   {
+    "id": "l-a0-09-4",
+    "text": "ra",
+    "en": "to go out"
+   },
+   {
+    "id": "l-a0-09-5",
+    "text": "đường",
+    "en": "road, or sugar"
+   },
+   {
+    "id": "l-a0-09-6",
+    "text": "dừa",
+    "en": "coconut"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Two accents",
+    "body": "Northern: d, gi and r all sound like z. Southern: d and gi sound like y, and r is often rolled or tapped."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which starts with an English-style d sound?",
+    "options": [
+     "đa",
+     "da",
+     "gia"
+    ],
+    "why": "Only the crossed đ."
+   },
+   {
+    "prompt": "In Hanoi, “da” sounds like…",
+    "options": [
+     "za",
+     "da",
+     "ga"
+    ],
+    "why": "Northern d is a z sound."
+   },
+   {
+    "prompt": "“đường” can mean road or…",
+    "options": [
+     "sugar",
+     "salt",
+     "rice"
+    ],
+    "why": "Context tells you which."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-09-b1",
+    "en": "Coconut sugar",
+    "parts": [
+     "đường",
+     "dừa"
+    ],
+    "why": "Sugar of coconut: the main thing comes first."
+   }
+  ],
+  "hook": {
+   "title": "The crossed letter",
+   "body": "Đ sounds like an English d. Plain d does not: it sounds like z in the North and y in the South."
+  },
+  "recap": "đ is d. d is z or y."
+ },
+ {
+  "id": "a0-10",
+  "level": "A0",
+  "title": "Pairs of letters: ng, nh, th, kh, tr, ch",
+  "canDo": "Read the two-letter consonants.",
+  "words": [
+   {
+    "id": "l-a0-10-1",
+    "text": "nga",
+    "en": "Russia (Nga), or a name"
+   },
+   {
+    "id": "l-a0-10-2",
+    "text": "nhà",
+    "en": "house"
+   },
+   {
+    "id": "l-a0-10-3",
+    "text": "thỏ",
+    "en": "rabbit"
+   },
+   {
+    "id": "l-a0-10-4",
+    "text": "khô",
+    "en": "dry"
+   },
+   {
+    "id": "l-a0-10-5",
+    "text": "trà",
+    "en": "tea"
+   },
+   {
+    "id": "l-a0-10-6",
+    "text": "chè",
+    "en": "sweet soup dessert, or tea leaves (Northern)"
+   }
+  ],
+  "notes": [
+   {
+    "title": "ng at the start",
+    "body": "Practise by saying “singing”, then dropping the “si”. ngh is the same sound, written before i, e and ê."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“nh” sounds like the…",
+    "options": [
+     "ny in canyon",
+     "n in no",
+     "ng in sing"
+    ],
+    "why": "Nhà begins with it."
+   },
+   {
+    "prompt": "“th” is a…",
+    "options": [
+     "t with a puff of air",
+     "th as in think",
+     "th as in this"
+    ],
+    "why": "It is never the English th."
+   },
+   {
+    "prompt": "Which means “tea”?",
+    "options": [
+     "trà",
+     "chà",
+     "tha"
+    ],
+    "why": "In Hanoi tr sounds like ch. In the South it is often more curled."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-10-b1",
+    "en": "Hot tea",
+    "parts": [
+     "trà",
+     "nóng"
+    ],
+    "why": "The thing first, then how it is."
+   }
+  ],
+  "hook": {
+   "title": "Two letters, one sound",
+   "body": "These pairs each make a single sound at the start of a syllable."
+  },
+  "recap": "th is a puffed t. nh is like canyon."
+ },
+ {
+  "id": "a0-11",
+  "level": "A0",
+  "title": "Endings that stop short",
+  "canDo": "Finish a syllable without releasing the last sound.",
+  "words": [
+   {
+    "id": "l-a0-11-1",
+    "text": "tốt",
+    "en": "good"
+   },
+   {
+    "id": "l-a0-11-2",
+    "text": "một",
+    "en": "one"
+   },
+   {
+    "id": "l-a0-11-3",
+    "text": "học",
+    "en": "to study"
+   },
+   {
+    "id": "l-a0-11-4",
+    "text": "sách",
+    "en": "book"
+   },
+   {
+    "id": "l-a0-11-5",
+    "text": "đẹp",
+    "en": "beautiful"
+   },
+   {
+    "id": "l-a0-11-6",
+    "text": "ít",
+    "en": "few, a little"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Close and hold",
+    "body": "Shape the final consonant with your mouth, then stop. No little breath after it."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which tones can a syllable ending in -t carry?",
+    "options": [
+     "sắc or nặng",
+     "any of the six",
+     "only ngang"
+    ],
+    "why": "Stopped syllables are too short for the others."
+   },
+   {
+    "prompt": "“sách” means…",
+    "options": [
+     "book",
+     "clean",
+     "bridge"
+    ],
+    "why": "Sạch with nặng means clean."
+   },
+   {
+    "prompt": "The final p in “đẹp” is…",
+    "options": [
+     "held, with lips closed",
+     "released with a puff",
+     "silent"
+    ],
+    "why": "Close your lips and stop there."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-11-b1",
+    "en": "A good book",
+    "parts": [
+     "sách",
+     "tốt"
+    ],
+    "why": "Noun first, then the description."
+   }
+  ],
+  "hook": {
+   "title": "Do not let it pop",
+   "body": "Final p, t, c and ch are closed and held, never released. Only sắc and nặng can sit on these syllables."
+  },
+  "recap": "Final stops are swallowed, not popped."
+ },
+ {
+  "id": "a0-12",
+  "level": "A0",
+  "title": "Building a syllable",
+  "canDo": "Put a start, a vowel, an ending and a tone together.",
+  "words": [
+   {
+    "id": "l-a0-12-1",
+    "text": "toán",
+    "en": "mathematics"
+   },
+   {
+    "id": "l-a0-12-2",
+    "text": "hoa",
+    "en": "flower"
+   },
+   {
+    "id": "l-a0-12-3",
+    "text": "quê",
+    "en": "home village"
+   },
+   {
+    "id": "l-a0-12-4",
+    "text": "người",
+    "en": "person"
+   },
+   {
+    "id": "l-a0-12-5",
+    "text": "tiếng",
+    "en": "language, sound, hour"
+   },
+   {
+    "id": "l-a0-12-6",
+    "text": "Việt",
+    "en": "Vietnamese"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Where the tone goes",
+    "body": "The mark sits on the main vowel: hoá or hóa are both seen, and in “tiếng” it sits on ê."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Which part of “bạn” is the tone?",
+    "options": [
+     "The dot below",
+     "The b",
+     "The n"
+    ],
+    "why": "The dot is nặng."
+   },
+   {
+    "prompt": "“tiếng Việt” means…",
+    "options": [
+     "the Vietnamese language",
+     "a Vietnamese person",
+     "Vietnamese food"
+    ],
+    "why": "Người Việt is a Vietnamese person."
+   },
+   {
+    "prompt": "“quê” is your…",
+    "options": [
+     "home village",
+     "question",
+     "pen"
+    ],
+    "why": "Quê carries a lot of feeling: it is where your family is from."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-12-b1",
+    "en": "Vietnamese language",
+    "parts": [
+     "tiếng",
+     "Việt"
+    ],
+    "why": "Language + Viet."
+   },
+   {
+    "id": "l-a0-12-b2",
+    "en": "Vietnamese person",
+    "parts": [
+     "người",
+     "Việt"
+    ],
+    "why": "Swap the first word to change the meaning."
+   }
+  ],
+  "hook": {
+   "title": "Four building blocks",
+   "body": "Most syllables are an optional first sound, a vowel, an optional ending and a tone."
+  },
+  "recap": "Start, vowel, ending, tone. You can now sound out any word."
+ },
+ {
+  "id": "a0-13",
+  "level": "A0",
+  "title": "Hello and thank you",
+  "canDo": "Greet someone, thank them and say goodbye.",
+  "words": [
+   {
+    "id": "l-a0-13-1",
+    "text": "xin chào",
+    "en": "hello (polite, general)"
+   },
+   {
+    "id": "l-a0-13-2",
+    "text": "chào bạn",
+    "en": "hi (to someone your age)"
+   },
+   {
+    "id": "l-a0-13-3",
+    "text": "cảm ơn",
+    "en": "thank you",
+    "south": "cám ơn"
+   },
+   {
+    "id": "l-a0-13-4",
+    "text": "không có gì",
+    "en": "you're welcome"
+   },
+   {
+    "id": "l-a0-13-5",
+    "text": "tạm biệt",
+    "en": "goodbye"
+   },
+   {
+    "id": "l-a0-13-6",
+    "text": "xin lỗi",
+    "en": "sorry, excuse me"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Add the person",
+    "body": "“Chào” plus a word for the listener sounds warmer than “Xin chào” alone."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Someone gives you a tea. You say…",
+    "options": [
+     "Cảm ơn",
+     "Tạm biệt",
+     "Xin lỗi"
+    ],
+    "why": "Cảm ơn is thank you."
+   },
+   {
+    "prompt": "You bump into someone. You say…",
+    "options": [
+     "Xin lỗi",
+     "Không có gì",
+     "Cảm ơn"
+    ],
+    "why": "Xin lỗi covers sorry and excuse me."
+   },
+   {
+    "prompt": "“Không có gì” answers…",
+    "options": [
+     "thank you",
+     "hello",
+     "goodbye"
+    ],
+    "why": "It means roughly “it's nothing”."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-13-b1",
+    "en": "Thank you (to a friend)",
+    "parts": [
+     "cảm ơn",
+     "bạn"
+    ],
+    "why": "The person comes after the thanks."
+   },
+   {
+    "id": "l-a0-13-b2",
+    "en": "Goodbye (to a friend)",
+    "parts": [
+     "tạm biệt",
+     "bạn"
+    ],
+    "why": "Same pattern."
+   }
+  ],
+  "hook": {
+   "title": "Your first real words",
+   "body": "Vietnamese greetings name the person you speak to. Chào bạn is a safe start with someone your age."
+  },
+  "recap": "Chào, cảm ơn, xin lỗi, tạm biệt."
+ },
+ {
+  "id": "a0-14",
+  "level": "A0",
+  "title": "Anh, chị, em",
+  "canDo": "Choose the right word for someone a bit older or younger.",
+  "words": [
+   {
+    "id": "l-a0-14-1",
+    "text": "anh",
+    "en": "older brother; you (a man a bit older)"
+   },
+   {
+    "id": "l-a0-14-2",
+    "text": "chị",
+    "en": "older sister; you (a woman a bit older)"
+   },
+   {
+    "id": "l-a0-14-3",
+    "text": "em",
+    "en": "younger sibling; you (someone younger)"
+   },
+   {
+    "id": "l-a0-14-4",
+    "text": "chào anh",
+    "en": "hello (to a man a bit older)"
+   },
+   {
+    "id": "l-a0-14-5",
+    "text": "chào chị",
+    "en": "hello (to a woman a bit older)"
+   },
+   {
+    "id": "l-a0-14-6",
+    "text": "chào em",
+    "en": "hello (to someone younger)"
+   }
+  ],
+  "notes": [
+   {
+    "title": "It works both ways",
+    "body": "When you speak to an older man you call him anh, and you call yourself em. The words change with who is talking."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "Greeting a woman slightly older than you",
+    "options": [
+     "Chào chị",
+     "Chào anh",
+     "Chào em"
+    ],
+    "why": "Chị is older sister."
+   },
+   {
+    "prompt": "A man a bit older calls you…",
+    "options": [
+     "em",
+     "anh",
+     "chị"
+    ],
+    "why": "You are the younger one."
+   },
+   {
+    "prompt": "With an older man, you call yourself…",
+    "options": [
+     "em",
+     "anh",
+     "bạn"
+    ],
+    "why": "You take the younger role."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-14-b1",
+    "en": "Hello, older brother",
+    "parts": [
+     "chào",
+     "anh"
+    ],
+    "why": "Greeting then person."
+   },
+   {
+    "id": "l-a0-14-b2",
+    "en": "I'm thanking you (younger to an older woman)",
+    "parts": [
+     "em",
+     "cảm ơn",
+     "chị"
+    ],
+    "why": "Em is “I”, chị is “you”."
+   }
+  ],
+  "hook": {
+   "title": "Family words for everyone",
+   "body": "Vietnamese people call each other “older brother”, “older sister” or “younger sibling”, even strangers."
+  },
+  "recap": "Pick the word by age and gender, and switch sides when you speak of yourself."
+ },
+ {
+  "id": "a0-15",
+  "level": "A0",
+  "title": "Tôi, bạn, and saying who you are",
+  "canDo": "Introduce yourself and ask someone's name.",
+  "words": [
+   {
+    "id": "l-a0-15-1",
+    "text": "tôi",
+    "en": "I (neutral)"
+   },
+   {
+    "id": "l-a0-15-2",
+    "text": "bạn",
+    "en": "you (friend, same age)"
+   },
+   {
+    "id": "l-a0-15-3",
+    "text": "tên",
+    "en": "name"
+   },
+   {
+    "id": "l-a0-15-4",
+    "text": "là",
+    "en": "to be"
+   },
+   {
+    "id": "l-a0-15-5",
+    "text": "gì",
+    "en": "what"
+   },
+   {
+    "id": "l-a0-15-6",
+    "text": "rất vui",
+    "en": "very glad"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Names",
+    "body": "Vietnamese names run family, middle, given. People use the given name, which comes last."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Tên tôi là Lan” means…",
+    "options": [
+     "My name is Lan",
+     "I like Lan",
+     "Where is Lan?"
+    ],
+    "why": "Tên tôi = name I, so “my name”."
+   },
+   {
+    "prompt": "“Bạn tên là gì?” asks…",
+    "options": [
+     "your name",
+     "your age",
+     "your job"
+    ],
+    "why": "Gì is “what” and goes at the end."
+   },
+   {
+    "prompt": "In Nguyễn Văn An, you call him…",
+    "options": [
+     "An",
+     "Nguyễn",
+     "Văn"
+    ],
+    "why": "The given name comes last."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-15-b1",
+    "en": "My name is Minh",
+    "parts": [
+     "tôi",
+     "tên là",
+     "Minh"
+    ],
+    "why": "“I am named Minh”."
+   },
+   {
+    "id": "l-a0-15-b2",
+    "en": "What is your name?",
+    "parts": [
+     "bạn",
+     "tên",
+     "là",
+     "gì"
+    ],
+    "why": "The question word stays where the answer would go."
+   }
+  ],
+  "hook": {
+   "title": "Neutral ground",
+   "body": "Tôi means I, and is polite but a little distant. It is handy while you are still learning who is older."
+  },
+  "recap": "Tôi tên là… and Bạn tên là gì?"
+ },
+ {
+  "id": "a0-16",
+  "level": "A0",
+  "title": "Elders: cô, chú, bác, ông, bà",
+  "canDo": "Address older people politely.",
+  "words": [
+   {
+    "id": "l-a0-16-1",
+    "text": "cô",
+    "en": "a woman around your parents' age"
+   },
+   {
+    "id": "l-a0-16-2",
+    "text": "chú",
+    "en": "a man a bit younger than your father"
+   },
+   {
+    "id": "l-a0-16-3",
+    "text": "bác",
+    "en": "someone older than your parents"
+   },
+   {
+    "id": "l-a0-16-4",
+    "text": "ông",
+    "en": "grandfather; a man of that age"
+   },
+   {
+    "id": "l-a0-16-5",
+    "text": "bà",
+    "en": "grandmother; a woman of that age"
+   },
+   {
+    "id": "l-a0-16-6",
+    "text": "cháu",
+    "en": "I or you, towards a grandparent's generation"
+   },
+   {
+    "id": "l-a0-16-7",
+    "text": "ạ",
+    "en": "polite ending particle"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The little word “ạ”",
+    "body": "Adding ạ at the end softens what you say to an elder: Cháu chào bà ạ."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "You greet an elderly woman. You say…",
+    "options": [
+     "Cháu chào bà ạ",
+     "Chào em",
+     "Chào bạn"
+    ],
+    "why": "Bà for her, cháu for you, ạ for respect."
+   },
+   {
+    "prompt": "“ạ” adds…",
+    "options": [
+     "politeness",
+     "a question",
+     "past time"
+    ],
+    "why": "It goes at the very end."
+   },
+   {
+    "prompt": "A man slightly younger than your father is…",
+    "options": [
+     "chú",
+     "anh",
+     "ông"
+    ],
+    "why": "Chú is for that generation."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-16-b1",
+    "en": "Hello, grandfather (politely)",
+    "parts": [
+     "cháu",
+     "chào",
+     "ông",
+     "ạ"
+    ],
+    "why": "I, greet, you, respect."
+   }
+  ],
+  "hook": {
+   "title": "Think of your parents' age",
+   "body": "Pick the word by comparing the person with your own family."
+  },
+  "recap": "When unsure, choose the older, more respectful word."
+ },
+ {
+  "id": "a0-17",
+  "level": "A0",
+  "title": "Yes, no, and questions with không",
+  "canDo": "Ask and answer simple yes or no questions.",
+  "words": [
+   {
+    "id": "l-a0-17-1",
+    "text": "không",
+    "en": "no, not; question marker"
+   },
+   {
+    "id": "l-a0-17-2",
+    "text": "có",
+    "en": "yes; to have"
+   },
+   {
+    "id": "l-a0-17-3",
+    "text": "vâng",
+    "en": "yes (polite, Northern)",
+    "south": "dạ"
+   },
+   {
+    "id": "l-a0-17-4",
+    "text": "phải",
+    "en": "correct, right"
+   },
+   {
+    "id": "l-a0-17-5",
+    "text": "khỏe",
+    "en": "well, healthy"
+   },
+   {
+    "id": "l-a0-17-6",
+    "text": "được",
+    "en": "OK, can"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Answering",
+    "body": "Repeat the verb: Khỏe không? Khỏe. Or Không khỏe."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Bạn khỏe không?” means…",
+    "options": [
+     "Are you well?",
+     "You are not well",
+     "Where are you?"
+    ],
+    "why": "Không at the end makes a question."
+   },
+   {
+    "prompt": "“Tôi không khỏe” means…",
+    "options": [
+     "I am not well",
+     "I am well",
+     "Am I well?"
+    ],
+    "why": "Before the verb, không means not."
+   },
+   {
+    "prompt": "A polite Southern “yes” to an elder is…",
+    "options": [
+     "Dạ",
+     "Ừ",
+     "Không"
+    ],
+    "why": "Northerners say vâng, and both say dạ to show respect."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-17-b1",
+    "en": "I am well, thank you",
+    "parts": [
+     "tôi",
+     "khỏe",
+     "cảm ơn"
+    ],
+    "why": "No “am” is needed before a describing word."
+   },
+   {
+    "id": "l-a0-17-b2",
+    "en": "Is that OK?",
+    "parts": [
+     "được",
+     "không"
+    ],
+    "why": "Verb then không."
+   }
+  ],
+  "hook": {
+   "title": "One word, two jobs",
+   "body": "Không means no or not. At the end of a sentence it turns it into a question."
+  },
+  "recap": "Không before means not. Không after asks."
+ },
+ {
+  "id": "a0-18",
+  "level": "A0",
+  "title": "Numbers from 0 to 10",
+  "canDo": "Count to ten and understand small quantities.",
+  "words": [
+   {
+    "id": "l-a0-18-1",
+    "text": "không",
+    "en": "zero"
+   },
+   {
+    "id": "l-a0-18-2",
+    "text": "một",
+    "en": "one"
+   },
+   {
+    "id": "l-a0-18-3",
+    "text": "hai",
+    "en": "two"
+   },
+   {
+    "id": "l-a0-18-4",
+    "text": "ba",
+    "en": "three"
+   },
+   {
+    "id": "l-a0-18-5",
+    "text": "bốn",
+    "en": "four"
+   },
+   {
+    "id": "l-a0-18-6",
+    "text": "năm",
+    "en": "five"
+   },
+   {
+    "id": "l-a0-18-7",
+    "text": "sáu",
+    "en": "six"
+   },
+   {
+    "id": "l-a0-18-8",
+    "text": "bảy",
+    "en": "seven"
+   },
+   {
+    "id": "l-a0-18-9",
+    "text": "tám",
+    "en": "eight"
+   },
+   {
+    "id": "l-a0-18-10",
+    "text": "chín",
+    "en": "nine"
+   },
+   {
+    "id": "l-a0-18-11",
+    "text": "mười",
+    "en": "ten"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Count things",
+    "body": "The number comes before the thing: hai cà phê, two coffees."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "What is “bảy”?",
+    "options": [
+     "7",
+     "3",
+     "8"
+    ],
+    "why": "Some speakers say bẩy."
+   },
+   {
+    "prompt": "What is “chín”?",
+    "options": [
+     "9",
+     "4",
+     "6"
+    ],
+    "why": "Chín also means ripe."
+   },
+   {
+    "prompt": "Two coffees is…",
+    "options": [
+     "hai cà phê",
+     "cà phê hai",
+     "ba cà phê"
+    ],
+    "why": "Number first."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-18-b1",
+    "en": "Three teas, please",
+    "parts": [
+     "cho tôi",
+     "ba",
+     "trà"
+    ],
+    "why": "Cho tôi means “give me”."
+   }
+  ],
+  "hook": {
+   "title": "Ten words that unlock prices",
+   "body": "These ten build every larger number."
+  },
+  "recap": "Một, hai, ba… mười."
+ },
+ {
+  "id": "a0-19",
+  "level": "A0",
+  "title": "Numbers from 11 to 99",
+  "canDo": "Say any two-digit number.",
+  "words": [
+   {
+    "id": "l-a0-19-1",
+    "text": "mười một",
+    "en": "11"
+   },
+   {
+    "id": "l-a0-19-2",
+    "text": "mười lăm",
+    "en": "15"
+   },
+   {
+    "id": "l-a0-19-3",
+    "text": "hai mươi",
+    "en": "20"
+   },
+   {
+    "id": "l-a0-19-4",
+    "text": "hai mươi mốt",
+    "en": "21"
+   },
+   {
+    "id": "l-a0-19-5",
+    "text": "hai mươi lăm",
+    "en": "25"
+   },
+   {
+    "id": "l-a0-19-6",
+    "text": "chín mươi chín",
+    "en": "99"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The three changes",
+    "body": "After mười, five becomes lăm. From 20 up, ten is mươi (no tone) and a final one is mốt."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "What is “hai mươi lăm”?",
+    "options": [
+     "25",
+     "52",
+     "205"
+    ],
+    "why": "Two tens and five."
+   },
+   {
+    "prompt": "“Fifteen” is…",
+    "options": [
+     "mười lăm",
+     "mười năm",
+     "năm mười"
+    ],
+    "why": "Năm after ten becomes lăm. Mười năm means ten years."
+   },
+   {
+    "prompt": "“Thirty-one” is…",
+    "options": [
+     "ba mươi mốt",
+     "ba mười một",
+     "một mươi ba"
+    ],
+    "why": "Mươi and mốt."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-19-b1",
+    "en": "Twenty-one",
+    "parts": [
+     "hai mươi",
+     "mốt"
+    ],
+    "why": "Tens first, then ones."
+   },
+   {
+    "id": "l-a0-19-b2",
+    "en": "Ninety-nine",
+    "parts": [
+     "chín mươi",
+     "chín"
+    ],
+    "why": "Same pattern all the way up."
+   }
+  ],
+  "hook": {
+   "title": "Just put them together",
+   "body": "Eleven is ten-one. Twenty is two-ten. Three small sound changes keep it smooth."
+  },
+  "recap": "lăm, mươi, mốt."
+ },
+ {
+  "id": "a0-20",
+  "level": "A0",
+  "title": "Money and prices",
+  "canDo": "Ask a price and understand the answer.",
+  "words": [
+   {
+    "id": "l-a0-20-1",
+    "text": "bao nhiêu",
+    "en": "how much, how many"
+   },
+   {
+    "id": "l-a0-20-2",
+    "text": "tiền",
+    "en": "money"
+   },
+   {
+    "id": "l-a0-20-3",
+    "text": "nghìn",
+    "en": "thousand",
+    "south": "ngàn"
+   },
+   {
+    "id": "l-a0-20-4",
+    "text": "trăm",
+    "en": "hundred"
+   },
+   {
+    "id": "l-a0-20-5",
+    "text": "đồng",
+    "en": "đồng (the currency)"
+   },
+   {
+    "id": "l-a0-20-6",
+    "text": "đắt",
+    "en": "expensive",
+    "south": "mắc"
+   },
+   {
+    "id": "l-a0-20-7",
+    "text": "rẻ",
+    "en": "cheap"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Shorthand",
+    "body": "Sellers often drop the thousand: “hai mươi” at a stall usually means 20,000 đồng."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "How do you ask a price?",
+    "options": [
+     "Bao nhiêu tiền?",
+     "Bạn tên gì?",
+     "Ở đâu?"
+    ],
+    "why": "How much money?"
+   },
+   {
+    "prompt": "“năm mươi nghìn” is…",
+    "options": [
+     "50,000",
+     "5,000",
+     "500,000"
+    ],
+    "why": "Fifty thousand."
+   },
+   {
+    "prompt": "“Expensive” in Saigon is usually…",
+    "options": [
+     "mắc",
+     "đắt",
+     "rẻ"
+    ],
+    "why": "Hanoi says đắt."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-20-b1",
+    "en": "How much is this?",
+    "parts": [
+     "cái này",
+     "bao nhiêu",
+     "tiền"
+    ],
+    "why": "This thing, how much money."
+   },
+   {
+    "id": "l-a0-20-b2",
+    "en": "Too expensive!",
+    "parts": [
+     "đắt",
+     "quá"
+    ],
+    "why": "Quá after the word means “too”."
+   }
+  ],
+  "hook": {
+   "title": "Big numbers, small change",
+   "body": "Prices are in đồng, usually in thousands."
+  },
+  "recap": "Bao nhiêu tiền? is your market question."
+ },
+ {
+  "id": "a0-21",
+  "level": "A0",
+  "title": "Order a coffee",
+  "canDo": "Order a drink the Vietnamese way.",
+  "words": [
+   {
+    "id": "l-a0-21-1",
+    "text": "cà phê",
+    "en": "coffee"
+   },
+   {
+    "id": "l-a0-21-2",
+    "text": "cà phê sữa đá",
+    "en": "iced coffee with condensed milk"
+   },
+   {
+    "id": "l-a0-21-3",
+    "text": "cà phê đen",
+    "en": "black coffee"
+   },
+   {
+    "id": "l-a0-21-4",
+    "text": "cho tôi",
+    "en": "may I have (give me)"
+   },
+   {
+    "id": "l-a0-21-5",
+    "text": "nóng",
+    "en": "hot"
+   },
+   {
+    "id": "l-a0-21-6",
+    "text": "ít đường",
+    "en": "little sugar"
+   },
+   {
+    "id": "l-a0-21-7",
+    "text": "tính tiền",
+    "en": "the bill, please"
+   }
+  ],
+  "notes": [
+   {
+    "title": "The ordering frame",
+    "body": "Cho + yourself + number + drink. Add nhé at the end to sound friendly."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“cà phê sữa đá” is…",
+    "options": [
+     "iced milk coffee",
+     "hot black coffee",
+     "coffee with sugar only"
+    ],
+    "why": "Sữa is milk, đá is ice."
+   },
+   {
+    "prompt": "You want less sugar. You say…",
+    "options": [
+     "ít đường",
+     "nhiều đường",
+     "không sữa"
+    ],
+    "why": "Ít means little."
+   },
+   {
+    "prompt": "To pay you can say…",
+    "options": [
+     "Tính tiền",
+     "Xin chào",
+     "Cà phê"
+    ],
+    "why": "Literally “calculate money”."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-21-b1",
+    "en": "One iced milk coffee, please",
+    "parts": [
+     "cho tôi",
+     "một",
+     "cà phê sữa đá"
+    ],
+    "why": "Frame, number, drink."
+   },
+   {
+    "id": "l-a0-21-b2",
+    "en": "A hot black coffee",
+    "parts": [
+     "một",
+     "cà phê đen",
+     "nóng"
+    ],
+    "why": "Temperature comes last."
+   }
+  ],
+  "hook": {
+   "title": "The small stool moment",
+   "body": "Sit down, smile, and ask. Coffee comes strong, often with condensed milk."
+  },
+  "recap": "Cho tôi một cà phê sữa đá, please. You're ready."
+ },
+ {
+  "id": "a0-22",
+  "level": "A0",
+  "title": "At a food stall",
+  "canDo": "Order a bowl and say it was good.",
+  "words": [
+   {
+    "id": "l-a0-22-1",
+    "text": "một bát",
+    "en": "one bowl",
+    "south": "một tô"
+   },
+   {
+    "id": "l-a0-22-2",
+    "text": "bún chả",
+    "en": "grilled pork with rice noodles"
+   },
+   {
+    "id": "l-a0-22-3",
+    "text": "bánh mì",
+    "en": "Vietnamese baguette sandwich"
+   },
+   {
+    "id": "l-a0-22-4",
+    "text": "ngon",
+    "en": "delicious"
+   },
+   {
+    "id": "l-a0-22-5",
+    "text": "cay",
+    "en": "spicy"
+   },
+   {
+    "id": "l-a0-22-6",
+    "text": "rau",
+    "en": "greens and herbs"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Bowl words",
+    "body": "Hanoi says bát, Saigon tô for a noodle bowl."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Ngon quá!” means…",
+    "options": [
+     "So tasty!",
+     "Too spicy!",
+     "Very cheap!"
+    ],
+    "why": "Ngon is delicious."
+   },
+   {
+    "prompt": "No chilli, please",
+    "options": [
+     "Không cay",
+     "Rất cay",
+     "Có cay không?"
+    ],
+    "why": "Không cay: not spicy."
+   },
+   {
+    "prompt": "“Có cay không?” asks…",
+    "options": [
+     "Is it spicy?",
+     "I like it spicy",
+     "No spice"
+    ],
+    "why": "Có … không makes a question."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-22-b1",
+    "en": "One bowl of phở, please",
+    "parts": [
+     "cho tôi",
+     "một bát",
+     "phở"
+    ],
+    "why": "The counting word sits before the dish."
+   },
+   {
+    "id": "l-a0-22-b2",
+    "en": "This bread roll is delicious",
+    "parts": [
+     "bánh mì này",
+     "ngon"
+    ],
+    "why": "Này (this) follows the noun."
+   }
+  ],
+  "hook": {
+   "title": "Point, smile, eat",
+   "body": "Street stalls often cook one dish very well."
+  },
+  "recap": "Order, taste, say ngon quá."
+ },
+ {
+  "id": "a0-23",
+  "level": "A0",
+  "title": "This, that, and pointing",
+  "canDo": "Point at things and name them.",
+  "words": [
+   {
+    "id": "l-a0-23-1",
+    "text": "cái",
+    "en": "general counting word for objects"
+   },
+   {
+    "id": "l-a0-23-2",
+    "text": "này",
+    "en": "this"
+   },
+   {
+    "id": "l-a0-23-3",
+    "text": "kia",
+    "en": "that (over there)"
+   },
+   {
+    "id": "l-a0-23-4",
+    "text": "đây",
+    "en": "here, this is"
+   },
+   {
+    "id": "l-a0-23-5",
+    "text": "cái này",
+    "en": "this one"
+   },
+   {
+    "id": "l-a0-23-6",
+    "text": "cái gì",
+    "en": "what thing"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Counting words",
+    "body": "Objects usually take cái, animals take con: một cái bàn, một con mèo."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Cái này là cái gì?” means…",
+    "options": [
+     "What is this?",
+     "Where is this?",
+     "How much is this?"
+    ],
+    "why": "This thing is what thing."
+   },
+   {
+    "prompt": "You want the far one. You say…",
+    "options": [
+     "cái kia",
+     "cái này",
+     "đây"
+    ],
+    "why": "Kia points away."
+   },
+   {
+    "prompt": "Animals are usually counted with…",
+    "options": [
+     "con",
+     "cái",
+     "bát"
+    ],
+    "why": "Con mèo, con chó, con cá."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-23-b1",
+    "en": "What is this?",
+    "parts": [
+     "cái này",
+     "là",
+     "cái gì"
+    ],
+    "why": "The answer takes the place of cái gì."
+   },
+   {
+    "id": "l-a0-23-b2",
+    "en": "This is coffee",
+    "parts": [
+     "đây",
+     "là",
+     "cà phê"
+    ],
+    "why": "Đây là introduces something."
+   }
+  ],
+  "hook": {
+   "title": "Two tiny words",
+   "body": "Này is near you, kia is over there. They follow the noun."
+  },
+  "recap": "Cái này, cái kia, đây là…"
+ },
+ {
+  "id": "a0-24",
+  "level": "A0",
+  "title": "Where is it?",
+  "canDo": "Ask for a place and follow a simple direction.",
+  "words": [
+   {
+    "id": "l-a0-24-1",
+    "text": "ở đâu",
+    "en": "where"
+   },
+   {
+    "id": "l-a0-24-2",
+    "text": "nhà vệ sinh",
+    "en": "toilet"
+   },
+   {
+    "id": "l-a0-24-3",
+    "text": "bên trái",
+    "en": "on the left"
+   },
+   {
+    "id": "l-a0-24-4",
+    "text": "bên phải",
+    "en": "on the right"
+   },
+   {
+    "id": "l-a0-24-5",
+    "text": "đi thẳng",
+    "en": "go straight"
+   },
+   {
+    "id": "l-a0-24-6",
+    "text": "gần",
+    "en": "near"
+   },
+   {
+    "id": "l-a0-24-7",
+    "text": "xa",
+    "en": "far"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Order of words",
+    "body": "The thing comes first, then ở đâu: Chợ ở đâu?"
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Nhà vệ sinh ở đâu?” asks…",
+    "options": [
+     "Where is the toilet?",
+     "Is the toilet clean?",
+     "How much is the toilet?"
+    ],
+    "why": "Thing, then where."
+   },
+   {
+    "prompt": "“Turn to the right side” uses…",
+    "options": [
+     "bên phải",
+     "bên trái",
+     "đi thẳng"
+    ],
+    "why": "Phải also means “correct”."
+   },
+   {
+    "prompt": "“Gần” means…",
+    "options": [
+     "near",
+     "far",
+     "left"
+    ],
+    "why": "Xa is far."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-24-b1",
+    "en": "Where is the market?",
+    "parts": [
+     "chợ",
+     "ở đâu"
+    ],
+    "why": "Question word at the end."
+   },
+   {
+    "id": "l-a0-24-b2",
+    "en": "The hotel is on the left",
+    "parts": [
+     "khách sạn",
+     "ở",
+     "bên trái"
+    ],
+    "why": "Ở means “at”."
+   }
+  ],
+  "hook": {
+   "title": "Lost is fine",
+   "body": "One question and two or three direction words will get you there."
+  },
+  "recap": "…ở đâu? Then trái, phải, thẳng."
+ },
+ {
+  "id": "a0-25",
+  "level": "A0",
+  "title": "Family",
+  "canDo": "Name close family members in both accents.",
+  "words": [
+   {
+    "id": "l-a0-25-1",
+    "text": "gia đình",
+    "en": "family"
+   },
+   {
+    "id": "l-a0-25-2",
+    "text": "bố",
+    "en": "father",
+    "south": "ba"
+   },
+   {
+    "id": "l-a0-25-3",
+    "text": "mẹ",
+    "en": "mother",
+    "south": "má"
+   },
+   {
+    "id": "l-a0-25-4",
+    "text": "con",
+    "en": "child"
+   },
+   {
+    "id": "l-a0-25-5",
+    "text": "vợ",
+    "en": "wife"
+   },
+   {
+    "id": "l-a0-25-6",
+    "text": "chồng",
+    "en": "husband"
+   },
+   {
+    "id": "l-a0-25-7",
+    "text": "con mèo",
+    "en": "cat"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Have",
+    "body": "Có means “have”: Tôi có hai con, I have two children."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Father” in the South is usually…",
+    "options": [
+     "ba",
+     "bố",
+     "bà"
+    ],
+    "why": "Ba with no tone. Bà is grandmother."
+   },
+   {
+    "prompt": "“Tôi có một con” means…",
+    "options": [
+     "I have one child",
+     "I have one cat",
+     "I am a child"
+    ],
+    "why": "Con by itself is a child."
+   },
+   {
+    "prompt": "“chồng” is…",
+    "options": [
+     "husband",
+     "wife",
+     "family"
+    ],
+    "why": "Vợ chồng together means a married couple."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-25-b1",
+    "en": "My family",
+    "parts": [
+     "gia đình",
+     "tôi"
+    ],
+    "why": "Owner comes after the thing."
+   },
+   {
+    "id": "l-a0-25-b2",
+    "en": "I have two children",
+    "parts": [
+     "tôi",
+     "có",
+     "hai",
+     "con"
+    ],
+    "why": "Subject, have, number, noun."
+   }
+  ],
+  "hook": {
+   "title": "The centre of everything",
+   "body": "Questions about family are friendly small talk, not prying."
+  },
+  "recap": "Gia đình: bố/ba, mẹ/má, con."
+ },
+ {
+  "id": "a0-26",
+  "level": "A0",
+  "title": "Where are you from?",
+  "canDo": "Say your country and ask someone else's.",
+  "words": [
+   {
+    "id": "l-a0-26-1",
+    "text": "đến từ",
+    "en": "come from"
+   },
+   {
+    "id": "l-a0-26-2",
+    "text": "nước",
+    "en": "country; water"
+   },
+   {
+    "id": "l-a0-26-3",
+    "text": "Mỹ",
+    "en": "America"
+   },
+   {
+    "id": "l-a0-26-4",
+    "text": "Úc",
+    "en": "Australia"
+   },
+   {
+    "id": "l-a0-26-5",
+    "text": "Anh",
+    "en": "England"
+   },
+   {
+    "id": "l-a0-26-6",
+    "text": "Việt Nam",
+    "en": "Vietnam"
+   },
+   {
+    "id": "l-a0-26-7",
+    "text": "sống ở",
+    "en": "live in"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Nationality",
+    "body": "Put người before the country: người Úc, an Australian."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Bạn đến từ đâu?” means…",
+    "options": [
+     "Where are you from?",
+     "Where are you going?",
+     "Who are you?"
+    ],
+    "why": "Đến từ is come from."
+   },
+   {
+    "prompt": "“người Mỹ” is…",
+    "options": [
+     "an American",
+     "the American language",
+     "America"
+    ],
+    "why": "Người means person."
+   },
+   {
+    "prompt": "“nước” can mean water or…",
+    "options": [
+     "country",
+     "house",
+     "road"
+    ],
+    "why": "Nước Úc is Australia."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-26-b1",
+    "en": "I come from Australia",
+    "parts": [
+     "tôi",
+     "đến từ",
+     "Úc"
+    ],
+    "why": "Same order as English."
+   },
+   {
+    "id": "l-a0-26-b2",
+    "en": "I live in Vietnam",
+    "parts": [
+     "tôi",
+     "sống ở",
+     "Việt Nam"
+    ],
+    "why": "Sống ở: live at."
+   }
+  ],
+  "hook": {
+   "title": "The question you'll hear most",
+   "body": "Visitors get asked this all the time."
+  },
+  "recap": "Tôi đến từ… and Tôi sống ở…"
+ },
+ {
+  "id": "a0-27",
+  "level": "A0",
+  "title": "Days and times of day",
+  "canDo": "Say today, tomorrow and morning.",
+  "words": [
+   {
+    "id": "l-a0-27-1",
+    "text": "hôm nay",
+    "en": "today"
+   },
+   {
+    "id": "l-a0-27-2",
+    "text": "ngày mai",
+    "en": "tomorrow"
+   },
+   {
+    "id": "l-a0-27-3",
+    "text": "hôm qua",
+    "en": "yesterday"
+   },
+   {
+    "id": "l-a0-27-4",
+    "text": "buổi sáng",
+    "en": "morning"
+   },
+   {
+    "id": "l-a0-27-5",
+    "text": "buổi tối",
+    "en": "evening"
+   },
+   {
+    "id": "l-a0-27-6",
+    "text": "bây giờ",
+    "en": "now"
+   },
+   {
+    "id": "l-a0-27-7",
+    "text": "hẹn gặp lại",
+    "en": "see you again"
+   }
+  ],
+  "notes": [
+   {
+    "title": "No tense endings",
+    "body": "Verbs never change. The time word tells you when."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“ngày mai” is…",
+    "options": [
+     "tomorrow",
+     "yesterday",
+     "today"
+    ],
+    "why": "Hôm qua is yesterday."
+   },
+   {
+    "prompt": "To show past time, Vietnamese can simply…",
+    "options": [
+     "add a time word",
+     "change the verb ending",
+     "change the tone"
+    ],
+    "why": "The verb stays the same."
+   },
+   {
+    "prompt": "“Chào buổi sáng” means…",
+    "options": [
+     "Good morning",
+     "Good night",
+     "See you"
+    ],
+    "why": "A greeting you'll see in media and hotels."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-27-b1",
+    "en": "See you tomorrow",
+    "parts": [
+     "hẹn gặp lại",
+     "ngày mai"
+    ],
+    "why": "Time at the end."
+   },
+   {
+    "id": "l-a0-27-b2",
+    "en": "I'm going today",
+    "parts": [
+     "hôm nay",
+     "tôi",
+     "đi"
+    ],
+    "why": "Time first is also natural."
+   }
+  ],
+  "hook": {
+   "title": "Plan your day",
+   "body": "Time words usually go at the start or end of a sentence."
+  },
+  "recap": "Hôm qua, hôm nay, ngày mai."
+ },
+ {
+  "id": "a0-28",
+  "level": "A0",
+  "title": "Likes and dislikes",
+  "canDo": "Say what you like and don't like.",
+  "words": [
+   {
+    "id": "l-a0-28-1",
+    "text": "thích",
+    "en": "to like"
+   },
+   {
+    "id": "l-a0-28-2",
+    "text": "không thích",
+    "en": "to dislike"
+   },
+   {
+    "id": "l-a0-28-3",
+    "text": "uống",
+    "en": "to drink"
+   },
+   {
+    "id": "l-a0-28-4",
+    "text": "xem",
+    "en": "to watch"
+   },
+   {
+    "id": "l-a0-28-5",
+    "text": "âm nhạc",
+    "en": "music"
+   },
+   {
+    "id": "l-a0-28-6",
+    "text": "bóng đá",
+    "en": "football",
+    "south": "đá banh"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Very much",
+    "body": "Put rất before thích, or lắm after the whole phrase: Tôi thích phở lắm."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Tôi không thích cay” means…",
+    "options": [
+     "I don't like spicy food",
+     "I like spicy food",
+     "Is it spicy?"
+    ],
+    "why": "Không before the verb negates it."
+   },
+   {
+    "prompt": "“rất thích” means…",
+    "options": [
+     "like very much",
+     "do not like",
+     "used to like"
+    ],
+    "why": "Rất is very."
+   },
+   {
+    "prompt": "“uống” is…",
+    "options": [
+     "to drink",
+     "to eat",
+     "to watch"
+    ],
+    "why": "Ăn is eat, uống is drink."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-28-b1",
+    "en": "I like drinking coffee",
+    "parts": [
+     "tôi",
+     "thích",
+     "uống",
+     "cà phê"
+    ],
+    "why": "Verbs chain without “to”."
+   },
+   {
+    "id": "l-a0-28-b2",
+    "en": "Do you like music?",
+    "parts": [
+     "bạn",
+     "thích",
+     "âm nhạc",
+     "không"
+    ],
+    "why": "Không at the end asks."
+   }
+  ],
+  "hook": {
+   "title": "Share a little of yourself",
+   "body": "Thích is one of the friendliest words you can learn."
+  },
+  "recap": "Tôi thích… Bạn thích không?"
+ },
+ {
+  "id": "a0-29",
+  "level": "A0",
+  "title": "When you're stuck",
+  "canDo": "Ask for slower speech and admit you don't understand.",
+  "words": [
+   {
+    "id": "l-a0-29-1",
+    "text": "hiểu",
+    "en": "to understand"
+   },
+   {
+    "id": "l-a0-29-2",
+    "text": "nói chậm",
+    "en": "speak slowly"
+   },
+   {
+    "id": "l-a0-29-3",
+    "text": "một lần nữa",
+    "en": "one more time"
+   },
+   {
+    "id": "l-a0-29-4",
+    "text": "tiếng Anh",
+    "en": "English language"
+   },
+   {
+    "id": "l-a0-29-5",
+    "text": "giúp",
+    "en": "to help"
+   },
+   {
+    "id": "l-a0-29-6",
+    "text": "một chút",
+    "en": "a little"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Softening",
+    "body": "Start a request with xin, or end it with được không (is that OK?)."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "“Tôi không hiểu” means…",
+    "options": [
+     "I don't understand",
+     "I don't know you",
+     "I can't hear"
+    ],
+    "why": "Hiểu is understand."
+   },
+   {
+    "prompt": "To ask for slower speech…",
+    "options": [
+     "Nói chậm được không?",
+     "Nói nhanh được không?",
+     "Cảm ơn nhiều"
+    ],
+    "why": "Chậm is slow."
+   },
+   {
+    "prompt": "“Giúp tôi với!” is…",
+    "options": [
+     "Help me!",
+     "Wait for me",
+     "Give me"
+    ],
+    "why": "Với at the end adds urgency."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-29-b1",
+    "en": "Please say it once more",
+    "parts": [
+     "xin",
+     "nói",
+     "một lần nữa"
+    ],
+    "why": "Xin makes it polite."
+   },
+   {
+    "id": "l-a0-29-b2",
+    "en": "I speak a little Vietnamese",
+    "parts": [
+     "tôi",
+     "nói",
+     "một chút",
+     "tiếng Việt"
+    ],
+    "why": "A little comes before the language."
+   }
+  ],
+  "hook": {
+   "title": "Your safety net",
+   "body": "These lines keep a conversation going in Vietnamese instead of switching to English."
+  },
+  "recap": "Không hiểu, nói chậm, một lần nữa."
+ },
+ {
+  "id": "a0-30",
+  "level": "A0",
+  "title": "A morning in Hanoi",
+  "canDo": "Put the whole A0 toolkit together.",
+  "words": [
+   {
+    "id": "l-a0-30-1",
+    "text": "chợ",
+    "en": "market"
+   },
+   {
+    "id": "l-a0-30-2",
+    "text": "hồ",
+    "en": "lake"
+   },
+   {
+    "id": "l-a0-30-3",
+    "text": "đi bộ",
+    "en": "to walk"
+   },
+   {
+    "id": "l-a0-30-4",
+    "text": "phở bò",
+    "en": "beef phở"
+   },
+   {
+    "id": "l-a0-30-5",
+    "text": "trà đá",
+    "en": "iced tea"
+   },
+   {
+    "id": "l-a0-30-6",
+    "text": "chúc một ngày tốt lành",
+    "en": "have a nice day"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Keep going",
+    "body": "Mistakes are expected. People are delighted when you try."
+   }
+  ],
+  "checks": [
+   {
+    "prompt": "The waiter brings phở. You say…",
+    "options": [
+     "Cảm ơn anh",
+     "Tạm biệt anh",
+     "Bao nhiêu anh"
+    ],
+    "why": "Thank him, and name him."
+   },
+   {
+    "prompt": "You want to know the way to the lake",
+    "options": [
+     "Hồ ở đâu?",
+     "Hồ bao nhiêu?",
+     "Hồ là gì?"
+    ],
+    "why": "Thing + ở đâu."
+   },
+   {
+    "prompt": "“đi bộ” is…",
+    "options": [
+     "to walk",
+     "to ride",
+     "to swim"
+    ],
+    "why": "Đi is go, bộ is on foot."
+   }
+  ],
+  "builds": [
+   {
+    "id": "l-a0-30-b1",
+    "en": "One beef phở and one iced tea",
+    "parts": [
+     "một",
+     "phở bò",
+     "và",
+     "một",
+     "trà đá"
+    ],
+    "why": "Và means and."
+   },
+   {
+    "id": "l-a0-30-b2",
+    "en": "I walk to the market",
+    "parts": [
+     "tôi",
+     "đi bộ",
+     "ra",
+     "chợ"
+    ],
+    "why": "Ra: out to."
+   }
+  ],
+  "hook": {
+   "title": "One ordinary morning",
+   "body": "Greet, order, pay, ask the way and say goodbye. You know every piece."
+  },
+  "recap": "You've finished A0. Chúc mừng, congratulations!"
+ }
+]

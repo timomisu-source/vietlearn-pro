@@ -1529,5 +1529,176 @@
   "kept": false,
   "text": "biển",
   "heard": "Biên"
+ },
+ "north/f/v-nui": {
+  "score": 1.0,
+  "kept": true,
+  "text": "núi",
+  "heard": "Núi?",
+  "ms": 493
+ },
+ "north/f/v-cay-2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "cây",
+  "heard": "Cây.",
+  "ms": 419
+ },
+ "north/f/v-hoa": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hoa",
+  "heard": "Hoa",
+  "ms": 522
+ },
+ "north/f/v-con-cho": {
+  "score": 1.0,
+  "kept": true,
+  "text": "con chó",
+  "heard": "Con chó.",
+  "ms": 701
+ },
+ "north/f/v-con-meo": {
+  "score": 1.0,
+  "kept": true,
+  "text": "con mèo",
+  "heard": "Con Mèo.",
+  "ms": 704
+ },
+ "north/f/v-con-trau": {
+  "score": 0.75,
+  "kept": false,
+  "text": "con trâu",
+  "heard": "con châu."
+ },
+ "north/f/v-con-chim": {
+  "score": 1.0,
+  "kept": true,
+  "text": "con chim",
+  "heard": "con chim.",
+  "ms": 654
+ },
+ "north/f/v-mat-trang": {
+  "score": 0.78,
+  "kept": false,
+  "text": "mặt trăng",
+  "heard": "Mặt chăng!"
+ },
+ "north/f/v-lua": {
+  "score": 0.67,
+  "kept": false,
+  "text": "lúa",
+  "heard": "lùa"
+ },
+ "north/f/v-lang": {
+  "score": 0.75,
+  "kept": false,
+  "text": "làng",
+  "heard": "Lâng"
+ },
+ "north/f/s-01": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Tôi tên là Lan",
+  "heard": "tôi tên Lai Lan.",
+  "ms": 940
+ },
+ "north/f/s-02": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi là người Mỹ",
+  "heard": "Tôi là người Mỹ.",
+  "ms": 976
+ },
+ "north/f/s-03": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đây là mẹ tôi",
+  "heard": "Đây là mẹ tôi.",
+  "ms": 1067
+ },
+ "north/f/s-04": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi thích cà phê",
+  "heard": "Tôi thích cà phê!",
+  "ms": 976
+ },
+ "north/f/s-05": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cảm ơn chị rất nhiều",
+  "heard": "Cảm ơn chị rất nhiều.",
+  "ms": 1249
+ },
+ "north/f/s-06": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh khỏe không",
+  "heard": "Anh khỏe không?",
+  "ms": 912
+ },
+ "north/f/s-07": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi không hiểu",
+  "heard": "Tôi không hiểu.",
+  "ms": 800
+ },
+ "north/f/s-08": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cái này là cái gì",
+  "heard": "Cái này là cái gì?",
+  "ms": 1248
+ },
+ "north/f/s-09": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cho tôi một bát phở bò",
+  "heard": "cho tôi một bát phở bò.",
+  "ms": 1436
+ },
+ "north/f/s-10": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cái áo này bao nhiêu tiền",
+  "heard": "Cái áo này bao nhiêu tiền?",
+  "ms": 1524
+ },
+ "north/f/s-11": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nhà vệ sinh ở đâu",
+  "heard": "nhà vệ sinh ở đâu?",
+  "ms": 1314
+ },
+ "north/f/s-12": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tôi muốn đi chợ",
+  "heard": "Tôi muốn đi chợ.",
+  "ms": 882
+ },
+ "north/f/s-13": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Hôm nay trời nóng quá",
+  "heard": "Hôm nay trời nóng quá!",
+  "ms": 1324
+ },
+ "north/f/s-14": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em đang học tiếng Việt",
+  "heard": "Em đang học tiếng Việt.",
+  "ms": 1313
+ },
+ "north/f/s-15": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Gia đình tôi có bốn người",
+  "heard": "gia đình tôi có bốn người.",
+  "ms": 1586
  }
 }

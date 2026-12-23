@@ -150,6 +150,11 @@ def spoken_lines(dialect):
     for episode in load("episodes"):
         for line in episode["lines"]:
             yield line["speaker"], line["id"], line["vi"]
+    for lesson in load("lessons-a0"):
+        for w in lesson["words"]:
+            yield "f", w["id"], w["south"] if dialect == "south" and "south" in w else w["text"]
+        for build in lesson["builds"]:
+            yield "f", build["id"], " ".join(build["parts"])
     for scene in load("talk"):
         answer = "m" if scene["speaker"] == "f" else "f"
         for turn in scene["turns"]:

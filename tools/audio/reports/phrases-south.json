@@ -1212,5 +1212,99 @@
   "kept": false,
   "text": "áo",
   "heard": "Ơ?"
+ },
+ "south/f/v-quan": {
+  "score": 0.75,
+  "kept": false,
+  "text": "quần",
+  "heard": "Quân!"
+ },
+ "south/f/v-giay": {
+  "score": 0.29,
+  "kept": false,
+  "text": "giày",
+  "heard": "Dạy"
+ },
+ "south/f/v-mu": {
+  "score": 0.8,
+  "kept": true,
+  "text": "nón",
+  "heard": "Nó?",
+  "ms": 440
+ },
+ "south/f/v-tui": {
+  "score": 0.33,
+  "kept": false,
+  "text": "túi",
+  "heard": "Tuy!"
+ },
+ "south/f/v-kinh": {
+  "score": 0.67,
+  "kept": false,
+  "text": "kiếng",
+  "heard": "Kinh."
+ },
+ "south/f/v-an": {
+  "score": 0.4,
+  "kept": false,
+  "text": "ăn",
+  "heard": "Anh"
+ },
+ "south/f/v-uong": {
+  "score": 0.57,
+  "kept": false,
+  "text": "uống",
+  "heard": "Ông?"
+ },
+ "south/f/v-di": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đi",
+  "heard": "Đi!",
+  "ms": 491
+ },
+ "south/f/v-den": {
+  "score": 1.0,
+  "kept": true,
+  "text": "đến",
+  "heard": "Đến!",
+  "ms": 560
+ },
+ "south/f/v-ngu": {
+  "score": 0.67,
+  "kept": false,
+  "text": "ngủ",
+  "heard": "Ngồ"
+ },
+ "south/f/v-hoc": {
+  "score": 0.33,
+  "kept": false,
+  "text": "học",
+  "heard": "Hộp!"
+ },
+ "south/f/v-lam-viec": {
+  "score": 0.62,
+  "kept": false,
+  "text": "làm việc",
+  "heard": "Lâm biệt!"
+ },
+ "south/f/v-doc": {
+  "score": 0.33,
+  "kept": false,
+  "text": "đọc",
+  "heard": "Độp!"
+ },
+ "south/f/v-viet": {
+  "score": 0.33,
+  "kept": false,
+  "text": "viết",
+  "heard": "Vì."
+ },
+ "south/f/v-noi": {
+  "score": 1.0,
+  "kept": true,
+  "text": "nói",
+  "heard": "Nói?",
+  "ms": 598
  }
 }

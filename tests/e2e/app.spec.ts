@@ -16,7 +16,7 @@ for (const theme of ['light', 'dark'] as const) {
     const errors = watchErrors(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded(theme));
-    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/explore/war', '/explore?view=timeline', '/practice', '/practice/review', '/practice/quiz', '/practice/mistakes', '/practice/speak', '/talk/cafe', '/read', '/read/pho', '/listen/coffee', '/badges', '/play/memory', '/play/o-an-quan', '/play/co-tuong', '/play/co-caro', '/settings', '/nowhere']) {
+    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/learn/a0-01', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/explore/war', '/explore?view=timeline', '/practice', '/practice/review', '/practice/quiz', '/practice/mistakes', '/practice/speak', '/talk/cafe', '/read', '/read/pho', '/listen/coffee', '/badges', '/play/memory', '/play/o-an-quan', '/play/co-tuong', '/play/co-caro', '/settings', '/nowhere']) {
       await page.goto(path);
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
@@ -135,5 +135,26 @@ test('every game opens without errors and fits the screen', async ({ page }) => 
     await expect(page.getByText('Setting up…')).toHaveCount(0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${href} scrolls sideways`).toBeLessThanOrEqual(0);
   }
+  expect(errors).toEqual([]);
+});
+
+test('a lesson can be finished and adds its words', async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded('light'));
+  await page.goto('/learn/a0-01');
+  await page.getByRole('button', { name: 'Next: how it works' }).click();
+  await page.getByRole('button', { name: 'Next: check yourself' }).click();
+  const after = page.getByRole('button', { name: 'Next: build it' });
+  for (let i = 0; i < 8 && !(await after.isVisible()); i += 1) {
+    await page.keyboard.press('1');
+    await page.getByRole('button', { name: /^(Next|See how you did)$/ }).click();
+  }
+  await after.click();
+  const pieces = page.getByRole('group', { name: 'Pieces' });
+  for (const piece of ['đây', 'là', 'má']) await pieces.getByRole('button', { name: piece, exact: true }).click();
+  await page.getByRole('button', { name: 'Finish lesson' }).click();
+  await expect(page.getByRole('heading', { name: 'Lesson complete' })).toBeFocused();
+  await expect(page.getByText('6 words are now in your flashcards.')).toBeVisible();
+  await expect(page.getByRole('link', { name: /^Next: Two tones/ })).toBeVisible();
   expect(errors).toEqual([]);
 });

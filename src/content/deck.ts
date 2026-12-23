@@ -1,4 +1,5 @@
 /** Everything that can become a flashcard, looked up by id. */
+import { LESSONS } from './lessons';
 import type { Dialect } from './types';
 import { PHRASES, STORIES, VOCAB, WORDS } from './library';
 
@@ -15,6 +16,7 @@ export const LEXEMES: readonly Lexeme[] = [
   ...VOCAB.map((w) => ({ id: w.id, en: w.en, north: w.text, south: w.south ?? w.text, topic: w.topic })),
   ...PHRASES.map((p) => ({ id: p.id, en: p.en, north: p.north, south: p.south, topic: 'phrases' })),
   ...STORIES.flatMap((s) => s.words.map((w) => ({ id: w.id, en: w.en, north: w.text, south: w.text, topic: 'culture' }))),
+  ...LESSONS.flatMap((l) => l.words.map((w) => ({ id: w.id, en: w.en, north: w.text, south: w.south ?? w.text, topic: 'lessons' }))),
   ...WORDS.map((w) => ({ id: w.id, en: w.en, north: w.text, south: w.text, topic: 'tones' })),
 ];
 
@@ -27,5 +29,5 @@ export const DECK_TOPICS = [
   { id: 'numbers', title: 'Numbers' }, { id: 'time', title: 'Time' }, { id: 'places', title: 'Places' },
   { id: 'travel', title: 'Getting around' }, { id: 'shopping', title: 'Shopping' }, { id: 'verbs', title: 'Everyday verbs' },
   { id: 'describe', title: 'Describing things' }, { id: 'nature', title: 'Nature and animals' }, { id: 'phrases', title: 'First phrases' },
-  { id: 'culture', title: 'Words from stories' }, { id: 'tones', title: 'Tone words' },
+  { id: 'culture', title: 'Words from stories' }, { id: 'lessons', title: 'Words from lessons' }, { id: 'tones', title: 'Tone words' },
 ] as const;
