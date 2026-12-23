@@ -1,0 +1,6 @@
+vieneu==3.9.0
+tokenizers==0.22.2
+praat-parselmouth
+soundfile
+numpy
+faster-whisper

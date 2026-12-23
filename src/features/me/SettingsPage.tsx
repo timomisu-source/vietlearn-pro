@@ -11,10 +11,15 @@ const THEME_OPTIONS = [
   { value: 'dark', label: 'Dark' },
 ] as const;
 
+const MOTION_OPTIONS = [
+  { value: 'full', label: 'Moving', detail: 'Swaying lanterns, a river at night' },
+  { value: 'calm', label: 'Still', detail: 'No background movement' },
+] as const;
+
 type Pending = { kind: 'import'; data: ProgressData } | { kind: 'reset' } | null;
 
 export function SettingsPage() {
-  const { dialect, theme, dailyMinutes, update } = useSettings();
+  const { dialect, theme, motion, dailyMinutes, update } = useSettings();
   const progress = useProgress();
   const file = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState('');
@@ -63,6 +68,7 @@ export function SettingsPage() {
         <Choices legend="Accent" name="dialect" options={DIALECT_OPTIONS} value={dialect} onChange={(value) => update({ dialect: value })} />
         <Choices legend="Daily goal" name="minutes" columns options={MINUTE_OPTIONS} value={dailyMinutes} onChange={(value) => update({ dailyMinutes: value })} />
         <Choices legend="Appearance" name="theme" columns options={THEME_OPTIONS} value={theme} onChange={(value) => update({ theme: value })} />
+        <Choices legend="Background movement" name="motion" columns options={MOTION_OPTIONS} value={motion} onChange={(value) => update({ motion: value })} />
         <section className="border-t border-line pt-8">
           <h2 className="text-2xl">Your progress file</h2>
           <p className="mt-2 text-muted">Progress is stored in this browser only. Save a file to keep a copy or to move to another device.</p>
@@ -85,6 +91,14 @@ export function SettingsPage() {
             </div>
           )}
           <p role="status" className="mt-4 min-h-7 font-semibold">{message}</p>
+        </section>
+        <section className="border-t border-line pt-8">
+          <h2 className="text-2xl">About the voices</h2>
+          <p className="mt-2 text-muted">
+            The recordings are computer voices made with the open-source{' '}
+            <a className="text-jade underline underline-offset-4" href="https://github.com/pnnbao97/VieNeu-TTS" target="_blank" rel="noreferrer">VieNeu-TTS</a>{' '}
+            (Apache 2.0). The pitch of each single word was measured, and speech recognition checked each phrase. No native speaker has reviewed them yet.
+          </p>
         </section>
       </div>
     </div>

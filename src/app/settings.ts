@@ -3,6 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 import { DIALECTS, LEVELS, type Dialect, type Level } from '@/content/types';
 
 const THEMES = ['system', 'light', 'dark'] as const;
+const MOTIONS = ['full', 'calm'] as const;
 const MINUTES = [5, 10, 20] as const;
 const REASONS = ['family', 'travel', 'living', 'work', 'curious'] as const;
 
@@ -10,6 +11,8 @@ export interface Settings {
   onboarded: boolean;
   dialect: Dialect;
   theme: (typeof THEMES)[number];
+  /** 'calm' stops the background movement, whatever the device setting is. */
+  motion: (typeof MOTIONS)[number];
   dailyMinutes: (typeof MINUTES)[number];
   startLevel: Level;
   reason: (typeof REASONS)[number] | null;
@@ -28,6 +31,7 @@ function clean(saved: unknown): Settings {
     onboarded: from.onboarded === true,
     dialect: pick(DIALECTS, from.dialect, 'south'),
     theme: pick(THEMES, from.theme, 'system'),
+    motion: pick(MOTIONS, from.motion, 'full'),
     dailyMinutes: pick(MINUTES, from.dailyMinutes, 5),
     startLevel: pick(LEVELS, from.startLevel, 'A0'),
     reason: pick(REASONS, from.reason, null),

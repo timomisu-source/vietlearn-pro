@@ -72,6 +72,8 @@
     font-family: var(--font-sans);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    /* Playfair's default old-style zero looks like the letter o. */
+    font-variant-numeric: lining-nums;
   }
   h1,
   h2,
@@ -110,6 +112,65 @@
   .settle {
     animation: settle 420ms var(--ease-settle) both;
   }
+  .lift {
+    transition: transform 250ms var(--ease-settle), border-color 250ms;
+  }
+  .lift:hover {
+    transform: translateY(-4px);
+    border-color: var(--leaf);
+  }
+  .nudge {
+    animation: nudge 300ms ease-out;
+  }
+  .grow {
+    transform-origin: left;
+    animation: grow 900ms var(--ease-settle) both;
+  }
+  .unroll {
+    animation: unroll 700ms ease-out both;
+  }
+  .sounding {
+    animation: sounding 900ms ease-in-out infinite;
+  }
+  .petals span {
+    position: absolute;
+    top: -24px;
+    width: 14px;
+    height: 18px;
+    border-radius: 80% 20% 70% 30%;
+    background: var(--leaf);
+    opacity: 0;
+    animation: petal 3s ease-in 1 forwards;
+  }
+
+  /* Background movement. Never needed to use the app, and can be stopped. */
+  .sway {
+    transform-origin: top center;
+    animation: sway 5.5s ease-in-out infinite;
+  }
+  .spin {
+    animation: spin 220s linear infinite;
+  }
+  .flicker {
+    animation: flicker 4.5s ease-in-out infinite;
+  }
+  .ripple {
+    animation: ripple 5s ease-in-out infinite;
+  }
+  .drift {
+    animation: drift 26s ease-in-out infinite;
+  }
+  .lantern svg {
+    transition: filter 300ms, transform 300ms var(--ease-settle);
+  }
+  .lantern:hover svg,
+  .lantern:focus-visible svg {
+    filter: brightness(1.1) drop-shadow(0 0 18px #f7c95a);
+    transform: scale(1.05);
+  }
+  .lacquer-panel :focus-visible {
+    outline-color: #ffdf9e;
+  }
 }
 
 @keyframes draw {
@@ -127,11 +188,89 @@
   }
 }
 
+@keyframes nudge {
+  30% {
+    transform: translateX(-6px);
+  }
+  65% {
+    transform: translateX(5px);
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes unroll {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes sounding {
+  50% {
+    box-shadow: 0 0 0 7px color-mix(in srgb, var(--leaf) 45%, transparent);
+  }
+}
+@keyframes petal {
+  10% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(60px, 105vh) rotate(540deg);
+  }
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-2.6deg);
+  }
+  50% {
+    transform: rotate(2.6deg);
+  }
+}
+@keyframes flicker {
+  50% {
+    opacity: 0.6;
+  }
+}
+@keyframes ripple {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.2;
+    transform: translateX(8px);
+  }
+}
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateX(-40px);
+  }
+  50% {
+    transform: translateX(60px);
+  }
+}
+
+[data-motion='calm'] .ambient {
+  animation: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
   ::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+  .ambient,
+  .petals span,
+  .sounding {
+    animation: none !important;
   }
 }

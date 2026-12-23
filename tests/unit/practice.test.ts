@@ -1,0 +1,96 @@
+import { readdirSync } from 'node:fs';
+import { expect, it } from 'vitest';
+import { CLIPS, PHRASE_GROUPS, PHRASES, PROVERBS, STORIES, WORDS } from '@/content/library';
+import { DIALECTS } from '@/content/types';
+import { choicesFor, dailyPick, daysBetween, questsFor, shuffle, sniperWords, soundOf, stageTones, suggestedStage } from '@/engine/practice';
+import { lintVietnamese, stripTone, toneOf } from '@/engine/vietnamese';
+
+const activity = (refId: string, xp = 15, kind: 'game' | 'lesson' | 'culture' = 'game') => ({ id: refId, kind, refId, xp, day: '2026-12-23', at: 0 });
+
+it('has only possible Vietnamese in every phrase, proverb and word', () => {
+  const lines = [
+    ...WORDS.map((w) => w.text),
+    ...PHRASES.flatMap((p) => [p.north, p.south]),
+    ...PROVERBS.map((p) => p.text),
+    ...STORIES.flatMap((s) => s.words.map((w) => w.text)),
+  ];
+  for (const line of lines) {
+    expect(lintVietnamese(line), line).toEqual([]);
+    expect(line).toBe(line.normalize('NFC'));
+  }
+});
+
+it('gives every item its own id, so recordings never clash', () => {
+  const ids = [...WORDS, ...PHRASES, ...STORIES.flatMap((s) => s.words)].map((x) => x.id).concat(PROVERBS.map((p) => `proverb-${p.id}`));
+  expect(new Set(ids).size).toBe(ids.length);
+});
+
+it('has enough words for every tone, and phrases for every situation', () => {
+  for (const tone of stageTones(3, 'north')) expect(WORDS.filter((w) => toneOf(w.text) === tone).length).toBeGreaterThanOrEqual(6);
+  for (const { id } of PHRASE_GROUPS) expect(PHRASES.filter((p) => p.group === id).length).toBeGreaterThanOrEqual(3);
+});
+
+it('gives every story two sources and a question', () => {
+  for (const story of STORIES) {
+    expect(story.sources.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(story.check.options).size).toBe(3);
+  }
+});
+
+it('lists clips only for content that exists, and covers every tone in both accents', () => {
+  const ids = new Set([...WORDS, ...PHRASES, ...STORIES.flatMap((s) => s.words)].map((x) => x.id).concat(PROVERBS.map((p) => `proverb-${p.id}`)));
+  for (const key of Object.keys(CLIPS)) expect(ids, key).toContain(key.split('/')[2]);
+  for (const dialect of DIALECTS) {
+    for (const tone of stageTones(3, dialect)) {
+      const recorded = WORDS.filter((w) => soundOf(toneOf(w.text), dialect) === tone && (`${dialect}/f/${w.id}` in CLIPS || `${dialect}/m/${w.id}` in CLIPS));
+      expect(recorded.length, `${dialect} ${tone}`).toBeGreaterThanOrEqual(3);
+    }
+  }
+});
+
+it('ships exactly the clips on its list', () => {
+  const files = readdirSync('public/audio', { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.mp3'));
+  expect(files.map((f) => f.replaceAll('\\', '/').replace('.mp3', '')).sort()).toEqual(Object.keys(CLIPS).sort());
+});
+
+it('treats hỏi and ngã as one sound in the South only', () => {
+  expect(stageTones(3, 'south')).toEqual(['ngang', 'huyen', 'sac', 'hoi', 'nang']);
+  expect(stageTones(3, 'north')).toHaveLength(6);
+  expect(sniperWords(WORDS, ['hoi'], 'south').some((w) => stripTone(w.text) !== '' && toneOf(w.text) === 'nga')).toBe(true);
+});
+
+it('deals ten fresh words spread across the tones', () => {
+  const words = sniperWords(WORDS, stageTones(1, 'north'), 'north');
+  expect(words).toHaveLength(10);
+  expect(new Set(words.map((w) => w.id)).size).toBe(10);
+  for (const tone of stageTones(1, 'north')) expect(words.filter((w) => toneOf(w.text) === tone).length).toBeGreaterThanOrEqual(3);
+  expect(sniperWords([], ['sac'], 'north')).toEqual([]);
+});
+
+it('suggests the next stage only after 8 out of 10 in the same accent', () => {
+  expect(suggestedStage([], 'south')).toBe(1);
+  expect(suggestedStage([activity('sniper:south:1', 11)], 'south')).toBe(1);
+  expect(suggestedStage([activity('sniper:south:1', 12)], 'south')).toBe(2);
+  expect(suggestedStage([activity('sniper:south:1', 12)], 'north')).toBe(1);
+});
+
+it('offers three different choices including the right one', () => {
+  const [first] = PHRASES;
+  if (!first) throw new Error('no phrases');
+  const choices = choicesFor(first, PHRASES);
+  expect(choices).toContain(first);
+  expect(new Set(choices.map((c) => c.id)).size).toBe(3);
+  expect(shuffle([1, 2, 3]).sort()).toEqual([1, 2, 3]);
+});
+
+it('ticks off today only for things done today', () => {
+  const done = [activity('sniper:south:1'), activity('phrases:meet', 20, 'lesson'), activity('story:tet', 15, 'culture')];
+  expect(questsFor(done, '2026-12-23')).toEqual({ ear: true, voice: true, culture: true });
+  expect(questsFor(done, '2026-12-24')).toEqual({ ear: false, voice: false, culture: false });
+});
+
+it('counts days across months and picks one item a day', () => {
+  expect(daysBetween('2026-12-23', '2027-02-06')).toBe(45);
+  expect(dailyPick(PROVERBS, '2026-12-23')).toBe(dailyPick(PROVERBS, '2026-12-23'));
+  expect(dailyPick(PROVERBS, '2026-12-23')).not.toBe(dailyPick(PROVERBS, '2026-12-24'));
+});

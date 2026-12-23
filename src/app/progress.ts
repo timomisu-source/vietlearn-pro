@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { Activity } from '@/engine/progress';
+import { localDay, type Activity } from '@/engine/progress';
 import { readLegacyProgress } from '@/services/legacy';
 import { MemoryRepository, openRepository, type ProgressData, type ProgressRepository } from '@/services/repository';
 
@@ -66,3 +66,13 @@ export const useProgress = create<ProgressStore>()((set, get) => ({
 
   dismissImportNotice: () => set({ importedFromOldApp: false }),
 }));
+
+/** Saves finished practice once per day, keeping the best result, so repeats can't farm XP. */
+export async function award(kind: Activity['kind'], refId: string, xp: number): Promise<void> {
+  const now = new Date();
+  const day = localDay(now);
+  const id = `${day}:${refId}`;
+  const { activities, record } = useProgress.getState();
+  if (activities.some((a) => a.id === id && a.xp >= xp)) return;
+  await record({ id, kind, refId, xp, day, at: now.getTime() });
+}

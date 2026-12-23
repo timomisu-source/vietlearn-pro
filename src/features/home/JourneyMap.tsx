@@ -22,15 +22,17 @@ export function JourneyMap({ current }: { current: Level }) {
   const points = LEVEL_PLANS.map(place);
   const here = LEVEL_PLANS.find((plan) => plan.level === current);
   return (
-    <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} role="img" aria-label={`Your route from Hà Nội to Cà Mau. You are at ${here?.stop}, level ${current}.`} className="mx-auto h-80">
+    <svg viewBox={`-60 0 ${WIDTH + 60} ${HEIGHT}`} role="img" aria-label={`Your route from Hà Nội to Cà Mau. You are at ${here?.stop}, level ${current}.`} className="mx-auto h-80">
       <path d={route(points)} fill="none" className="stroke-leaf" strokeWidth={3} strokeLinecap="round" strokeDasharray="1 8" />
       {LEVEL_PLANS.map((plan, i) => {
         const { x, y } = points[i] ?? { x: 0, y: 0 };
         const active = plan.level === current;
+        // Huế and Hội An are close together, so their labels sit on opposite sides.
+        const left = plan.level === 'A2';
         return (
           <g key={plan.level}>
             <circle cx={x} cy={y} r={active ? 8 : 5} strokeWidth={3} className={active ? 'fill-lacquer stroke-paper' : 'fill-paper stroke-control'} />
-            <text x={x + 14} y={y + 4} className={`text-[12px] ${active ? 'fill-ink font-bold' : 'fill-muted'}`}>
+            <text x={x + (left ? -14 : 14)} y={y + 4} textAnchor={left ? 'end' : 'start'} className={`text-[12px] ${active ? 'fill-ink font-bold' : 'fill-muted'}`}>
               {plan.stop} <tspan className="font-semibold">{plan.level}</tspan>
             </text>
           </g>

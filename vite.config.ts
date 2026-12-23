@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import type { Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
 
@@ -16,11 +17,24 @@ const productionHeaders = Object.fromEntries(
   (vercel.headers.find((h) => h.source === '/(.*)')?.headers ?? []).map((h) => [h.key, h.value]),
 );
 
-export default defineConfig({
+const searchText =
+  'An app for learning Vietnamese. Pick a silk lantern to hear the six tones, learn first phrases in a Northern or Southern accent, play an ear-training game, or read short illustrated stories about Vietnamese culture. Deep lacquer red and gold, set on a river at night.';
+
+/** The artifact frame puts its own bar at the top, and wants a description for search. */
+const artifactPage: Plugin = {
+  name: 'artifact-page',
+  transformIndexHtml: (html) =>
+    html.replace(', viewport-fit=cover', '').replace('</title>', `</title>\n    <meta name="claude:search" content="${searchText}" />`),
+};
+
+export default defineConfig(({ mode }) => ({
+  base: mode === 'artifact' ? './' : '/',
   plugins: [
     react(),
     tailwindcss(),
+    mode === 'artifact' && artifactPage,
     VitePWA({
+      disable: mode === 'artifact',
       registerType: 'autoUpdate',
       injectRegister: false,
       includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'theme.js'],
@@ -40,7 +54,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3}'],
         navigateFallbackDenylist: [/^\/api\//],
       },
     }),
@@ -54,4 +68,4 @@ export default defineConfig({
     setupFiles: ['./tests/setup.ts'],
     include: ['src/**/*.test.{ts,tsx}', 'tests/unit/**/*.test.ts'],
   },
-});
+}));

@@ -16,7 +16,7 @@ for (const theme of ['light', 'dark'] as const) {
     const errors = watchErrors(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded(theme));
-    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/talk', '/play', '/explore', '/settings', '/nowhere']) {
+    for (const path of ['/', '/welcome', '/learn', '/learn/tones', '/learn/phrases', '/play/tone-sniper', '/explore/tet', '/talk', '/play', '/explore', '/settings', '/nowhere']) {
       await page.goto(path);
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
@@ -38,7 +38,7 @@ test('setup works by keyboard alone and is remembered', async ({ page }) => {
   }
   await expect(page).toHaveURL(/learn\/tones/);
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Xin chào');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(/chào/i);
   await page.goto('/learn/tones');
   await expect(page.getByRole('radio', { name: /Northern/ })).toBeChecked();
 });
@@ -49,6 +49,43 @@ test('hums a tone without errors', async ({ page }) => {
   await page.getByRole('button', { name: 'Hum the Ngã tone' }).click();
   await page.waitForTimeout(900);
   await expect(page.getByText(/didn’t play/)).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test('plays our own recordings in both accents', async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.addInitScript(() => {
+    const play = HTMLMediaElement.prototype.play;
+    const heard: number[] = [];
+    Object.assign(window, { heard });
+    HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+      this.addEventListener('ended', () => heard.push(this.duration), { once: true });
+      return play.call(this);
+    };
+  });
+  await page.goto('/learn/tones');
+  const heard = () => page.evaluate(() => (window as unknown as { heard: number[] }).heard.length);
+  for (const [i, accent] of ['Southern', 'Northern'].entries()) {
+    await page.getByRole('radio', { name: accent }).check({ force: true });
+    await page.getByRole('button', { name: 'Hear the word má, Sắc tone' }).click();
+    await expect.poll(heard).toBe(i + 1);
+  }
+  expect(errors).toEqual([]);
+});
+
+test('a full round of Tone Sniper by keyboard earns XP', async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded('light'));
+  await page.goto('/play/tone-sniper');
+  await page.getByRole('button', { name: 'Start' }).click();
+  for (let i = 0; i < 10; i += 1) {
+    await expect(page.getByText(`${i + 1} of 10`)).toBeVisible();
+    await page.keyboard.press('1');
+    await page.getByRole('button', { name: /Next|See how you did/ }).press('Enter');
+  }
+  await expect(page.getByRole('heading', { name: /out of 10/ })).toBeVisible();
+  await page.goto('/');
+  await expect(page.getByText('1 day in a row')).toBeVisible();
   expect(errors).toEqual([]);
 });
 
@@ -80,6 +117,7 @@ test('opens offline after the first visit', async ({ page, context }) => {
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
   await page.reload();
   await context.setOffline(true);
+  expect(await page.evaluate(async () => (await fetch('/audio/south/f/ma-sac.mp3')).ok)).toBe(true);
   await page.goto('/learn/tones');
   await expect(page.getByRole('heading', { name: 'One syllable, six words' })).toBeVisible();
 });

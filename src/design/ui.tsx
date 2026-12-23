@@ -1,5 +1,6 @@
 import type { ComponentProps, ReactNode } from 'react';
 import { Link } from 'react-router';
+import { TileBand } from './TileBand';
 
 /** Marks Vietnamese text so screen readers and browsers pronounce it correctly. */
 export function Vi({ children, className }: { children: ReactNode; className?: string }) {
@@ -24,12 +25,13 @@ export function Button({ variant = 'primary', className = '', ...props }: Compon
 }
 
 export function ButtonLink({ variant = 'primary', className = '', ...props }: ComponentProps<typeof Link> & { variant?: Variant }) {
-  return <Link className={`${variants[variant]} ${className}`} {...props} />;
+  return <Link viewTransition className={`${variants[variant]} ${className}`} {...props} />;
 }
 
 export function PageHeader({ title, children }: { title: ReactNode; children?: ReactNode }) {
   return (
     <header className="mb-8 max-w-2xl">
+      <TileBand className="unroll mb-5 max-w-64 rounded" />
       <h1 className="text-3xl sm:text-4xl">{title}</h1>
       {children && <p className="mt-3 text-lg text-muted">{children}</p>}
     </header>

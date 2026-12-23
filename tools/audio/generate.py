@@ -1,0 +1,202 @@
+"""Makes every spoken clip in the app, and keeps only takes that pass a check.
+
+Single words: several takes are recorded, the pitch of each is measured, and the
+take closest to the textbook tone wins. A word whose takes all miss is left out.
+Phrases: a speech recogniser writes down what it hears, and that must match.
+
+Usage: python tools/audio/generate.py --dialect south [--only words|phrases]
+Needs ffmpeg and tools/audio/requirements.txt.
+"""
+
+import argparse
+import difflib
+import json
+import re
+import subprocess
+import tempfile
+import unicodedata
+from pathlib import Path
+
+import numpy as np
+import parselmouth
+import soundfile as sf
+from vieneu import Vieneu
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "src/content/data"
+OUT = ROOT / "public/audio"
+REPORTS = ROOT / "tools/audio/reports"
+RATE = 48_000
+WORD_TAKES = 10
+PHRASE_TAKES = 4
+PHRASE_MATCH = 0.8
+MARKS = {"\u0300": "huyen", "\u0301": "sac", "\u0309": "hoi", "\u0303": "nga", "\u0323": "nang"}
+
+
+def load(name):
+    return json.loads((DATA / f"{name}.json").read_text("utf8"))
+
+
+def tone_of(word):
+    return next((MARKS[c] for c in unicodedata.normalize("NFD", word) if c in MARKS), "ngang")
+
+
+def contour(wave):
+    """Pitch in semitones at ten even steps, without the unsteady first and last moments."""
+    pitch = parselmouth.Sound(wave.astype(float), RATE).to_pitch_ac(
+        time_step=0.01, pitch_floor=65, pitch_ceiling=500
+    ).selected_array["frequency"]
+    voiced = pitch[pitch > 0]
+    if len(voiced) < 9:
+        return None, 0.0
+    voiced = voiced[1:-1]
+    steps = np.interp(np.linspace(0, len(voiced) - 1, 10), np.arange(len(voiced)), voiced)
+    return 12 * np.log2(steps), len(voiced) / 100
+
+
+def tone_score(tone, dialect, st, seconds, middle):
+    """0 to 1. How well a measured contour fits the tone; 0 means it breaks a hard rule."""
+    st = st - middle
+    start, end, low = st[:2].mean(), st[-2:].mean(), st.min()
+    change, rise, drop = end - start, end - low, start - low
+    dip_inside = 2 <= int(st.argmin()) <= 7
+    near = lambda value, target, width: float(np.exp(-(((value - target) / width) ** 2)))
+    if tone == "ngang":
+        return near(change, 0, 2) * near(np.ptp(st), 0.8, 2.5) if abs(change) < 2 and np.ptp(st) < 3 else 0
+    if tone == "huyen":
+        return near(change, -4, 2.5) if change < -1.5 and rise < 1 else 0
+    if tone == "sac":
+        return near(change, 6, 4) * near(drop, 0.3, 2) if change > 2.5 and drop < 2.5 else 0
+    if tone == "hoi" and dialect == "north":
+        return near(drop, 5, 3) if drop > 2.5 and change < 0 else 0
+    if tone == "nga" and dialect == "north":
+        return near(change, 6, 4) if change > 2.5 else 0
+    if tone in ("hoi", "nga"):
+        return near(drop, 2.5, 2) * near(rise, 6, 4) if dip_inside and drop > 1 and rise > 2 else 0
+    if dialect == "north":
+        return near(seconds, 0.2, 0.12) * near(change, -2.5, 3) if change < -0.5 and seconds < 0.32 else 0
+    return near(drop, 3.5, 2) * near(rise, 1, 1.5) if drop > 1.5 and rise < 2.5 and end < start else 0
+
+
+def save(wave, path):
+    """Trim silence, even out loudness, and leave a short pad so nothing clicks."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    loud = np.abs(wave) > 0.012 * np.abs(wave).max()
+    first, last = int(loud.argmax()), len(loud) - int(loud[::-1].argmax())
+    wave = wave[max(0, first - int(0.03 * RATE)) : last + int(0.06 * RATE)].astype(float)
+    fade = int(0.008 * RATE)
+    wave[:fade] *= np.linspace(0, 1, fade)
+    wave[-fade:] *= np.linspace(1, 0, fade)
+    speech = wave[np.abs(wave) > 0.05 * np.abs(wave).max()]
+    wave *= 0.11 / np.sqrt((speech**2).mean())
+    wave = np.tanh(wave / 0.9) * 0.9
+    wave = np.concatenate([np.zeros(int(0.03 * RATE)), wave, np.zeros(int(0.05 * RATE))])
+    with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+        sf.write(tmp.name, wave, RATE)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", tmp.name, "-ac", "1", "-ar", "44100", "-b:a", "64k", str(path)],
+            check=True,
+        )
+    return round(len(wave) / RATE * 1000)
+
+
+def plain(text):
+    return " ".join(re.findall(r"\w+", unicodedata.normalize("NFC", text).lower()))
+
+
+def record_words(tts, voices, shard):
+    words = load("words")
+    report = {}
+    for dialect, speaker, name in voices:
+        takes = {}
+        for word in words:
+            takes[word["id"]] = []
+            print(dialect, speaker, word["id"], flush=True)
+            for _ in range(WORD_TAKES):
+                wave = np.asarray(tts.infer(f"{word['text']}.", voice=name, temperature=0.7)).squeeze()
+                st, seconds = contour(wave)
+                if st is not None:
+                    takes[word["id"]].append((wave, st, seconds))
+        middle = np.median(np.concatenate([st for group in takes.values() for _, st, _ in group]))
+        for word in words:
+            tone = tone_of(word["text"])
+            scored = [(tone_score(tone, dialect, st, sec, middle), i) for i, (_, st, sec) in enumerate(takes[word["id"]])]
+            score, best = max(scored, default=(0, 0))
+            key = f"{dialect}/{speaker}/{word['id']}"
+            if score < 0.2:
+                report[key] = {"score": round(score, 2), "kept": False}
+                continue
+            wave, st, _ = takes[word["id"]][best]
+            ms = save(wave, OUT / f"{key}.mp3")
+            report[key] = {"score": round(score, 2), "kept": True, "ms": ms, "pitch": [round(float(x), 1) for x in st - middle]}
+    write_report(f"words-{shard}", report)
+
+
+def record_phrases(tts, voices, shard):
+    from faster_whisper import WhisperModel
+
+    listener = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+    report = {}
+    for dialect, speaker, name in voices:
+        if speaker != "f":
+            continue
+        lines = [(p["id"], p[dialect]) for p in load("phrases")] + [(f"proverb-{p['id']}", p["text"]) for p in load("proverbs")]
+        lines += [(w["id"], w["text"]) for story in load("stories") for w in story["words"]]
+        for clip, text in lines:
+            best = (-1.0, None, "")
+            for _ in range(PHRASE_TAKES):
+                wave = np.asarray(tts.infer(text, voice=name, temperature=0.6)).squeeze()
+                heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
+                heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0]).strip()
+                match = difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio()
+                if match > best[0]:
+                    best = (match, wave, heard)
+                if match == 1:
+                    break
+            match, wave, heard = best
+            key = f"{dialect}/{speaker}/{clip}"
+            report[key] = {"score": round(match, 2), "kept": match >= PHRASE_MATCH, "text": text, "heard": heard}
+            if match >= PHRASE_MATCH:
+                report[key]["ms"] = save(wave, OUT / f"{key}.mp3")
+    write_report(f"phrases-{shard}", report)
+
+
+def write_report(name, report):
+    """Adds to what is there, so one speaker can be redone without the others."""
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    path = REPORTS / f"{name}.json"
+    if path.exists():
+        report = json.loads(path.read_text("utf8")) | report
+    path.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", "utf8")
+
+
+def write_manifest(dialect):
+    """The list the app reads. A clip that failed its check is not in it, and its file is removed.
+
+    Only this dialect's files, because the other one may still be recording."""
+    clips = {}
+    for path in sorted(REPORTS.glob("*.json")):
+        clips |= {key: entry["ms"] for key, entry in json.loads(path.read_text("utf8")).items() if entry["kept"]}
+    for path in (OUT / dialect).rglob("*.mp3"):
+        if path.relative_to(OUT).with_suffix("").as_posix() not in clips:
+            path.unlink()
+    (DATA / "clips.json").write_text(json.dumps(clips, indent=1, sort_keys=True) + "\n", "utf8")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--only", choices=["words", "phrases"])
+    parser.add_argument("--dialect", choices=["north", "south"], default="south")
+    parser.add_argument("--speaker", choices=["f", "m"], help="only this speaker")
+    parser.add_argument("--manifest", action="store_true", help="only rebuild the list of clips")
+    args = parser.parse_args()
+    if args.manifest:
+        write_manifest(args.dialect)
+        raise SystemExit
+    chosen = [(args.dialect, speaker, name) for speaker, name in load("voices")[args.dialect].items() if args.speaker in (None, speaker)]
+    engine = Vieneu()
+    if args.only != "phrases":
+        record_words(engine, chosen, args.dialect)
+    if args.only != "words":
+        record_phrases(engine, chosen, args.dialect)
+    write_manifest(args.dialect)

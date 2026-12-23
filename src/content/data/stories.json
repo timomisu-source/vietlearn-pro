@@ -1,0 +1,214 @@
+[
+  {
+    "id": "tet",
+    "title": "One New Year, two flowers",
+    "place": "North and South",
+    "tag": "Life",
+    "minutes": 2,
+    "teaser": "Pink peach blossom or yellow apricot? The flower in the living room tells you where you are.",
+    "body": [
+      "Tết Nguyên Đán is the lunar New Year and the biggest holiday of the year. People travel home, visit family and temples, and give children lì xì: lucky money in a small red envelope. A week before, families send the Kitchen Gods off to heaven, and carp are released to carry them.",
+      "In the North the flower of Tết is hoa đào, pink peach blossom. In the South, where it’s warm, it is hoa mai, a yellow blossom usually called apricot in English.",
+      "The sticky rice cake changes shape too. The North wraps bánh chưng into a square. The South rolls bánh tét into a log. Both are rice, mung bean and pork in green leaves, boiled for hours."
+    ],
+    "words": [
+      {
+        "id": "story-hoa-dao",
+        "text": "hoa đào",
+        "en": "peach blossom"
+      },
+      {
+        "id": "story-hoa-mai",
+        "text": "hoa mai",
+        "en": "yellow Tết blossom"
+      },
+      {
+        "id": "story-chuc-mung",
+        "text": "Chúc mừng năm mới!",
+        "en": "Happy New Year!"
+      }
+    ],
+    "check": {
+      "question": "You’re visiting a family in Saigon at Tết. What will you probably see?",
+      "options": [
+        "Yellow hoa mai and bánh tét",
+        "Pink hoa đào and bánh chưng",
+        "Lanterns on the river"
+      ],
+      "why": "The South has yellow blossom and the log-shaped cake. The North has pink blossom and the square one."
+    },
+    "sources": [
+      {
+        "name": "Vietnam Tourism: Vietnam calendar 2027",
+        "url": "https://www.vietnamtourism.com/en/calendar"
+      },
+      {
+        "name": "Vietcetera: The many flavours of Tết",
+        "url": "https://vietcetera.com/en/from-north-to-south-the-many-flavors-of-tet-in-vietnam"
+      },
+      {
+        "name": "Travel Sense Asia: Tết in the North and the South",
+        "url": "https://travelsense.asia/how-tet-festival-different-between-the-northern-and-the-southern-vietnam"
+      }
+    ]
+  },
+  {
+    "id": "lanterns",
+    "title": "The town that turns its lights off",
+    "place": "Hội An",
+    "tag": "Life",
+    "minutes": 2,
+    "teaser": "Once a month Hội An switches off its street lights and lets silk lanterns do the work.",
+    "body": [
+      "From the 15th to the 19th century, ships from China, Japan and later Europe traded at Hội An. When trade moved elsewhere the old town was left almost as it was, and in 1999 it became a UNESCO World Heritage Site.",
+      "Lanterns came with the merchants. Accounts differ on exactly when: some say the late 1300s, others the 1500s or 1600s. The local kind is silk stretched over a bamboo frame that folds flat.",
+      "In 1998 the town made them a monthly event. On the 14th night of each lunar month, close to the full moon, the street lights go off, motorbikes stay out, and people set small paper lanterns afloat on the Hoài River."
+    ],
+    "words": [
+      {
+        "id": "story-den-long",
+        "text": "đèn lồng",
+        "en": "lantern"
+      },
+      {
+        "id": "story-song",
+        "text": "dòng sông",
+        "en": "river"
+      },
+      {
+        "id": "story-pho-co",
+        "text": "phố cổ",
+        "en": "old town"
+      }
+    ],
+    "check": {
+      "question": "When does Hội An turn its street lights off?",
+      "options": [
+        "On the 14th night of each lunar month",
+        "Every Saturday",
+        "Only at Tết"
+      ],
+      "why": "It follows the lunar calendar, so the date moves in the calendar you use."
+    },
+    "sources": [
+      {
+        "name": "UNESCO: Hoi An Ancient Town",
+        "url": "https://whc.unesco.org/en/list/948"
+      },
+      {
+        "name": "Google Arts & Culture: The colourful lanterns of Hoi An",
+        "url": "https://artsandculture.google.com/story/the-colorful-lanterns-of-hoi-an/qwJizMzesu9PIA"
+      },
+      {
+        "name": "Seasia: Hoi An’s lantern festival",
+        "url": "https://seasia.co/2026/10/10/every-full-moon-hoi-an-turns-off-its-lights-for-a-lantern-festival"
+      }
+    ]
+  },
+  {
+    "id": "drum",
+    "title": "A sun cast in bronze",
+    "place": "Red River Delta",
+    "tag": "History",
+    "minutes": 2,
+    "teaser": "The star turning behind the lanterns on your homepage copies a design more than two thousand years old.",
+    "body": [
+      "The Đông Sơn people of northern Vietnam cast large bronze drums from around 600 BCE until the early centuries CE. More than 200 have been found, some as far away as eastern Indonesia.",
+      "The best known is the Ngọc Lũ drum, found by chance in 1893 by people building an embankment. A sun with fourteen rays sits in the middle. Around it run rings of birds, deer, and people drumming and pounding rice. It’s now in the National Museum of History in Hà Nội.",
+      "Nobody left a written record of what the drums were for. Scholars have suggested harvest rituals, war and funerals, and they still disagree."
+    ],
+    "words": [
+      {
+        "id": "story-trong-dong",
+        "text": "trống đồng",
+        "en": "bronze drum"
+      },
+      {
+        "id": "story-mat-troi",
+        "text": "mặt trời",
+        "en": "sun"
+      },
+      {
+        "id": "story-con-chim",
+        "text": "con chim",
+        "en": "bird"
+      }
+    ],
+    "check": {
+      "question": "What do we know for certain about why the drums were made?",
+      "options": [
+        "Very little. Scholars still disagree",
+        "They were cooking pots",
+        "They were a kind of money"
+      ],
+      "why": "The makers left no writing, so every explanation is read from the pictures and from where the drums were found."
+    },
+    "sources": [
+      {
+        "name": "Vietnam National Museum of History: The Ngọc Lũ drum",
+        "url": "https://baotanglichsu.vn/en/Articles/1004/73640/national-treasures-the-ngoc-lu-drum.html"
+      },
+      {
+        "name": "Smarthistory: Đông Sơn drums",
+        "url": "https://smarthistory.org/?p=69520"
+      },
+      {
+        "name": "Wikipedia: Dong Son drum",
+        "url": "https://en.wikipedia.org/wiki/Dong_Son_drum"
+      }
+    ]
+  },
+  {
+    "id": "alphabet",
+    "title": "Who put the marks on the letters?",
+    "place": "Hội An and Rome",
+    "tag": "Language",
+    "minutes": 2,
+    "teaser": "Vietnamese uses Latin letters because of language notes made by Jesuits four centuries ago.",
+    "body": [
+      "For centuries Vietnamese was written with characters: chữ Hán, taken from Chinese, and chữ Nôm, adapted for Vietnamese words. In the early 1600s Jesuit missionaries began spelling what they heard in Latin letters, to help themselves learn.",
+      "Francisco de Pina, who was Portuguese and lived in Hội An, is credited with the first system. His student Alexandre de Rhodes built on it and on two earlier dictionaries by other Jesuits. His own Vietnamese, Portuguese and Latin dictionary was printed in Rome in 1651.",
+      "For about 200 years mostly Catholics used the new script. The French colonial government made it official in 1910, and it became the everyday script from the 1920s. It’s called chữ Quốc ngữ, “national language script”."
+    ],
+    "words": [
+      {
+        "id": "story-chu",
+        "text": "chữ Quốc ngữ",
+        "en": "the Vietnamese alphabet"
+      },
+      {
+        "id": "story-tu-dien",
+        "text": "từ điển",
+        "en": "dictionary"
+      },
+      {
+        "id": "story-tieng-viet",
+        "text": "tiếng Việt",
+        "en": "the Vietnamese language"
+      }
+    ],
+    "check": {
+      "question": "Why did the Jesuits first write Vietnamese in Latin letters?",
+      "options": [
+        "To help themselves learn it",
+        "To replace Chinese characters at court",
+        "To print newspapers"
+      ],
+      "why": "It began as a learner’s tool, much like the notes you might make today."
+    },
+    "sources": [
+      {
+        "name": "Wikipedia: Vietnamese alphabet",
+        "url": "https://en.wikipedia.org/wiki/Quoc_ngu"
+      },
+      {
+        "name": "Wikipedia: Francisco de Pina",
+        "url": "https://en.wikipedia.org/wiki/Francisco_de_Pina"
+      },
+      {
+        "name": "Wikipedia: The 1651 dictionary",
+        "url": "https://en.wikipedia.org/wiki/Dictionarium_Annamiticum_Lusitanum_et_Latinum"
+      }
+    ]
+  }
+]

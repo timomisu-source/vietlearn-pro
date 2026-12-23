@@ -4,11 +4,11 @@ The single source of truth for the rebuild. Update it after every milestone (see
 
 | | |
 |---|---|
-| **Current phase** | Phase 1 (Audit & Blueprint): complete, **awaiting owner confirmation before any application code** |
+| **Current phase** | Phase 2 (Foundation & Design System): **complete**. Next is Phase 3 |
 | **Last updated** | 2026-12-23 |
 | **Audited commit** | `f8ef413` |
 
-**Contents:** [1 Audit](#1-audit-of-the-existing-app) · [2 Decisions](#2-architecture-decisions) · [3 Design](#3-design-system) · [4 Curriculum](#4-curriculum-map-a0-to-c2) · [5 Culture](#5-explore-vietnam-culture-map) · [6 Agent blueprints](#6-blueprint-from-the-8-agents) · [7 Cross-review](#7-cross-review-conflicts-and-resolutions) · [8 Requirements checklist](#8-requirements-checklist) · [9 Risks and open questions](#9-risks-and-open-questions) · [10 Handoff](#10-working-rules-and-handoff)
+**Contents:** [1 Audit](#1-audit-of-the-existing-app) · [2 Decisions](#2-architecture-decisions) · [3 Design](#3-design-system) · [4 Curriculum](#4-curriculum-map-a0-to-c2) · [5 Culture](#5-explore-vietnam-culture-map) · [6 Agent blueprints](#6-blueprint-from-the-8-agents) · [7 Cross-review](#7-cross-review-conflicts-and-resolutions) · [7b Top 10s](#7b-each-agents-top-10) · [8 Requirements checklist](#8-requirements-checklist) · [9 Risks and open questions](#9-risks-and-open-questions) · [10 Handoff](#10-working-rules-and-handoff)
 
 ---
 
@@ -130,6 +130,9 @@ Also: "chém gió" and "xịn sò" are listed as Southern slang but are used nat
 | D8 | Audio goes through one `AudioService` with a fallback chain (below) | Browser voices for Vietnamese are unreliable |
 | D9 | AI is optional and reached only through a server function, `/api/chat` | The key never reaches the browser |
 | D10 | Self-hosted fonts and no third-party scripts | Offline support and a strict Content Security Policy |
+| D12 | Recorded clips made with an open-source voice, shipped as files | Same sound on every device, a known accent, works offline. See 6.9 |
+| D13 | Clips are fetched whole, then played from memory | Safari asks for parts of a file, which an offline cache can't answer |
+| D14 | Background movement has its own off switch, on the homepage and in Settings | WCAG 2.2.2, and lanterns shouldn't distract anyone who is studying |
 | D11 | Vitest, Testing Library, Playwright and axe | Unit, component, end-to-end and accessibility coverage |
 
 Versions on npm on 2026-12-23: vite 8.4, react 19.3, typescript 6.0.3 (pinned), tailwindcss 4.3, react-router 8.5, vitest 5.1, dexie 4.4, zustand 5.1, zod 4.6, vite-plugin-pwa 2.0.
@@ -217,6 +220,7 @@ On first launch, read the old `vl_*` keys, map mastered words to new IDs, subtra
 Every pair was calculated against its page background and passes WCAG AA for body text (lowest: lotus on paper, 4.96:1). Decorative gold `#C8962E` is only 2.44:1 on paper, so it is never used for text.
 
 - **Type:** Playfair Display for headings, Be Vietnam Pro for everything else. Both ship Vietnamese subsets. Minimum line height 1.5 on Vietnamese text so stacked marks (ế, ộ, ữ) never clip.
+- **Hội An at dusk (Phase 2 redesign, on the owner's request):** the homepage menu is a string of silk lanterns, one per way to learn, over tile-roofed houses and a river. Behind them turns a Đông Sơn drum face with the Ngọc Lũ drum's fourteen rays. Page headers carry a strip of *gạch bông* cement tile. All of it is drawn in code, with no stock images.
 - **Tone colours:** always paired with a shape and a name, never colour alone.
 - **Motion:** springy card flips, tiles that settle into place, a gold-leaf reveal on level-up. All of it respects `prefers-reduced-motion`.
 - **Layout:** five destinations (Home, Learn, Talk, Play, Explore). Bottom bar on phones, side rail on desktop. Touch targets at least 44 px.
@@ -280,9 +284,9 @@ That is 23 modules. Every module has a level, at least two cited sources, 5 to 8
 
 ---
 
-## 6. Blueprint from the 8 agents
+## 6. Blueprint from the agents
 
-Phase 1 was done as eight labelled passes in one session, not eight separate processes. "Sign-off" means that pass's checks on this blueprint are complete. It does not mean a human expert has reviewed it.
+The work is done as nine labelled passes (the owner added an Audio Engineer in Phase 2) in one session, not separate processes. "Sign-off" means that pass's checks on this blueprint are complete. It does not mean a human expert has reviewed it.
 
 ### 6.1 Business Consultant
 
@@ -347,7 +351,30 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 - **Resilience:** an error boundary per area; storage failure falls back to memory with a visible warning; imported files are schema-checked.
 - **Accessibility target:** WCAG 2.2 AA. Every drag interaction also works by tap and keyboard, and `lang="vi"` is set on Vietnamese text.
 
-**Sign-off: ✅ on the plan; nothing is built yet.**
+**Sign-off: ✅**
+
+### 6.9 Audio Engineer
+
+Added on the owner's request, because the old app had no real sound.
+
+- **Voice:** [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) v3 Turbo, Apache 2.0, run offline by `tools/audio/generate.py`. Speakers labelled Southern: Thùy Dung, Minh Triết. Labelled Northern: Mai Anh, Hải Đăng. The clips are plain files, so learners need no key, account or installed voice.
+- **Check for single words:** 10 takes each. The pitch of every take is measured, compared with the tone's textbook shape in that accent, and the closest take wins. If none passes, the word has no clip from that speaker.
+- **Check for phrases:** speech recognition (Whisper small) writes down what it hears. At least 80% of the characters must match, best of 4 takes.
+- **Finish:** silence trimmed, loudness evened out, short fades, mono MP3 at 64 kbps.
+- **Limits:** these checks catch a wrong tone or a garbled phrase. They don't judge how natural a voice sounds, and phrase tones are not measured one by one. **Nobody has listened to the clips yet; a native speaker should.**
+
+| Set | Passed |
+|---|---|
+| Southern, woman | 42 of 42 words |
+| Southern, man | 42 of 42 words |
+| Southern phrases, proverbs and story words | 28 of 36 |
+| Northern, woman | 41 of 42 words |
+| Northern, man | 42 of 42 words |
+| Northern phrases, proverbs and story words | 31 of 36 |
+
+226 clips ship. A line with no clip falls back to the other speaker, then to the device's Vietnamese voice. Full scores are in `tools/audio/reports`.
+
+**Sign-off: ✅ on the pipeline, pending a native listener**
 
 ---
 
@@ -366,29 +393,152 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 
 ---
 
+## 7b. Each agent's top 10
+
+On the owner's instruction, each agent scanned the finished foundation, picked ten improvements and built them without waiting for approval. All 90 are in this build.
+
+**Business Consultant**
+
+1. Homepage menu that offers every way to learn at once
+2. “Today, in five minutes”: three small steps that tick off
+3. The day's story is always one you haven't read
+4. Your reason for learning picks the first phrase set
+5. Hear both accents before choosing one in setup
+6. A new proverb every day
+7. Countdown to Tết, leading into a story
+8. Every result screen offers a next step
+9. Unfinished areas say so, on the menu and on the page
+10. Tells you when today is done, instead of pushing for more
+
+**Marketing & Brand**
+
+1. Lantern menu as the front door
+2. Đông Sơn drum motif
+3. Riverside at night, with lit windows and floating lanterns
+4. Cement-tile strip on page headers
+5. A drawing for each story
+6. Falling *hoa mai* petals for a good result
+7. Soft fades between pages
+8. Lanterns brighten under the pointer or keyboard focus
+9. Modern numerals: “0 XP” used to read as “o XP”
+10. Journey map labels no longer collide
+
+**Translator & Linguist**
+
+1. 17 phrases written separately for each accent, not converted
+2. Real vocabulary splits: *lạc / đậu phộng*, *đắt / mắc*, *rẽ / quẹo*
+3. Notes on *ạ, dạ, nhé, nha, vậy*
+4. Who says *em, anh, chị* to whom, on the phrases that need it
+5. 42 single words spread over the six tones
+6. *Hỏi* and *ngã* count as one sound in the South
+7. Word-by-word gloss for every phrase
+8. Seven proverbs with a literal and a natural translation
+9. Automated spelling check on every phrase, proverb and word
+10. Greeting changes in the morning and evening
+
+**Educator**
+
+1. Listen first; the text appears with the answer
+2. Three stages, starting with the easiest contrast
+3. Next stage suggested after 8 out of 10
+4. Two speakers in the game, because varied voices train the ear better
+5. Feedback about the tone you picked, not only the right one
+6. Names the pair of tones you mix up most
+7. Slow playback for phrases and proverbs
+8. Details stay folded until you ask for them
+9. Study, then test, on the same page
+10. Example words under every tone
+
+**Historian & Curator**
+
+1. Story: Tết in the North and the South
+2. Story: Hội An's lanterns
+3. Story: the Đông Sơn drum
+4. Story: where the alphabet came from
+5. At least two linked sources per story, enforced by a test
+6. Says where accounts disagree (when lanterns arrived, what drums were for)
+7. Tết dates are Vietnam's own
+8. Three words per story
+9. One question per story that checks the main idea
+10. The homepage drum has a story that explains it
+
+**Gamification Designer**
+
+1. Tone Sniper is playable
+2. No stage is locked
+3. XP counts the best result of the day, so repeats can't farm it
+4. Last seven days shown as lamps
+5. Bar to the next rank
+6. Daily three
+7. Keys 1 to 6 answer
+8. Petals only for 80% or better
+9. A miss costs nothing: no lives, no timer
+10. Rounds never repeat a word while a fresh one is left
+
+**Principal Architect**
+
+1. One quiz component runs the game, phrases and stories
+2. The app and the audio tool read the same content files
+3. A generated list tells the app which clips exist
+4. Practice rules are pure functions with tests
+5. Every page loads only when opened
+6. Clips load ahead, so taps answer at once
+7. Clips play from memory, for Safari offline
+8. One `award` function for all XP
+9. Settings from older versions still load
+10. README rewritten for this app
+
+**Security, Reliability & QA**
+
+1. Zero known vulnerabilities in `npm audit` (was 4 moderate, build tools only)
+2. Switch to stop background movement
+3. Focus moves to the question, the feedback and the result
+4. Accessibility checks on the new pages, light and dark
+5. Browser test that a clip really plays to the end, in both accents
+6. Browser test of a full game by keyboard
+7. Offline test covers sound
+8. No recording? Device voice, then hum
+9. Content tests: unique ids, sources, enough words per tone
+10. Security policy unchanged: no outside scripts, styles or requests
+
+**Audio Engineer**
+
+1. Recorded voices for both accents
+2. A woman's and a man's voice for single words
+3. Ten takes per word, best one kept by measured pitch
+4. Phrases checked by speech recognition
+5. Even loudness across clips
+6. Trimmed silence, no clicks
+7. Slow playback that keeps the pitch
+8. Loaded ahead for instant response
+9. All clips work offline
+10. Settings page says the voices are computer-made and unreviewed
+
+---
+
 ## 8. Requirements checklist
 
-`[x]` done · `[~]` designed, not built · `[ ]` not started
+`[x]` done · `[~]` designed or partly built (what exists is noted) · `[ ]` not started
 
 ### 8.1 Notes and process
 - [x] R1 `PROJECT_NOTES.md` in the root before any application code
 - [x] R2 Full audit: keep, refactor, replace
 - [x] R3 Every requirement as a trackable checklist
 - [x] R4 Architecture, design tokens, curriculum map and handoff notes
-- [ ] R5 Notes updated after every major milestone (ongoing)
+- [x] R5 Notes updated after every major milestone (ongoing)
 - [x] R6 Blueprint from all 8 agents, with cross-reviews
-- [ ] R7 Owner confirms the blueprint before coding
+- [x] R7 Owner confirms the blueprint before coding
 
 ### 8.2 Learning path
 - [~] R8 A0: alphabet
-- [~] R9 A0: 6 tones with visual pitch contours and audio
+- [x] R9 A0: 6 tones with visual pitch contours and audio
 - [~] R10 A0: pronunciation drills
-- [~] R11 A0: survival phrases
-- [~] R12 A0: pronouns *anh, chị, em, tôi, bạn*
+- [~] R11 A0: survival phrases (**17 phrases with audio**)
+- [~] R12 A0: pronouns *anh, chị, em, tôi, bạn* (**pronoun notes inside the phrases**)
 - [~] R13 A1–A2: everyday survival, ordering food, travel, family, numbers, time, shopping
 - [~] R14 B1–B2: storytelling, work, opinions, *thành ngữ*, media comprehension
 - [~] R15 C1–C2: debate, historical and literary Vietnamese, formal registers, regional slang, subtext
-- [~] R16 Dialect toggle, Hanoi / Saigon, with pronunciation and vocabulary notes
+- [x] R16 Dialect toggle, Hanoi / Saigon, with pronunciation and vocabulary notes
 
 ### 8.3 Conversations
 - [~] R17 Interactive roleplay studio, A0 to C2
@@ -400,25 +550,25 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 - [~] R23 Tone and pronunciation breakdowns
 - [~] R24 Optional English hints
 - [~] R25 Gentle real-time grammar and tone corrections
-- [~] R26 Audio playback (Web Speech or configurable AI voice)
+- [~] R26 Audio playback (Web Speech or configurable AI voice) (**clips and device voice ready; no roleplays yet**)
 - [~] R27 Offline scripted mode that needs no API key
 - [~] R28 Secure optional AI integration
 
 ### 8.4 Games and engagement
-- [~] R29 Tone Sniper / ear trainer, by hearing and by reading
+- [x] R29 Tone Sniper / ear trainer, by hearing and by reading
 - [~] R30 Flashcard Sprint and SM-2 SRS: flip cards, audio, mastery tracking
 - [~] R31 Sentence Builder: drag or tap, with instant grammar explanations
 - [~] R32 Cloze quizzes
 - [~] R33 Timed trivia mixing vocabulary, food and history
-- [~] R34 XP
-- [~] R35 Daily streaks and streak freezes
-- [~] R36 Level badges, *Tân Binh → Học Giả → Trạng Nguyên*
-- [~] R37 Daily quests
-- [~] R38 Visual progress map
+- [x] R34 XP
+- [~] R35 Daily streaks and streak freezes (**streaks done; freezes in Phase 4**)
+- [x] R36 Level badges, *Tân Binh → Học Giả → Trạng Nguyên*
+- [~] R37 Daily quests (**daily three done; rotating quests in Phase 4**)
+- [x] R38 Visual progress map
 
 ### 8.5 Culture and history
 - [~] R39 Culture micro-lessons inside the learning path
-- [~] R40 Dedicated Explore Vietnam hub
+- [~] R40 Dedicated Explore Vietnam hub (**hub open with 4 stories**)
 - [~] R41 Phở, bánh mì, bún chả, cà phê sữa đá, gỏi cuốn
 - [~] R42 Regional cuisine: North, Central, South
 - [~] R43 Dining etiquette
@@ -429,48 +579,54 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 - [~] R48 French colonial era and independence movement
 - [~] R49 Vietnam War: context, perspectives, key events, reunification, cultural and linguistic impact
 - [~] R50 Modern Vietnam and Đổi Mới
-- [~] R51 Tết, Mid-Autumn Festival, áo dài
-- [~] R52 *Ca dao / tục ngữ*, geography, social etiquette
+- [~] R51 Tết, Mid-Autumn Festival, áo dài (**Tết done**)
+- [~] R52 *Ca dao / tục ngữ*, geography, social etiquette (**7 proverbs**)
 - [~] R53 Story vocabulary feeds the SRS deck
 
 ### 8.6 Strategy and brand
 - [x] R54 Product strategy, Hook model, session pacing, V1 → V2 roadmap
-- [~] R55 Onboarding flow
-- [~] R56 Heritage aesthetic: lacquer, jade/lotus, rice paper, ink
-- [~] R57 Be Vietnam Pro + Playfair Display with full diacritics
-- [~] R58 No generic template look
-- [~] R59 Tactile micro-interactions and celebrations
-- [~] R60 Light and dark mode
-- [~] R61 Landing / dashboard worth opening daily
+- [x] R55 Onboarding flow
+- [x] R56 Heritage aesthetic: lacquer, jade/lotus, rice paper, ink
+- [x] R57 Be Vietnam Pro + Playfair Display with full diacritics
+- [x] R58 No generic template look
+- [x] R59 Tactile micro-interactions and celebrations
+- [x] R60 Light and dark mode
+- [x] R61 Landing / dashboard worth opening daily
 
 ### 8.7 Language and pedagogy quality
-- [ ] R62 Linguist audit of 100% of Vietnamese text
+- [~] R62 Linguist audit of 100% of Vietnamese text (**automated check and one AI pass on current text; needs a native speaker**)
 - [ ] R63 No missing or wrong diacritics, natural phrasing
 - [~] R64 IPA / phonetic guides
 - [ ] R65 Culturally accurate pronoun use throughout
-- [~] R66 Evidence-based sequence: comprehensible input, scaffolding, recall, spacing, load
-- [~] R67 A0 never overwhelmed: small steps, mnemonics, examples
-- [~] R68 Supportive, diagnostic feedback
-- [ ] R69 Culture and history modules fact-checked
+- [~] R66 Evidence-based sequence: comprehensible input, scaffolding, recall, spacing, load (**used in Tone Sniper and phrases**)
+- [~] R67 A0 never overwhelmed: small steps, mnemonics, examples (**used in tones and phrases**)
+- [~] R68 Supportive, diagnostic feedback (**used in Tone Sniper and stories**)
+- [~] R69 Culture and history modules fact-checked (**4 stories, each with sources**)
 
 ### 8.8 Engineering, security and QA
-- [~] R70 Migrate off CRA, choice explained (D1)
-- [~] R71 Seamless Vercel deployment
-- [~] R72 Modular, type-safe components
-- [~] R73 Persistent progress storage, local / cloud (cloud depends on Q1)
-- [~] R74 Responsive mobile and desktop layouts
+- [x] R70 Migrate off CRA, choice explained (D1)
+- [~] R71 Seamless Vercel deployment (**configured; not deployed yet**)
+- [x] R72 Modular, type-safe components
+- [x] R73 Persistent progress storage, local / cloud (cloud depends on Q1)
+- [x] R74 Responsive mobile and desktop layouts
 - [~] R75 No hardcoded secrets, safe AI key handling
-- [~] R76 Input sanitisation
-- [~] R77 Content Security Policy
-- [~] R78 React error boundaries
-- [~] R79 Offline and audio fallbacks
-- [~] R80 Accessibility: ARIA and keyboard navigation
-- [ ] R81 Unit and integration tests, written and passing
-- [ ] R82 Clean `npm run build`: zero TypeScript, ESLint or runtime errors
+- [x] R76 Input sanitisation
+- [x] R77 Content Security Policy
+- [x] R78 React error boundaries
+- [x] R79 Offline and audio fallbacks
+- [x] R80 Accessibility: ARIA and keyboard navigation
+- [x] R81 Unit and integration tests, written and passing (repeat every phase)
+- [x] R82 Clean `npm run build`: zero TypeScript, ESLint or runtime errors (repeat every phase)
 
-### 8.9 Phases
-- [x] Phase 1: Audit & Blueprint (awaiting R7)
-- [ ] Phase 2: Foundation & Design System (R55–R61, R70–R80 foundations)
+### 8.9 Added by the owner during Phase 2
+- [x] R83 Audio Engineer agent, and real audio in place of the old app's silence
+- [x] R84 Each agent's top 10 improvements, built straight away (7b)
+- [x] R85 More Vietnamese look and more animation
+- [x] R86 Engaging homepage menu to choose between ways to learn
+
+### 8.10 Phases
+- [x] Phase 1: Audit & Blueprint
+- [x] Phase 2: Foundation & Design System (R55–R61, R70–R80 foundations)
 - [ ] Phase 3: Core Learning, Conversations & Culture (R8–R28, R39–R53)
 - [ ] Phase 4: Games, Quizzes & Gamification (R29–R38)
 - [ ] Phase 5: Linguistic, Pedagogical & Security QA (R62–R69, R81–R82)
@@ -481,8 +637,8 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 
 **For the owner**
 
-- **Q1. Cloud accounts now or later?** The brief says "local/cloud". Recommended: V1 stores progress on the device with export/import; accounts come in V2. Accounts now would mean choosing a database and login provider, and handling personal data.
-- **Q2. Which Vercel project is the real one?** Two are connected to this repository, and the one named `vietlearn-pro` is failing (B3). Keep the project whose domain you use, so saved progress survives (2.5), then disconnect the other. Not needed until Phase 2 is ready to deploy.
+- **Q1. Answered 2026-12-23: progress stays on the device, accounts wait for V2.** The original question: The brief says "local/cloud". Recommended: V1 stores progress on the device with export/import; accounts come in V2. Accounts now would mean choosing a database and login provider, and handling personal data.
+- **Q2. Which Vercel project is the real one?** Two are connected to this repository, and the one named `vietlearn-pro` is failing (B3). Keep the project whose domain you use, so saved progress survives (2.5), then disconnect the other. **Needed before the first deploy.** Don't merge to `main` until Phase 3 adds lessons: the old app still has more lesson content than this one.
 
 **Risks**
 
@@ -502,8 +658,13 @@ Owns section 2. Engine code is pure and has no React in it, so it can be tested 
 3. New decisions get the next D number. Never silently reverse one.
 4. No Vietnamese string merges without a `review` status, and no history module without sources.
 
-**Next step (Phase 2), once R7 is confirmed:** scaffold Vite + TypeScript in place of CRA, then tokens and fonts, navigation shell, storage with old-progress import, content schemas, and the test and lint gates. The old app stays in Git history at `f8ef413`.
+**Preview inside Claude:** `npm run build:artifact` writes a copy to `dist-artifact` that runs in Claude's sandboxed frame. Saving a progress file and offline use don't work there.
+
+**Next step (Phase 3):** the A0 lessons first, then conversations (café owner, then the market), then the food and Nguyễn dynasty modules. Add new words and phrases to `src/content/data`, then run `tools/audio/generate.py`. The old app stays in Git history at `f8ef413`.
 
 | Date | Milestone | By |
 |---|---|---|
 | 2026-12-23 | Phase 1 audit and blueprint written | All 8 agent passes |
+| 2026-12-23 | Owner approved the blueprint, with progress on the device | Owner |
+| 2026-12-23 | Phase 2 foundation: Vite, TypeScript, storage, design system, tests | Architect, Brand, QA |
+| 2026-12-23 | Recorded audio, lantern homepage, Tone Sniper, phrases, 4 stories, 9 top 10s | All 9 agent passes |

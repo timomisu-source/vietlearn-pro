@@ -4,9 +4,10 @@ import { useSettings } from './settings';
 export function watchTheme(): void {
   const device = matchMedia('(prefers-color-scheme: dark)');
   const apply = () => {
-    const { theme } = useSettings.getState();
+    const { theme, motion } = useSettings.getState();
     const dark = theme === 'dark' || (theme === 'system' && device.matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.documentElement.dataset.motion = motion;
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#17120F' : '#FAF4E6');
   };
   apply();

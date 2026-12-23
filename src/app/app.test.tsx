@@ -1,11 +1,11 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
 import { beforeEach, expect, it, vi } from 'vitest';
 import { MemoryRepository } from '@/services/repository';
 import { AppErrorBoundary } from './errors';
-import { useProgress } from './progress';
+import { award, useProgress } from './progress';
 import { routes } from './router';
 import { useSettings } from './settings';
 
@@ -34,7 +34,40 @@ it('starts a new learner with no invented progress', async () => {
   useSettings.setState({ onboarded: true });
   show('/');
   expect(await screen.findByText('0 XP')).toBeInTheDocument();
-  expect(screen.getByText('0 days')).toBeInTheDocument();
+  expect(screen.getByText('Your streak starts with your first round')).toBeInTheDocument();
+});
+
+it('offers every way to learn from the homepage', async () => {
+  useSettings.setState({ onboarded: true });
+  show('/');
+  const menu = await screen.findByRole('navigation', { name: 'Ways to learn' });
+  expect(within(menu).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/learn/tones', '/learn/phrases', '/play', '/explore', '/learn', '/talk']);
+});
+
+it('stops the background movement and remembers it', async () => {
+  const user = userEvent.setup();
+  useSettings.setState({ onboarded: true });
+  show('/');
+  await user.click(await screen.findByRole('button', { name: 'Stop the background movement' }));
+  expect(useSettings.getState().motion).toBe('calm');
+  expect(screen.getByRole('button', { name: 'Start the background movement' })).toBeInTheDocument();
+});
+
+it('explains a story answer and saves the story once', async () => {
+  const user = userEvent.setup();
+  show('/explore/drum');
+  await user.click(await screen.findByRole('button', { name: /cooking pots/ }));
+  expect(screen.getByText('Not this time.')).toBeInTheDocument();
+  expect(screen.getByText(/The makers left no writing/)).toBeInTheDocument();
+  await user.click(screen.getByRole('button', { name: 'Finish' }));
+  await waitFor(() => expect(useProgress.getState().activities).toMatchObject([{ kind: 'culture', refId: 'story:drum', xp: 10 }]));
+});
+
+it('keeps the best result of the day instead of adding up repeats', async () => {
+  await award('game', 'sniper:south:1', 9);
+  await award('game', 'sniper:south:1', 15);
+  await award('game', 'sniper:south:1', 3);
+  expect(useProgress.getState().activities.map((a) => a.xp)).toEqual([15]);
 });
 
 it('changes the tone description with the accent', async () => {

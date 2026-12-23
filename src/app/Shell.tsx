@@ -48,6 +48,7 @@ export function Shell() {
             <li key={to}>
               <NavLink
                 to={to}
+                viewTransition
                 end={to === '/'}
                 className={({ isActive }) =>
                   `flex min-h-16 flex-col items-center justify-center gap-1 text-xs font-semibold md:min-h-12 md:flex-row md:justify-start md:gap-3 md:rounded-xl md:px-3 md:text-base ${

@@ -1,0 +1,249 @@
+{
+ "north/f/greet-older": {
+  "score": 0.8,
+  "kept": true,
+  "text": "Em chào chị ạ.",
+  "heard": "Em chào chìa!",
+  "ms": 1060
+ },
+ "north/f/your-name": {
+  "score": 0.9,
+  "kept": true,
+  "text": "Anh tên là gì ạ?",
+  "heard": "Anh tên là gì hả?",
+  "ms": 1178
+ },
+ "north/f/learning": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em đang học tiếng Việt.",
+  "heard": "Em đang học tiếng Việt.",
+  "ms": 1255
+ },
+ "north/f/thanks": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cảm ơn anh nhé.",
+  "heard": "Cảm ơn anh nhé!",
+  "ms": 1024
+ },
+ "north/f/sorry": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Xin lỗi.",
+  "heard": "Xin lỗi!",
+  "ms": 690
+ },
+ "north/f/coffee": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cho em một cốc nâu đá.",
+  "heard": "cho em một cốc nâu đá.",
+  "ms": 1486
+ },
+ "north/f/no-chilli": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đừng cho ớt nhé.",
+  "heard": "Đừng cho ớt nhé!",
+  "ms": 1078
+ },
+ "north/f/peanuts": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Em bị dị ứng lạc.",
+  "heard": "Em bị di ứng lạc.",
+  "ms": 1285
+ },
+ "north/f/delicious": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ngon quá!",
+  "heard": "Ngon quá!",
+  "ms": 795
+ },
+ "north/f/bill": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh ơi, cho em thanh toán.",
+  "heard": "Anh ơi, cho em thanh toán.",
+  "ms": 1571
+ },
+ "north/f/how-much": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cái này bao nhiêu tiền?",
+  "heard": "Cái này bao nhiêu tiền?",
+  "ms": 1269
+ },
+ "north/f/too-expensive": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Đắt quá!",
+  "heard": "Đắt quá!",
+  "ms": 745
+ },
+ "north/f/turn-left": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Rẽ trái ở đây nhé.",
+  "heard": "Rẽ trái ở đây nhé!",
+  "ms": 1370
+ },
+ "north/f/toilet": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Nhà vệ sinh ở đâu ạ?",
+  "heard": "nhà vệ sinh ở Đâu ạ.",
+  "ms": 1435
+ },
+ "north/f/not-understand": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Em không hiểu.",
+  "heard": "Em không hiểu.",
+  "ms": 935
+ },
+ "north/f/slower": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Anh nói chậm lại được không ạ?",
+  "heard": "Anh nói chậm lại được không ạ?",
+  "ms": 1662
+ },
+ "north/f/help": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Cứu tôi với!",
+  "heard": "Cứu tôi với.",
+  "ms": 985
+ },
+ "north/f/proverb-travel": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Đi một ngày đàng, học một sàng khôn.",
+  "heard": "đi một ngày đăng học một sang khôn.",
+  "ms": 2096
+ },
+ "north/f/proverb-persist": {
+  "score": 0.94,
+  "kept": true,
+  "text": "Có công mài sắt, có ngày nên kim.",
+  "heard": "có công bài sát có ngày nên kim.",
+  "ms": 1862
+ },
+ "north/f/proverb-source": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Uống nước nhớ nguồn.",
+  "heard": "Uống nước nhớ nguồn.",
+  "ms": 1112
+ },
+ "north/f/proverb-fruit": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Ăn quả nhớ kẻ trồng cây.",
+  "heard": "Ăn quả nhớ kẻ trồng cây.",
+  "ms": 1573
+ },
+ "north/f/proverb-wood": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Tốt gỗ hơn tốt nước sơn.",
+  "heard": "Tốt gỗ hơn, tốt nước sơn.",
+  "ms": 1634
+ },
+ "north/f/proverb-words": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+  "heard": "Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+  "ms": 3993
+ },
+ "north/f/proverb-slow": {
+  "score": 0.72,
+  "kept": false,
+  "text": "Chậm mà chắc.",
+  "heard": "Chợp mặt chắc."
+ },
+ "north/f/story-hoa-dao": {
+  "score": 0.67,
+  "kept": false,
+  "text": "hoa đào",
+  "heard": "Hoàn đảo."
+ },
+ "north/f/story-hoa-mai": {
+  "score": 1.0,
+  "kept": true,
+  "text": "hoa mai",
+  "heard": "Hoa mai!",
+  "ms": 609
+ },
+ "north/f/story-chuc-mung": {
+  "score": 1.0,
+  "kept": true,
+  "text": "Chúc mừng năm mới!",
+  "heard": "Chúc mừng năm mới!",
+  "ms": 1089
+ },
+ "north/f/story-den-long": {
+  "score": 0.88,
+  "kept": true,
+  "text": "đèn lồng",
+  "heard": "đèn lùng.",
+  "ms": 650
+ },
+ "north/f/story-song": {
+  "score": 1.0,
+  "kept": true,
+  "text": "dòng sông",
+  "heard": "Dòng sông",
+  "ms": 841
+ },
+ "north/f/story-pho-co": {
+  "score": 0.83,
+  "kept": true,
+  "text": "phố cổ",
+  "heard": "Phố Cô",
+  "ms": 797
+ },
+ "north/f/story-trong-dong": {
+  "score": 0.7,
+  "kept": false,
+  "text": "trống đồng",
+  "heard": "Chúng đồng."
+ },
+ "north/f/story-mat-troi": {
+  "score": 0.62,
+  "kept": false,
+  "text": "mặt trời",
+  "heard": "Mặt chơi!"
+ },
+ "north/f/story-con-chim": {
+  "score": 0.88,
+  "kept": true,
+  "text": "con chim",
+  "heard": "Con chìm.",
+  "ms": 738
+ },
+ "north/f/story-chu": {
+  "score": 1.0,
+  "kept": true,
+  "text": "chữ Quốc ngữ",
+  "heard": "Chữ quốc ngữ.",
+  "ms": 894
+ },
+ "north/f/story-tu-dien": {
+  "score": 0.71,
+  "kept": false,
+  "text": "từ điển",
+  "heard": "Tự điện."
+ },
+ "north/f/story-tieng-viet": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tiếng Việt",
+  "heard": "Tiếng việt.",
+  "ms": 597
+ }
+}

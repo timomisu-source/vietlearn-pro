@@ -1,4 +1,6 @@
+import { CLIPS } from '@/content/library';
 import type { Contour } from '@/content/tones';
+import type { Dialect } from '@/content/types';
 
 /** What the learner actually heard, so the interface never claims more than it played. */
 export type SpeechResult = 'spoken' | 'no-voice' | 'failed';
@@ -50,11 +52,91 @@ export function pitchToHz(level: number): number {
   return 150 * 2 ** (((level - 3) * 2.5) / 12);
 }
 
+export type Speaker = 'f' | 'm';
+export interface Line {
+  id: string;
+  text: string;
+  dialect: Dialect;
+  speaker?: Speaker;
+  slow?: boolean;
+}
+/** Which source was heard: our recording, the device's own voice, or nothing. */
+export type Heard = 'clip' | 'device' | 'none';
+
+const clipKey = ({ id, dialect, speaker = 'f' }: Pick<Line, 'id' | 'dialect' | 'speaker'>): string | null => {
+  const other = speaker === 'f' ? 'm' : 'f';
+  return [`${dialect}/${speaker}/${id}`, `${dialect}/${other}/${id}`].find((key) => key in CLIPS) ?? null;
+};
+
+export const hasClip = (line: Pick<Line, 'id' | 'dialect'>): boolean => clipKey(line) !== null;
+
+const loaded = new Map<string, Promise<string>>();
+
+// Safari asks for part of a file at a time, which an offline cache can't answer.
+// Fetching the whole clip first works everywhere, online and offline.
+function load(key: string): Promise<string> {
+  let url = loaded.get(key);
+  if (!url) {
+    url = fetch(`${import.meta.env.BASE_URL}audio/${key}.mp3`).then(async (response) => {
+      if (!response.ok) throw new Error(`Clip ${key}: ${response.status}`);
+      return URL.createObjectURL(await response.blob());
+    });
+    url.catch(() => loaded.delete(key));
+    loaded.set(key, url);
+  }
+  return url;
+}
+
+/** Fetches clips ahead of time, so a tap is answered at once. */
+export function preload(lines: readonly Pick<Line, 'id' | 'dialect' | 'speaker'>[]): void {
+  for (const line of lines) {
+    const key = clipKey(line);
+    if (key) load(key).catch(() => undefined);
+  }
+}
+
+let player: HTMLAudioElement | null = null;
+let endClip: ((result: 'played' | 'failed') => void) | null = null;
+
+async function playClip(key: string, slow: boolean): Promise<boolean> {
+  try {
+    const url = await load(key);
+    stopAudio();
+    player ??= new Audio();
+    const audio = player;
+    audio.src = url;
+    audio.defaultPlaybackRate = audio.playbackRate = slow ? 0.7 : 1;
+    return await new Promise<boolean>((resolve) => {
+      const finish = (result: 'played' | 'failed') => {
+        clearTimeout(timer);
+        endClip = null;
+        audio.pause();
+        resolve(result === 'played');
+      };
+      const timer = setTimeout(() => finish('failed'), 15_000);
+      endClip = finish;
+      audio.onended = () => finish('played');
+      audio.onerror = () => finish('failed');
+      audio.play().catch(() => finish('failed'));
+    });
+  } catch {
+    return false;
+  }
+}
+
+/** Plays our recording if there is one, then falls back to a Vietnamese device voice. */
+export async function say(line: Line): Promise<Heard> {
+  const key = clipKey(line);
+  if (key) return (await playClip(key, line.slow ?? false)) ? 'clip' : 'none';
+  return (await speak(line.text, line.slow ? 0.6 : 0.9)) === 'spoken' ? 'device' : 'none';
+}
+
 let context: AudioContext | null = null;
 let playing: OscillatorNode[] = [];
 
 export function stopAudio(): void {
   speech()?.cancel();
+  endClip?.('failed');
   for (const node of playing) node.stop();
   playing = [];
 }

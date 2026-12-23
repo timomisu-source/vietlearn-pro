@@ -1,0 +1,9 @@
+[
+  {"id":"ma","text":"ma","en":"ghost"},{"id":"ma-huyen","text":"mà","en":"but"},{"id":"ma-sac","text":"má","en":"cheek"},{"id":"ma-hoi","text":"mả","en":"tomb"},{"id":"ma-nga","text":"mã","en":"code"},{"id":"ma-nang","text":"mạ","en":"rice seedling"},
+  {"id":"ba","text":"ba","en":"three"},{"id":"cam","text":"cam","en":"orange"},{"id":"xe","text":"xe","en":"vehicle"},{"id":"hai","text":"hai","en":"two"},{"id":"hoa","text":"hoa","en":"flower"},{"id":"tay","text":"tay","en":"hand"},
+  {"id":"nha","text":"nhà","en":"house"},{"id":"meo","text":"mèo","en":"cat"},{"id":"ga","text":"gà","en":"chicken"},{"id":"bo","text":"bò","en":"cow; beef"},{"id":"tra","text":"trà","en":"tea"},{"id":"chao","text":"chào","en":"to greet"},
+  {"id":"ca","text":"cá","en":"fish"},{"id":"cho","text":"chó","en":"dog"},{"id":"la","text":"lá","en":"leaf"},{"id":"ao","text":"áo","en":"shirt"},{"id":"sau","text":"sáu","en":"six"},{"id":"banh","text":"bánh","en":"cake, bread"},
+  {"id":"pho","text":"phở","en":"noodle soup"},{"id":"tho","text":"thỏ","en":"rabbit"},{"id":"cua","text":"cửa","en":"door"},{"id":"tu","text":"tủ","en":"cupboard"},{"id":"nho","text":"nhỏ","en":"small"},{"id":"bay","text":"bảy","en":"seven"},
+  {"id":"sua","text":"sữa","en":"milk"},{"id":"dua","text":"đũa","en":"chopsticks"},{"id":"ve","text":"vẽ","en":"to draw"},{"id":"mui","text":"mũi","en":"nose"},{"id":"go","text":"gỗ","en":"wood"},{"id":"nga","text":"ngã","en":"to fall over"},
+  {"id":"chi","text":"chị","en":"older sister"},{"id":"cho-market","text":"chợ","en":"market"},{"id":"ban","text":"bạn","en":"friend"},{"id":"gao","text":"gạo","en":"uncooked rice"},{"id":"lanh","text":"lạnh","en":"cold"},{"id":"me","text":"mẹ","en":"mother"}
+]

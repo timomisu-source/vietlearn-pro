@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router';
 import { useSettings, type Settings } from '@/app/settings';
 import { LEVEL_PLANS } from '@/content/curriculum';
 import { TONE_INFO } from '@/content/tones';
+import { Drum } from '@/design/Drum';
 import { Logo } from '@/design/Logo';
+import { Speak } from '@/design/Speak';
 import { ToneContour } from '@/design/ToneContour';
 import { Button, Choices, DIALECT_OPTIONS, MINUTE_OPTIONS, Vi } from '@/design/ui';
 
@@ -42,8 +44,9 @@ export function Welcome() {
 
   if (step === 0) {
     return (
-      <main className="lacquer-panel flex min-h-dvh flex-col px-6 py-6 sm:px-12">
+      <main className="lacquer-panel relative isolate flex min-h-dvh overflow-hidden flex-col px-6 py-6 sm:px-12">
         <title>Welcome · VietLearn Pro</title>
+        <Drum className="ambient spin absolute -bottom-52 -left-52 -z-10 size-[44rem] text-[#e3b65a] opacity-15" />
         <Logo />
         <div className="settle my-auto grid items-center gap-12 py-10 lg:grid-cols-[1.1fr_1fr]">
           <div>
@@ -78,6 +81,14 @@ export function Welcome() {
         {step === 2 && (
           <>
             <Choices legend="Accent" name="dialect" options={DIALECT_OPTIONS} value={dialect} onChange={(value) => update({ dialect: value })} />
+            <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
+              {(['south', 'north'] as const).map((accent) => (
+                <span key={accent} className="flex items-center gap-3 font-semibold">
+                  <Speak line={{ id: 'greet-older', text: accent === 'south' ? 'Dạ, em chào chị.' : 'Em chào chị ạ.', dialect: accent }} />
+                  {accent === 'south' ? 'Hear Southern' : 'Hear Northern'}
+                </span>
+              ))}
+            </div>
             <p className="mt-4 text-muted">Speakers from both regions understand each other. You can switch at any time.</p>
           </>
         )}

@@ -27,6 +27,7 @@ export function Learn() {
                 <ButtonLink to="/learn/tones" className="mt-4">
                   Explore the six tones <ArrowRight aria-hidden="true" size={18} />
                 </ButtonLink>
+                <ButtonLink to="/learn/phrases" variant="quiet" className="ml-3 mt-4">First phrases</ButtonLink>
                 <details className="mt-4 max-w-xl">
                   <summary className="min-h-11 cursor-pointer py-2 font-semibold text-lacquer">See the 12 lessons in A0</summary>
                   <ol className="mt-2 list-decimal space-y-1.5 pl-6 text-muted">

@@ -1,4 +1,4 @@
-import { createBrowserRouter, redirect, type RouteObject } from 'react-router';
+import { createBrowserRouter, createMemoryRouter, redirect, type RouteObject } from 'react-router';
 import { AreaError, NotFound } from './errors';
 import { useSettings } from './settings';
 import { Shell } from './Shell';
@@ -25,9 +25,12 @@ export const routes: RouteObject[] = [
           { index: true, loader: requireOnboarding, lazy: async () => ({ Component: (await import('@/features/home/Home')).Home }) },
           { path: 'learn', lazy: async () => ({ Component: (await import('@/features/learn/Learn')).Learn }) },
           { path: 'learn/tones', lazy: async () => ({ Component: (await import('@/features/learn/ToneExplorer')).ToneExplorer }) },
+          { path: 'learn/phrases', lazy: async () => ({ Component: (await import('@/features/learn/Phrases')).Phrases }) },
           { path: 'talk', lazy: async () => ({ Component: (await import('@/features/talk/Talk')).Talk }) },
           { path: 'play', lazy: async () => ({ Component: (await import('@/features/play/Play')).Play }) },
+          { path: 'play/tone-sniper', lazy: async () => ({ Component: (await import('@/features/play/ToneSniper')).ToneSniper }) },
           { path: 'explore', lazy: async () => ({ Component: (await import('@/features/explore/Explore')).Explore }) },
+          { path: 'explore/:id', lazy: async () => ({ Component: (await import('@/features/explore/StoryPage')).StoryPage }) },
           { path: 'settings', lazy: async () => ({ Component: (await import('@/features/me/SettingsPage')).SettingsPage }) },
           { path: '*', Component: NotFound },
         ],
@@ -36,4 +39,5 @@ export const routes: RouteObject[] = [
   },
 ];
 
-export const createRouter = () => createBrowserRouter(routes);
+/** `npm run build:artifact` makes a copy for a sandboxed frame, where the app can't own the address bar. */
+export const createRouter = () => (import.meta.env.MODE === 'artifact' ? createMemoryRouter(routes) : createBrowserRouter(routes));
