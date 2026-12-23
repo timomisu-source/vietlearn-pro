@@ -9652,5 +9652,70 @@
   "text": "người Nam gọi nó là chén",
   "heard": "Người Nam gọi nó là chén.",
   "ms": 1388
+ },
+ "south/f/l-b1-20-b2": {
+  "score": 0.89,
+  "kept": true,
+  "text": "giọng khác nhưng vẫn hiểu nhau",
+  "heard": "giọng khác nhưng phẩm hiểu nhau.",
+  "ms": 1612
+ },
+ "south/f/l-b1-21-1": {
+  "score": 0.36,
+  "kept": false,
+  "text": "ưu tiên",
+  "heard": "Umpi!"
+ },
+ "south/f/l-b1-21-2": {
+  "score": 0.67,
+  "kept": false,
+  "text": "coi trọng",
+  "heard": "Coi chồng."
+ },
+ "south/f/l-b1-21-3": {
+  "score": 0.27,
+  "kept": false,
+  "text": "tăng ca",
+  "heard": "Tạm biệt."
+ },
+ "south/f/l-b1-21-4": {
+  "score": 1.0,
+  "kept": true,
+  "text": "thời gian rảnh",
+  "heard": "Thời gian rảnh",
+  "ms": 694
+ },
+ "south/f/l-b1-21-5": {
+  "score": 0.8,
+  "kept": true,
+  "text": "đánh đổi",
+  "heard": "Đến đổi!",
+  "ms": 651
+ },
+ "south/f/l-b1-21-6": {
+  "score": 0.67,
+  "kept": false,
+  "text": "hài lòng",
+  "heard": "Hài lắm!"
+ },
+ "south/f/l-b1-21-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "với tôi gia đình là quan trọng nhất",
+  "heard": "với cô gia đình là quan trọng nhất.",
+  "ms": 1418
+ },
+ "south/f/l-b1-21-b2": {
+  "score": 1.0,
+  "kept": true,
+  "text": "tôi hài lòng với công việc",
+  "heard": "Tôi hài lòng với công việc.\"",
+  "ms": 1108
+ },
+ "south/f/l-b1-22-1": {
+  "score": 0.35,
+  "kept": false,
+  "text": "hương vị",
+  "heard": "Ngưu bệnh."
  }
 }

@@ -10904,5 +10904,69 @@
   "kept": false,
   "text": "xuất khẩu",
   "heard": "Sức khẩu!"
+ },
+ "north/f/l-b2-02-2": {
+  "score": 0.74,
+  "kept": false,
+  "text": "nhập khẩu",
+  "heard": "Nhiệp khâu."
+ },
+ "north/f/l-b2-02-3": {
+  "score": 0.42,
+  "kept": false,
+  "text": "doanh nghiệp",
+  "heard": "Xin gặp."
+ },
+ "north/f/l-b2-02-4": {
+  "score": 0.78,
+  "kept": false,
+  "text": "lợi nhuận",
+  "heard": "lợi nguồn."
+ },
+ "north/f/l-b2-02-5": {
+  "score": 0.53,
+  "kept": false,
+  "text": "cạnh tranh",
+  "heard": "Cảnh chân!"
+ },
+ "north/f/l-b2-02-6": {
+  "score": 0.8,
+  "kept": true,
+  "text": "khởi nghiệp",
+  "heard": "Khởi nhịp.",
+  "ms": 548
+ },
+ "north/f/l-b2-02-b1": {
+  "score": 0.96,
+  "kept": true,
+  "text": "doanh nghiệp nhỏ phải cạnh tranh gay gắt",
+  "heard": "danh nghiệp nhỏ phải cạnh tranh gây gắt.",
+  "ms": 1961
+ },
+ "north/f/l-b2-02-b2": {
+  "score": 0.91,
+  "kept": true,
+  "text": "cà phê là mặt hàng xuất khẩu quan trọng",
+  "heard": "Cà phê là mặt hàng sức khẩu quan trọng.",
+  "ms": 2139
+ },
+ "north/f/l-b2-03-1": {
+  "score": 0.67,
+  "kept": false,
+  "text": "xã hội",
+  "heard": "Sá hội!"
+ },
+ "north/f/l-b2-03-2": {
+  "score": 0.36,
+  "kept": false,
+  "text": "thế hệ",
+  "heard": "Kì hì!"
+ },
+ "north/f/l-b2-03-3": {
+  "score": 0.84,
+  "kept": true,
+  "text": "đô thị hóa",
+  "heard": "Đô tỷ hóa",
+  "ms": 836
  }
 }
