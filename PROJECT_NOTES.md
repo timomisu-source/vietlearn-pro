@@ -707,3 +707,11 @@ Still open: some games have sound effects but no spoken Vietnamese; small tap ta
 - The check used to fail lines containing numbers, because the recogniser wrote figures. It now reads figures back as words.
 - Clock, market price, phở chef, fill the gap, who's who and North or South now speak Vietnamese; trivia names its story; small links enlarged.
 
+
+
+### Silent lines: other voices (Dec 24)
+
+- Lines the usual speaker failed were offered to other speakers, and for Northern female lines to a second model, Piper VAIS-1000 (CC BY 4.0, credited in Settings). The check is unchanged.
+- No openly licensed second model with a Southern voice was found, so Southern uses other VieNeu speakers.
+- Silent lines now: 437 of 2,743 Southern and 330 of 2,743 Northern.
+- Some lines are in a different voice from their neighbours. A native speaker should review them.

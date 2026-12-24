@@ -113,6 +113,8 @@ test('brings progress over from the old app, then saves and restores it', async 
 });
 
 test('opens offline after the first visit', async ({ page, context }) => {
+  // The first visit saves every recording (about 50 MB) before the app is ready offline.
+  test.slow();
   await page.addInitScript((s) => localStorage.setItem('vlp-settings', s), onboarded('light'));
   await page.goto('/');
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });

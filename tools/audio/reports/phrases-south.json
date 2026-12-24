@@ -172,7 +172,8 @@
   "kept": false,
   "text": "hoa đào",
   "heard": "Hoa đau!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-hoa-mai": {
   "score": 1.0,
@@ -203,11 +204,14 @@
   "ms": 648
  },
  "south/f/story-pho-co": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "phố cổ",
-  "heard": "Phúc hồn.",
-  "again": true
+  "heard": "phố cổ?",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 933
  },
  "south/f/story-trong-dong": {
   "score": 0.8,
@@ -221,7 +225,8 @@
   "kept": false,
   "text": "mặt trời",
   "heard": "Mà cười.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-con-chim": {
   "score": 0.8,
@@ -242,21 +247,24 @@
   "kept": false,
   "text": "từ điển",
   "heard": "tự định.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-tieng-viet": {
   "score": 0.53,
   "kept": false,
   "text": "tiếng Việt",
   "heard": "Đến tuyệt!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-anh-trai": {
   "score": 0.4,
   "kept": false,
   "text": "anh trai",
   "heard": "An chạy!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-em-gai": {
   "score": 1.0,
@@ -287,11 +295,14 @@
   "ms": 621
  },
  "south/f/story-rau-thom": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "rau thơm",
-  "heard": "Dạo thơm",
-  "again": true
+  "heard": "đau thơm.",
+  "again": true,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 634
  },
  "south/f/story-ca-phe-trung": {
   "score": 0.83,
@@ -301,11 +312,14 @@
   "ms": 817
  },
  "south/f/story-sua-dac": {
-  "score": 0.46,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "sữa đặc",
-  "heard": "Sự đẹp!",
-  "again": true
+  "heard": "Sửa đặc",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 752
  },
  "south/f/story-cai-phin": {
   "score": 0.8,
@@ -334,7 +348,8 @@
   "kept": false,
   "text": "buổi trưa",
   "heard": "Bố chưa?",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-hoang-de": {
   "score": 0.8,
@@ -366,11 +381,14 @@
   "ms": 820
  },
  "south/f/story-doi-dua": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đôi đũa",
-  "heard": "Đợi đồa.",
-  "again": true
+  "heard": "Đôi đũa",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 844
  },
  "south/f/story-an-com": {
   "score": 1.0,
@@ -387,25 +405,34 @@
   "ms": 574
  },
  "south/f/story-bot-gao": {
-  "score": 0.77,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "bột gạo",
-  "heard": "Bố gạo.",
-  "again": true
+  "heard": "Bộp gạo",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 881
  },
  "south/f/story-tiem-banh": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tiệm bánh",
-  "heard": "Tiếp bán!",
-  "again": true
+  "heard": "Tiệm bánh",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 720
  },
  "south/f/story-ao-dai": {
-  "score": 0.25,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "áo dài",
-  "heard": "Ok",
-  "again": true
+  "heard": "Áo dài",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 999
  },
  "south/f/story-dam-cuoi": {
   "score": 0.88,
@@ -426,7 +453,8 @@
   "kept": false,
   "text": "miền Bắc",
   "heard": "Mình bắt!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-mien-trung": {
   "score": 0.8,
@@ -436,32 +464,42 @@
   "ms": 639
  },
  "south/f/story-mien-nam": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "miền Nam",
-  "heard": "Việt Nam",
-  "again": true
+  "heard": "Miễn Nam",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 800
  },
  "south/f/story-trieu-dai": {
-  "score": 0.47,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "triều đại",
-  "heard": "Chào đại!",
-  "again": true
+  "heard": "Kiều đại!",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/story-van-mieu": {
   "score": 0.38,
   "kept": false,
   "text": "Văn Miếu",
   "heard": "Tạm biểu!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-thuy-trieu": {
-  "score": 0.44,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "thủy triều",
-  "heard": "Thì chịu!",
-  "again": true
+  "heard": "Thủy chiều",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 822
  },
  "south/f/story-banh-trung-thu": {
   "score": 1.0,
@@ -475,7 +513,8 @@
   "kept": false,
   "text": "múa lân",
   "heard": "Mỗi lần.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-den-ong-sao": {
   "score": 0.86,
@@ -493,32 +532,40 @@
   "ms": 685
  },
  "south/f/story-dong-bang": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "đồng bằng",
-  "heard": "Đâu bằng!",
-  "again": true
+  "heard": "Đồng băng",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 788
  },
  "south/f/story-mien-tay": {
   "score": 0.62,
   "kept": false,
   "text": "miền Tây",
   "heard": "Mình cây.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-nha-nhac": {
   "score": 0.78,
   "kept": false,
   "text": "nhã nhạc",
   "heard": "Nhanh nhạc!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-an-chay": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ăn chay",
-  "heard": "An chạy!",
-  "again": true
+  "heard": "Ăn chay",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 822
  },
  "south/f/story-banh-beo": {
   "score": 0.88,
@@ -535,11 +582,14 @@
   "ms": 482
  },
  "south/f/story-thuoc-dia": {
-  "score": 0.24,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "thuộc địa",
-  "heard": "Tụi biệt.",
-  "again": true
+  "heard": "Thuộc đia.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 844
  },
  "south/f/story-quang-truong": {
   "score": 0.87,
@@ -549,11 +599,14 @@
   "ms": 627
  },
  "south/f/story-chien-tranh": {
-  "score": 0.21,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "chiến tranh",
-  "heard": "Xin chào!",
-  "again": true
+  "heard": "Kiến tranh",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 807
  },
  "south/f/story-hoa-binh": {
   "score": 0.82,
@@ -570,11 +623,14 @@
   "ms": 518
  },
  "south/f/story-tem-phieu": {
-  "score": 0.19,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "tem phiếu",
-  "heard": "Xin chào và hẹn gặp lại.",
-  "again": true
+  "heard": "Têm phiếu.",
+  "again": true,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 665
  },
  "south/f/story-que-huong": {
   "score": 0.84,
@@ -598,26 +654,33 @@
   "ms": 580
  },
  "south/f/story-nong-dan": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "nông dân",
-  "heard": "Nóng dừng!",
-  "again": true
+  "heard": "Nồng Dân",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 830
  },
  "south/f/story-xuat-khau": {
   "score": 0.62,
   "kept": false,
   "text": "xuất khẩu",
   "heard": "Sự khẩu!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-me": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "má",
-  "heard": "Mẹ?",
+  "heard": "Má?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 610
  },
  "south/f/v-bo": {
   "score": 0.5,
@@ -634,7 +697,8 @@
   "text": "con",
   "heard": "Công!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-anh": {
   "score": 1.0,
@@ -667,12 +731,15 @@
   "ms": 385
  },
  "south/f/v-ba": {
-  "score": 0.4,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bà",
-  "heard": "Bye!",
+  "heard": "Bà!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1091
  },
  "south/f/v-ban": {
   "score": 0.67,
@@ -680,7 +747,8 @@
   "text": "bạn",
   "heard": "Ban.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-thay-giao": {
   "score": 0.82,
@@ -705,11 +773,14 @@
   "ms": 611
  },
  "south/f/v-gia-dinh": {
-  "score": 0.21,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "gia đình",
-  "heard": "Hẹn gặp lại!",
-  "again": true
+  "heard": "Giá Đình",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 812
  },
  "south/f/v-vo": {
   "score": 0.33,
@@ -717,7 +788,8 @@
   "text": "vợ",
   "heard": "Vâng!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-chong": {
   "score": 0.57,
@@ -725,7 +797,8 @@
   "text": "chồng",
   "heard": "Chào mừng.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-com": {
   "score": 1.0,
@@ -760,22 +833,27 @@
   "kept": false,
   "text": "thịt gà",
   "heard": "Phật gian",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-thit-lon": {
   "score": 0.38,
   "kept": false,
   "text": "thịt heo",
   "heard": "Tức hiếu.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-ca": {
-  "score": 0.25,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "cá",
-  "heard": "Cảm ơn các bạn!",
+  "heard": "Cá.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 527
  },
  "south/f/v-trung": {
   "score": 0.6,
@@ -783,7 +861,8 @@
   "text": "trứng",
   "heard": "Chứng.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-rau": {
   "score": 0.0,
@@ -791,14 +870,16 @@
   "text": "rau",
   "heard": "Chào!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-hoa-qua": {
   "score": 0.67,
   "kept": false,
   "text": "trái cây",
   "heard": "Trái kỳ.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-chuoi": {
   "score": 0.4,
@@ -806,7 +887,8 @@
   "text": "chuối",
   "heard": "Chú ý!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-xoai": {
   "score": 0.3,
@@ -814,7 +896,8 @@
   "text": "xoài",
   "heard": "Xin chào và hẹn gặp lại.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-dua": {
   "score": 1.0,
@@ -829,14 +912,16 @@
   "text": "bắp",
   "heard": "Bắt!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-lac": {
   "score": 0.78,
   "kept": false,
   "text": "đậu phộng",
   "heard": "Đầu phong.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-duong": {
   "score": 0.67,
@@ -848,12 +933,15 @@
   "ms": 416
  },
  "south/f/v-muoi": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "muối",
-  "heard": "Bui!",
+  "heard": "Muối",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 597
  },
  "south/f/v-ot": {
   "score": 0.0,
@@ -861,22 +949,27 @@
   "text": "ớt",
   "heard": "Ơ?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nem-ran": {
   "score": 0.43,
   "kept": false,
   "text": "chả giò",
   "heard": "Chá cho!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-nuoc": {
-  "score": 0.47,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "nước",
-  "heard": "Nước kì kì kì.",
+  "heard": "Nước",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 464
  },
  "south/f/v-ca-phe": {
   "score": 1.0,
@@ -891,7 +984,8 @@
   "text": "trà",
   "heard": "Xin chào và hẹn gặp lại.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-sua": {
   "score": 0.67,
@@ -903,12 +997,15 @@
   "ms": 563
  },
  "south/f/v-bia": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "bia",
-  "heard": "Biết!",
+  "heard": "Bi!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/v-da": {
   "score": 0.5,
@@ -924,15 +1021,19 @@
   "kept": false,
   "text": "nước cam",
   "heard": "Hẹn gặp lại!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-coc": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ly",
-  "heard": "Lì",
+  "heard": "ly",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 459
  },
  "south/f/v-bat": {
   "score": 0.67,
@@ -940,7 +1041,8 @@
   "text": "chén",
   "heard": "Chỉnh!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-dia": {
   "score": 0.29,
@@ -948,7 +1050,8 @@
   "text": "dĩa",
   "heard": "Yeah.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-thia": {
   "score": 0.67,
@@ -956,7 +1059,8 @@
   "text": "muỗng",
   "heard": "Mổng",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-dua-2": {
   "score": 0.67,
@@ -964,7 +1068,8 @@
   "text": "đũa",
   "heard": "đùa",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-mot": {
   "score": 1.0,
@@ -988,12 +1093,15 @@
   "ms": 526
  },
  "south/f/v-bon": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bốn",
-  "heard": "Bóng!",
+  "heard": "4.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 581
  },
  "south/f/v-nam": {
   "score": 1.0,
@@ -1008,7 +1116,8 @@
   "text": "sáu",
   "heard": "Sao?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-bay": {
   "score": 1.0,
@@ -1018,12 +1127,15 @@
   "ms": 466
  },
  "south/f/v-tam": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.67,
+  "kept": true,
   "text": "tám",
-  "heard": "Thấm",
+  "heard": "Tạm?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 503
  },
  "south/f/v-chin": {
   "score": 1.0,
@@ -1044,7 +1156,8 @@
   "kept": false,
   "text": "một trăm",
   "heard": "Bộ chăm",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-mot-nghin": {
   "score": 1.0,
@@ -1090,11 +1203,14 @@
   "ms": 676
  },
  "south/f/v-buoi-toi": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "buổi tối",
-  "heard": "Bụi tôi!",
-  "again": true
+  "heard": "Buổi tối.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 895
  },
  "south/f/v-tuan": {
   "score": 0.5,
@@ -1102,7 +1218,8 @@
   "text": "tuần",
   "heard": "Tùng!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-thang": {
   "score": 0.6,
@@ -1110,7 +1227,8 @@
   "text": "tháng",
   "heard": "Thanh",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nam-moi": {
   "score": 1.0,
@@ -1132,7 +1250,8 @@
   "text": "sớm",
   "heard": "Shem",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-muon": {
   "score": 0.0,
@@ -1140,7 +1259,8 @@
   "text": "trễ",
   "heard": "J.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nha": {
   "score": 0.4,
@@ -1148,7 +1268,8 @@
   "text": "nhà",
   "heard": "Nè!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-cho": {
   "score": 0.67,
@@ -1156,7 +1277,8 @@
   "text": "chợ",
   "heard": "Chờ.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-truong-hoc": {
   "score": 1.0,
@@ -1167,11 +1289,14 @@
   "ms": 490
  },
  "south/f/v-benh-vien": {
-  "score": 0.35,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "bệnh viện",
-  "heard": "Bận tỉnh.",
-  "again": true
+  "heard": "Bấn viện",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 809
  },
  "south/f/v-nha-hang": {
   "score": 0.88,
@@ -1185,21 +1310,26 @@
   "kept": false,
   "text": "khách sạn",
   "heard": "Cắt sáng!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-san-bay": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "sân bay",
-  "heard": "Xin bay!",
-  "again": true
+  "heard": "Sẵn bay!",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 899
  },
  "south/f/v-nha-ga": {
   "score": 0.62,
   "kept": false,
   "text": "nhà ga",
   "heard": "Nha gái!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-cong-vien": {
   "score": 1.0,
@@ -1213,57 +1343,71 @@
   "kept": false,
   "text": "nhà thuốc",
   "heard": "Nha tụ!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-ngan-hang": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "ngân hàng",
-  "heard": "Nên hẹn!",
-  "again": true
+  "heard": "Ngừng hàng",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 826
  },
  "south/f/v-chua": {
-  "score": 0.75,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chùa",
-  "heard": "Chưa!",
+  "heard": "Chùa",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/v-xe-may": {
   "score": 0.33,
   "kept": false,
   "text": "xe máy",
   "heard": "Sẽ mãi.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-o-to": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "xe hơi",
-  "heard": "Sẹ hơi!",
-  "again": true
+  "heard": "Xe hơi",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 844
  },
  "south/f/v-xe-buyt": {
   "score": 0.2,
   "kept": false,
   "text": "xe buýt",
   "heard": "Xin chào tất cả các bạn!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-may-bay": {
   "score": 0.57,
   "kept": false,
   "text": "máy bay",
   "heard": "Bye Bye",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-tau-hoa": {
   "score": 0.5,
   "kept": false,
   "text": "xe lửa",
   "heard": "Sẽ lùa!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-ve": {
   "score": 0.0,
@@ -1271,7 +1415,8 @@
   "text": "vé",
   "heard": "Dạ",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-ban-do": {
   "score": 1.0,
@@ -1285,14 +1430,16 @@
   "kept": false,
   "text": "quẹo trái",
   "heard": "Kêu cháy!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-re-phai": {
   "score": 0.21,
   "kept": false,
   "text": "quẹo phải",
   "heard": "Will fight!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-di-thang": {
   "score": 1.0,
@@ -1302,12 +1449,15 @@
   "ms": 663
  },
  "south/f/v-gan": {
-  "score": 0.33,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "gần",
-  "heard": "Dân!",
+  "heard": "gần.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1120
  },
  "south/f/v-xa": {
   "score": 1.0,
@@ -1322,7 +1472,8 @@
   "text": "tiền",
   "heard": "Tên.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-gia": {
   "score": 0.4,
@@ -1330,15 +1481,19 @@
   "text": "giá",
   "heard": "Gì?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-dat": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "mắc",
-  "heard": "Mặc",
+  "heard": "Mặc...",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 351
  },
  "south/f/v-re": {
   "score": 0.0,
@@ -1346,7 +1501,8 @@
   "text": "rẻ",
   "heard": "Shè",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-mua": {
   "score": 0.67,
@@ -1372,7 +1528,8 @@
   "text": "áo",
   "heard": "Ơ?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-quan": {
   "score": 0.75,
@@ -1389,7 +1546,8 @@
   "text": "giày",
   "heard": "Dạy",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-mu": {
   "score": 0.8,
@@ -1413,7 +1571,8 @@
   "text": "kiếng",
   "heard": "Kinh.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-an": {
   "score": 0.4,
@@ -1430,7 +1589,8 @@
   "text": "uống",
   "heard": "Ông?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-di": {
   "score": 1.0,
@@ -1447,12 +1607,15 @@
   "ms": 560
  },
  "south/f/v-ngu": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ngủ",
-  "heard": "Ngồ",
+  "heard": "ngủ.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 720
  },
  "south/f/v-hoc": {
   "score": 0.33,
@@ -1460,14 +1623,18 @@
   "text": "học",
   "heard": "Hộp!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-lam-viec": {
-  "score": 0.25,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "làm việc",
-  "heard": "love you",
-  "again": true
+  "heard": "Làm việc.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 757
  },
  "south/f/v-doc": {
   "score": 0.33,
@@ -1475,7 +1642,8 @@
   "text": "đọc",
   "heard": "Độp!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-viet": {
   "score": 0.33,
@@ -1483,7 +1651,8 @@
   "text": "viết",
   "heard": "Vì.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-noi": {
   "score": 1.0,
@@ -1498,7 +1667,8 @@
   "text": "nghe",
   "heard": "Nhiệt!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-xem": {
   "score": 0.33,
@@ -1506,7 +1676,8 @@
   "text": "coi",
   "heard": "Của!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-thich": {
   "score": 0.31,
@@ -1514,7 +1685,8 @@
   "text": "thích",
   "heard": "Xin chào!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-yeu": {
   "score": 1.0,
@@ -1529,7 +1701,8 @@
   "text": "hiểu",
   "heard": "Hiếu.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-a0-01-1": {
   "score": 0.8,
@@ -3493,7 +3666,8 @@
   "text": "biết",
   "heard": "Đi!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-to": {
   "score": 0.5,
@@ -3501,7 +3675,8 @@
   "text": "bự",
   "heard": "BỐ!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nho": {
   "score": 0.67,
@@ -3509,7 +3684,8 @@
   "text": "nhỏ",
   "heard": "Nha!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nong": {
   "score": 1.0,
@@ -3524,7 +3700,8 @@
   "text": "lạnh",
   "heard": "Lên!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-ngon": {
   "score": 1.0,
@@ -3548,12 +3725,15 @@
   "ms": 476
  },
  "south/f/v-cu": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "cũ",
-  "heard": "Cũng",
+  "heard": "Cũ.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 428
  },
  "south/f/v-nhanh": {
   "score": 1.0,
@@ -3568,7 +3748,8 @@
   "text": "chậm",
   "heard": "Chấm!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-vui": {
   "score": 0.8,
@@ -3578,12 +3759,15 @@
   "ms": 405
  },
  "south/f/v-buon": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "buồn",
-  "heard": "Bôn!",
+  "heard": "buồn",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 402
  },
  "south/f/v-met": {
   "score": 1.0,
@@ -3605,7 +3789,8 @@
   "text": "khát",
   "heard": "Hả?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-cay": {
   "score": 0.67,
@@ -3613,15 +3798,19 @@
   "text": "cay",
   "heard": "Cây!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-troi": {
-  "score": 0.29,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "trời",
-  "heard": "Tạy",
+  "heard": "Trời!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 440
  },
  "south/f/v-mua-2": {
   "score": 1.0,
@@ -3645,7 +3834,8 @@
   "text": "gió",
   "heard": "Dạ.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-song": {
   "score": 0.5,
@@ -3653,7 +3843,8 @@
   "text": "sông",
   "heard": "Xong.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-bien": {
   "score": 0.5,
@@ -3661,7 +3852,8 @@
   "text": "biển",
   "heard": "Bình",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-nui": {
   "score": 0.67,
@@ -3694,32 +3886,42 @@
   "ms": 626
  },
  "south/f/v-con-meo": {
-  "score": 0.46,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "con mèo",
-  "heard": "Cò mêu!",
-  "again": true
+  "heard": "Cần Mèo",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 772
  },
  "south/f/v-con-trau": {
   "score": 0.75,
   "kept": false,
   "text": "con trâu",
   "heard": "Con châu!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/v-con-chim": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "con chim",
-  "heard": "Còn chiến.",
-  "again": true
+  "heard": "Còn chim",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 855
  },
  "south/f/v-mat-trang": {
-  "score": 0.47,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "mặt trăng",
-  "heard": "Bạ chăng!",
-  "again": true
+  "heard": "Mặt trang",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 853
  },
  "south/f/v-lua": {
   "score": 0.67,
@@ -3727,15 +3929,19 @@
   "text": "lúa",
   "heard": "Lùa.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/v-lang": {
   "score": 0.75,
-  "kept": false,
+  "kept": true,
   "text": "làng",
-  "heard": "Lêng",
+  "heard": "Lạng",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 463
  },
  "south/f/s-01": {
   "score": 1.0,
@@ -4047,11 +4253,14 @@
   "ms": 938
  },
  "south/f/r-market-2": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.94,
+  "kept": true,
   "text": "Chị muốn mua xoài",
-  "heard": "Chị muốn môi xoay.",
-  "again": true
+  "heard": "Chị muốn mưa xoài.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1304
  },
  "south/f/r-market-3": {
   "score": 0.89,
@@ -6302,7 +6511,8 @@
   "kept": false,
   "text": "Chào chị!",
   "heard": "Chào kìa!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/e-hello-2": {
   "score": 1.0,
@@ -6511,11 +6721,14 @@
   "ms": 1219
  },
  "south/m/e-doctor-2": {
-  "score": 0.79,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "Tôi bị đau họng và hơi sốt.",
-  "heard": "cho bị đau khổng và hơi xốt.",
-  "again": true
+  "heard": "nó bị đau hỏng và hơi xốt.",
+  "again": true,
+  "others": true,
+  "voice": "Thái Sơn",
+  "ms": 1635
  },
  "south/f/e-doctor-3": {
   "score": 1.0,
@@ -6902,11 +7115,14 @@
   "ms": 1462
  },
  "south/f/t-taxi-3-r": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "Không, rẽ trái anh ạ.",
-  "heard": "Không, trẻ trai nạ!",
-  "again": true
+  "heard": "Không, rẻ trái anh nạ.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 2035
  },
  "south/m/t-taxi-4": {
   "score": 0.88,
@@ -7032,11 +7248,14 @@
   "ms": 1799
  },
  "south/m/t-hotel-4-r": {
-  "score": 0.77,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "Bữa sáng ở tầng mấy ạ?",
-  "heard": "Bùi sáng ở tuần mấy giờ?",
-  "again": true
+  "heard": "Bữa sáng là từng mấy à?",
+  "again": true,
+  "others": true,
+  "voice": "Thái Sơn",
+  "ms": 1438
  },
  "south/f/t-pharmacy-1": {
   "score": 0.94,
@@ -7548,11 +7767,14 @@
   "ms": 1257
  },
  "south/m/t-weather-4-r": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.85,
+  "kept": true,
   "text": "Vâng, mai em mang trả chị.",
-  "heard": "Dân mà em năng cả chị.",
-  "again": true
+  "heard": "Vẫn, may em mang trá chị.",
+  "again": true,
+  "others": true,
+  "voice": "Thái Sơn",
+  "ms": 1790
  },
  "south/f/t-vegetarian-1": {
   "score": 0.9,
@@ -7653,11 +7875,14 @@
   "ms": 1550
  },
  "south/f/t-bank-4": {
-  "score": 0.33,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "Miễn phí anh ạ.",
-  "heard": "Ní biệt nè!",
-  "again": true
+  "heard": "miễn phí ân ạ.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1440
  },
  "south/m/t-bank-4-r": {
   "score": 1.0,
@@ -7667,11 +7892,14 @@
   "ms": 1388
  },
  "south/m/t-post-1": {
-  "score": 0.77,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "Chị gửi gì ạ?",
-  "heard": "Chị cưỡi gì dạ?",
-  "again": true
+  "heard": "Chị gửi gì ạ?",
+  "again": true,
+  "others": true,
+  "voice": "Đức Trí",
+  "ms": 1091
  },
  "south/f/t-post-1-r": {
   "score": 1.0,
@@ -7803,11 +8031,14 @@
   "ms": 1606
  },
  "south/m/t-cinema-2-r": {
-  "score": 0.7,
-  "kept": false,
+  "score": 0.87,
+  "kept": true,
   "text": "Ghế giữa nhé.",
-  "heard": "Tế giao nha!",
-  "again": true
+  "heard": "Đế giữa nhé!",
+  "again": true,
+  "others": true,
+  "voice": "Thái Sơn",
+  "ms": 823
  },
  "south/f/t-cinema-3": {
   "score": 0.98,
@@ -7896,11 +8127,14 @@
   "ms": 1307
  },
  "south/f/t-sorry-1": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "Ối, ướt hết rồi!",
-  "heard": "Ui, ước hết tròi!",
-  "again": true
+  "heard": "Ôi, bước hết rồi",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1733
  },
  "south/m/t-sorry-1-r": {
   "score": 1.0,
@@ -10003,7 +10237,8 @@
   "kept": false,
   "text": "cắm trại",
   "heard": "Cám trạy!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-a2-28-6": {
   "score": 0.8,
@@ -10041,7 +10276,8 @@
   "text": "thắng",
   "heard": "Tạm.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-a2-29-3": {
   "score": 0.33,
@@ -10057,7 +10293,8 @@
   "kept": false,
   "text": "cổ vũ",
   "heard": "Cô Phú!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-a2-29-5": {
   "score": 1.0,
@@ -10096,18 +10333,24 @@
   "ms": 647
  },
  "south/f/l-a2-30-2": {
-  "score": 0.59,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "lăng tẩm",
-  "heard": "Nhanh tẩm!",
-  "again": 2
+  "heard": "Lăng tầm",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1040
  },
  "south/f/l-a2-30-3": {
-  "score": 0.21,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "sông Hương",
-  "heard": "Chào mừng!",
-  "again": 2
+  "heard": "Sống hương.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 832
  },
  "south/f/l-a2-30-4": {
   "score": 0.82,
@@ -10140,11 +10383,14 @@
   "ms": 1607
  },
  "south/f/l-a2-30-b2": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "món Huế ngon nhưng cay",
-  "heard": "Món quý vị ngon như cây.",
-  "again": 2
+  "heard": "Món khuyết ngon nhìn cây.",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 1562
  },
  "south/f/l-b1-01-1": {
   "score": 1.0,
@@ -10154,11 +10400,14 @@
   "ms": 437
  },
  "south/f/l-b1-01-2": {
-  "score": 0.29,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "xảy ra",
-  "heard": "Xin chào!",
-  "again": 2
+  "heard": "Sảy ra!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 974
  },
  "south/f/l-b1-01-3": {
   "score": 1.0,
@@ -10180,7 +10429,8 @@
   "text": "xui",
   "heard": "Shui!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-01-6": {
   "score": 1.0,
@@ -10236,18 +10486,22 @@
   "ms": 430
  },
  "south/f/l-b1-02-5": {
-  "score": 0.59,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "thả diều",
-  "heard": "Khá nhiều.",
-  "again": 2
+  "heard": "Thả nhiều!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1040
  },
  "south/f/l-b1-02-6": {
   "score": 0.42,
   "kept": false,
   "text": "hàng xóm",
   "heard": "Hẹn gặp lại.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-02-b1": {
   "score": 1.0,
@@ -10269,14 +10523,16 @@
   "text": "do",
   "heard": "Yêu!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-03-2": {
   "score": 0.43,
   "kept": false,
   "text": "tại vì",
   "heard": "Tạm biệt.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-03-3": {
   "score": 0.67,
@@ -10344,14 +10600,16 @@
   "kept": false,
   "text": "miễn là",
   "heard": "Mỉnh là...",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-04-4": {
   "score": 0.4,
   "kept": false,
   "text": "trừ khi",
   "heard": "Chào khí!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-04-5": {
   "score": 0.5,
@@ -10359,7 +10617,8 @@
   "text": "dù",
   "heard": "Dũ!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-04-6": {
   "score": 0.67,
@@ -10385,18 +10644,22 @@
   "ms": 1173
  },
  "south/f/l-b1-05-1": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "nói rằng",
-  "heard": "Nói chẳng!",
-  "again": 2
+  "heard": "Nói rằng",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 942
  },
  "south/f/l-b1-05-2": {
   "score": 0.71,
   "kept": false,
   "text": "hỏi xem",
   "heard": "Hãy xem!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-05-3": {
   "score": 0.5,
@@ -10413,7 +10676,8 @@
   "text": "nhắn",
   "heard": "Nhanh",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-05-5": {
   "score": 0.29,
@@ -10425,11 +10689,14 @@
   "ms": 422
  },
  "south/f/l-b1-05-6": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "nghe nói",
-  "heard": "Nè nói!",
-  "again": 2
+  "heard": "Nghè nói",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 816
  },
  "south/f/l-b1-05-b1": {
   "score": 1.0,
@@ -10474,14 +10741,16 @@
   "text": "lương",
   "heard": "Lưu!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-06-5": {
   "score": 0.36,
   "kept": false,
   "text": "vị trí",
   "heard": "Vì gì?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-06-6": {
   "score": 0.95,
@@ -10509,7 +10778,8 @@
   "kept": false,
   "text": "đề xuất",
   "heard": "Để sụp.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-07-2": {
   "score": 0.83,
@@ -10527,11 +10797,14 @@
   "ms": 502
  },
  "south/f/l-b1-07-4": {
-  "score": 0.33,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "thời hạn",
-  "heard": "Khởi thang.",
-  "again": 2
+  "heard": "Thời Hàn",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 796
  },
  "south/f/l-b1-07-5": {
   "score": 0.86,
@@ -10570,18 +10843,24 @@
   "ms": 654
  },
  "south/f/l-b1-08-2": {
-  "score": 0.47,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "đính kèm",
-  "heard": "Nhìn kênh.",
-  "again": 2
+  "heard": "Đến kèm.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 871
  },
  "south/f/l-b1-08-3": {
-  "score": 0.35,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "trân trọng",
-  "heard": "Xin chào mừng.",
-  "again": 2
+  "heard": "chân trọng.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 851
  },
  "south/f/l-b1-08-4": {
   "score": 0.88,
@@ -10598,11 +10877,14 @@
   "ms": 600
  },
  "south/f/l-b1-08-6": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "vui lòng",
-  "heard": "Fui đông!",
-  "again": 2
+  "heard": "Phui lòng.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 838
  },
  "south/f/l-b1-08-b1": {
   "score": 0.92,
@@ -10619,18 +10901,24 @@
   "ms": 1198
  },
  "south/f/l-b1-09-1": {
-  "score": 0.42,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "khách hàng",
-  "heard": "Tiếp hành!",
-  "again": 2
+  "heard": "Khách thành!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 739
  },
  "south/f/l-b1-09-2": {
-  "score": 0.38,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giải quyết",
-  "heard": "Dạ quý",
-  "again": 2
+  "heard": "Giải quyết!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 765
  },
  "south/f/l-b1-09-3": {
   "score": 0.8,
@@ -10688,14 +10976,18 @@
   "kept": false,
   "text": "nhiệm vụ",
   "heard": "Nhiệp hồn.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-10-3": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hợp tác",
-  "heard": "Hope that",
-  "again": 2
+  "heard": "Hợp tác",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 726
  },
  "south/f/l-b1-10-4": {
   "score": 1.0,
@@ -10753,7 +11045,8 @@
   "kept": false,
   "text": "nghỉ ngơi",
   "heard": "Nghĩnh hơi!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-11-4": {
   "score": 0.88,
@@ -10767,7 +11060,8 @@
   "kept": false,
   "text": "thói quen",
   "heard": "Ho Quỳnh!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-11-6": {
   "score": 1.0,
@@ -10802,7 +11096,8 @@
   "kept": false,
   "text": "ô nhiễm",
   "heard": "Ô nhìn!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-12-3": {
   "score": 0.0,
@@ -10810,21 +11105,28 @@
   "text": "rác",
   "heard": "Dạ!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-12-4": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "tái chế",
-  "heard": "Tạm chí!",
-  "again": 2
+  "heard": "Tài chế",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 817
  },
  "south/f/l-b1-12-5": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "ngập lụt",
-  "heard": "Ngạp lộp.",
-  "again": 2
+  "heard": "ngập lục.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 920
  },
  "south/f/l-b1-12-6": {
   "score": 1.0,
@@ -10859,7 +11161,8 @@
   "kept": false,
   "text": "tải về",
   "heard": "Tạm biệt!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-13-3": {
   "score": 0.89,
@@ -10873,7 +11176,8 @@
   "kept": false,
   "text": "mã QR",
   "heard": "Mạc quý là...",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-13-5": {
   "score": 0.57,
@@ -10881,14 +11185,16 @@
   "text": "quét",
   "heard": "Quê?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-13-6": {
   "score": 0.75,
   "kept": false,
   "text": "mất mạng",
   "heard": "Bất mang.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-13-b1": {
   "score": 0.92,
@@ -10909,7 +11215,8 @@
   "kept": false,
   "text": "kẹt xe",
   "heard": "Khi xe?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-14-2": {
   "score": 0.83,
@@ -10927,26 +11234,33 @@
   "ms": 889
  },
  "south/f/l-b1-14-4": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.75,
+  "kept": true,
   "text": "phạt",
-  "heard": "Thật",
+  "heard": "Phát.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 455
  },
  "south/f/l-b1-14-5": {
-  "score": 0.48,
-  "kept": false,
+  "score": 0.91,
+  "kept": true,
   "text": "vượt đèn đỏ",
-  "heard": "Tụi tên đó.",
-  "again": 2
+  "heard": "vượt đen đỏ.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1200
  },
  "south/f/l-b1-14-6": {
   "score": 0.67,
   "kept": false,
   "text": "an toàn",
   "heard": "ANTÔN",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-14-b1": {
   "score": 0.96,
@@ -11082,11 +11396,14 @@
   "ms": 1691
  },
  "south/f/l-b1-17-1": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.87,
+  "kept": true,
   "text": "có công mài sắt",
-  "heard": "Có còn bài sát.",
-  "again": 2
+  "heard": "có công mại sắc",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1202
  },
  "south/f/l-b1-17-2": {
   "score": 0.97,
@@ -11096,11 +11413,14 @@
   "ms": 969
  },
  "south/f/l-b1-17-3": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "chuột sa chĩnh gạo",
-  "heard": "Chuộc xa chính cầu",
-  "again": 2
+  "heard": "chuộc xa chính gạo.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1518
  },
  "south/f/l-b1-17-4": {
   "score": 0.92,
@@ -11117,11 +11437,14 @@
   "ms": 970
  },
  "south/f/l-b1-17-6": {
-  "score": 0.23,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "kiên trì",
-  "heard": "Hẹn gặp lại trong video này.",
-  "again": 2
+  "heard": "Kiên tìm.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 796
  },
  "south/f/l-b1-17-b1": {
   "score": 1.0,
@@ -11138,12 +11461,15 @@
   "ms": 1100
  },
  "south/f/l-b1-18-1": {
-  "score": 0.29,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "phim",
-  "heard": "Tìm.",
+  "heard": "phim",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/l-b1-18-2": {
   "score": 0.82,
@@ -11153,11 +11479,14 @@
   "ms": 537
  },
  "south/f/l-b1-18-3": {
-  "score": 0.6,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "cốt truyện",
-  "heard": "Cũng tuyên!",
-  "again": 2
+  "heard": "Cốt chuyện.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 795
  },
  "south/f/l-b1-18-4": {
   "score": 0.88,
@@ -11171,7 +11500,8 @@
   "kept": false,
   "text": "hài hước",
   "heard": "Hai phút!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-18-6": {
   "score": 0.88,
@@ -11200,14 +11530,16 @@
   "text": "lỗi",
   "heard": "Nội.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-19-2": {
   "score": 0.57,
   "kept": false,
   "text": "tha thứ",
   "heard": "Tạm thủ!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-19-3": {
   "score": 0.88,
@@ -11259,7 +11591,8 @@
   "text": "chén",
   "heard": "Chính.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-20-2": {
   "score": 0.67,
@@ -11267,7 +11600,8 @@
   "text": "heo",
   "heard": "Heu.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-20-3": {
   "score": 0.67,
@@ -11275,15 +11609,19 @@
   "text": "bắp",
   "heard": "Bạp!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-20-4": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thơm",
-  "heard": "Cơm!",
+  "heard": "Thơm.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 522
  },
  "south/f/l-b1-20-5": {
   "score": 0.5,
@@ -11300,7 +11638,8 @@
   "text": "giọng",
   "heard": "Dạm!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-20-b1": {
   "score": 1.0,
@@ -11321,7 +11660,8 @@
   "kept": false,
   "text": "ưu tiên",
   "heard": "Hẹn gặp nhé!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-21-2": {
   "score": 0.82,
@@ -11332,11 +11672,14 @@
   "ms": 651
  },
  "south/f/l-b1-21-3": {
-  "score": 0.62,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tăng ca",
-  "heard": "Tạm ca!",
-  "again": 2
+  "heard": "Tăng ca.",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 613
  },
  "south/f/l-b1-21-4": {
   "score": 1.0,
@@ -11375,11 +11718,14 @@
   "ms": 1108
  },
  "south/f/l-b1-22-1": {
-  "score": 0.29,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hương vị",
-  "heard": "Cũ VÈY!",
-  "again": 2
+  "heard": "hương vị.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 853
  },
  "south/f/l-b1-22-2": {
   "score": 1.0,
@@ -11438,7 +11784,8 @@
   "kept": false,
   "text": "tiết kiệm",
   "heard": "Cứ kìm!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-23-2": {
   "score": 0.29,
@@ -11446,7 +11793,8 @@
   "text": "xài",
   "heard": "Shai!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-23-3": {
   "score": 1.0,
@@ -11461,7 +11809,8 @@
   "text": "vay",
   "heard": "Bye!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-23-5": {
   "score": 0.5,
@@ -11469,14 +11818,18 @@
   "text": "nợ",
   "heard": "No.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-23-6": {
-  "score": 0.36,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giá cả",
-  "heard": "Dạ ca?",
-  "again": 2
+  "heard": "Giá cả!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1085
  },
  "south/f/l-b1-23-b1": {
   "score": 0.88,
@@ -11493,11 +11846,14 @@
   "ms": 1075
  },
  "south/f/l-b1-24-1": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "tình nguyện",
-  "heard": "Ben Nguyen.",
-  "again": 2
+  "heard": "Đình Nguyên",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 736
  },
  "south/f/l-b1-24-2": {
   "score": 0.82,
@@ -11565,11 +11921,14 @@
   "ms": 591
  },
  "south/f/l-b1-25-3": {
-  "score": 0.75,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mừng cưới",
-  "heard": "Mà cưới!",
-  "again": 2
+  "heard": "Mừng cưới!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 868
  },
  "south/f/l-b1-25-4": {
   "score": 1.0,
@@ -11591,7 +11950,8 @@
   "kept": false,
   "text": "đám giỗ",
   "heard": "Đắm vỗ.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-25-b1": {
   "score": 0.96,
@@ -11608,11 +11968,14 @@
   "ms": 1258
  },
  "south/f/l-b1-26-1": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "thi đậu",
-  "heard": "Thì đau.",
-  "again": 2
+  "heard": "Thì đậu",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 951
  },
  "south/f/l-b1-26-2": {
   "score": 0.0,
@@ -11620,21 +11983,28 @@
   "text": "rớt",
   "heard": "Giờ...",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b1-26-3": {
-  "score": 0.13,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "học phí",
-  "heard": "Tạm biệt!",
-  "again": 2
+  "heard": "Họ phí?",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 765
  },
  "south/f/l-b1-26-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "học bổng",
-  "heard": "Hợp ổng!",
-  "again": 2
+  "heard": "Học bổng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 837
  },
  "south/f/l-b1-26-5": {
   "score": 1.0,
@@ -11648,7 +12018,8 @@
   "kept": false,
   "text": "tiến bộ",
   "heard": "Tính bộ.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-26-b1": {
   "score": 0.91,
@@ -11681,25 +12052,32 @@
   "ms": 630
  },
  "south/f/l-b1-27-3": {
-  "score": 0.52,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "múa rối nước",
-  "heard": "Mùa sửa nhớ!",
-  "again": 2
+  "heard": "Mùa rối nước.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1021
  },
  "south/f/l-b1-27-4": {
   "score": 0.24,
   "kept": false,
   "text": "triển lãm",
   "heard": "Chỉ ngẩm.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-27-5": {
-  "score": 0.32,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "buổi diễn",
-  "heard": "Mỗi chuyện.",
-  "again": 2
+  "heard": "Bối diễn.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 812
  },
  "south/f/l-b1-27-6": {
   "score": 0.8,
@@ -11742,21 +12120,26 @@
   "kept": false,
   "text": "thất lạc",
   "heard": "Tốt lắm!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-28-4": {
   "score": 0.77,
   "kept": false,
   "text": "hành lý",
   "heard": "Hẹn lý!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-28-5": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "đền bù",
-  "heard": "Đến bố.",
-  "again": 2
+  "heard": "Đền Bồ.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 792
  },
  "south/f/l-b1-28-6": {
   "score": 1.0,
@@ -11787,32 +12170,42 @@
   "ms": 660
  },
  "south/f/l-b1-29-2": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "dọn dẹp",
-  "heard": "Dần kết.",
-  "again": 2
+  "heard": "dọn dẹp.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 839
  },
  "south/f/l-b1-29-3": {
-  "score": 0.46,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đồ đạc",
-  "heard": "Rồi đẹp!",
-  "again": 2
+  "heard": "Đồ đạc",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 715
  },
  "south/f/l-b1-29-4": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "khu phố",
-  "heard": "Cũ phố?",
-  "again": 2
+  "heard": "Khủ phố?",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 815
  },
  "south/f/l-b1-29-5": {
   "score": 0.27,
   "kept": false,
   "text": "tiện nghi",
   "heard": "Định Y",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b1-29-6": {
   "score": 0.88,
@@ -11838,11 +12231,14 @@
   "ms": 1129
  },
  "south/f/l-b1-30-1": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thật ra",
-  "heard": "Thật chè!",
-  "again": 2
+  "heard": "Thật ra!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 933
  },
  "south/f/l-b1-30-2": {
   "score": 1.0,
@@ -11852,18 +12248,24 @@
   "ms": 655
  },
  "south/f/l-b1-30-3": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "chẳng hạn",
-  "heard": "Chính hạc.",
-  "again": 2
+  "heard": "Chẳng hẹn!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 870
  },
  "south/f/l-b1-30-4": {
-  "score": 0.33,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "vậy hả",
-  "heard": "Đi hẹp!",
-  "again": 2
+  "heard": "Vậy hả?",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 846
  },
  "south/f/l-b1-30-5": {
   "score": 0.93,
@@ -11894,18 +12296,24 @@
   "ms": 890
  },
  "south/f/l-b2-01-1": {
-  "score": 0.38,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "công bố",
-  "heard": "Cảm ơn các bạn.",
-  "again": 2
+  "heard": "Công bố!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 771
  },
  "south/f/l-b2-01-2": {
-  "score": 0.31,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "dự án",
-  "heard": "Yêu lắng!",
-  "again": 2
+  "heard": "Dự án.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 709
  },
  "south/f/l-b2-01-3": {
   "score": 1.0,
@@ -11920,14 +12328,18 @@
   "text": "giảm",
   "heard": "Dạm.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b2-01-5": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "chính sách",
-  "heard": "Chín sát!",
-  "again": 2
+  "heard": "chính xác",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 670
  },
  "south/f/l-b2-01-6": {
   "score": 0.8,
@@ -11971,14 +12383,18 @@
   "kept": false,
   "text": "doanh nghiệp",
   "heard": "Yên nhịp.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-02-4": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "lợi nhuận",
-  "heard": "Đã nhuận.",
-  "again": 2
+  "heard": "Lợi nhuẩn.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 928
  },
  "south/f/l-b2-02-5": {
   "score": 0.84,
@@ -12022,7 +12438,8 @@
   "kept": false,
   "text": "thế hệ",
   "heard": "Tạm biệt!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-03-3": {
   "score": 0.95,
@@ -12074,18 +12491,22 @@
   "ms": 513
  },
  "south/f/l-b2-04-2": {
-  "score": 0.53,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "học thêm",
-  "heard": "Họ kênh.",
-  "again": 2
+  "heard": "Học thêm.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 817
  },
  "south/f/l-b2-04-3": {
   "score": 0.33,
   "kept": false,
   "text": "thành tích",
   "heard": "Hẹn đừng!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-04-4": {
   "score": 0.91,
@@ -12124,11 +12545,14 @@
   "ms": 1734
  },
  "south/f/l-b2-05-1": {
-  "score": 0.62,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "theo tôi thấy",
-  "heard": "Tiếp tục thấy.",
-  "again": 2
+  "heard": "Theo tôi thấy",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 928
  },
  "south/f/l-b2-05-2": {
   "score": 1.0,
@@ -12146,11 +12570,14 @@
   "ms": 920
  },
  "south/f/l-b2-05-4": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "chưa chắc",
-  "heard": "Chưa chất!",
-  "again": 2
+  "heard": "Chủ chắc.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 657
  },
  "south/f/l-b2-05-5": {
   "score": 1.0,
@@ -12160,11 +12587,14 @@
   "ms": 582
  },
  "south/f/l-b2-05-6": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "phần nào",
-  "heard": "For now.",
-  "again": 2
+  "heard": "phần now",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 826
  },
  "south/f/l-b2-05-b1": {
   "score": 1.0,
@@ -12197,18 +12627,24 @@
   "ms": 749
  },
  "south/f/l-b2-06-3": {
-  "score": 0.69,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "xâm nhập mặn",
-  "heard": "Chấm nhập mạng.",
-  "again": 2
+  "heard": "Sâm nhập mẳn",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1253
  },
  "south/f/l-b2-06-4": {
-  "score": 0.35,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "phát thải",
-  "heard": "Tạm biệt.",
-  "again": 2
+  "heard": "Phát thái",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 893
  },
  "south/f/l-b2-06-5": {
   "score": 0.83,
@@ -12241,18 +12677,24 @@
   "ms": 1436
  },
  "south/f/l-b2-07-1": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bảo hiểm y tế",
-  "heard": "Bào phim đi tê!",
-  "again": 2
+  "heard": "Bảo hiểm y tế",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1328
  },
  "south/f/l-b2-07-2": {
-  "score": 0.74,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "phòng bệnh",
-  "heard": "Phong bên.",
-  "again": 2
+  "heard": "Phòng bấn",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 812
  },
  "south/f/l-b2-07-3": {
   "score": 0.8,
@@ -12271,18 +12713,22 @@
   "ms": 618
  },
  "south/f/l-b2-07-5": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "tư vấn",
-  "heard": "Tuy quanh.",
-  "again": 2
+  "heard": "tự vấn.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 694
  },
  "south/f/l-b2-07-6": {
   "score": 0.67,
   "kept": false,
   "text": "tuổi thọ",
   "heard": "Duy thọ!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-07-b1": {
   "score": 0.94,
@@ -12299,11 +12745,14 @@
   "ms": 1487
  },
  "south/f/l-b2-08-1": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "quy định",
-  "heard": "Quý binh.",
-  "again": 2
+  "heard": "Quy đỉnh",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 719
  },
  "south/f/l-b2-08-2": {
   "score": 1.0,
@@ -12317,7 +12766,8 @@
   "kept": false,
   "text": "vi phạm",
   "heard": "Vì thêm.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-08-4": {
   "score": 0.6,
@@ -12325,21 +12775,28 @@
   "text": "quyền",
   "heard": "Quỳnh.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b2-08-5": {
-  "score": 0.53,
-  "kept": false,
+  "score": 0.93,
+  "kept": true,
   "text": "nghĩa vụ",
-  "heard": "Nhi Phụ",
-  "again": 2
+  "heard": "Nghĩ vụ.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 935
  },
  "south/f/l-b2-08-6": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thủ tục",
-  "heard": "Tụi tụt!",
-  "again": 2
+  "heard": "Thủ tục!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 698
  },
  "south/f/l-b2-08-b1": {
   "score": 0.82,
@@ -12349,25 +12806,34 @@
   "ms": 1349
  },
  "south/f/l-b2-08-b2": {
-  "score": 0.75,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thủ tục cần những giấy tờ gì",
-  "heard": "Cũng tốt cần nhận giấy tờ gì.",
-  "again": 2
+  "heard": "Thủ tục cần những giấy tờ gì.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 2192
  },
  "south/f/l-b2-09-1": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "luận điểm",
-  "heard": "lực đêm.",
-  "again": 2
+  "heard": "Luận điểm",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 831
  },
  "south/f/l-b2-09-2": {
-  "score": 0.62,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "dẫn chứng",
-  "heard": "Dạ chín!",
-  "again": 2
+  "heard": "dẫn chứng.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 812
  },
  "south/f/l-b2-09-3": {
   "score": 1.0,
@@ -12391,11 +12857,14 @@
   "ms": 596
  },
  "south/f/l-b2-09-6": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hơn nữa",
-  "heard": "Hớm đứa!",
-  "again": 2
+  "heard": "Hơn nữa.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 843
  },
  "south/f/l-b2-09-b1": {
   "score": 1.0,
@@ -12434,11 +12903,14 @@
   "ms": 1326
  },
  "south/f/l-b2-10-4": {
-  "score": 0.59,
-  "kept": false,
+  "score": 0.93,
+  "kept": true,
   "text": "gần mực thì đen",
-  "heard": "Gừng mượt Thủy Đênh",
-  "again": 2
+  "heard": "gần mực thị đen",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1292
  },
  "south/f/l-b2-10-5": {
   "score": 0.85,
@@ -12513,7 +12985,8 @@
   "kept": false,
   "text": "tiện lợi",
   "heard": "Tiếng nơi!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-11-b1": {
   "score": 0.96,
@@ -12544,11 +13017,14 @@
   "ms": 547
  },
  "south/f/l-b2-12-3": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giữ thể diện",
-  "heard": "Yêu kệ kiện.",
-  "again": 2
+  "heard": "giữ thể diện.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1077
  },
  "south/f/l-b2-12-4": {
   "score": 0.91,
@@ -12558,18 +13034,24 @@
   "ms": 823
  },
  "south/f/l-b2-12-5": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "thăng chức",
-  "heard": "Ăn chứ!",
-  "again": 2
+  "heard": "thằng chức",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 638
  },
  "south/f/l-b2-12-6": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "gắn bó",
-  "heard": "Dẫn nó!",
-  "again": 2
+  "heard": "Gắn bỏ.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 841
  },
  "south/f/l-b2-12-b1": {
   "score": 0.86,
@@ -12627,7 +13109,8 @@
   "kept": false,
   "text": "khả thi",
   "heard": "Cảm ơn các bạn.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-13-b1": {
   "score": 1.0,
@@ -12703,18 +13186,22 @@
   "ms": 1586
  },
  "south/f/l-b2-15-1": {
-  "score": 0.6,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "phỏng vấn",
-  "heard": "Phong phong",
-  "again": 2
+  "heard": "Phỏng vân.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 775
  },
  "south/f/l-b2-15-2": {
   "score": 0.46,
   "kept": false,
   "text": "chia sẻ",
   "heard": "Cái gì?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-15-3": {
   "score": 0.82,
@@ -12735,7 +13222,8 @@
   "kept": false,
   "text": "hành trình",
   "heard": "Hẳn chân.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-15-6": {
   "score": 0.81,
@@ -12763,7 +13251,8 @@
   "kept": false,
   "text": "tỷ lệ",
   "heard": "Đi lên!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-16-2": {
   "score": 0.89,
@@ -12774,11 +13263,14 @@
   "ms": 559
  },
  "south/f/l-b2-16-3": {
-  "score": 0.21,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "trung bình",
-  "heard": "Chúc mừng!",
-  "again": 2
+  "heard": "Trung bân",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 778
  },
  "south/f/l-b2-16-4": {
   "score": 0.86,
@@ -12802,11 +13294,14 @@
   "ms": 607
  },
  "south/f/l-b2-16-b1": {
-  "score": 0.64,
-  "kept": false,
+  "score": 0.97,
+  "kept": true,
   "text": "doanh số tăng hai mươi phần trăm",
-  "heard": "Việc số tăng 20%",
-  "again": 2
+  "heard": "doanh số tầng 20 phần trăm.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 2339
  },
  "south/f/l-b2-16-b2": {
   "score": 0.86,
@@ -12878,7 +13373,8 @@
   "kept": false,
   "text": "mỉa mai",
   "heard": "Mẹ bay.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-18-2": {
   "score": 1.0,
@@ -12907,14 +13403,16 @@
   "kept": false,
   "text": "khéo quá",
   "heard": "Theo quán",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-18-6": {
   "score": 0.71,
   "kept": false,
   "text": "giỡn thôi",
   "heard": "dẫn thôi",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-18-b1": {
   "score": 1.0,
@@ -12931,11 +13429,14 @@
   "ms": 1053
  },
  "south/f/l-b2-19-1": {
-  "score": 0.52,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "truyền thuyết",
-  "heard": "Tuyên quýt!",
-  "again": 2
+  "heard": "truyền thuy.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 712
  },
  "south/f/l-b2-19-2": {
   "score": 0.82,
@@ -12952,11 +13453,14 @@
   "ms": 941
  },
  "south/f/l-b2-19-4": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "nhân hậu",
-  "heard": "Nhưng hầu.",
-  "again": 2
+  "heard": "Nhân Hầu",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 802
  },
  "south/f/l-b2-19-5": {
   "score": 0.86,
@@ -12966,11 +13470,14 @@
   "ms": 652
  },
  "south/f/l-b2-19-6": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bài học",
-  "heard": "Bay học!",
-  "again": 2
+  "heard": "Bài học!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 700
  },
  "south/f/l-b2-19-b1": {
   "score": 0.9,
@@ -12991,7 +13498,8 @@
   "kept": false,
   "text": "di sản",
   "heard": "y sánh",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-20-2": {
   "score": 1.0,
@@ -13012,7 +13520,8 @@
   "kept": false,
   "text": "phố cổ",
   "heard": "Phúc ồn!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-20-5": {
   "score": 1.0,
@@ -13052,11 +13561,14 @@
   "ms": 609
  },
  "south/f/l-b2-21-2": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "béo ngậy",
-  "heard": "Đến ngày!",
-  "again": 2
+  "heard": "Béo ngậy",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 840
  },
  "south/f/l-b2-21-3": {
   "score": 0.82,
@@ -13071,14 +13583,18 @@
   "text": "dai",
   "heard": "Dạy",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-b2-21-5": {
-  "score": 0.43,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "hài hòa",
-  "heard": "Hai quà.",
-  "again": 2
+  "heard": "Hai hòa",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 836
  },
  "south/f/l-b2-21-6": {
   "score": 0.8,
@@ -13103,11 +13619,14 @@
   "ms": 1492
  },
  "south/f/l-b2-22-1": {
-  "score": 0.47,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "hiếu thảo",
-  "heard": "Giữ thẩu!",
-  "again": 2
+  "heard": "Hữu Thảo",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1040
  },
  "south/f/l-b2-22-2": {
   "score": 0.86,
@@ -13118,11 +13637,14 @@
   "ms": 845
  },
  "south/f/l-b2-22-3": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "kỳ vọng",
-  "heard": "Đi vong.",
-  "again": 2
+  "heard": "Kỳ vỏng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 859
  },
  "south/f/l-b2-22-4": {
   "score": 0.83,
@@ -13190,18 +13712,22 @@
   "ms": 766
  },
  "south/f/l-b2-23-5": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đi bão",
-  "heard": "Bị bão!",
-  "again": 2
+  "heard": "Đi bão",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 798
  },
  "south/f/l-b2-23-6": {
   "score": 0.47,
   "kept": false,
   "text": "trọng tài",
   "heard": "Chúng ta.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-23-b1": {
   "score": 0.98,
@@ -13222,7 +13748,8 @@
   "kept": false,
   "text": "trình bày",
   "heard": "Chịn bay.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-24-2": {
   "score": 1.0,
@@ -13240,11 +13767,14 @@
   "ms": 657
  },
  "south/f/l-b2-24-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "nhấn mạnh",
-  "heard": "Giấc mạnh.",
-  "again": 2
+  "heard": "Nhấn mạnh.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 823
  },
  "south/f/l-b2-24-5": {
   "score": 1.0,
@@ -13298,18 +13828,24 @@
   "ms": 618
  },
  "south/f/l-b2-25-4": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chấp thuận",
-  "heard": "Chịp ủng.",
-  "again": 2
+  "heard": "Chấp thuận.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 881
  },
  "south/f/l-b2-25-5": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "cam đoan",
-  "heard": "Cảm biên!",
-  "again": 2
+  "heard": "Cám đoan!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1318
  },
  "south/f/l-b2-25-6": {
   "score": 1.0,
@@ -13411,14 +13947,18 @@
   "kept": false,
   "text": "thành thị",
   "heard": "Tạm biệt",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-27-4": {
-  "score": 0.32,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "hộ nghèo",
-  "heard": "Hẹn gặp lại!",
-  "again": 2
+  "heard": "Phổ nghèo.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 880
  },
  "south/f/l-b2-27-5": {
   "score": 1.0,
@@ -13428,11 +13968,14 @@
   "ms": 553
  },
  "south/f/l-b2-27-6": {
-  "score": 0.53,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "trợ cấp",
-  "heard": "Chưa cấp!",
-  "again": 2
+  "heard": "trở cấp.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 611
  },
  "south/f/l-b2-27-b1": {
   "score": 0.92,
@@ -13467,7 +14010,8 @@
   "kept": false,
   "text": "nhẹ nhõm",
   "heard": "Nhanh nhậm!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-28-4": {
   "score": 0.84,
@@ -13478,18 +14022,24 @@
   "ms": 592
  },
  "south/f/l-b2-28-5": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "háo hức",
-  "heard": "Chào quốc!",
-  "again": 2
+  "heard": "Hào hức!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 803
  },
  "south/f/l-b2-28-6": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "bồi hồi",
-  "heard": "Bội hội.",
-  "again": 2
+  "heard": "bồi hồi.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 831
  },
  "south/f/l-b2-28-b1": {
   "score": 0.96,
@@ -13513,11 +14063,14 @@
   "ms": 562
  },
  "south/f/l-b2-29-2": {
-  "score": 0.53,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "hạ tầng",
-  "heard": "Hãy thân!",
-  "again": 2
+  "heard": "Hạ tưng.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 870
  },
  "south/f/l-b2-29-3": {
   "score": 0.84,
@@ -13547,7 +14100,8 @@
   "kept": false,
   "text": "giá nhà",
   "heard": "Dạ nha",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-b2-29-b1": {
   "score": 0.96,
@@ -13625,42 +14179,56 @@
   "kept": false,
   "text": "xưng hô",
   "heard": "Xin hộp.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-01-2": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thân mật",
-  "heard": "Hân bất!",
-  "again": 2
+  "heard": "Thân mật",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 615
  },
  "south/f/l-c1-01-3": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.93,
+  "kept": true,
   "text": "xã giao",
-  "heard": "Xin chào.",
-  "again": 2
+  "heard": "Xãi giao!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1005
  },
  "south/f/l-c1-01-4": {
   "score": 0.5,
   "kept": false,
   "text": "suồng sã",
   "heard": "Xuống xa!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-01-5": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "quý ông",
-  "heard": "Buông!",
-  "again": 2
+  "heard": "Quý ông",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 772
  },
  "south/f/l-c1-01-6": {
-  "score": 0.53,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "bề trên",
-  "heard": "Bây kênh",
-  "again": 2
+  "heard": "Bei Trên",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 951
  },
  "south/f/l-c1-01-b1": {
   "score": 0.85,
@@ -13700,11 +14268,14 @@
   "ms": 573
  },
  "south/f/l-c1-02-4": {
-  "score": 0.46,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "mặc dù",
-  "heard": "Mạc yếu.",
-  "again": 2
+  "heard": "mặc dồ.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c1-02-5": {
   "score": 1.0,
@@ -13773,11 +14344,14 @@
   "ms": 581
  },
  "south/f/l-c1-03-6": {
-  "score": 0.19,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "khách quan",
-  "heard": "Hẹn gặp lại!",
-  "again": 2
+  "heard": "Khách quán",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 870
  },
  "south/f/l-c1-03-b1": {
   "score": 0.95,
@@ -13820,14 +14394,18 @@
   "kept": false,
   "text": "năng suất",
   "heard": "Đang su!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-04-5": {
-  "score": 0.63,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "phân hóa",
-  "heard": "Phần hòa hả?",
-  "again": 2
+  "heard": "Phận hóa",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 822
  },
  "south/f/l-c1-04-6": {
   "score": 0.88,
@@ -13855,7 +14433,8 @@
   "kept": false,
   "text": "thế á",
   "heard": "Để ấn",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-05-2": {
   "score": 1.0,
@@ -13884,7 +14463,8 @@
   "kept": false,
   "text": "đấy nhé",
   "heard": "Để nhé!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-05-6": {
   "score": 0.82,
@@ -13930,7 +14510,8 @@
   "text": "dzậy",
   "heard": "Bây giờ tìm.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-06-4": {
   "score": 0.6,
@@ -13938,7 +14519,8 @@
   "text": "nghen",
   "heard": "Nhanh!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-06-5": {
   "score": 0.29,
@@ -13971,11 +14553,14 @@
   "ms": 788
  },
  "south/f/l-c1-07-1": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "thơ lục bát",
-  "heard": "Thôi lục bác!",
-  "again": 2
+  "heard": "Thờ lục bác",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 983
  },
  "south/f/l-c1-07-2": {
   "score": 0.33,
@@ -13992,7 +14577,8 @@
   "text": "mệnh",
   "heard": "mân.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-07-4": {
   "score": 0.8,
@@ -14037,7 +14623,8 @@
   "kept": false,
   "text": "ca dao",
   "heard": "Cào chào!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-08-2": {
   "score": 1.0,
@@ -14060,7 +14647,8 @@
   "text": "nguồn",
   "heard": "Vô",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-08-5": {
   "score": 0.8,
@@ -14105,18 +14693,22 @@
   "ms": 588
  },
  "south/f/l-c1-09-3": {
-  "score": 0.0,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "ngụ ý",
-  "heard": "Buổi!",
-  "again": 2
+  "heard": "Ngủ ý?",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 898
  },
  "south/f/l-c1-09-4": {
   "score": 0.35,
   "kept": false,
   "text": "khéo léo",
   "heard": "Kiểu lẽ u",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-09-5": {
   "score": 0.8,
@@ -14126,11 +14718,14 @@
   "ms": 727
  },
  "south/f/l-c1-09-6": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.81,
+  "kept": true,
   "text": "ý tại ngôn ngoại",
-  "heard": "ít tệ ngôn ngoài.",
-  "again": 2
+  "heard": "ít tại ngu ngoại.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 2195
  },
  "south/f/l-c1-09-b1": {
   "score": 0.86,
@@ -14147,18 +14742,22 @@
   "ms": 1330
  },
  "south/f/l-c1-10-1": {
-  "score": 0.31,
-  "kept": false,
+  "score": 0.94,
+  "kept": true,
   "text": "mạn phép",
-  "heard": "Mẹ mẹ.",
-  "again": 2
+  "heard": "Mạng phép!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 876
  },
  "south/f/l-c1-10-2": {
   "score": 0.43,
   "kept": false,
   "text": "e rằng",
   "heard": "Ai chẳng!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-10-3": {
   "score": 0.57,
@@ -14170,11 +14769,14 @@
   "ms": 436
  },
  "south/f/l-c1-10-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "cân nhắc",
-  "heard": "Cần nhé!",
-  "again": 2
+  "heard": "Cần nhắc!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 880
  },
  "south/f/l-c1-10-5": {
   "score": 0.89,
@@ -14184,11 +14786,14 @@
   "ms": 819
  },
  "south/f/l-c1-10-6": {
-  "score": 0.38,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "thiển nghĩ",
-  "heard": "Tình ý.",
-  "again": 2
+  "heard": "Thiễn nghỉ",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 806
  },
  "south/f/l-c1-10-b1": {
   "score": 0.94,
@@ -14209,21 +14814,28 @@
   "kept": false,
   "text": "tác động",
   "heard": "Tất đồng!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-11-2": {
-  "score": 0.2,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đối tượng",
-  "heard": "Hẹn gặp lại video này!",
-  "again": 2
+  "heard": "Đối tượng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 817
  },
  "south/f/l-c1-11-3": {
-  "score": 0.29,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "thực thi",
-  "heard": "Phụ kỳ.",
-  "again": 2
+  "heard": "Thực thí",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 788
  },
  "south/f/l-c1-11-4": {
   "score": 0.86,
@@ -14261,11 +14873,14 @@
   "ms": 1583
  },
  "south/f/l-c1-12-1": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "nghiên cứu",
-  "heard": "Yên cứu.",
-  "again": 2
+  "heard": "Nghiền cứu",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 816
  },
  "south/f/l-c1-12-2": {
   "score": 0.82,
@@ -14293,7 +14908,8 @@
   "kept": false,
   "text": "giả thuyết",
   "heard": "Dạ tuyệt!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-12-6": {
   "score": 1.0,
@@ -14324,11 +14940,14 @@
   "ms": 598
  },
  "south/f/l-c1-13-2": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "quốc tế",
-  "heard": "Qua tây!",
-  "again": 2
+  "heard": "quốc tế",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 740
  },
  "south/f/l-c1-13-3": {
   "score": 1.0,
@@ -14349,7 +14968,8 @@
   "kept": false,
   "text": "tác giả",
   "heard": "Hẹn gặp nhé!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-13-6": {
   "score": 1.0,
@@ -14404,11 +15024,14 @@
   "ms": 1362
  },
  "south/f/l-c1-14-5": {
-  "score": 0.69,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "lời nói gói vàng",
-  "heard": "Lời nói, cố thẳng!",
-  "again": 2
+  "heard": "Lời nói gói vàng",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1600
  },
  "south/f/l-c1-14-6": {
   "score": 0.8,
@@ -14433,18 +15056,22 @@
   "ms": 1370
  },
  "south/f/l-c1-15-1": {
-  "score": 0.78,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thanh bằng",
-  "heard": "Hẹn bằng!",
-  "again": 2
+  "heard": "Thanh bằng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 751
  },
  "south/f/l-c1-15-2": {
   "score": 0.53,
   "kept": false,
   "text": "thanh trắc",
   "heard": "Khẩn chắc!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-15-3": {
   "score": 0.57,
@@ -14452,7 +15079,8 @@
   "text": "vần",
   "heard": "Vâng!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-15-4": {
   "score": 1.0,
@@ -14466,14 +15094,16 @@
   "kept": false,
   "text": "êm tai",
   "heard": "Em thay.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-15-6": {
   "score": 0.71,
   "kept": false,
   "text": "ngân nga",
   "heard": "Ngừng nha.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-15-b1": {
   "score": 0.82,
@@ -14490,25 +15120,34 @@
   "ms": 1476
  },
  "south/f/l-c1-16-1": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "bản sắc",
-  "heard": "Bản sân!",
-  "again": 2
+  "heard": "Bán sắc.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 759
  },
  "south/f/l-c1-16-2": {
-  "score": 0.29,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giá trị",
-  "heard": "Nhiệt ý!",
-  "again": 2
+  "heard": "Giá trị",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 888
  },
  "south/f/l-c1-16-3": {
-  "score": 0.78,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tiếp biến",
-  "heard": "Tiếp bình!",
-  "again": 2
+  "heard": "Tiếp biến.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 736
  },
  "south/f/l-c1-16-4": {
   "score": 0.83,
@@ -14518,11 +15157,14 @@
   "ms": 718
  },
  "south/f/l-c1-16-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "mai một",
-  "heard": "Mai mục!",
-  "again": 2
+  "heard": "Mài Một",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c1-16-6": {
   "score": 0.89,
@@ -14551,28 +15193,34 @@
   "kept": false,
   "text": "tri ân",
   "heard": "Tiền!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-17-2": {
   "score": 0.75,
   "kept": false,
   "text": "chia tay",
   "heard": "Khi thay.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-17-3": {
-  "score": 0.6,
-  "kept": false,
+  "score": 0.81,
+  "kept": true,
   "text": "kỷ niệm khó phai",
-  "heard": "Ký niệm có vầy.",
-  "again": 2
+  "heard": "Kỷ Định Khó Phai",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1369
  },
  "south/f/l-c1-17-4": {
   "score": 0.31,
   "kept": false,
   "text": "dìu dắt",
   "heard": "Dù vậy?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-17-5": {
   "score": 1.0,
@@ -14610,11 +15258,14 @@
   "ms": 567
  },
  "south/f/l-c1-18-2": {
-  "score": 0.42,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "giọng điệu",
-  "heard": "Giấm rượu.",
-  "again": 2
+  "heard": "giống điều.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 914
  },
  "south/f/l-c1-18-3": {
   "score": 0.8,
@@ -14633,11 +15284,14 @@
   "ms": 727
  },
  "south/f/l-c1-18-5": {
-  "score": 0.53,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "so sánh",
-  "heard": "Chào sân!",
-  "again": 2
+  "heard": "Sáu sánh",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1097
  },
  "south/f/l-c1-18-6": {
   "score": 0.33,
@@ -14645,7 +15299,8 @@
   "text": "gợi",
   "heard": "Đãi!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-18-b1": {
   "score": 0.8,
@@ -14662,11 +15317,14 @@
   "ms": 1341
  },
  "south/f/l-c1-19-1": {
-  "score": 0.43,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "giới hạn",
-  "heard": "Vì hẳn!",
-  "again": 2
+  "heard": "Giới hàng",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 869
  },
  "south/f/l-c1-19-2": {
   "score": 0.8,
@@ -14681,28 +15339,36 @@
   "kept": false,
   "text": "thiện chí",
   "heard": "Tìm chí!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-19-4": {
   "score": 0.36,
   "kept": false,
   "text": "bế tắc",
   "heard": "Để ta",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-19-5": {
-  "score": 0.77,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "tháo gỡ",
-  "heard": "Tao gỡ",
-  "again": 2
+  "heard": "Thao gỡ",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c1-19-6": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "cam kết",
-  "heard": "Tạm biệt!",
-  "again": 2
+  "heard": "Cầm kết!",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 549
  },
  "south/f/l-c1-19-b1": {
   "score": 0.81,
@@ -14728,12 +15394,15 @@
   "ms": 477
  },
  "south/f/l-c1-20-2": {
-  "score": 0.33,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mắm",
-  "heard": "Bạm!",
+  "heard": "Mắm?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 478
  },
  "south/f/l-c1-20-3": {
   "score": 0.25,
@@ -14741,7 +15410,8 @@
   "text": "chén",
   "heard": "Kinh",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-20-4": {
   "score": 0.0,
@@ -14749,7 +15419,8 @@
   "text": "té",
   "heard": "Ê!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-20-5": {
   "score": 0.67,
@@ -14757,7 +15428,8 @@
   "text": "hòm",
   "heard": "Hôm",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-20-6": {
   "score": 0.67,
@@ -14765,14 +15437,18 @@
   "text": "mần",
   "heard": "Mân",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-20-b1": {
-  "score": 0.52,
-  "kept": false,
+  "score": 0.87,
+  "kept": true,
   "text": "tui bị trượt té",
-  "heard": "Tui bình chúc ké!",
-  "again": 2
+  "heard": "tôi bị trượt tế.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1243
  },
  "south/f/l-c1-20-b2": {
   "score": 0.93,
@@ -14794,28 +15470,34 @@
   "kept": false,
   "text": "tin giả",
   "heard": "Tân gian!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-21-3": {
   "score": 0.38,
   "kept": false,
   "text": "nguồn tin",
   "heard": "Vũ binh!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-21-4": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giật gân",
-  "heard": "Giờ cưng.",
-  "again": 2
+  "heard": "giật gân",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 842
  },
  "south/f/l-c1-21-5": {
   "score": 0.4,
   "kept": false,
   "text": "xác thực",
   "heard": "Sắc hợp!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-21-6": {
   "score": 1.0,
@@ -14839,12 +15521,15 @@
   "ms": 1183
  },
  "south/f/l-c1-22-1": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "duyên",
-  "heard": "Nên",
+  "heard": "Duyên.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 688
  },
  "south/f/l-c1-22-2": {
   "score": 0.22,
@@ -14852,7 +15537,8 @@
   "text": "nghiệp",
   "heard": "Bịp!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c1-22-3": {
   "score": 0.8,
@@ -14874,14 +15560,16 @@
   "kept": false,
   "text": "buông bỏ",
   "heard": "Bố bà!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-22-6": {
   "score": 0.15,
   "kept": false,
   "text": "tri túc",
   "heard": "Chị đồ.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-22-b1": {
   "score": 1.0,
@@ -14955,25 +15643,32 @@
   "ms": 1760
  },
  "south/f/l-c1-24-1": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tinh tế",
-  "heard": "Bình tĩnh!",
-  "again": 2
+  "heard": "Tinh tế",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 663
  },
  "south/f/l-c1-24-2": {
-  "score": 0.38,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "sáo mòn",
-  "heard": "Xóng mong!",
-  "again": 2
+  "heard": "Sáu mòn",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 941
  },
  "south/f/l-c1-24-3": {
   "score": 0.15,
   "kept": false,
   "text": "phá cách",
   "heard": "Ta ta!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-24-4": {
   "score": 0.82,
@@ -14988,14 +15683,16 @@
   "kept": false,
   "text": "ám ảnh",
   "heard": "Amen",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-24-6": {
   "score": 0.33,
   "kept": false,
   "text": "trau chuốt",
   "heard": "Chào chú!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-24-b1": {
   "score": 0.96,
@@ -15009,7 +15706,8 @@
   "kept": false,
   "text": "câu chữ trau chuốt nhưng sáo mòn",
   "heard": "câu chữ trao chúc nhân xã mòn.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-25-1": {
   "score": 0.8,
@@ -15024,14 +15722,18 @@
   "kept": false,
   "text": "đáng tiếc",
   "heard": "Đen tìm!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-25-3": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "chưa đạt",
-  "heard": "Chưa đẹp!",
-  "again": 2
+  "heard": "Chưa đạc!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 655
  },
  "south/f/l-c1-25-4": {
   "score": 0.88,
@@ -15048,11 +15750,14 @@
   "ms": 567
  },
  "south/f/l-c1-25-6": {
-  "score": 0.47,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "cải thiện",
-  "heard": "Cát hình!",
-  "again": 2
+  "heard": "Cái thiện.",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 652
  },
  "south/f/l-c1-25-b1": {
   "score": 1.0,
@@ -15069,25 +15774,32 @@
   "ms": 1478
  },
  "south/f/l-c1-26-1": {
-  "score": 0.7,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "trào phúng",
-  "heard": "Chào phủng!",
-  "again": 2
+  "heard": "Chào phúng!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 842
  },
  "south/f/l-c1-26-2": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "châm biếm",
-  "heard": "Chăm binh!",
-  "again": 2
+  "heard": "Châm biếm",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 848
  },
  "south/f/l-c1-26-3": {
   "score": 0.46,
   "kept": false,
   "text": "dí dỏm",
   "heard": "dữ chẩm.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-26-4": {
   "score": 0.94,
@@ -15164,11 +15876,14 @@
   "ms": 611
  },
  "south/f/l-c1-27-6": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.91,
+  "kept": true,
   "text": "nỗi nhớ nhà",
-  "heard": "Nụ nhớ nha!",
-  "again": 2
+  "heard": "Nội nhớ nhà!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1760
  },
  "south/f/l-c1-27-b1": {
   "score": 1.0,
@@ -15186,18 +15901,24 @@
   "ms": 1211
  },
  "south/f/l-c1-28-1": {
-  "score": 0.4,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "lý lẽ",
-  "heard": "Đi lê!",
-  "again": 2
+  "heard": "Lý lẽ!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c1-28-2": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tình nghĩa",
-  "heard": "Tình yêu!",
-  "again": 2
+  "heard": "tình nghĩa",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 821
  },
  "south/f/l-c1-28-3": {
   "score": 0.89,
@@ -15211,7 +15932,8 @@
   "kept": false,
   "text": "thiên vị",
   "heard": "Hẹn gặp lại.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-28-5": {
   "score": 0.82,
@@ -15226,7 +15948,8 @@
   "kept": false,
   "text": "khó xử",
   "heard": "Qua sử!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-28-b1": {
   "score": 0.97,
@@ -15265,18 +15988,24 @@
   "ms": 693
  },
  "south/f/l-c1-29-4": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "đúc kết",
-  "heard": "Đụp kết!",
-  "again": 2
+  "heard": "Được kết!",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 588
  },
  "south/f/l-c1-29-5": {
-  "score": 0.75,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "diễn giả",
-  "heard": "Diễn chả",
-  "again": 2
+  "heard": "Diễn giả",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1003
  },
  "south/f/l-c1-29-6": {
   "score": 0.94,
@@ -15308,11 +16037,14 @@
   "ms": 658
  },
  "south/f/l-c1-30-2": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "phản biện",
-  "heard": "Phần bình",
-  "again": 2
+  "heard": "Phản biện",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 841
  },
  "south/f/l-c1-30-3": {
   "score": 1.0,
@@ -15322,18 +16054,22 @@
   "ms": 604
  },
  "south/f/l-c1-30-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thấu đáo",
-  "heard": "Thu bão.",
-  "again": 2
+  "heard": "Thấu đáo",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 792
  },
  "south/f/l-c1-30-5": {
   "score": 0.31,
   "kept": false,
   "text": "rút ra",
   "heard": "Chúc xe!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c1-30-6": {
   "score": 1.0,
@@ -15364,25 +16100,34 @@
   "ms": 600
  },
  "south/f/l-c2-01-2": {
-  "score": 0.38,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "Hoạn Thư",
-  "heard": "Tạm biệt!",
-  "again": 2
+  "heard": "Hoàn tư",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 810
  },
  "south/f/l-c2-01-3": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "Từ Hải",
-  "heard": "Từ hãy...",
-  "again": 2
+  "heard": "Tư hải.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 801
  },
  "south/f/l-c2-01-4": {
-  "score": 0.73,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "Tú Bà",
-  "heard": "Tụi bà.",
-  "again": 2
+  "heard": "Tụ bà.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 757
  },
  "south/f/l-c2-01-5": {
   "score": 0.84,
@@ -15393,11 +16138,14 @@
   "ms": 585
  },
  "south/f/l-c2-01-6": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "bạc mệnh",
-  "heard": "Bác minh!",
-  "again": 2
+  "heard": "Bạc mận.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 861
  },
  "south/f/l-c2-01-b1": {
   "score": 0.81,
@@ -15423,11 +16171,14 @@
   "ms": 596
  },
  "south/f/l-c2-02-2": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "táo bạo",
-  "heard": "Tạm biệt.",
-  "again": 2
+  "heard": "Táo Bảo",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 839
  },
  "south/f/l-c2-02-3": {
   "score": 0.93,
@@ -15449,7 +16200,8 @@
   "kept": false,
   "text": "son sắt",
   "heard": "Sống sắc!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-02-6": {
   "score": 0.8,
@@ -15488,7 +16240,8 @@
   "kept": false,
   "text": "từ trần",
   "heard": "Tụi chân.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-03-3": {
   "score": 1.0,
@@ -15498,11 +16251,14 @@
   "ms": 610
  },
  "south/f/l-c2-03-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "hội kiến",
-  "heard": "Hồi kìn!",
-  "again": 2
+  "heard": "Hội kinh",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 834
  },
  "south/f/l-c2-03-5": {
   "score": 1.0,
@@ -15516,7 +16272,8 @@
   "kept": false,
   "text": "tệ xá",
   "heard": "Thì sao?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-03-b1": {
   "score": 0.93,
@@ -15547,7 +16304,8 @@
   "text": "mất",
   "heard": "Một.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-04-3": {
   "score": 0.8,
@@ -15598,7 +16356,8 @@
   "kept": false,
   "text": "hay ho",
   "heard": "Hai hó",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-05-2": {
   "score": 0.89,
@@ -15612,28 +16371,34 @@
   "kept": false,
   "text": "nói mát",
   "heard": "Nam ạ!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-05-4": {
   "score": 0.71,
   "kept": false,
   "text": "xỏ xiên",
   "heard": "Xào xin!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-05-5": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "bóng gió",
-  "heard": "Bỗng giỏ",
-  "again": 2
+  "heard": "Bỗng gió",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 822
  },
  "south/f/l-c2-05-6": {
   "score": 0.5,
   "kept": false,
   "text": "đá xéo",
   "heard": "Đã seo!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-05-b1": {
   "score": 0.86,
@@ -15655,7 +16420,8 @@
   "kept": false,
   "text": "đối xứng",
   "heard": "Rồi xứng.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-06-2": {
   "score": 0.29,
@@ -15663,7 +16429,8 @@
   "text": "hịch",
   "heard": "Hết!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-06-3": {
   "score": 0.67,
@@ -15671,28 +16438,32 @@
   "text": "cáo",
   "heard": "Cào!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-06-4": {
   "score": 0.5,
   "kept": false,
   "text": "biền ngẫu",
   "heard": "Bình ấu.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-06-5": {
   "score": 0.4,
   "kept": false,
   "text": "hùng hồn",
   "heard": "Hôm hôm",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-06-6": {
   "score": 0.33,
   "kept": false,
   "text": "khí phách",
   "heard": "Tiếp sạch!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-06-b1": {
   "score": 0.87,
@@ -15709,11 +16480,14 @@
   "ms": 1355
  },
  "south/f/l-c2-07-1": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "Thơ Mới",
-  "heard": "Thà bởi.",
-  "again": 2
+  "heard": "Thờ mới!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 732
  },
  "south/f/l-c2-07-2": {
   "score": 0.84,
@@ -15730,11 +16504,14 @@
   "ms": 686
  },
  "south/f/l-c2-07-4": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.94,
+  "kept": true,
   "text": "lãng mạn",
-  "heard": "Lạc mạng.",
-  "again": 2
+  "heard": "lãng mạng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 953
  },
  "south/f/l-c2-07-5": {
   "score": 1.0,
@@ -15748,7 +16525,8 @@
   "kept": false,
   "text": "khắc khoải",
   "heard": "Hẹn gặp lại!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-07-b1": {
   "score": 1.0,
@@ -15772,32 +16550,40 @@
   "ms": 731
  },
  "south/f/l-c2-08-2": {
-  "score": 0.63,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "hiện thực",
-  "heard": "Chịnh thức.",
-  "again": 2
+  "heard": "hiển thực.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/l-c2-08-3": {
   "score": 0.38,
   "kept": false,
   "text": "trớ trêu",
   "heard": "Chúc yêu!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-08-4": {
   "score": 0.29,
   "kept": false,
   "text": "bi kịch",
   "heard": "Be good.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-08-5": {
-  "score": 0.59,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "nhân đạo",
-  "heard": "Nhanh cao!",
-  "again": 2
+  "heard": "Nhân Đạo",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 808
  },
  "south/f/l-c2-08-6": {
   "score": 1.0,
@@ -15807,11 +16593,14 @@
   "ms": 602
  },
  "south/f/l-c2-08-b1": {
-  "score": 0.74,
-  "kept": false,
+  "score": 0.81,
+  "kept": true,
   "text": "số phận thật trớ trêu",
-  "heard": "Số phận thật chứa trèo.",
-  "again": 2
+  "heard": "số phận thật chớ treo.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1835
  },
  "south/f/l-c2-08-b2": {
   "score": 0.88,
@@ -15825,7 +16614,8 @@
   "kept": false,
   "text": "da diết",
   "heard": "Dạ y!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-09-2": {
   "score": 0.89,
@@ -15847,21 +16637,24 @@
   "kept": false,
   "text": "trở trăn",
   "heard": "Chở chăng.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-09-5": {
   "score": 0.5,
   "kept": false,
   "text": "man mác",
   "heard": "Mẹ mẹ.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-09-6": {
   "score": 0.57,
   "kept": false,
   "text": "dịu vợi",
   "heard": "Yêu vời!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-09-b1": {
   "score": 0.93,
@@ -15890,21 +16683,26 @@
   "kept": false,
   "text": "nghị quyết",
   "heard": "Nhiệt quý",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-10-3": {
-  "score": 0.4,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đại biểu",
-  "heard": "Bẹ bê u!",
-  "again": 2
+  "heard": "Đại biểu",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 799
  },
  "south/f/l-c2-10-4": {
   "score": 0.53,
   "kept": false,
   "text": "cải cách",
   "heard": "Cái cắt!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-10-5": {
   "score": 0.89,
@@ -15935,11 +16733,14 @@
   "ms": 1743
  },
  "south/f/l-c2-11-1": {
-  "score": 0.44,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "khái niệm",
-  "heard": "Phải nhìn!",
-  "again": 2
+  "heard": "Khái niệm.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 834
  },
  "south/f/l-c2-11-2": {
   "score": 1.0,
@@ -15972,11 +16773,14 @@
   "ms": 643
  },
  "south/f/l-c2-11-6": {
-  "score": 0.08,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "hàm ý",
-  "heard": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
-  "again": 2
+  "heard": "Hạm Ý",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 868
  },
  "south/f/l-c2-11-b1": {
   "score": 0.94,
@@ -15997,21 +16801,26 @@
   "kept": false,
   "text": "răng rứa",
   "heard": "Trăm rứa.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-12-2": {
-  "score": 0.33,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mô tê",
-  "heard": "Bộ thay.",
-  "again": 2
+  "heard": "Mô tê",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 803
  },
  "south/f/l-c2-12-3": {
   "score": 0.62,
   "kept": false,
   "text": "hổm rày",
   "heard": "Hổng trầy.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-12-4": {
   "score": 0.57,
@@ -16019,7 +16828,8 @@
   "text": "bển",
   "heard": "Bệnh!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-12-5": {
   "score": 0.57,
@@ -16027,14 +16837,16 @@
   "text": "chừ",
   "heard": "Chào.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-12-6": {
   "score": 0.71,
   "kept": false,
   "text": "miệt vườn",
   "heard": "Biệt vụn!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-12-b1": {
   "score": 0.9,
@@ -16051,11 +16863,14 @@
   "ms": 1090
  },
  "south/f/l-c2-13-1": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "nói lái",
-  "heard": "Nào lại!",
-  "again": 2
+  "heard": "Nói lái!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 792
  },
  "south/f/l-c2-13-2": {
   "score": 0.86,
@@ -16069,7 +16884,8 @@
   "kept": false,
   "text": "dí dỏm",
   "heard": "Dạm!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-13-4": {
   "score": 1.0,
@@ -16079,18 +16895,24 @@
   "ms": 651
  },
  "south/f/l-c2-13-5": {
-  "score": 0.62,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giải đố",
-  "heard": "Giờ đồ.",
-  "again": 2
+  "heard": "Giải đố.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1029
  },
  "south/f/l-c2-13-6": {
-  "score": 0.59,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "hóm hỉnh",
-  "heard": "Hổng hình.",
-  "again": 2
+  "heard": "Hóng hỉnh",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c2-13-b1": {
   "score": 0.82,
@@ -16108,32 +16930,38 @@
   "ms": 1432
  },
  "south/f/l-c2-14-1": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "thuyết phục",
-  "heard": "Tiếng phố.",
-  "again": 2
+  "heard": "Tuyệt phục!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 633
  },
  "south/f/l-c2-14-2": {
   "score": 0.75,
   "kept": false,
   "text": "lập luận",
   "heard": "Lập lùng.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-14-3": {
   "score": 0.4,
   "kept": false,
   "text": "ngụy biện",
   "heard": "Hẹn gặp lại!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-14-4": {
   "score": 0.43,
   "kept": false,
   "text": "uy tín",
   "heard": "We think.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-14-5": {
   "score": 0.88,
@@ -16143,11 +16971,14 @@
   "ms": 612
  },
  "south/f/l-c2-14-6": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "sắc bén",
-  "heard": "Sắp bình!",
-  "again": 2
+  "heard": "Sắc bánh",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 870
  },
  "south/f/l-c2-14-b1": {
   "score": 0.88,
@@ -16164,12 +16995,15 @@
   "ms": 1543
  },
  "south/f/l-c2-15-1": {
-  "score": 0.44,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thương",
-  "heard": "Thu",
+  "heard": "thương.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 487
  },
  "south/f/l-c2-15-2": {
   "score": 0.33,
@@ -16177,7 +17011,8 @@
   "text": "giận",
   "heard": "Ấn",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-15-3": {
   "score": 0.67,
@@ -16185,7 +17020,8 @@
   "text": "hờn",
   "heard": "hân.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-15-4": {
   "score": 0.88,
@@ -16195,11 +17031,14 @@
   "ms": 545
  },
  "south/f/l-c2-15-5": {
-  "score": 0.62,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "nũng nịu",
-  "heard": "đúng nếu",
-  "again": 2
+  "heard": "Nóng nịu.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c2-15-6": {
   "score": 0.67,
@@ -16207,7 +17046,8 @@
   "text": "chiều",
   "heard": "Kiều!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-15-b1": {
   "score": 0.98,
@@ -16224,18 +17064,22 @@
   "ms": 1199
  },
  "south/f/l-c2-16-1": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "nâng ly",
-  "heard": "Đăng lý.",
-  "again": 2
+  "heard": "nâng lý.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 853
  },
  "south/f/l-c2-16-2": {
   "score": 0.62,
   "kept": false,
   "text": "cạn ly",
   "heard": "CẢNG LÝ!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-16-3": {
   "score": 0.89,
@@ -16245,25 +17089,34 @@
   "ms": 579
  },
  "south/f/l-c2-16-4": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "phát tài",
-  "heard": "Phát tạch!",
-  "again": 2
+  "heard": "Phật tài!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 880
  },
  "south/f/l-c2-16-5": {
-  "score": 0.34,
-  "kept": false,
+  "score": 0.95,
+  "kept": true,
   "text": "an khang thịnh vượng",
-  "heard": "Hẹn gặp lại video này!",
-  "again": 2
+  "heard": "An Khang Thịnh Vương",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1409
  },
  "south/f/l-c2-16-6": {
-  "score": 0.6,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "tùy ý",
-  "heard": "Tới ý.",
-  "again": 2
+  "heard": "Tùy ý",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 721
  },
  "south/f/l-c2-16-b1": {
   "score": 0.85,
@@ -16280,25 +17133,32 @@
   "ms": 1401
  },
  "south/f/l-c2-17-1": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "hòa giải",
-  "heard": "Hòa dài!",
-  "again": 2
+  "heard": "Hoa giải!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 965
  },
  "south/f/l-c2-17-2": {
   "score": 0.46,
   "kept": false,
   "text": "xoa dịu",
   "heard": "Stadiu!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-17-3": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "khúc mắc",
-  "heard": "Phúc mà",
-  "again": 2
+  "heard": "Khúc mặc!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 647
  },
  "south/f/l-c2-17-4": {
   "score": 0.86,
@@ -16319,7 +17179,8 @@
   "kept": false,
   "text": "dàn xếp",
   "heard": "Biến sếp!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-17-b1": {
   "score": 0.83,
@@ -16337,18 +17198,24 @@
   "ms": 2008
  },
  "south/f/l-c2-18-1": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "chữ Hán",
-  "heard": "Chị Hàn?",
-  "again": 2
+  "heard": "Chữ Hén",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 769
  },
  "south/f/l-c2-18-2": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chữ Nôm",
-  "heard": "Chỉ nộp.",
-  "again": 2
+  "heard": "Chữ Nôm",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 814
  },
  "south/f/l-c2-18-3": {
   "score": 0.85,
@@ -16365,11 +17232,14 @@
   "ms": 621
  },
  "south/f/l-c2-18-5": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "phổ cập",
-  "heard": "Phúc up!",
-  "again": 2
+  "heard": "Phổ cập.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/l-c2-18-6": {
   "score": 0.83,
@@ -16415,18 +17285,24 @@
   "ms": 642
  },
  "south/f/l-c2-19-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "bác bỏ",
-  "heard": "Bắt bỏ!",
-  "again": 2
+  "heard": "Bạc bỏ",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 748
  },
  "south/f/l-c2-19-5": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thỏa đáng",
-  "heard": "Hỡ răng?",
-  "again": 2
+  "heard": "Thỏa đáng",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 749
  },
  "south/f/l-c2-19-6": {
   "score": 0.96,
@@ -16461,28 +17337,36 @@
   "kept": false,
   "text": "súc tích",
   "heard": "Sũp it!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-20-3": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "dài dòng",
-  "heard": "Dạ, dạm!",
-  "again": 2
+  "heard": "dài dòng.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1035
  },
  "south/f/l-c2-20-4": {
   "score": 0.62,
   "kept": false,
   "text": "then chốt",
   "heard": "Tên chú.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-20-5": {
-  "score": 0.27,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "gói gọn",
-  "heard": "Quay con!",
-  "again": 2
+  "heard": "Gói góng!",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 926
  },
  "south/f/l-c2-20-6": {
   "score": 1.0,
@@ -16514,11 +17398,14 @@
   "ms": 806
  },
  "south/f/l-c2-21-2": {
-  "score": 0.44,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thuộc lòng",
-  "heard": "Chúc lắm!",
-  "again": 2
+  "heard": "thuộc lòng.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 818
  },
  "south/f/l-c2-21-3": {
   "score": 0.88,
@@ -16532,7 +17419,8 @@
   "kept": false,
   "text": "tuyệt tác",
   "heard": "Vậy thế?",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-21-5": {
   "score": 1.0,
@@ -16543,11 +17431,14 @@
   "ms": 559
  },
  "south/f/l-c2-21-6": {
-  "score": 0.44,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "trường tồn",
-  "heard": "Chụt đồn.",
-  "again": 2
+  "heard": "Trường Tôn",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 785
  },
  "south/f/l-c2-21-b1": {
   "score": 0.94,
@@ -16571,11 +17462,14 @@
   "ms": 590
  },
  "south/f/l-c2-22-2": {
-  "score": 0.75,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "thư pháp",
-  "heard": "Tụi pháp",
-  "again": 2
+  "heard": "Thử pháp",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 800
  },
  "south/f/l-c2-22-3": {
   "score": 1.0,
@@ -16597,7 +17491,8 @@
   "text": "lộc",
   "heard": "Lô",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-22-6": {
   "score": 0.33,
@@ -16605,7 +17500,8 @@
   "text": "thọ",
   "heard": "Tạp.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-22-b1": {
   "score": 0.95,
@@ -16622,12 +17518,15 @@
   "ms": 1039
  },
  "south/f/l-c2-23-1": {
-  "score": 0.0,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chèo",
-  "heard": "Kiều!",
+  "heard": "chèo.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 518
  },
  "south/f/l-c2-23-2": {
   "score": 0.67,
@@ -16635,7 +17534,8 @@
   "text": "tuồng",
   "heard": "Tùng.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-23-3": {
   "score": 0.8,
@@ -16651,14 +17551,16 @@
   "text": "hề",
   "heard": "Hey!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/l-c2-23-5": {
   "score": 0.29,
   "kept": false,
   "text": "ước lệ",
   "heard": "Bụi play!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-23-6": {
   "score": 0.94,
@@ -16683,18 +17585,24 @@
   "ms": 1674
  },
  "south/f/l-c2-24-1": {
-  "score": 0.74,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "tùng cúc trúc mai",
-  "heard": "Tùng quốc chúc mai!",
-  "again": 2
+  "heard": "Tùng Cúc chúc mai!",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1371
  },
  "south/f/l-c2-24-2": {
-  "score": 0.3,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thanh cao",
-  "heard": "Hẹn gặp lại.",
-  "again": 2
+  "heard": "Thanh cao",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 762
  },
  "south/f/l-c2-24-3": {
   "score": 1.0,
@@ -16715,7 +17623,8 @@
   "kept": false,
   "text": "cốt cách",
   "heard": "Cố cắt!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-24-6": {
   "score": 0.86,
@@ -16753,32 +17662,42 @@
   "ms": 665
  },
  "south/f/l-c2-25-3": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "ly tán",
-  "heard": "Lý tan",
-  "again": 2
+  "heard": "Lý tán",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 817
  },
  "south/f/l-c2-25-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "đoàn tụ",
-  "heard": "Đang tụu.",
-  "again": 2
+  "heard": "đoàn tổ.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 960
  },
  "south/f/l-c2-25-5": {
   "score": 0.22,
   "kept": false,
   "text": "ký ức",
   "heard": "Kiểu",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-25-6": {
-  "score": 0.24,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "vết thương",
-  "heard": "Vậy cứu!",
-  "again": 2
+  "heard": "Vết thương",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 764
  },
  "south/f/l-c2-25-b1": {
   "score": 0.97,
@@ -16810,18 +17729,24 @@
   "ms": 733
  },
  "south/f/l-c2-26-3": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.81,
+  "kept": true,
   "text": "dĩ hòa vi quý",
-  "heard": "Dĩ khỏi phi quý.",
-  "again": 2
+  "heard": "Giỵ hòa vi quý",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1440
  },
  "south/f/l-c2-26-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "đôi co",
-  "heard": "đủ cao",
-  "again": 2
+  "heard": "Đôi ca.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 917
  },
  "south/f/l-c2-26-5": {
   "score": 0.9,
@@ -16831,11 +17756,14 @@
   "ms": 989
  },
  "south/f/l-c2-26-6": {
-  "score": 0.78,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "giữ hòa khí",
-  "heard": "Diễn hòa khí.",
-  "again": 2
+  "heard": "giữ hòa khí",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1145
  },
  "south/f/l-c2-26-b1": {
   "score": 0.98,
@@ -16856,14 +17784,18 @@
   "kept": false,
   "text": "mở bài",
   "heard": "Bye bye!",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-27-2": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "thân bài",
-  "heard": "Cần bài!",
-  "again": 2
+  "heard": "Thân bài",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 762
  },
  "south/f/l-c2-27-3": {
   "score": 0.86,
@@ -16892,7 +17824,8 @@
   "kept": false,
   "text": "dư âm",
   "heard": "Yêu ấm.",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/l-c2-27-b1": {
   "score": 0.82,
@@ -16933,25 +17866,34 @@
   "ms": 830
  },
  "south/f/l-c2-28-4": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "dự báo thời tiết",
-  "heard": "Giờ bão thật tiết!",
-  "again": 2
+  "heard": "Dự báo thời tiết.",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1326
  },
  "south/f/l-c2-28-5": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "quý khán giả",
-  "heard": "Quý can chẳng!",
-  "again": true
+  "heard": "Quý khán giả",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1123
  },
  "south/f/l-c2-28-6": {
-  "score": 0.36,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "sau đây là",
-  "heard": "Chào bay lạp!",
-  "again": true
+  "heard": "Sau đây là...",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1146
  },
  "south/f/l-c2-28-b1": {
   "score": 0.91,
@@ -16972,14 +17914,16 @@
   "kept": false,
   "text": "khước từ",
   "heard": "Cụt đồ!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/l-c2-29-2": {
   "score": 0.71,
   "kept": false,
   "text": "rất tiếc",
   "heard": "Rất đi!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/l-c2-29-3": {
   "score": 1.0,
@@ -16989,11 +17933,14 @@
   "ms": 920
  },
  "south/f/l-c2-29-4": {
-  "score": 0.61,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "hẹn dịp khác",
-  "heard": "Hẹn gặp hẹn.",
-  "again": true
+  "heard": "Hẹn gịp khác!",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1006
  },
  "south/f/l-c2-29-5": {
   "score": 1.0,
@@ -17007,7 +17954,8 @@
   "kept": false,
   "text": "ngỏ lời",
   "heard": "Nó lời.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/l-c2-29-b1": {
   "score": 0.97,
@@ -17024,46 +17972,60 @@
   "ms": 973
  },
  "south/f/l-c2-30-1": {
-  "score": 0.25,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ẩn ý",
-  "heard": "Ngay.",
-  "again": true
+  "heard": "ẩn ý",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 800
  },
  "south/f/l-c2-30-2": {
-  "score": 0.38,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "tinh tường",
-  "heard": "the do",
-  "again": true
+  "heard": "tình tương.",
+  "again": true,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 630
  },
  "south/f/l-c2-30-3": {
-  "score": 0.42,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "thấm thía",
-  "heard": "Cầm thiêng",
-  "again": true
+  "heard": "Thẩm thí",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 842
  },
  "south/f/l-c2-30-4": {
-  "score": 0.14,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "uyên bác",
-  "heard": "Vì vậy.",
-  "again": true
+  "heard": "Quyền Bác",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 665
  },
  "south/f/l-c2-30-5": {
   "score": 0.57,
   "kept": false,
   "text": "nhuần nhuyễn",
   "heard": "Nhanh yên.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/l-c2-30-6": {
   "score": 0.67,
   "kept": false,
   "text": "trọn vẹn",
   "heard": "Trong viện.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/l-c2-30-b1": {
   "score": 0.89,
@@ -17073,11 +18035,14 @@
   "ms": 1525
  },
  "south/f/l-c2-30-b2": {
-  "score": 0.79,
-  "kept": false,
+  "score": 0.9,
+  "kept": true,
   "text": "bạn nói tiếng Việt thật nhuần nhuyễn",
-  "heard": "Bà nói tiếng vị thật nguồn duyễn.",
-  "again": true
+  "heard": "bạn nói tiếng việc thật nhường nhuyễn.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 2308
  },
  "south/f/l-a0-t1-1": {
   "score": 1.0,
@@ -17136,11 +18101,14 @@
   "ms": 750
  },
  "south/f/l-a0-t3-1": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "Chào em!",
-  "heard": "Giao em!",
-  "again": true
+  "heard": "Chào em!",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 789
  },
  "south/f/l-a0-t3-2": {
   "score": 0.92,
@@ -17350,11 +18318,14 @@
   "ms": 1054
  },
  "south/f/l-a1-t4-3": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "Em bị sao?",
-  "heard": "Em đi xào!",
-  "again": true
+  "heard": "Em bị sao?",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1072
  },
  "south/f/l-a1-t4-4": {
   "score": 0.86,
@@ -17364,11 +18335,14 @@
   "ms": 1329
  },
  "south/f/l-a1-t5-1": {
-  "score": 0.4,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "Anh đi đâu ạ?",
-  "heard": "Ấn Định Đó Ấn.",
-  "again": true
+  "heard": "Anh đi đâu à?",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1209
  },
  "south/f/l-a1-t5-2": {
   "score": 1.0,
@@ -17385,11 +18359,14 @@
   "ms": 997
  },
  "south/f/l-a1-t5-4": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "Chị trả tiền mặt hay thẻ?",
-  "heard": "Chị trả định mật khay thể.",
-  "again": true
+  "heard": "Chị trả tiền mặc hay thể.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1917
  },
  "south/f/l-a1-t6-1": {
   "score": 0.97,
@@ -18148,11 +19125,14 @@
   "ms": 1294
  },
  "south/f/l-c2-t2-4": {
-  "score": 0.78,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "Thơ Mới khác thơ cũ ở đâu?",
-  "heard": "Cái mới khác từ củ ở đâu?",
-  "again": true
+  "heard": "Thờ mấy khác thờ cụ ở đâu?",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 2024
  },
  "south/f/l-c2-t3-1": {
   "score": 0.88,
@@ -18284,12 +19264,15 @@
   "ms": 443
  },
  "south/f/number-3": {
-  "score": 0.4,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba",
-  "heard": "Bye!",
+  "heard": "Ba!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 777
  },
  "south/f/number-4": {
   "score": 0.57,
@@ -18297,15 +19280,19 @@
   "text": "bốn",
   "heard": "Bông!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/number-5": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm",
-  "heard": "Nèm!",
+  "heard": "Năm",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 530
  },
  "south/f/number-6": {
   "score": 0.33,
@@ -18313,7 +19300,8 @@
   "text": "sáu",
   "heard": "Sao?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/number-7": {
   "score": 1.0,
@@ -18324,19 +19312,25 @@
  },
  "south/f/number-8": {
   "score": 0.67,
-  "kept": false,
+  "kept": true,
   "text": "tám",
-  "heard": "Tấm!",
+  "heard": "Tạm.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 720
  },
  "south/f/number-9": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín",
-  "heard": "Kính",
+  "heard": "Chín",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 510
  },
  "south/f/number-10": {
   "score": 0.0,
@@ -18364,11 +19358,14 @@
   "ms": 722
  },
  "south/f/number-13": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười ba",
-  "heard": "Bay bay!",
-  "again": true
+  "heard": "13",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 783
  },
  "south/f/number-14": {
   "score": 1.0,
@@ -18403,18 +19400,24 @@
   "ms": 583
  },
  "south/f/number-18": {
-  "score": 0.43,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười tám",
-  "heard": "Vì tầm",
-  "again": true
+  "heard": "18",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 811
  },
  "south/f/number-19": {
-  "score": 0.71,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười chín",
-  "heard": "Mùa chín.",
-  "again": true
+  "heard": "19",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1040
  },
  "south/f/number-20": {
   "score": 1.0,
@@ -18425,25 +19428,34 @@
   "ms": 518
  },
  "south/f/number-21": {
-  "score": 0.36,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi mốt",
-  "heard": "Hẹn gặp lại mọi người.",
-  "again": true
+  "heard": "21",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 971
  },
  "south/f/number-22": {
-  "score": 0.17,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi hai",
-  "heard": "Hẹn gặp lại!",
-  "again": true
+  "heard": "Hai mươi hai.",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1183
  },
  "south/f/number-23": {
-  "score": 0.48,
-  "kept": false,
+  "score": 0.8,
+  "kept": true,
   "text": "hai mươi ba",
-  "heard": "Happy bath!",
-  "again": true
+  "heard": "Hai mì ba!",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 931
  },
  "south/f/number-24": {
   "score": 1.0,
@@ -18454,39 +19466,54 @@
   "ms": 683
  },
  "south/f/number-25": {
-  "score": 0.29,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi lăm",
-  "heard": "Hẹn gặp lại mọi người.  Hẹn gặp lại mọi người.",
-  "again": true
+  "heard": "25",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1018
  },
  "south/f/number-26": {
-  "score": 0.26,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi sáu",
-  "heard": "Hãy đi chào.",
-  "again": true
+  "heard": "26",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1064
  },
  "south/f/number-27": {
-  "score": 0.17,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "hai mươi bảy",
-  "heard": "Hẹn gặp lại!",
-  "again": true
+  "heard": "Hai mươi bãi",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1085
  },
  "south/f/number-28": {
-  "score": 0.52,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "hai mươi tám",
-  "heard": "Hẹn đại tạm!",
-  "again": true
+  "heard": "2.18",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 928
  },
  "south/f/number-29": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi chín",
-  "heard": "Hẹn bây chín!",
-  "again": true
+  "heard": "29",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 946
  },
  "south/f/number-30": {
   "score": 1.0,
@@ -18496,39 +19523,54 @@
   "ms": 585
  },
  "south/f/number-31": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi mốt",
-  "heard": "Bạ vui mô!",
-  "again": true
+  "heard": "31",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 854
  },
  "south/f/number-32": {
-  "score": 0.6,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi hai",
-  "heard": "Bạ mì hay!",
-  "again": true
+  "heard": "32",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 950
  },
  "south/f/number-33": {
-  "score": 0.67,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi ba",
-  "heard": "Ba mì bà!",
-  "again": true
+  "heard": "33",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1920
  },
  "south/f/number-34": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi bốn",
-  "heard": "Bạ mê bông!",
-  "again": true
+  "heard": "34",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1053
  },
  "south/f/number-35": {
-  "score": 0.52,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "ba mươi lăm",
-  "heard": "Bạm biệt lắm!",
-  "again": true
+  "heard": "Bà 15",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1041
  },
  "south/f/number-36": {
   "score": 1.0,
@@ -18539,25 +19581,34 @@
   "ms": 903
  },
  "south/f/number-37": {
-  "score": 0.76,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi bảy",
-  "heard": "Ba mấy bảy?",
-  "again": true
+  "heard": "37",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1034
  },
  "south/f/number-38": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.82,
+  "kept": true,
   "text": "ba mươi tám",
-  "heard": "Bạm mì tạm!",
-  "again": true
+  "heard": "Ba mươi tàn.",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1084
  },
  "south/f/number-39": {
-  "score": 0.56,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba mươi chín",
-  "heard": "Tạm biệt chín!",
-  "again": true
+  "heard": "39",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1025
  },
  "south/f/number-40": {
   "score": 1.0,
@@ -18575,11 +19626,14 @@
   "ms": 625
  },
  "south/f/number-57": {
-  "score": 0.57,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "năm mươi bảy",
-  "heard": "Nam y bạy!",
-  "again": true
+  "heard": "57",
+  "again": true,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 808
  },
  "south/f/number-73": {
   "score": 1.0,
@@ -18997,11 +20051,14 @@
   "ms": 1074
  },
  "south/f/number-905": {
-  "score": 0.68,
-  "kept": false,
+  "score": 0.94,
+  "kept": true,
   "text": "chín trăm lẻ năm",
-  "heard": "955",
-  "again": 2
+  "heard": "900 lễ năm",
+  "again": 2,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1388
  },
  "south/f/number-921": {
   "score": 1.0,
@@ -19056,7 +20113,8 @@
   "text": "cua",
   "heard": "Qua...",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/baucua-2": {
   "score": 1.0,
@@ -19066,12 +20124,15 @@
   "ms": 405
  },
  "south/f/baucua-3": {
-  "score": 0.0,
-  "kept": false,
+  "score": 0.5,
+  "kept": true,
   "text": "cá",
-  "heard": "Đã.",
+  "heard": "Cà?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 394
  },
  "south/f/baucua-4": {
   "score": 0.0,
@@ -19079,7 +20140,8 @@
   "text": "gà",
   "heard": "Yeah",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/baucua-5": {
   "score": 0.33,
@@ -19087,7 +20149,8 @@
   "text": "nai",
   "heard": "Đãi!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/clock-1-0": {
   "score": 1.0,
@@ -19185,11 +20248,14 @@
   "ms": 1127
  },
  "south/f/clock-3-0": {
-  "score": 0.77,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "ba giờ",
-  "heard": "Bây giờ!",
-  "again": true
+  "heard": "3 giờ.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 772
  },
  "south/f/clock-3-5": {
   "score": 1.0,
@@ -19361,7 +20427,8 @@
   "kept": false,
   "text": "sáu giờ rưỡi",
   "heard": "Xáu bây giờ rồi.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/clock-6-45": {
   "score": 1.0,
@@ -19403,11 +20470,14 @@
   "ms": 944
  },
  "south/f/clock-7-30": {
-  "score": 0.67,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "bảy giờ rưỡi",
-  "heard": "Bài giá sưỡi.",
-  "again": true
+  "heard": "7 chờ rưỡi.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1065
  },
  "south/f/clock-7-45": {
   "score": 1.0,
@@ -19422,7 +20492,8 @@
   "kept": false,
   "text": "tám giờ",
   "heard": "8h",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/clock-8-5": {
   "score": 1.0,
@@ -19494,11 +20565,14 @@
   "ms": 1143
  },
  "south/f/clock-9-30": {
-  "score": 0.32,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "chín giờ rưỡi",
-  "heard": "Cũng có trời.",
-  "again": true
+  "heard": "9 giờ rưỡi",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1122
  },
  "south/f/clock-9-45": {
   "score": 1.0,
@@ -19509,11 +20583,14 @@
   "ms": 1160
  },
  "south/f/clock-10-0": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười giờ",
-  "heard": "Bơi giật!",
-  "again": true
+  "heard": "10 giờ",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 867
  },
  "south/f/clock-10-5": {
   "score": 1.0,
@@ -19540,11 +20617,14 @@
   "ms": 1084
  },
  "south/f/clock-10-30": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.88,
+  "kept": true,
   "text": "mười giờ rưỡi",
-  "heard": "Bây giờ tôi...",
-  "again": true
+  "heard": "Mưu giờ rưỡi.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1106
  },
  "south/f/clock-10-45": {
   "score": 1.0,
@@ -19559,7 +20639,8 @@
   "kept": false,
   "text": "mười một giờ",
   "heard": "11h",
-  "again": 2
+  "again": 2,
+  "others": true
  },
  "south/f/clock-11-5": {
   "score": 1.0,
@@ -19650,18 +20731,24 @@
   "ms": 1207
  },
  "south/f/price-5": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.84,
+  "kept": true,
   "text": "năm ngàn",
-  "heard": "5.000",
-  "again": 2
+  "heard": "Năm ngàn, ít!",
+  "again": 2,
+  "others": true,
+  "voice": "Thục Đoan",
+  "ms": 1284
  },
  "south/f/price-10": {
-  "score": 0.74,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "mười ngàn",
-  "heard": "10.000",
-  "again": 2
+  "heard": "Mười ngàn.",
+  "again": 2,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1040
  },
  "south/f/price-15": {
   "score": 0.81,
@@ -19672,18 +20759,24 @@
   "ms": 666
  },
  "south/f/price-20": {
-  "score": 0.17,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "hai mươi ngàn",
-  "heard": "Hẹn gặp lại.",
-  "again": true
+  "heard": "20 ngàn",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 966
  },
  "south/f/price-25": {
-  "score": 0.29,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "hai mươi lăm ngàn",
-  "heard": "Hẹn gặp nhé!",
-  "again": true
+  "heard": "25.000",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1267
  },
  "south/f/price-30": {
   "score": 0.8,
@@ -19774,11 +20867,14 @@
   "ms": 682
  },
  "south/f/price-85": {
-  "score": 0.65,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "tám mươi lăm ngàn",
-  "heard": "Tảm biệt Lâm Nhàn",
-  "again": true
+  "heard": "85.000",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1263
  },
  "south/f/price-90": {
   "score": 0.81,
@@ -20132,11 +21228,14 @@
   "ms": 632
  },
  "south/f/chef-1": {
-  "score": 0.62,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "phở gà",
-  "heard": "Phụ gạp.",
-  "again": true
+  "heard": "Phở gà",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 864
  },
  "south/f/chef-2": {
   "score": 1.0,
@@ -20153,12 +21252,15 @@
   "ms": 622
  },
  "south/f/chef-4": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "hành",
-  "heard": "Hân",
+  "heard": "Hàn.",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 709
  },
  "south/f/chef-5": {
   "score": 0.0,
@@ -20166,14 +21268,16 @@
   "text": "ớt",
   "heard": "Ơ?",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/chef-6": {
   "score": 0.59,
   "kept": false,
   "text": "rau thơm",
   "heard": "Đừng thơm!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/chef-7": {
   "score": 0.44,
@@ -20181,7 +21285,8 @@
   "text": "trứng",
   "heard": "tính",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/chef-8": {
   "score": 0.67,
@@ -20189,7 +21294,8 @@
   "text": "chanh",
   "heard": "Chân!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/bye": {
   "score": 1.0,
@@ -20249,11 +21355,14 @@
   "ms": 636
  },
  "south/f/story-dia-chi-moi": {
-  "score": 0.76,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "địa chỉ mới",
-  "heard": "Đi chị mới!",
-  "again": true
+  "heard": "Để chỉ mới.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1050
  },
  "south/f/story-o-nhiem": {
   "score": 0.94,
@@ -20263,11 +21372,14 @@
   "ms": 964
  },
  "south/f/story-xe-dien": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "xe điện",
-  "heard": "Xe đình.",
-  "again": true
+  "heard": "xe đệnh.",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 880
  },
  "south/f/story-khau-trang": {
   "score": 1.0,
@@ -20277,25 +21389,34 @@
   "ms": 675
  },
  "south/f/story-xam-nhap-man": {
-  "score": 0.56,
-  "kept": false,
+  "score": 0.92,
+  "kept": true,
   "text": "xâm nhập mặn",
-  "heard": "Sắp nhập năng.",
-  "again": true
+  "heard": "Sâm nhập mặn.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 1178
  },
  "south/f/story-mua-kho": {
-  "score": 0.29,
-  "kept": false,
+  "score": 0.83,
+  "kept": true,
   "text": "mùa khô",
-  "heard": "Một hóa.",
-  "again": true
+  "heard": "Mù hô",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 1005
  },
  "south/f/story-nuoc-ngot": {
-  "score": 0.71,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "nước ngọt",
-  "heard": "Nít ngọt!",
-  "again": true
+  "heard": "Nước ngọc",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 785
  },
  "south/f/story-bao-lu": {
   "score": 0.83,
@@ -20309,14 +21430,16 @@
   "kept": false,
   "text": "cứu trợ",
   "heard": "Cú trợ.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-so-tan": {
   "score": 0.46,
   "kept": false,
   "text": "sơ tán",
   "heard": "Sửa đen",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-san-bay": {
   "score": 1.0,
@@ -20326,18 +21449,22 @@
   "ms": 586
  },
  "south/f/story-duong-sat": {
-  "score": 0.5,
-  "kept": false,
+  "score": 0.89,
+  "kept": true,
   "text": "đường sắt",
-  "heard": "Lưu sát!",
-  "again": true
+  "heard": "Đường sắc.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 689
  },
  "south/f/story-cao-toc": {
   "score": 0.15,
   "kept": false,
   "text": "cao tốc",
   "heard": "Tất cả.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-gia-hoa": {
   "score": 0.8,
@@ -20351,7 +21478,8 @@
   "kept": false,
   "text": "sinh con",
   "heard": "Xin càng!",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-tuoi-tho": {
   "score": 0.88,
@@ -20365,21 +21493,26 @@
   "kept": false,
   "text": "chuyển khoản",
   "heard": "Chuyên quán",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-tien-mat": {
   "score": 0.71,
   "kept": false,
   "text": "tiền mặt",
   "heard": "Đi mặt.",
-  "again": true
+  "again": true,
+  "others": true
  },
  "south/f/story-quet-ma": {
-  "score": 0.43,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "quét mã",
-  "heard": "Tích mà!",
-  "again": true
+  "heard": "Quét mà!",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 878
  },
  "south/f/story-xuat-khau-hang": {
   "score": 1.0,
@@ -20396,11 +21529,14 @@
   "ms": 680
  },
  "south/f/story-nha-may": {
-  "score": 0.57,
-  "kept": false,
+  "score": 0.86,
+  "kept": true,
   "text": "nhà máy",
-  "heard": "Nha bay!",
-  "again": true
+  "heard": "Nhà mấy.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 796
  },
  "south/f/story-du-lich": {
   "score": 0.8,
@@ -20424,7 +21560,8 @@
   "text": "vịnh",
   "heard": "Vâng!",
   "retried": true,
-  "tone": 0.0
+  "tone": 0.0,
+  "others": true
  },
  "south/f/story-bong-da": {
   "score": 1.0,
@@ -20435,18 +21572,24 @@
   "ms": 601
  },
  "south/f/story-vo-dich": {
-  "score": 0.31,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "vô địch",
-  "heard": "Bố đứt!",
-  "again": true
+  "heard": "Vô địch.",
+  "again": true,
+  "others": true,
+  "voice": "Kim Thanh",
+  "ms": 627
  },
  "south/f/story-di-bao": {
-  "score": 0.5,
-  "kept": false,
+  "score": 1.0,
+  "kept": true,
   "text": "đi bão",
-  "heard": "Vì bao?",
-  "again": true
+  "heard": "Đi bão.",
+  "again": true,
+  "others": true,
+  "voice": "Mỹ Duyên",
+  "ms": 880
  },
  "south/f/t-debate-4": {
   "score": 1.0,
