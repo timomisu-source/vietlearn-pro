@@ -5,6 +5,7 @@ take closest to the textbook tone wins. A word whose takes all miss is left out.
 Phrases: a speech recogniser writes down what it hears, and that must match.
 
 Single syllables among the phrases can have a second go with --only retry, longer lines with --only again.
+Lines still silent can be offered to other voices with --only others (see fallback_voices.json).
 
 Usage: python tools/audio/generate.py --dialect south [--only words|phrases|retry]
 Needs ffmpeg and tools/audio/requirements.txt.
@@ -296,6 +297,66 @@ def retry_words(tts, voices, shard):
     write_report(f"phrases-{shard}", report)
 
 
+def piper_voice(model):
+    """A voice from a different model, at the app's sample rate."""
+    from piper import PiperVoice
+
+    voice = PiperVoice.load(ROOT / "tools/audio/models" / f"{model}.onnx")
+
+    def say(text):
+        chunks = list(voice.synthesize(text))
+        wave = np.concatenate([chunk.audio_float_array for chunk in chunks])
+        return parselmouth.Sound(wave.astype(float), chunks[0].sample_rate).resample(RATE).values[0]
+
+    return say
+
+
+def other_voices(tts, shard):
+    """Lines the usual speaker never got right are offered to other speakers, and another model, in turn.
+
+    The bar is the same: the recogniser must hear the line, or for a single syllable
+    hear its letters while the measured pitch fits the tone."""
+    from faster_whisper import WhisperModel
+
+    listener = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+    fallbacks = json.loads((ROOT / "tools/audio/fallback_voices.json").read_text("utf8"))[shard]
+    path = REPORTS / f"phrases-{shard}.json"
+    old = json.loads(path.read_text("utf8"))
+    lines = [(s, c, t) for s, c, t in spoken_lines(shard) if (e := old.get(f"{shard}/{s}/{c}")) and not e["kept"] and "others" not in e]
+    pipers, pitches, report = {}, {}, {}
+    for speaker, clip, text in lines:
+        key = f"{shard}/{speaker}/{clip}"
+        print(key, flush=True)
+        single = len(plain(text).split()) == 1
+        entry = old[key] | {"others": True}
+        for name in fallbacks[speaker]:
+            if name.startswith("piper:"):
+                if name not in pipers:
+                    pipers[name] = piper_voice(name.removeprefix("piper:"))
+                wave = pipers[name](f"{text}." if single else text)
+            else:
+                wave = np.asarray(tts.infer(f"{text}." if single else text, voice=name, temperature=0.6)).squeeze()
+            heard16 = parselmouth.Sound(wave.astype(float), RATE).resample(16_000).values[0].astype(np.float32)
+            heard = " ".join(s.text for s in listener.transcribe(heard16, language="vi", beam_size=5)[0]).strip()
+            match = likeness(text, heard)
+            tone = 0.0
+            if single:
+                st, seconds = contour(wave)
+                if st is not None:
+                    heard_so_far = pitches.setdefault(name, [])
+                    heard_so_far.append(st)
+                    # A speaker's middle pitch is only trustworthy once several syllables are in.
+                    if len(heard_so_far) >= 8:
+                        tone = tone_score(tone_of(text), shard, st, seconds, np.median(heard_so_far))
+            if match >= PHRASE_MATCH or (tone >= 0.4 and toneless(heard) == toneless(text)):
+                entry |= {"kept": True, "voice": name, "heard": heard, "score": round(match, 2), "ms": save(wave, OUT / f"{key}.mp3")}
+                break
+        report[key] = entry
+        if len(report) % 5 == 0:
+            write_report(f"phrases-{shard}", report)
+    write_report(f"phrases-{shard}", report)
+
+
 def write_report(name, report):
     """Adds to what is there, so one speaker can be redone without the others."""
     REPORTS.mkdir(parents=True, exist_ok=True)
@@ -320,7 +381,7 @@ def write_manifest(dialect):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--only", choices=["words", "phrases", "retry", "again"])
+    parser.add_argument("--only", choices=["words", "phrases", "retry", "again", "others"])
     parser.add_argument("--dialect", choices=["north", "south"], default="south")
     parser.add_argument("--speaker", choices=["f", "m"], help="only this speaker")
     parser.add_argument("--missing", action="store_true", help="skip lines that already have a clip")
@@ -333,6 +394,8 @@ if __name__ == "__main__":
     engine = Vieneu()
     if args.only == "retry":
         retry_words(engine, chosen, args.dialect)
+    elif args.only == "others":
+        other_voices(engine, args.dialect)
     elif args.only == "again":
         record_phrases(engine, chosen, args.dialect, False, again=True)
     else:

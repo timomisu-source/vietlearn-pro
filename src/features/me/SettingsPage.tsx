@@ -103,7 +103,9 @@ export function SettingsPage() {
           <p className="mt-2 text-muted">
             The recordings are computer voices made with the open-source{' '}
             <a className="text-jade underline underline-offset-4" href="https://github.com/pnnbao97/VieNeu-TTS" target="_blank" rel="noreferrer">VieNeu-TTS</a>{' '}
-            (Apache 2.0). The pitch of each single word was measured, and speech recognition checked each phrase. No native speaker has reviewed them yet.
+            (Apache 2.0). Some Northern lines use the{' '}
+            <a className="text-jade underline underline-offset-4" href="https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000" target="_blank" rel="noreferrer">Piper VAIS-1000 voice</a>{' '}
+            (trained on the VAIS-1000 corpus, CC BY 4.0). The pitch of each single word was measured, and speech recognition checked each phrase. No native speaker has reviewed them yet.
           </p>
         </section>
       </div>

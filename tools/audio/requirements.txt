@@ -4,3 +4,4 @@ praat-parselmouth
 soundfile
 numpy
 faster-whisper
+piper-tts  # only for --only others; GPL-3, used as a recording tool and not shipped

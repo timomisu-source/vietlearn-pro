@@ -1,0 +1,10 @@
+{
+  "south": {
+    "f": ["Kim Thanh", "Mỹ Duyên", "Thục Đoan"],
+    "m": ["Thái Sơn", "Đức Trí", "Adam"]
+  },
+  "north": {
+    "f": ["piper:vi_VN-vais1000-medium", "Ngọc Linh", "Quỳnh Anh", "Ngọc Huyền", "Trúc Ly"],
+    "m": ["Thiện Minh", "Minh Đức", "Xuân Vĩnh"]
+  }
+}
